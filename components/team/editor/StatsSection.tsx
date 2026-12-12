@@ -80,6 +80,7 @@ export function StatsSection({
   const previewStatModifiers = useMemo(
     () =>
       getStatModifiers({
+        species: String(member.species ?? ""),
         itemName: currentItem,
         itemEffect: previewItemDetails?.effect,
         abilityName: currentAbility,
@@ -92,6 +93,7 @@ export function StatsSection({
       currentAbility,
       currentItem,
       hasEvolution,
+      member.species,
       previewAbilityDetails?.effect,
       previewItemDetails?.effect,
       resolved?.resolvedTypes,

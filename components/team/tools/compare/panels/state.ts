@@ -35,6 +35,7 @@ export function buildState(
     null;
   const statModifiers = resolved?.resolvedStats
     ? getStatModifiers({
+        species: member.species,
         itemName: member.item,
         itemEffect: itemDetails?.effect,
         abilityName: member.ability,

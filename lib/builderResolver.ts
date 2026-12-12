@@ -66,6 +66,7 @@ export function resolveEditableMember(
   const itemDetails = member.item ? context.itemsByName[normalizeName(member.item)] ?? null : null;
   const abilityDetails = member.ability ? context.abilitiesByName[normalizeName(member.ability)] ?? null : null;
   const statModifiers = getStatModifiers({
+    species: member.species,
     itemName: member.item,
     itemEffect: itemDetails?.effect,
     abilityName: member.ability,

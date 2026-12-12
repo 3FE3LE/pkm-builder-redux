@@ -1,4 +1,4 @@
-import { test, assert } from "vitest";
+import { describe, expect, it, test, assert } from "vitest";
 
 import {
   applyStatModifiers,
@@ -292,5 +292,19 @@ test("builds average stats from summary stats or resolved stats and returns unde
     spd: 78,
     spe: 80,
     bst: 503,
+  });
+});
+
+describe("species-specific held items", () => {
+  it("Light Ball doubles Atk and SpA only for Pikachu and its forms", () => {
+    const pikachu = getStatModifiers({ species: "Pikachu", itemName: "Light Ball", itemEffect: "If held by a Pikachu, its Attack and Sp. Atk are doubled." });
+    expect(pikachu.map((m) => [m.stat, m.multiplier])).toEqual([["atk", 2], ["spa", 2]]);
+    expect(getStatModifiers({ species: "Pikachu-Cosplay", itemName: "Light Ball" })).toHaveLength(2);
+    expect(getStatModifiers({ species: "Raichu", itemName: "Light Ball" })).toHaveLength(0);
+  });
+
+  it("Thick Club doubles Atk for Cubone and Marowak forms", () => {
+    expect(getStatModifiers({ species: "Marowak-Alola", itemName: "Thick Club" }).map((m) => m.stat)).toEqual(["atk"]);
+    expect(getStatModifiers({ species: "Snorlax", itemName: "Thick Club" })).toHaveLength(0);
   });
 });
