@@ -32,6 +32,9 @@ export type RecommendationFilterKey =
   | "excludeExactTypeDuplicates";
 export type RecommendationFilterState = Record<RecommendationFilterKey, boolean>;
 export type BuilderTheme = "dark" | "light" | "auto";
+/** Aviso de level cap (solo en juegos que documentan caps por medalla). */
+export type LevelCapPreference = { enabled: boolean; badges: number };
+export const DEFAULT_LEVEL_CAP_PREFERENCE: LevelCapPreference = { enabled: false, badges: 0 };
 
 export type ClaimedSourceBuckets = {
   encounters: string[];
@@ -70,6 +73,8 @@ export type RunState = {
     recommendationFilters: RecommendationFilterState;
     battleWeather: BattleWeather;
     theme: BuilderTheme;
+    /** Opcional: las runs guardadas antes de esta preferencia no la traen. */
+    levelCap?: LevelCapPreference;
   };
   roster: RunRosterState;
   progress: RunProgressState;

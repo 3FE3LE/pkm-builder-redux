@@ -5,6 +5,7 @@ import type { GameId } from "@/lib/games";
 import type {
   BuilderTheme,
   EvolutionConstraintKey,
+  LevelCapPreference,
   RecommendationFilterKey,
   RunState,
 } from "@/lib/runState";
@@ -44,6 +45,7 @@ export type BuilderStore = {
   setRecommendationFilter: (key: RecommendationFilterKey, value: boolean) => void;
   setBattleWeather: (weather: BattleWeather) => void;
   setTheme: (theme: BuilderTheme) => void;
+  setLevelCapPreference: (patch: Partial<LevelCapPreference>) => void;
   toggleEncounterCompleted: (encounterId: string) => void;
   setHackEvent: (key: string, value: boolean) => void;
   resetHackEvents: () => void;

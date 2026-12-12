@@ -4,6 +4,7 @@ import { useEffect } from "react";
 import { useRouter } from "next/navigation";
 
 import { LoadingState } from "@/components/team/screens/LoadingState";
+import { LevelCapSettings } from "@/components/team/settings/LevelCapSettings";
 import { PreferencesSection } from "@/components/team/settings/PreferencesSection";
 import { GamePicker } from "@/components/team/shared/GamePicker";
 import { useTeamRoster, useTeamSession } from "@/components/BuilderProvider";
@@ -41,6 +42,7 @@ export function SettingsScreen() {
           </p>
           <GamePicker className="mt-3" showParkedHint />
         </div>
+        <LevelCapSettings />
         <PreferencesSection
           evolutionConstraints={session.evolutionConstraints}
           recommendationFilters={session.recommendationFilters}

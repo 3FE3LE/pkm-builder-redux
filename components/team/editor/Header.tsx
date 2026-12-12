@@ -12,6 +12,7 @@ import {
 
 import { PokemonSprite, TypeBadge } from '@/components/BuilderShared';
 import { MiniPill, SpreadInput } from '@/components/team/UI';
+import { LevelCapNotice } from '@/components/team/shared/LevelCapNotice';
 import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 import { supportsPokemonGender } from '@/lib/teamAnalysis';
@@ -151,6 +152,7 @@ function LevelControls({
           <CircleArrowUp className="h-4 w-4" />
         </Button>
       </div>
+      <LevelCapNotice level={displayedLevel} />
       {!hasEvolution && evolutionBlockReason ? (
         <p className="mt-2 text-xs text-muted">{evolutionBlockReason}</p>
       ) : null}
