@@ -142,8 +142,9 @@ export default async function ShareOpenGraphImage({
               <img
                 src={sprites.spriteUrl}
                 alt={shared?.species ?? "Pokemon"}
-                width="260"
-                height="260"
+                width={260}
+                height={260}
+                style={{ width: 260, height: 260 }}
               />
             ) : null}
           </div>

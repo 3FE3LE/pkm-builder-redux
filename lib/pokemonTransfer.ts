@@ -1,5 +1,8 @@
 import { genderOptions, natureOptions } from "@/lib/builderForm";
-import { createEditable, type EditableMember } from "@/lib/builderStore";
+// Desde factory y no desde "@/lib/builderStore": ese módulo es "use client" y en el
+// servidor (metadata y OG del link compartido) sus funciones no se pueden llamar.
+import { createEditable } from "@/lib/builderStore/factory";
+import type { EditableMember } from "@/lib/builderStore";
 import { DEFAULT_GAME_ID, type GameId } from "@/lib/games";
 import { absoluteUrl } from "@/lib/site";
 import abilityNameList from "@/data/reference/ability-name-list-gen5.json";
