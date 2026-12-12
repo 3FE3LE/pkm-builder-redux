@@ -149,7 +149,7 @@ export function SpeciesCombobox({
                         width={40}
                         height={40}
                         className="h-10 w-10 object-contain pixelated"
-                        unoptimized={false}
+                        unoptimized
                       />
                     ) : (
                       <span className="micro-label text-muted">n/a</span>

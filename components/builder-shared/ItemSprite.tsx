@@ -39,7 +39,7 @@ export function ItemSprite({
         height={36}
         className="h-9 w-9 object-contain pixelated"
         style={{ width: "auto", height: "auto" }}
-        unoptimized={false}
+        unoptimized
       />
     </span>
   );

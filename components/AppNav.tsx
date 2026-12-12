@@ -36,7 +36,7 @@ export function AppNav() {
             height={32}
             loading="eager"
             className="h-8 w-8 object-contain pixelated transition duration-200 group-hover:scale-[1.06]"
-            unoptimized={false}
+            unoptimized
           />
         </Link>
         <nav className="grid w-full max-w-2xl grid-cols-[auto_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)_auto] items-center gap-1 rounded-[1.15rem] border border-line-strong bg-[var(--dock-surface-bg)] p-1 shadow-[0_18px_42px_hsl(0_0%_0%_/_0.24),var(--glass-shadow)] backdrop-blur-[18px] lg:w-auto lg:max-w-none lg:grid-cols-[auto_auto_auto_auto] lg:rounded-[1rem] lg:border-none lg:bg-transparent lg:p-0 lg:shadow-none lg:backdrop-blur-0">
@@ -52,7 +52,7 @@ export function AppNav() {
               height={28}
               loading="eager"
               className="h-7 w-7 object-contain pixelated"
-              unoptimized={false}
+              unoptimized
             />
           </Link>
           <Link

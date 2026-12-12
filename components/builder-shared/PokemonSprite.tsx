@@ -94,10 +94,12 @@ export function PokemonSprite({
           height={imageSize}
           loading={eager ? "eager" : undefined}
           className={clsx(
-            "h-full w-full object-contain transition-[filter,transform] duration-300",
+            "pixelated h-full w-full object-contain transition-[filter,transform] duration-300",
             isEvolving ? "scale-[1.08] brightness-125 saturate-150" : "brightness-100",
           )}
-          unoptimized={hasAnimated && useAnimated && canAnimateHere}
+          // Los sprites son PNG/GIF pequeños: el optimizador los re-escala con suavizado
+          // y se pierde el pixel art, así que se sirven tal cual.
+          unoptimized
           onError={() => {
             if (useAnimated && spriteUrl) {
               setUseAnimated(false);
