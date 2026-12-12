@@ -2,7 +2,8 @@ import { describe, expect, it } from "vitest";
 
 import { getDexPokemonDetailPageData, getDexSpeciesRouteEntry } from "@/lib/dexDetailPageData";
 
-describe("dex form detail pages", () => {
+// La primera llamada construye toda la dex de BB2; bajo la suite completa supera los 5 s.
+describe("dex form detail pages", { timeout: 30_000 }, () => {
   it("opens a BB2 form with its own data and the base species context", () => {
     const detail = getDexPokemonDetailPageData("pikachu-cosplay", {}, "bb2");
     expect(detail?.pokemon.name).toBe("Pikachu-Cosplay");
