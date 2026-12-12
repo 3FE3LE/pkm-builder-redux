@@ -12,6 +12,7 @@ import {
   useTeamSession,
 } from "@/components/BuilderProvider";
 import { EditorPage } from "@/components/team/editor/Page";
+import { EvolutionModalHost } from "@/components/team/workspace/EvolutionModalHost";
 import { LoadingState } from "@/components/team/screens/LoadingState";
 import { RouteGuardScreen } from "@/components/team/screens/RouteGuardScreen";
 import { starters } from "@/lib/builder";
@@ -90,6 +91,7 @@ export function EditorPageRoute() {
   }
 
   return (
+    <>
     <EditorPage
       member={member}
       pokemonIndex={catalogs.pokemonIndex}
@@ -148,5 +150,7 @@ export function EditorPageRoute() {
       onPickMove={movePicker.actions.pickMove}
       getMoveSurfaceStyle={movePicker.getSurfaceStyle}
     />
+    <EvolutionModalHost />
+    </>
   );
 }
