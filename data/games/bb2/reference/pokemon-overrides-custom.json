@@ -1,0 +1,3 @@
+{
+  "_readme": "Ajustes manuales sobre la data extraída de la documentación de BB2. Mismo formato que pokemon-overrides.json (que se regenera con `pnpm extract:bb2`). complete/learnsets se fusionan campo a campo; hidden=true oculta; entry agrega una forma."
+}

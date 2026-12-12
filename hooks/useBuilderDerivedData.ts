@@ -15,11 +15,11 @@ import { getMoveRecommendations } from "@/lib/domain/moveRecommendations";
 import { buildSwapOpportunities } from "@/lib/domain/swapOpportunities";
 import { buildEvolutionEligibility } from "@/lib/domain/evolutionEligibility";
 import {
-  getFurthestMilestoneId,
+  getFurthestMilestoneIdIn,
   getContextualSourceAreasForMilestone,
+  getEncounterMilestoneId,
   getNextRelevantEncounter,
   getRunEncounterCatalog,
-  mapEncounterOrderToMilestoneId,
 } from "@/lib/runEncounters";
 import {
   type ResolvedTeamMember,
@@ -44,6 +44,7 @@ export function useBuilderDerivedData(
   ui: UiState,
 ) {
   const { docs, pokemonIndex, abilityCatalog, itemCatalog, moveIndex } = data;
+  const progression = data.progression ?? null;
   const pathname = usePathname();
   const searchParams = useSearchParams();
   const workspaceTab = searchParams.get("tab");
@@ -55,16 +56,17 @@ export function useBuilderDerivedData(
     needsCompareResolution,
   } = getBuilderViewState(pathname, workspaceTab, toolTab);
   const encounterCatalog = useMemo(
-    () => getRunEncounterCatalog(store.run.progress.mode),
-    [store.run.progress.mode],
+    () => getRunEncounterCatalog(store.run.progress.mode, progression),
+    [progression, store.run.progress.mode],
   );
   const nextEncounter = useMemo(
     () => getNextRelevantEncounter(encounterCatalog, store.completedEncounterIds),
     [encounterCatalog, store.completedEncounterIds],
   );
-  const contextualMilestoneId = getFurthestMilestoneId(
+  const contextualMilestoneId = getFurthestMilestoneIdIn(
+    progression,
     store.milestoneId,
-    nextEncounter ? mapEncounterOrderToMilestoneId(nextEncounter.order) : null,
+    nextEncounter ? getEncounterMilestoneId(nextEncounter, progression) : null,
   );
   const supportsContextualSwaps = Boolean(nextEncounter);
 
@@ -176,7 +178,7 @@ export function useBuilderDerivedData(
       return [];
     }
 
-    const contextualAreas = getContextualSourceAreasForMilestone(contextualMilestoneId);
+    const contextualAreas = getContextualSourceAreasForMilestone(contextualMilestoneId, progression);
     return buildAreaSources(
       docs,
       contextualAreas,
@@ -198,6 +200,7 @@ export function useBuilderDerivedData(
     docs,
     needsCopilotAnalysis,
     pokemonIndex,
+    progression,
     resolvedTeam,
     store.recommendationFilters,
     store.starter,
@@ -245,6 +248,7 @@ export function useBuilderDerivedData(
             team: resolvedTeam,
             nextEncounter,
             milestoneId: contextualMilestoneId,
+            progression,
             pokemonByName: pokemonIndex,
             moveIndex,
             starter: store.starter,
@@ -255,6 +259,7 @@ export function useBuilderDerivedData(
       docs,
       moveIndex,
       needsCopilotAnalysis,
+      progression,
       contextualMilestoneId,
       nextEncounter,
       pokemonIndex,
@@ -271,6 +276,7 @@ export function useBuilderDerivedData(
             team: resolvedTeam,
             nextEncounter,
             milestoneId: contextualMilestoneId,
+            progression,
             pokemonByName: pokemonIndex,
             moveIndex,
             starter: store.starter,
@@ -281,6 +287,7 @@ export function useBuilderDerivedData(
       docs,
       moveIndex,
       needsCaptureRecommendations,
+      progression,
       contextualMilestoneId,
       nextEncounter,
       pokemonIndex,

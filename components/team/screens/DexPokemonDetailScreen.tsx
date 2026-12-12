@@ -8,6 +8,7 @@ import { useEffect, useMemo } from "react";
 import { PokemonDexCard } from "@/components/team/screens/DexScreen";
 import type { DexDetailPageData } from "@/lib/dexDetailPageData";
 import { markNavigationStart } from "@/lib/perf";
+import { ActiveGameProvider } from "@/components/providers/ActiveGameContext";
 import { useSafeTransitionTypes } from "@/lib/viewTransitions";
 
 export function DexPokemonDetailScreen({ detail }: { detail: DexDetailPageData }) {
@@ -36,6 +37,7 @@ export function DexPokemonDetailScreen({ detail }: { detail: DexDetailPageData }
   };
 
   return (
+    <ActiveGameProvider game={detail.game}>
     <main className="relative overflow-visible px-4 py-5 sm:px-6 lg:px-8">
       {detail.previousSpecies ? (
         <Link
@@ -96,5 +98,6 @@ export function DexPokemonDetailScreen({ detail }: { detail: DexDetailPageData }
         </div>
       </section>
     </main>
+    </ActiveGameProvider>
   );
 }

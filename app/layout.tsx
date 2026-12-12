@@ -10,6 +10,7 @@ import { NuqsAdapter } from "nuqs/adapters/next/app";
 
 import { AppFooter } from "@/components/AppFooter";
 import { AppNav } from "@/components/AppNav";
+import { GameSync } from "@/components/providers/GameSync";
 import { PerfMonitor } from "@/components/providers/PerfMonitor";
 import { SwrProvider } from "@/components/providers/SwrProvider";
 import { BackToTopButton } from "@/components/ui/BackToTopButton";
@@ -95,6 +96,7 @@ export default function RootLayout({
               <Suspense fallback={null}>
                 <PerfMonitor />
               </Suspense>
+              <GameSync />
               <AppNav />
               <div className="flex-1">{children}</div>
               <BackToTopButton />

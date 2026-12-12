@@ -1,6 +1,7 @@
 import type { StatSpread } from "@/lib/teamAnalysis";
 import type { PokemonGender, StarterKey, SuggestionInput } from "@/lib/builder";
 import type { BattleWeather } from "@/lib/domain/battle";
+import type { GameId } from "@/lib/games";
 import type {
   BuilderTheme,
   EvolutionConstraintKey,
@@ -19,6 +20,9 @@ export type EditableMember = SuggestionInput & {
 export type BuilderStore = {
   hydrated: boolean;
   run: RunState;
+  /** Runs de otros juegos guardadas mientras se usa otro juego. */
+  parkedRuns: Partial<Record<GameId, RunState>>;
+  switchGame: (game: GameId) => void;
   setHydrated: (hydrated: boolean) => void;
   setBuilderStarted: (builderStarted: boolean) => void;
   setStarter: (starter: StarterKey) => void;

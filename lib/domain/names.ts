@@ -1,3 +1,5 @@
+import modernFormSpriteIds from "@/data/games/bb2/reference/sprite-form-ids.json";
+
 export function normalizeName(input?: string | null) {
   return (input ?? "")
     .trim()
@@ -61,6 +63,17 @@ export function buildSpriteUrls(
     };
   }
 
+  // Formas modernas (megas, regionales, etc.): sprite 2D estático + animado estilo BW.
+  const modernFormId = (modernFormSpriteIds as Record<string, number>)[normalizedName];
+  if (modernFormId) {
+    return buildModernSpriteUrls(modernFormId, shiny);
+  }
+
+  // Especies posteriores a Gen 5: no existen sprites de Black/White.
+  if (dexNumber && dexNumber > GEN5_LAST_DEX) {
+    return buildModernSpriteUrls(dexNumber, shiny);
+  }
+
   const gen5Base = dexNumber
     ? "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white"
     : undefined;
@@ -68,5 +81,15 @@ export function buildSpriteUrls(
   return {
     spriteUrl: gen5Base ? `${gen5Base}/${shiny ? "shiny/" : ""}${dexNumber}.png` : undefined,
     animatedSpriteUrl: gen5Base ? `${gen5Base}/animated/${shiny ? "shiny/" : ""}${dexNumber}.gif` : undefined,
+  };
+}
+
+const GEN5_LAST_DEX = 649;
+const POKEAPI_SPRITES = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon";
+
+function buildModernSpriteUrls(pokeApiId: number, shiny: boolean) {
+  return {
+    spriteUrl: `${POKEAPI_SPRITES}/${shiny ? "shiny/" : ""}${pokeApiId}.png`,
+    animatedSpriteUrl: `${POKEAPI_SPRITES}/other/showdown/${shiny ? "shiny/" : ""}${pokeApiId}.gif`,
   };
 }

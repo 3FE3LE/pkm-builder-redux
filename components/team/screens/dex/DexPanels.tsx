@@ -8,9 +8,10 @@ import { TypeBadge } from "@/components/builder-shared/TypeBadge";
 import { PokemonDexCard } from "@/components/team/screens/dex/PokemonDexCard";
 import { DexCollectionLoadingSkeleton, DexFilterToggle, DexIncrementalGrid, SegmentedOwnerCollapsible } from "@/components/team/screens/dex/DexShared";
 import { DexMoveEntryCard } from "@/components/team/screens/dex/DexInfoBlocks";
-import { DEX_MODE_LABELS, DEX_POKEMON_MODES } from "@/components/team/screens/dex/utils";
+import { DEX_MODE_LABELS, getDexModesForMaxDex } from "@/components/team/screens/dex/utils";
 import { TYPE_ORDER } from "@/lib/domain/typeChart";
 import { normalizeName } from "@/lib/domain/names";
+import { useActiveGameConfig } from "@/components/providers/ActiveGameContext";
 
 export function DexPokemonPanel({ model }: { model: any }) {
   return (
@@ -20,7 +21,7 @@ export function DexPokemonPanel({ model }: { model: any }) {
           <div className="flex items-center gap-2">
             <span className="text-xs text-text-faint">Dex:</span>
             <div className="flex flex-wrap gap-2">
-              {DEX_POKEMON_MODES.map((mode) => (
+              {getDexModesForMaxDex(model.maxDex ?? 649).map((mode) => (
                 <DexFilterToggle key={mode} active={model.resolvedPokemonMode === mode} onClick={() => model.setPokemonMode(mode)} tone="warning" compact>
                   {DEX_MODE_LABELS[mode]}
                 </DexFilterToggle>
@@ -78,6 +79,7 @@ export function DexPokemonPanel({ model }: { model: any }) {
 }
 
 export function DexSecondaryPanels({ model }: { model: any }) {
+  const gameConfig = useActiveGameConfig();
   if (model.tab === "moves") {
     if (!model.movesPayload) return <DexCollectionLoadingSkeleton />;
     return <DexIncrementalGrid key={`moves:${model.query}`} items={model.filteredMoves} emptyLabel="No encontré movimientos con ese filtro." loadingLabel="Cargando mas movimientos..." renderItem={(move: any) => (
@@ -113,7 +115,7 @@ export function DexSecondaryPanels({ model }: { model: any }) {
         </div>
         <p className="mt-3 text-sm leading-6 text-muted">{item.effect || "Sin efecto registrado."}</p>
         <div className="mt-4 border-t border-line-soft pt-3">
-          <p className="micro-label text-text-faint">Obtencion en BW2 Redux</p>
+          <p className="micro-label text-text-faint">Obtención en {gameConfig.fullName}</p>
           {locations.length ? (
             <div className="mt-2 flex flex-col gap-2">
               {locations.slice(0, 6).map((location: any) => <div key={`${item.name}-${location.area}-${location.detail}`} className="rounded-[0.8rem] border border-line-soft bg-surface-3 px-3 py-2"><p className="text-sm text-text">{location.area}</p><p className="mt-1 text-xs leading-5 text-muted">{location.detail}</p></div>)}

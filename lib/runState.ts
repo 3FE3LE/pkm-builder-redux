@@ -5,6 +5,7 @@ import type { BattleWeather } from "@/lib/domain/battle";
 import type { StatSpread } from "@/lib/teamAnalysis";
 import type { RunMode } from "@/lib/runEncounters";
 import { createId } from "@/lib/createId";
+import { DEFAULT_GAME_ID, getGameConfig, type GameId } from "@/lib/games";
 
 type RunEditableMember = SuggestionInput & {
   id: string;
@@ -60,6 +61,8 @@ export type RunRosterState = {
 };
 
 export type RunState = {
+  /** Juego/ROM al que pertenece la run. */
+  game: GameId;
   started: boolean;
   starter: StarterKey;
   preferences: {
@@ -74,10 +77,11 @@ export type RunState = {
 
 export const DEFAULT_MILESTONE_ID = "floccesy";
 
-export function createEmptyRunState(): RunState {
+export function createEmptyRunState(game: GameId = DEFAULT_GAME_ID): RunState {
   const defaultComposition = createDefaultComposition();
 
   return {
+    game,
     started: false,
     starter: "snivy",
     preferences: {
@@ -107,7 +111,7 @@ export function createEmptyRunState(): RunState {
     },
     progress: {
       mode: "challenge",
-      milestoneId: DEFAULT_MILESTONE_ID,
+      milestoneId: getGameConfig(game).defaultMilestoneId,
       completedEncounterIds: [],
       completedMilestoneIds: [],
       claimedSources: {
@@ -125,10 +129,12 @@ export function createEmptyRunState(): RunState {
 export function createStartedRunState(
   starter: StarterKey,
   lead: RunEditableMember,
+  game: GameId = DEFAULT_GAME_ID,
 ): RunState {
   const defaultComposition = createDefaultComposition([lead.id]);
 
   return {
+    game,
     started: true,
     starter,
     preferences: {
@@ -158,7 +164,7 @@ export function createStartedRunState(
     },
     progress: {
       mode: "challenge",
-      milestoneId: DEFAULT_MILESTONE_ID,
+      milestoneId: getGameConfig(game).defaultMilestoneId,
       completedEncounterIds: [],
       completedMilestoneIds: [],
       claimedSources: {

@@ -40,6 +40,7 @@ type EditorPageProps = {
   roleRecommendation?: MemberRoleRecommendation;
   moveRecommendations: MoveRecommendation[];
   starterSpeciesLine: string[];
+  pokemonIndex?: Record<string, unknown> | null;
   speciesCatalog: SpeciesCatalogEntry[];
   abilityCatalog: AbilityCatalogEntry[];
   itemCatalog: ItemCatalogEntry[];
@@ -80,6 +81,7 @@ export function EditorPage({
   roleRecommendation,
   moveRecommendations,
   starterSpeciesLine,
+  pokemonIndex,
   speciesCatalog,
   abilityCatalog,
   itemCatalog,
@@ -125,8 +127,8 @@ export function EditorPage({
 
   const currentLevel = Number(member.level ?? 1);
   const currentSpecies = String(member.species ?? "");
-  const currentBaseSpecies = getBaseSpeciesName(currentSpecies);
-  const formOptions = getAvailableFormsForSpecies(currentSpecies);
+  const currentBaseSpecies = getBaseSpeciesName(currentSpecies, pokemonIndex);
+  const formOptions = getAvailableFormsForSpecies(currentSpecies, pokemonIndex);
   const nicknameValue = String(member.nickname ?? "").trim();
   const parsedValues = editableMemberSchema.safeParse(member);
   const issues = parsedValues.success ? [] : parsedValues.error.issues;

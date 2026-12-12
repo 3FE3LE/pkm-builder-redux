@@ -1,0 +1,1712 @@
+[
+  {
+    "group": "Tools",
+    "name": "DexNav",
+    "where": "Bianca, after her catching lesson on Route 19.",
+    "stage": "Any time"
+  },
+  {
+    "group": "Tools",
+    "name": "Coin Case",
+    "where": "The doorman of Castelia's secret Game Corner (across the alley from Café Sonata), on your first visit.",
+    "stage": "Any time"
+  },
+  {
+    "group": "Tools",
+    "name": "HM01 Cut",
+    "where": "Roxie, at the Virbank docks after her Gym.",
+    "stage": "2 badges"
+  },
+  {
+    "group": "Tools",
+    "name": "HM04 Strength",
+    "where": "Hugh, after the Team Plasma battle in the Castelia Sewers.",
+    "stage": "2 badges"
+  },
+  {
+    "group": "Tools",
+    "name": "Key Stone",
+    "where": "Colress, after his battle on Route 4.",
+    "stage": "3 badges"
+  },
+  {
+    "group": "Tools",
+    "name": "Town Map + HM02",
+    "where": "Bianca gives HM02 on Route 5. With it in the Bag, fly from the Town Map.",
+    "stage": "3 badges"
+  },
+  {
+    "group": "Tools",
+    "name": "HM03 Surf",
+    "where": "Cheren, after the Plasma Frigate.",
+    "stage": "5 badges"
+  },
+  {
+    "group": "Tools",
+    "name": "HM07 Rock Climb",
+    "where": "N, after Team Flare's field test in the Goldenrod Underground.",
+    "stage": null
+  },
+  {
+    "group": "Tools",
+    "name": "Clear Bell + Silver Wing",
+    "where": "The Kimono Girls in Ecruteak's Dance Theater: talk to Zuki with Ho-Oh following you and beat all five in a row.",
+    "stage": null
+  },
+  {
+    "group": "Tools",
+    "name": "Oak's Letter",
+    "where": "Professor Oak, at the Aspertia lookout. Show it to the Liberty Pier sailor to sail to Flower Paradise.",
+    "stage": null
+  },
+  {
+    "group": "Tools",
+    "name": "Old Sea Map",
+    "where": "N, at the hero's homecoming in Nuvema Town. Show it to the Liberty Pier sailor to sail to Faraway Island.",
+    "stage": null
+  },
+  {
+    "group": "Form Items",
+    "name": "Fighting Memory",
+    "where": "Driftveil City's market, a former Team Skull Grunt, $1,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Form Items",
+    "name": "Flying Memory",
+    "where": "Driftveil City's market, a former Team Skull Grunt, $1,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Form Items",
+    "name": "Poison Memory",
+    "where": "Driftveil City's market, a former Team Skull Grunt, $1,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Form Items",
+    "name": "Ground Memory",
+    "where": "Driftveil City's market, a former Team Skull Grunt, $1,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Form Items",
+    "name": "Rock Memory",
+    "where": "Driftveil City's market, a former Team Skull Grunt, $1,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Form Items",
+    "name": "Bug Memory",
+    "where": "Driftveil City's market, a former Team Skull Grunt, $1,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Form Items",
+    "name": "Ghost Memory",
+    "where": "Driftveil City's market, a former Team Skull Grunt, $1,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Form Items",
+    "name": "Steel Memory",
+    "where": "Driftveil City's market, a former Team Skull Grunt, $1,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Form Items",
+    "name": "Fire Memory",
+    "where": "Driftveil City's market, a former Team Skull Grunt, $1,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Form Items",
+    "name": "Water Memory",
+    "where": "Driftveil City's market, a former Team Skull Grunt, $1,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Form Items",
+    "name": "Grass Memory",
+    "where": "Driftveil City's market, a former Team Skull Grunt, $1,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Form Items",
+    "name": "Electric Memory",
+    "where": "Driftveil City's market, a former Team Skull Grunt, $1,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Form Items",
+    "name": "Psychic Memory",
+    "where": "Driftveil City's market, a former Team Skull Grunt, $1,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Form Items",
+    "name": "Ice Memory",
+    "where": "Driftveil City's market, a former Team Skull Grunt, $1,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Form Items",
+    "name": "Dragon Memory",
+    "where": "Driftveil City's market, a former Team Skull Grunt, $1,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Form Items",
+    "name": "Dark Memory",
+    "where": "Driftveil City's market, a former Team Skull Grunt, $1,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Form Items",
+    "name": "Fairy Memory",
+    "where": "Driftveil City's market, a former Team Skull Grunt, $1,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Form Items",
+    "name": "Splash Plate",
+    "where": "Undella Bay, by Surf.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Form Items",
+    "name": "Draco Plate",
+    "where": "Undella Bay, by Surf.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Form Items",
+    "name": "DNA Splicers",
+    "where": "Giant Chasm, after Ghetsis's battle.",
+    "stage": "8 badges · after Marlon"
+  },
+  {
+    "group": "Form Items",
+    "name": "Griseous Orb",
+    "where": "Dragonspiral Tower, an upper floor, with the Adamant and Lustrous Orbs.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Adamant Crystal",
+    "where": "Dragonspiral Tower 3F, on Regidrago's floor.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Lustrous Globe",
+    "where": "Dragonspiral Tower 3F, on Regidrago's floor.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Red Orb",
+    "where": "The Embedded Tower, behind Rayquaza.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Blue Orb",
+    "where": "The Embedded Tower, behind Rayquaza.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Gracidea",
+    "where": "Flower Paradise, where Shaymin rested, once it's caught; or Striaton City and Goldenrod's flower shop, with Shaymin in your party.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Reveal Glass",
+    "where": "Abundant Shrine, the old man, with Landorus in your party.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Douse Drive",
+    "where": "P2 Laboratory, with Genesect in your party.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Shock Drive",
+    "where": "P2 Laboratory, with Genesect in your party.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Burn Drive",
+    "where": "P2 Laboratory, with Genesect in your party.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Chill Drive",
+    "where": "P2 Laboratory, with Genesect in your party.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Rusted Sword",
+    "where": "Pledge Grove, beside Zacian.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Rusted Shield",
+    "where": "Guidance Chamber, beside Zamazenta.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Reins of Unity",
+    "where": "Village Bridge, beside Calyrex.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Prison Bottle",
+    "where": "Relic Passage, beside Hoopa.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "N-Solarizer",
+    "where": "Lillie, in Juniper's lab, with Necrozma following you.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "N-Lunarizer",
+    "where": "Lillie, in Juniper's lab, with Necrozma following you.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Teal Mask",
+    "where": "Victory Road, where Ogerpon stood, once it's caught.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Wellspring Mask",
+    "where": "Ilex Forest, where Munkidori stood, once it is caught or gone.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Hearthflame Mask",
+    "where": "National Park, where Fezandipiti stood, once it is caught or gone.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Cornerstone Mask",
+    "where": "Dark Cave (Blackthorn side), where Okidogi stood, once it is caught or gone.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Flame Plate",
+    "where": "Abyssal Ruins 1F (HM06 Dive, from Hugh in Undella Town after the Champion).",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Zap Plate",
+    "where": "Abyssal Ruins 1F (HM06 Dive, from Hugh in Undella Town after the Champion).",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Meadow Plate",
+    "where": "Abyssal Ruins 1F (HM06 Dive, from Hugh in Undella Town after the Champion).",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Icicle Plate",
+    "where": "Abyssal Ruins 1F (HM06 Dive, from Hugh in Undella Town after the Champion).",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Fist Plate",
+    "where": "Abyssal Ruins 1F (HM06 Dive, from Hugh in Undella Town after the Champion).",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Toxic Plate",
+    "where": "Abyssal Ruins 1F (HM06 Dive, from Hugh in Undella Town after the Champion).",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Earth Plate",
+    "where": "Abyssal Ruins 1F (HM06 Dive, from Hugh in Undella Town after the Champion).",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Sky Plate",
+    "where": "Abyssal Ruins 1F (HM06 Dive, from Hugh in Undella Town after the Champion).",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Mind Plate",
+    "where": "Abyssal Ruins 1F (HM06 Dive, from Hugh in Undella Town after the Champion).",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Insect Plate",
+    "where": "Abyssal Ruins 1F (HM06 Dive, from Hugh in Undella Town after the Champion).",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Stone Plate",
+    "where": "Abyssal Ruins 1F (HM06 Dive, from Hugh in Undella Town after the Champion).",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Spooky Plate",
+    "where": "Abyssal Ruins 1F (HM06 Dive, from Hugh in Undella Town after the Champion).",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Dread Plate",
+    "where": "Abyssal Ruins 1F (HM06 Dive, from Hugh in Undella Town after the Champion).",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Iron Plate",
+    "where": "Abyssal Ruins 1F (HM06 Dive, from Hugh in Undella Town after the Champion).",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Form Items",
+    "name": "Pixie Plate",
+    "where": "Sinjoh Ruins, near the Mystri Stage.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Scizorite",
+    "where": "Burgh, after his Gym battle.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Mawilite",
+    "where": "Valerie, after her battle outside Elesa's Gym.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Gengarite",
+    "where": "BP exchange, 64 BP (World Tournament lobby or Battle Subway).",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Lopunnite",
+    "where": "Find the Musical Theater boy's lost Buneary in Lostlorn Forest.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Pidgeotite",
+    "where": "Castelia's park.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Sablenite",
+    "where": "Relic Castle.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Houndoominite",
+    "where": "Desert Resort.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Manectite",
+    "where": "Wattson, after his battle in the Small Court's stands.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Pinsirite",
+    "where": "Lostlorn Forest.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Butterfreeite G",
+    "where": "Route 5: a passing Butterfree drops it.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Pikachunite G",
+    "where": "Pokéfan Pippa, in Game Freak's office in Castelia.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Meowthite G",
+    "where": "A Rich Boy in Café Sonata, $25,000.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Clefablite",
+    "where": "Castelia's secret Game Corner prize, 10,000 Coins.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Scolipite",
+    "where": "Route 16.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Pyroarite",
+    "where": "Route 4.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Garbodorite G",
+    "where": "Hidden in a trash can in Nimbasa's amusement park.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Lucarionite",
+    "where": "BP exchange, 64 BP (World Tournament lobby or Battle Subway).",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Garchompite",
+    "where": "BP exchange, 64 BP (World Tournament lobby or Battle Subway).",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Eelektrossite",
+    "where": "Elesa, after her Gym battle.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Kangaskhanite",
+    "where": "Route 6.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Meowsticite",
+    "where": "A Pokémon Breeder in Driftveil's market, while an Espurr or Meowstic follows you.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Delphoxite",
+    "where": "Driftveil City's market, the Kalos Veteran, $50,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Skarmorite",
+    "where": "Driftveil Drawbridge.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Greninjite",
+    "where": "Driftveil City's market, the Kalos Veteran, $50,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Chesnaughtite",
+    "where": "Driftveil City's market, the Kalos Veteran, $50,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Excadrite",
+    "where": "Clay, after his Gym battle.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Chandelurite",
+    "where": "Celestial Tower roof.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Venusaurite",
+    "where": "Mistralton City.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Steelixite",
+    "where": "Mistralton Cave, lower floor.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Ampharosite",
+    "where": "Chargestone Cave.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Galladite",
+    "where": "Celestial Tower 3F.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Medichamite",
+    "where": "World Tournament grounds.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Blastoisinite",
+    "where": "Route 20, by Surf.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Slowbronite",
+    "where": "World Tournament grounds.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Victreebelite",
+    "where": "Route 6, by Surf.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Absolite",
+    "where": "Route 7.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Aggronite",
+    "where": "Relic Passage.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Staraptite",
+    "where": "Mistralton City.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Sandacondite G",
+    "where": "Relic Castle depths (from Relic Passage).",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Sceptilite",
+    "where": "Route 6, by Surf.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Glimmoranite",
+    "where": "Chargestone Cave B2F.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Altarianite",
+    "where": "Skyla, after her Gym battle.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Barbaracite",
+    "where": "Gentleman Stonewall on Village Bridge, after you break his 999-win streak.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Banettite",
+    "where": "Strange House, Psychic Lynette's room.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Abomasite",
+    "where": "Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Kinglerite G",
+    "where": "Sonia, in Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Glalitite",
+    "where": "Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Cameruptite",
+    "where": "Reversal Mountain.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Drednawite G",
+    "where": "Sonia, in Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Charizardite X",
+    "where": "Route 13.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Charizardite Y",
+    "where": "Route 13.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Alakazite",
+    "where": "Strange House, the Psychic's side room.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Gardevoirite",
+    "where": "Diantha, after her battle in Shopping Mall Nine.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Golurkite",
+    "where": "Lacunosa Town.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Hawluchanite",
+    "where": "Route 14.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Froslassite",
+    "where": "Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Coalossalite G",
+    "where": "Undella Town.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Blazikenite",
+    "where": "Route 10.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Swampertite",
+    "where": "Undella Bay, by Surf.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Dragalgite",
+    "where": "Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Falinksite",
+    "where": "Route 10.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Laprasite G",
+    "where": "Sonia, in Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Orbeetlite G",
+    "where": "Sonia, in Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Hatterenite G",
+    "where": "Sonia, in Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Gyaradosite",
+    "where": "Misty, after her battle on Undella Town's beach.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Golisopite",
+    "where": "Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Scovillainite",
+    "where": "Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Tatsugirinite",
+    "where": "Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Raichunite X",
+    "where": "Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Raichunite Y",
+    "where": "Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Audinite",
+    "where": "Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Rillaboomite G",
+    "where": "Sonia, in Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Cinderacite G",
+    "where": "Sonia, in Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Inteleonite G",
+    "where": "Sonia, in Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Duraludonite G",
+    "where": "Sonia, in Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Beedrillite",
+    "where": "Route 12.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Venusaurite G",
+    "where": "Sonia, in Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Gengarite G",
+    "where": "Sonia, in Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Snorlaxite G",
+    "where": "Reversal Mountain: beat the Snorlax that Ethan wakes (Lv 50).",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Eeveeite G",
+    "where": "Sonia, in Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Melmetalite G",
+    "where": "Sonia, in Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Centiskorchite G",
+    "where": "Sonia, in Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Grimmsnarlite G",
+    "where": "Sonia, in Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Copperajite G",
+    "where": "Sonia, in Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Toxtricite G",
+    "where": "Sonia, in Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Urshifite G",
+    "where": "Sonia, in Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Alcremite G",
+    "where": "Sonia, in Shopping Mall Nine, $50,000.",
+    "stage": "6 badges · after Skyla"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Drampanite",
+    "where": "Drayden, after his Gym battle.",
+    "stage": "7 badges · after Drayden"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Sharpedonite",
+    "where": "Route 21, by Surf.",
+    "stage": "7 badges · after Drayden"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Emboarite",
+    "where": "Route 22.",
+    "stage": "7 badges · after Drayden"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Meganiumite",
+    "where": "Route 22.",
+    "stage": "7 badges · after Drayden"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Feraligite",
+    "where": "Humilau City.",
+    "stage": "7 badges · after Drayden"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Blastoisinite G",
+    "where": "Nessa, after her battle in Humilau City.",
+    "stage": "7 badges · after Drayden"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Starminite",
+    "where": "Marlon, after his Gym battle.",
+    "stage": "8 badges · after Marlon"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Metagrossite",
+    "where": "Colress, after his battle on the Plasma Frigate.",
+    "stage": "8 badges · after Marlon"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Malamarite",
+    "where": "The Shadow Triad, after Ghetsis's battle in Giant Chasm.",
+    "stage": "8 badges · after Marlon"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Heracronite",
+    "where": "Veteran Murphy, after his battle in Lostlorn Forest (Surf and Waterfall).",
+    "stage": "8 badges · after Marlon"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Chimechite",
+    "where": "Victory Road.",
+    "stage": "8 badges · after Marlon"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Corviknightite G",
+    "where": "Route 23.",
+    "stage": "8 badges · after Marlon"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Scraftinite",
+    "where": "Hugh, after your battle in Victory Road.",
+    "stage": "8 badges · after Marlon"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Machampite G",
+    "where": "Victory Road's ruins.",
+    "stage": "8 badges · after Marlon"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Charizardite G",
+    "where": "Leon, after his battle in Opelucid City, once it thaws.",
+    "stage": "8 badges · after Marlon"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Salamencite",
+    "where": "Victory Road.",
+    "stage": "8 badges · after Marlon"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Dragoninite",
+    "where": "Route 11, by Waterfall.",
+    "stage": "8 badges · after Marlon"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Lucarionite Z",
+    "where": "Victory Road.",
+    "stage": "8 badges · after Marlon"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Absolite Z",
+    "where": "Victory Road.",
+    "stage": "8 badges · after Marlon"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Aerodactylite",
+    "where": "Nacrene City's museum.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Crabominite",
+    "where": "Brycen, after his battle in the old Icirrus Gym.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Tyranitarite",
+    "where": "Mt. Silver 1F, behind a shiny Tyranitar.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Baxcalibrite",
+    "where": "Mt. Silver.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Garchompite Z",
+    "where": "Cynthia, after your first battle at her villa in Undella Town.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Floettite",
+    "where": "AZ in Ecruteak City, after his battle (with Ho-Oh following you).",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Mewtwonite X",
+    "where": "Wellspring Cave, lower floor.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Mewtwonite Y",
+    "where": "Wellspring Cave, lower floor.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Latiasite",
+    "where": "Steven, in Nacrene's museum, while Latias follows you.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Latiosite",
+    "where": "Steven, in Nacrene's museum, while Latios follows you.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Heatranite",
+    "where": "Reversal Mountain, beside Heatran.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Zygardite",
+    "where": "Dragon's Den, beside Zygarde.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Diancite",
+    "where": "Victory Road, beside Diancie.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Zeraorite",
+    "where": "Pinwheel Forest, beside Zeraora.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Darkranite",
+    "where": "Strange House, the Lunar Wing's room.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Magearnite",
+    "where": "Plasma Frigate, beside Magearna.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Terapagosite",
+    "where": "Mt. Silver 1F's side chamber, where Terapagos slept, once it's caught.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Mega Stones",
+    "name": "Ultranecrozium Z",
+    "where": "Lillie, in Juniper's lab, with Dusk Mane or Dawn Wings Necrozma following you.",
+    "stage": "After the Champion"
+  },
+  {
+    "group": "Cosplay Pikachu Costumes",
+    "name": "Rock Star Costume",
+    "where": "Dawn, at Pokéstar Studios, after you beat her (with the Belle Costume).",
+    "stage": "2 badges"
+  },
+  {
+    "group": "Cosplay Pikachu Costumes",
+    "name": "Belle Costume",
+    "where": "Dawn, at Pokéstar Studios, after you beat her (with the Rock Star Costume).",
+    "stage": "2 badges"
+  },
+  {
+    "group": "Cosplay Pikachu Costumes",
+    "name": "Pop Star Costume",
+    "where": "May, outside Nimbasa's Musical Theater on your first visit.",
+    "stage": "3 badges"
+  },
+  {
+    "group": "Cosplay Pikachu Costumes",
+    "name": "Ph.D. Costume",
+    "where": "Clemont, in Route 6's Season Research Lab, after you beat him.",
+    "stage": "4 badges"
+  },
+  {
+    "group": "Cosplay Pikachu Costumes",
+    "name": "Libre Costume",
+    "where": "Korrina, on Mistralton City's runway, after you beat her.",
+    "stage": "5 badges"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Fire Stone",
+    "where": "BP exchange, 3 BP (World Tournament lobby or Battle Subway); or Driftveil's market or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Water Stone",
+    "where": "BP exchange, 3 BP (World Tournament lobby or Battle Subway); or Driftveil's market or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Thunderstone",
+    "where": "BP exchange, 3 BP (World Tournament lobby or Battle Subway); or Driftveil's market or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Leaf Stone",
+    "where": "BP exchange, 3 BP (World Tournament lobby or Battle Subway); or Driftveil's market or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Dusk Stone",
+    "where": "Nimbasa City's amusement park, an item ball in the hedges south of the Gym. More: Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Razor Claw",
+    "where": "BP exchange, 8 BP (World Tournament lobby or Battle Subway); or Driftveil's market or Goldenrod Dept. Store 5F, $2,000.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Razor Fang",
+    "where": "BP exchange, 8 BP (World Tournament lobby or Battle Subway); or Driftveil's market or Goldenrod Dept. Store 5F, $2,000.",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Moon Stone",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Sun Stone",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Shiny Stone",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Dawn Stone",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Ice Stone",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Oval Stone",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Metal Alloy",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Auspicious Armor",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Malicious Armor",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Black Augurite",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Peat Block",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Gimmighoul Coin",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Galarica Cuff",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Galarica Wreath",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Linking Cord",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $3,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "King's Rock",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $2,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Metal Coat",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $2,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Dragon Scale",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $2,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Up-Grade",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $2,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Dubious Disc",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $2,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Protector",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $2,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Electirizer",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $2,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Magmarizer",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $2,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Reaper Cloth",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $2,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Prism Scale",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $2,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "DeepSeaTooth",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $2,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "DeepSeaScale",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $2,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Sachet",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $2,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Whipped Dream",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $2,000.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Tart Apple",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $2,200.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Sweet Apple",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $2,200.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Syrupy Apple",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $2,200.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Cracked Pot",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $1,600.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Unremarkable Cup",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $1,600.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Evolution Items",
+    "name": "Strawberry Sweet",
+    "where": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $500.",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Power Weight",
+    "where": "BP exchange, 16 BP (World Tournament lobby or Battle Subway).",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Power Bracer",
+    "where": "BP exchange, 16 BP (World Tournament lobby or Battle Subway).",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Power Belt",
+    "where": "BP exchange, 16 BP (World Tournament lobby or Battle Subway).",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Power Lens",
+    "where": "BP exchange, 16 BP (World Tournament lobby or Battle Subway).",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Power Band",
+    "where": "BP exchange, 16 BP (World Tournament lobby or Battle Subway).",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Power Anklet",
+    "where": "BP exchange, 16 BP (World Tournament lobby or Battle Subway).",
+    "stage": "3 badges · after Burgh"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Health Wing",
+    "where": "The flying shadows on Driftveil Drawbridge (and Marvelous Bridge, after the Champion).",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Muscle Wing",
+    "where": "The flying shadows on Driftveil Drawbridge (and Marvelous Bridge, after the Champion).",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Resist Wing",
+    "where": "The flying shadows on Driftveil Drawbridge (and Marvelous Bridge, after the Champion).",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Genius Wing",
+    "where": "The flying shadows on Driftveil Drawbridge (and Marvelous Bridge, after the Champion).",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Clever Wing",
+    "where": "The flying shadows on Driftveil Drawbridge (and Marvelous Bridge, after the Champion).",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Swift Wing",
+    "where": "The flying shadows on Driftveil Drawbridge (and Marvelous Bridge, after the Champion).",
+    "stage": "4 badges · after Elesa"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Lonely Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Adamant Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Naughty Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Brave Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Bold Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Impish Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Lax Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Relaxed Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Modest Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Mild Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Rash Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Quiet Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Calm Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Gentle Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Careful Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Sassy Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Timid Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Hasty Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Jolly Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Naive Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Serious Mint",
+    "where": "From the reminder girl, World Tournament grounds, $20,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Bottle Cap",
+    "where": "From the reminder girl, World Tournament grounds, $50,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Gold Bottle Cap",
+    "where": "From the reminder girl, World Tournament grounds, $300,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Ability Capsule",
+    "where": "From the reminder girl, World Tournament grounds, $30,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Stat Items",
+    "name": "Ability Patch",
+    "where": "From the reminder girl, World Tournament grounds, $100,000.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Battle Items",
+    "name": "Lum Berry",
+    "where": "The Veteran, World Tournament grounds, or Goldenrod Dept. Store 3F, $1,000 each.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Battle Items",
+    "name": "Sitrus Berry",
+    "where": "The Veteran, World Tournament grounds, or Goldenrod Dept. Store 3F, $1,000 each.",
+    "stage": "5 badges · after Clay"
+  },
+  {
+    "group": "Cheats",
+    "name": "Inf. Rare Candy",
+    "where": "The Wii in your room in Aspertia City: its cheat menu, once.",
+    "stage": "Any time"
+  },
+  {
+    "group": "Cheats",
+    "name": "Master Ball ×999",
+    "where": "The Wii in your room in Aspertia City: its cheat menu, any time (a full stack of 999).",
+    "stage": "Any time"
+  },
+  {
+    "group": "Cheats",
+    "name": "Bottle Caps ×999",
+    "where": "The Wii's cheat menu, any time: 999 Bottle Caps and 999 Gold Bottle Caps.",
+    "stage": "Any time"
+  },
+  {
+    "group": "Cheats",
+    "name": "Mints ×999",
+    "where": "The Wii's cheat menu, any time: 999 of each of the 21 Nature Mints.",
+    "stage": "Any time"
+  },
+  {
+    "group": "Cheats",
+    "name": "Ability Capsules ×999",
+    "where": "The Wii's cheat menu, any time: 999 Ability Capsules and 999 Ability Patches.",
+    "stage": "Any time"
+  },
+  {
+    "group": "Cheats",
+    "name": "EV Items ×999",
+    "where": "The Wii's cheat menu, any time: 999 of each vitamin (HP Up, Protein, Iron, Calcium, Zinc, Carbos) and 999 Fresh Start Mochi.",
+    "stage": "Any time"
+  },
+  {
+    "group": "Cheats",
+    "name": "Max BP",
+    "where": "The Wii's cheat menu, any time: fills your Battle Points to 9,999.",
+    "stage": "Any time"
+  },
+  {
+    "group": "Cheats",
+    "name": "Shards ×999",
+    "where": "The Wii's cheat menu, any time: 999 each of Red, Blue, Yellow and Green Shards, for the Move Tutors.",
+    "stage": "Any time"
+  }
+]

@@ -7,6 +7,7 @@ import {
   useBuilderController,
   type BuilderController,
 } from "@/components/BuilderController";
+import { ActiveGameProvider } from "@/components/providers/ActiveGameContext";
 import type { BuilderDataProps } from "@/hooks/types";
 import { getRunEncounterCatalog } from "@/lib/runEncounters";
 
@@ -29,10 +30,18 @@ export function BuilderProvider({
   const isDexRoute = pathname.startsWith("/team/dex");
 
   if (isDexRoute) {
-    return <CatalogsOnlyProvider data={data}>{children}</CatalogsOnlyProvider>;
+    return (
+      <ActiveGameProvider game={data.game}>
+        <CatalogsOnlyProvider data={data}>{children}</CatalogsOnlyProvider>
+      </ActiveGameProvider>
+    );
   }
 
-  return <FullBuilderProvider data={data}>{children}</FullBuilderProvider>;
+  return (
+    <ActiveGameProvider game={data.game}>
+      <FullBuilderProvider data={data}>{children}</FullBuilderProvider>
+    </ActiveGameProvider>
+  );
 }
 
 export function CatalogsOnlyProvider({
@@ -45,7 +54,9 @@ export function CatalogsOnlyProvider({
   const catalogs = useMemo(
     () => ({
       ...data,
-      encounterCatalog: getRunEncounterCatalog("challenge"),
+      game: data.game ?? null,
+      progression: data.progression ?? null,
+      encounterCatalog: getRunEncounterCatalog("challenge", data.progression),
     }),
     [data],
   );

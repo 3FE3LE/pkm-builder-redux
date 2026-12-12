@@ -12,6 +12,7 @@ type CoreActions = Pick<
   | "beginRun"
   | "setMilestoneId"
   | "resetRun"
+  | "switchGame"
 >;
 
 export function createCoreActions(set: BuilderSet): CoreActions {
@@ -34,9 +35,9 @@ export function createCoreActions(set: BuilderSet): CoreActions {
     beginRun: (starter, species, nickname = "") => {
       const lead = createEditable(species, true);
       lead.nickname = nickname.trim() || species;
-      set({
-        run: createStartedRunState(starter, lead),
-      });
+      set((state) => ({
+        run: createStartedRunState(starter, lead, state.run.game),
+      }));
     },
     setMilestoneId: (milestoneId) =>
       set((state) => ({
@@ -49,8 +50,29 @@ export function createCoreActions(set: BuilderSet): CoreActions {
         },
       })),
     resetRun: () =>
-      set({
-        run: createEmptyRunState(),
+      set((state) => ({
+        run: createEmptyRunState(state.run.game),
+      })),
+    switchGame: (game) =>
+      set((state) => {
+        if (state.run.game === game) {
+          return {};
+        }
+        const { [game]: parked, ...rest } = state.parkedRuns;
+        const nextRun = parked ?? {
+          ...createEmptyRunState(game),
+          preferences: {
+            ...createEmptyRunState(game).preferences,
+            theme: state.run.preferences.theme,
+          },
+        };
+        return {
+          run: nextRun,
+          parkedRuns: {
+            ...rest,
+            [state.run.game]: state.run,
+          },
+        };
       }),
   };
 }

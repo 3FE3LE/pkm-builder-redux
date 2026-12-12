@@ -92,6 +92,7 @@ export function EditorPageRoute() {
   return (
     <EditorPage
       member={member}
+      pokemonIndex={catalogs.pokemonIndex}
       resolved={resolved}
       weather={session.battleWeather}
       roleRecommendation={analysis.checkpointRisk.roleSnapshot.members.find(

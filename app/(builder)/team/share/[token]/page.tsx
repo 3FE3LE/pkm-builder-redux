@@ -5,6 +5,7 @@ import { WorkspaceRoute } from "@/components/team/screens/WorkspaceRoute";
 import { getBuilderPageData } from "@/lib/builderPageData";
 import { buildSpriteUrls, normalizeName } from "@/lib/domain/names";
 import { inspectPokemonTransfer } from "@/lib/pokemonTransfer";
+import { getRequestGame } from "@/lib/serverGame";
 import { absoluteUrl } from "@/lib/site";
 
 export async function generateMetadata({
@@ -22,7 +23,7 @@ export async function generateMetadata({
     };
   }
 
-  const data = getBuilderPageData();
+  const data = getBuilderPageData(await getRequestGame());
   const speciesMeta = data.speciesCatalog.find((entry) => normalizeName(entry.name) === normalizeName(shared.species));
   const sprites = buildSpriteUrls(shared.species, speciesMeta?.dex, { shiny: shared.shiny });
   const title = `${shared.nickname || shared.species} · ${shared.species}`;

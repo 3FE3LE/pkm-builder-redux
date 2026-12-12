@@ -455,6 +455,7 @@ describe("buildSwapOpportunities", () => {
     expect(mocked.inferProjectedLevel).toHaveBeenCalledWith(
       expect.any(Array),
       "castelia",
+      undefined,
     );
     expect(mocked.buildDecisionDeltas).toHaveBeenCalledWith(
       expect.objectContaining({
@@ -496,7 +497,7 @@ describe("buildSwapOpportunities", () => {
       starter: "snivy",
       filters: BASE_FILTERS,
     });
-    expect(mocked.inferProjectedLevel).toHaveBeenLastCalledWith(expect.any(Array), "opening");
+    expect(mocked.inferProjectedLevel).toHaveBeenLastCalledWith(expect.any(Array), "opening", undefined);
 
     buildSwapOpportunities({
       docs: {
@@ -516,7 +517,7 @@ describe("buildSwapOpportunities", () => {
       starter: "snivy",
       filters: BASE_FILTERS,
     });
-    expect(mocked.inferProjectedLevel).toHaveBeenLastCalledWith(expect.any(Array), "virbank");
+    expect(mocked.inferProjectedLevel).toHaveBeenLastCalledWith(expect.any(Array), "virbank", undefined);
   });
 
   it("returns no opportunities when candidate sources exist but projection fails or deltas do not map back to members", () => {

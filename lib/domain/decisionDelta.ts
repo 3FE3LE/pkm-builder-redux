@@ -440,13 +440,21 @@ function buildDeltaSignals(
     .map((entry) => entry.label);
 }
 
-export function inferProjectedLevel(team: DecisionDeltaTeamMember[], checkpointId: string) {
+export function inferProjectedLevel(
+  team: DecisionDeltaTeamMember[],
+  checkpointId: string,
+  milestoneLevels?: Record<string, number>,
+) {
   const withLevel = team.filter((member) => typeof member.level === "number" && member.level! > 0);
   if (withLevel.length) {
     return Math.max(
       5,
       Math.round(withLevel.reduce((sum, member) => sum + (member.level ?? 0), 0) / withLevel.length),
     );
+  }
+
+  if (milestoneLevels?.[checkpointId]) {
+    return milestoneLevels[checkpointId];
   }
 
   return (

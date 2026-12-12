@@ -8,6 +8,8 @@ import { DexPokemonPanel, DexResultSummary, DexSecondaryPanels } from "@/compone
 import { getSearchPlaceholder } from "@/components/team/screens/dex/utils";
 import { useDexScreenModel } from "@/components/team/screens/dex/useDexScreenModel";
 import type { getDexListPageData } from "@/lib/builderPageData";
+import { ActiveGameProvider } from "@/components/providers/ActiveGameContext";
+import { getGameConfig } from "@/lib/games";
 
 export function DexScreenView({
   data,
@@ -28,10 +30,11 @@ export function DexScreenView({
   const model = useDexScreenModel(data);
 
   return (
+    <ActiveGameProvider game={data.game}>
     <main className="relative overflow-visible px-4 py-5 sm:px-6 lg:px-8">
       <section className="mx-auto max-w-7xl">
         <div className="mb-4">
-          <h1 className="pixel-face text-2xl text-text sm:text-[2rem]">Redux Dex</h1>
+          <h1 className="pixel-face text-2xl text-text sm:text-[2rem]">{getGameConfig(data.game).dexLabel}</h1>
         </div>
         <div className="panel panel-frame overflow-hidden">
           <div className="px-5 py-5 sm:px-6">
@@ -85,5 +88,6 @@ export function DexScreenView({
         </div>
       </section>
     </main>
+    </ActiveGameProvider>
   );
 }

@@ -94,3 +94,31 @@ describe("worldData", () => {
     }
   });
 });
+
+describe("worldData (Boundless Black 2)", () => {
+  it("loads wild areas, gifts and item locations extracted from the BB2 docs", () => {
+    const world = getWorldData("bb2");
+
+    const aspertia = world.wildAreas.find((area) => area.area === "Aspertia City");
+    expect(aspertia?.methods[0]?.encounters[0]).toMatchObject({ species: "Basculin", rate: "60%" });
+    expect(world.gifts.some((gift) => gift.name === "Pikachu-Cosplay")).toBe(true);
+    expect(world.items.some((entry) => entry.items.some((item) => item.startsWith("TM109")))).toBe(true);
+    expect(world.trades).toEqual([]);
+  });
+
+  it("keeps Redux world data separate", () => {
+    expect(getWorldData("redux").wildAreas.length).not.toBe(getWorldData("bb2").wildAreas.length);
+  });
+});
+
+describe("game extras (Boundless Black 2)", () => {
+  it("exposes level caps, trainers and machines", async () => {
+    const { getLevelCaps, getMachines, getTrainers } = await import("../lib/worldData");
+
+    expect(getLevelCaps("bb2")[0]).toMatchObject({ badges: 0, levelCap: 15, nextBoss: "Cheren" });
+    const cheren = getTrainers("bb2").find((trainer) => trainer.name === "Cheren");
+    expect(cheren?.teams.map((team) => team.mode)).toEqual(["normal", "challenge"]);
+    expect(getMachines("bb2").some((machine) => machine.machine === "TM109" && machine.move === "Endure")).toBe(true);
+    expect(getLevelCaps("redux")).toEqual([]);
+  });
+});

@@ -54,3 +54,20 @@ describe("names utilities", () => {
     });
   });
 });
+
+describe("buildSpriteUrls modern species", () => {
+  it("keeps Black/White sprites for Gen 1-5 species", () => {
+    expect(buildSpriteUrls("Pikachu", 25).spriteUrl).toContain("generation-v/black-white/25.png");
+  });
+
+  it("uses 2D PokéAPI sprites for species after Gen 5", () => {
+    const sprites = buildSpriteUrls("Sprigatito", 906);
+    expect(sprites.spriteUrl).toMatch(/sprites\/pokemon\/906\.png$/);
+    expect(sprites.animatedSpriteUrl).toMatch(/other\/showdown\/906\.gif$/);
+  });
+
+  it("maps modern forms such as megas and cosplay pikachu to their own sprite", () => {
+    expect(buildSpriteUrls("Charizard-Mega-X", 6).spriteUrl).toMatch(/\/10034\.png$/);
+    expect(buildSpriteUrls("Pikachu-Cosplay", 25, { shiny: true }).spriteUrl).toMatch(/\/shiny\/10085\.png$/);
+  });
+});

@@ -1,0 +1,92 @@
+{
+  "as-one": {
+    "slug": "as-one",
+    "name": "As One",
+    "generation": null,
+    "effect": "It has both Unnerve and Grim Neigh."
+  },
+  "canopy": {
+    "slug": "canopy",
+    "name": "Canopy",
+    "generation": null,
+    "effect": "Negates weather and creates Grassy Terrain."
+  },
+  "deadeye": {
+    "slug": "deadeye",
+    "name": "Deadeye",
+    "generation": null,
+    "effect": "Raises critical-hit odds and critical damage."
+  },
+  "boiler": {
+    "slug": "boiler",
+    "name": "Boiler",
+    "generation": null,
+    "effect": "Water and Fire attacks sharply boost its Speed."
+  },
+  "quicksand": {
+    "slug": "quicksand",
+    "name": "Quicksand",
+    "generation": null,
+    "effect": "Whips up a sandstorm and traps grounded foes."
+  },
+  "stun-shock": {
+    "slug": "stun-shock",
+    "name": "Stun Shock",
+    "generation": null,
+    "effect": "Boosts sound moves. Its contact moves may poison."
+  },
+  "one-blow": {
+    "slug": "one-blow",
+    "name": "One Blow",
+    "generation": null,
+    "effect": "Boosted contact moves hit through protection."
+  },
+  "rapid-flow": {
+    "slug": "rapid-flow",
+    "name": "Rapid Flow",
+    "generation": null,
+    "effect": "Contact moves hit through protection. Fast in rain."
+  },
+  "soul-engine": {
+    "slug": "soul-engine",
+    "name": "Soul Engine",
+    "generation": null,
+    "effect": "Raises Sp. Atk on faints. Self-inflicted drops fail."
+  },
+  "underdog": {
+    "slug": "underdog",
+    "name": "Underdog",
+    "generation": null,
+    "effect": "Hits harder against foes with higher base stats."
+  },
+  "molten-core": {
+    "slug": "molten-core",
+    "name": "Molten Core",
+    "generation": null,
+    "effect": "Fire and Ground moves power up its Fire moves."
+  },
+  "thunder-fist": {
+    "slug": "thunder-fist",
+    "name": "Thunder Fist",
+    "generation": null,
+    "effect": "Absorbs Electric moves. Boosts punching moves."
+  },
+  "storm-commander": {
+    "slug": "storm-commander",
+    "name": "Storm Commander",
+    "generation": null,
+    "effect": "Draws Water moves. Rain boosts Water and Dragon."
+  },
+  "nihil-core": {
+    "slug": "nihil-core",
+    "name": "Nihil Core",
+    "generation": null,
+    "effect": "Its Dragon moves ignore boosts and hit Fairies."
+  },
+  "endless-nightmare": {
+    "slug": "endless-nightmare",
+    "name": "Endless Nightmare",
+    "generation": null,
+    "effect": "Torments every foe each turn, sleeping ones more."
+  }
+}

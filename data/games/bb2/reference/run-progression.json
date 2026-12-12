@@ -1,0 +1,2217 @@
+{
+  "game": "bb2",
+  "defaultMilestoneId": "bb2-0",
+  "milestones": [
+    {
+      "id": "bb2-0",
+      "label": "Inicio",
+      "checkpoint": "Antes de Cheren",
+      "boss": "Cheren",
+      "levelCap": 15
+    },
+    {
+      "id": "bb2-1",
+      "label": "1 badge",
+      "checkpoint": "Antes de Roxie",
+      "boss": "Roxie",
+      "levelCap": 21
+    },
+    {
+      "id": "bb2-2",
+      "label": "2 badges",
+      "checkpoint": "Antes de Burgh",
+      "boss": "Burgh",
+      "levelCap": 28
+    },
+    {
+      "id": "bb2-3",
+      "label": "3 badges",
+      "checkpoint": "Antes de Elesa",
+      "boss": "Elesa",
+      "levelCap": 34
+    },
+    {
+      "id": "bb2-4",
+      "label": "4 badges",
+      "checkpoint": "Antes de Clay",
+      "boss": "Clay",
+      "levelCap": 38
+    },
+    {
+      "id": "bb2-5",
+      "label": "5 badges",
+      "checkpoint": "Antes de Skyla",
+      "boss": "Skyla",
+      "levelCap": 45
+    },
+    {
+      "id": "bb2-6",
+      "label": "6 badges",
+      "checkpoint": "Antes de Drayden",
+      "boss": "Drayden",
+      "levelCap": 53
+    },
+    {
+      "id": "bb2-7",
+      "label": "7 badges",
+      "checkpoint": "Antes de Marlon",
+      "boss": "Marlon",
+      "levelCap": 58
+    },
+    {
+      "id": "bb2-8",
+      "label": "8 badges",
+      "checkpoint": "Antes de Iris",
+      "boss": "Iris",
+      "levelCap": 74
+    },
+    {
+      "id": "bb2-post",
+      "label": "Post-game",
+      "checkpoint": "Después del Campeón",
+      "boss": null,
+      "levelCap": 100
+    },
+    {
+      "id": "bb2-johto",
+      "label": "Johto",
+      "checkpoint": "Región de Johto",
+      "boss": null,
+      "levelCap": 100
+    }
+  ],
+  "milestoneOrder": [
+    "bb2-0",
+    "bb2-1",
+    "bb2-2",
+    "bb2-3",
+    "bb2-4",
+    "bb2-5",
+    "bb2-6",
+    "bb2-7",
+    "bb2-8",
+    "bb2-post",
+    "bb2-johto"
+  ],
+  "milestoneLevels": {
+    "bb2-0": 15,
+    "bb2-1": 21,
+    "bb2-2": 28,
+    "bb2-3": 34,
+    "bb2-4": 38,
+    "bb2-5": 45,
+    "bb2-6": 53,
+    "bb2-7": 58,
+    "bb2-8": 74,
+    "bb2-post": 100,
+    "bb2-johto": 100
+  },
+  "areaChunks": {
+    "bb2-0": [
+      "Aspertia City",
+      "Route 19",
+      "Pledge Grove",
+      "Route 20",
+      "Floccesy Ranch",
+      "Virbank Complex: outer",
+      "Virbank Complex: inner"
+    ],
+    "bb2-1": [
+      "Virbank City"
+    ],
+    "bb2-2": [
+      "Castelia Sewers",
+      "Castelia Park",
+      "Relic Passage"
+    ],
+    "bb2-3": [
+      "Route 4",
+      "Desert Resort: outer",
+      "Desert Resort: inner",
+      "Relic Castle: entrance (from the Desert Resort)",
+      "Relic Castle: depths (from Relic Passage)",
+      "Relic Castle: deepest rooms",
+      "Route 5",
+      "Route 16",
+      "Lostlorn Forest",
+      "Driftveil Drawbridge"
+    ],
+    "bb2-4": [
+      "Route 6",
+      "Chargestone Cave: 1F",
+      "Chargestone Cave: B1F",
+      "Mistralton Cave: 1F",
+      "Mistralton Cave: 2F",
+      "Guidance Chamber"
+    ],
+    "bb2-5": [
+      "Route 7",
+      "Celestial Tower: 2F",
+      "Celestial Tower: 3F",
+      "Celestial Tower: 4F",
+      "Celestial Tower: 5F",
+      "Reversal Mountain: outside",
+      "Reversal Mountain: inside"
+    ],
+    "bb2-6": [
+      "Strange House",
+      "Undella Town",
+      "Undella Bay",
+      "Route 14",
+      "Seaside Cave: 1F",
+      "Seaside Cave: B1F",
+      "Route 13",
+      "Route 12",
+      "Village Bridge",
+      "Route 11",
+      "Route 9",
+      "Route 10",
+      "Humilau City"
+    ],
+    "bb2-7": [
+      "Route 21",
+      "Route 22",
+      "Giant Chasm: entrance",
+      "Giant Chasm: cave",
+      "Giant Chasm: crater forest"
+    ],
+    "bb2-8": [
+      "Route 23",
+      "Abundant Shrine",
+      "Victory Road: first cave",
+      "Victory Road: cave, with water",
+      "Victory Road: Golurk's cave, with water",
+      "Victory Road: flower meadow",
+      "Victory Road: outside, with water",
+      "Victory Road: fighters' slope",
+      "Victory Road: dragons' cave",
+      "Victory Road: last cave (Hugh)"
+    ],
+    "bb2-post": [
+      "Route 15",
+      "Marvelous Bridge",
+      "Pinwheel Forest: inner forest",
+      "Pinwheel Forest: outer forest (the fighters' marsh)",
+      "Route 3",
+      "Wellspring Cave: 1F",
+      "Wellspring Cave: B1F",
+      "Striaton City",
+      "Dreamyard: grounds",
+      "Dreamyard: ruined lab",
+      "Route 2",
+      "Route 1",
+      "Route 17",
+      "Route 18",
+      "P2 Laboratory",
+      "Twist Mountain",
+      "Iceberg Chamber",
+      "Clay Tunnel",
+      "Underground Ruins",
+      "Rock Peak Chamber",
+      "Iron Chamber",
+      "Icirrus City",
+      "Route 8",
+      "Moor of Icirrus",
+      "Dragonspiral Tower",
+      "Nature Preserve",
+      "Faraway Island",
+      "Flower Paradise"
+    ],
+    "bb2-johto": [
+      "Olivine City",
+      "Route 39",
+      "Route 40",
+      "Route 41",
+      "Cianwood City",
+      "Route 47",
+      "Cliff Cave",
+      "Route 48",
+      "Route 38",
+      "Ecruteak City",
+      "Burned Tower",
+      "Bell Tower",
+      "Route 37",
+      "Route 36",
+      "Violet City",
+      "Sprout Tower",
+      "Route 31",
+      "Dark Cave",
+      "Route 30",
+      "Route 29",
+      "Route 32",
+      "Ruins of Alph",
+      "Union Cave",
+      "Route 33",
+      "Slowpoke Well",
+      "Ilex Forest",
+      "Route 34",
+      "Route 35",
+      "National Park",
+      "Route 42",
+      "Mt. Mortar",
+      "Route 43",
+      "Lake of Rage",
+      "Route 44",
+      "Blackthorn City",
+      "Dragon's Den",
+      "Route 45",
+      "Route 46",
+      "Route 27",
+      "Tohjo Falls",
+      "Route 26",
+      "Victory Road (Johto)",
+      "Route 28",
+      "Mt. Silver",
+      "Mt. Silver 1F",
+      "Mt. Silver Foothills",
+      "Mt. Silver Chamber A",
+      "Mt. Silver Chamber B",
+      "Mt. Silver 3F",
+      "Mt. Silver Slopes",
+      "Mt. Silver Cave",
+      "Cliff Edge Gate",
+      "Ice Path",
+      "Whirl Islands"
+    ]
+  },
+  "encounters": [
+    {
+      "id": "rival-aspertia-city",
+      "order": 1,
+      "label": "Rival (Aspertia City)",
+      "location": "Aspertia City",
+      "category": "storyBoss",
+      "affiliation": "rival",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 15,
+      "documentation": "documented",
+      "milestoneId": "bb2-0",
+      "bosses": [
+        {
+          "label": "If you picked Snivy",
+          "team": [
+            "Tepig"
+          ]
+        },
+        {
+          "label": "If you picked Tepig",
+          "team": [
+            "Oshawott"
+          ]
+        },
+        {
+          "label": "If you picked Oshawott",
+          "team": [
+            "Snivy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rival-floccesy-ranch",
+      "order": 2,
+      "label": "Rival (Floccesy Ranch)",
+      "location": "Floccesy Ranch",
+      "category": "storyBoss",
+      "affiliation": "rival",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 15,
+      "documentation": "documented",
+      "milestoneId": "bb2-0",
+      "bosses": [
+        {
+          "label": "If you picked Snivy",
+          "team": [
+            "Scraggy",
+            "Yamper",
+            "Tepig"
+          ]
+        },
+        {
+          "label": "If you picked Tepig",
+          "team": [
+            "Scraggy",
+            "Yamper",
+            "Oshawott"
+          ]
+        },
+        {
+          "label": "If you picked Oshawott",
+          "team": [
+            "Scraggy",
+            "Yamper",
+            "Snivy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alder-floccesy-town",
+      "order": 3,
+      "label": "Alder",
+      "location": "Floccesy Town",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Hawlucha",
+        "Bouffalant",
+        "Kleavor",
+        "Annihilape",
+        "Pinsir",
+        "Volcarona"
+      ]
+    },
+    {
+      "id": "cheren-aspertia-gym",
+      "order": 4,
+      "label": "Cheren",
+      "location": "Aspertia Gym",
+      "category": "gym",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 15,
+      "documentation": "documented",
+      "milestoneId": "bb2-0",
+      "team": [
+        "Patrat",
+        "Aipom",
+        "Stufful",
+        "Lillipup"
+      ]
+    },
+    {
+      "id": "roxie-virbank-gym",
+      "order": 5,
+      "label": "Roxie",
+      "location": "Virbank Gym",
+      "category": "gym",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 21,
+      "documentation": "documented",
+      "milestoneId": "bb2-1",
+      "team": [
+        "Glimmet",
+        "Toxel",
+        "Sneasel-Hisui",
+        "Salandit",
+        "Whirlipede"
+      ]
+    },
+    {
+      "id": "rival-castelia-sewers",
+      "order": 6,
+      "label": "Rival (Castelia Sewers)",
+      "location": "Castelia Sewers",
+      "category": "storyBoss",
+      "affiliation": "rival",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 28,
+      "documentation": "documented",
+      "milestoneId": "bb2-2",
+      "bosses": [
+        {
+          "label": "If you picked Snivy",
+          "team": [
+            "Scraggy",
+            "Yamper",
+            "Pignite"
+          ]
+        },
+        {
+          "label": "If you picked Tepig",
+          "team": [
+            "Scraggy",
+            "Yamper",
+            "Dewott"
+          ]
+        },
+        {
+          "label": "If you picked Oshawott",
+          "team": [
+            "Scraggy",
+            "Yamper",
+            "Servine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burgh-castelia-gym",
+      "order": 7,
+      "label": "Burgh",
+      "location": "Castelia Gym",
+      "category": "gym",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 28,
+      "documentation": "documented",
+      "milestoneId": "bb2-2",
+      "team": [
+        "Dwebble",
+        "Vivillon",
+        "Sizzlipede",
+        "Ribombee",
+        "Leavanny",
+        "Scizor"
+      ]
+    },
+    {
+      "id": "colress-route-4",
+      "order": 8,
+      "label": "Colress",
+      "location": "Route 4",
+      "category": "storyBoss",
+      "affiliation": "independent",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 34,
+      "documentation": "documented",
+      "milestoneId": "bb2-3",
+      "team": [
+        "Magnemite",
+        "Elgyem",
+        "Metang",
+        "Klink"
+      ]
+    },
+    {
+      "id": "nate-nimbasa-city",
+      "order": 9,
+      "label": "Nate",
+      "location": "Nimbasa City",
+      "category": "storyBoss",
+      "affiliation": "independent",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 34,
+      "documentation": "documented",
+      "milestoneId": "bb2-3",
+      "team": [
+        "Crabrawler",
+        "Pansear",
+        "Dewott"
+      ]
+    },
+    {
+      "id": "rosa-nimbasa-city",
+      "order": 10,
+      "label": "Rosa",
+      "location": "Nimbasa City",
+      "category": "storyBoss",
+      "affiliation": "independent",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 34,
+      "documentation": "documented",
+      "milestoneId": "bb2-3",
+      "team": [
+        "Crabrawler",
+        "Pansear",
+        "Dewott"
+      ]
+    },
+    {
+      "id": "ingo-nimbasa-city",
+      "order": 11,
+      "label": "Ingo",
+      "location": "Nimbasa City",
+      "category": "facility",
+      "affiliation": "facility",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 34,
+      "documentation": "documented",
+      "milestoneId": "bb2-3",
+      "team": [
+        "Carkol",
+        "Accelgor",
+        "Boldore"
+      ]
+    },
+    {
+      "id": "emmet-nimbasa-city",
+      "order": 12,
+      "label": "Emmet",
+      "location": "Nimbasa City",
+      "category": "facility",
+      "affiliation": "facility",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 34,
+      "documentation": "documented",
+      "milestoneId": "bb2-3",
+      "team": [
+        "Escavalier",
+        "Bellibolt",
+        "Gurdurr"
+      ]
+    },
+    {
+      "id": "cheren-route-5",
+      "order": 13,
+      "label": "Cheren",
+      "location": "Route 5",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Liepard",
+        "Unfezant",
+        "Haxorus",
+        "Gigalith",
+        "Simipour",
+        "Emboar"
+      ]
+    },
+    {
+      "id": "elesa-nimbasa-gym",
+      "order": 14,
+      "label": "Elesa",
+      "location": "Nimbasa Gym",
+      "category": "gym",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 34,
+      "documentation": "documented",
+      "milestoneId": "bb2-3",
+      "team": [
+        "Pincurchin",
+        "Emolga",
+        "Zebstrika",
+        "Raichu-Alola",
+        "Toxtricity",
+        "Eelektross"
+      ]
+    },
+    {
+      "id": "valerie-nimbasa-gym",
+      "order": 15,
+      "label": "Valerie",
+      "location": "Nimbasa Gym",
+      "category": "storyBoss",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 38,
+      "documentation": "documented",
+      "milestoneId": "bb2-4",
+      "team": [
+        "Weezing-Galar",
+        "Mr. Mime",
+        "Comfey",
+        "Sylveon",
+        "Mawile"
+      ]
+    },
+    {
+      "id": "rood-driftveil-city",
+      "order": 16,
+      "label": "Rood",
+      "location": "Driftveil City",
+      "category": "storyBoss",
+      "affiliation": "independent",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 38,
+      "documentation": "documented",
+      "milestoneId": "bb2-4",
+      "team": [
+        "Swoobat",
+        "Bronzong",
+        "Slowking",
+        "Stoutland"
+      ]
+    },
+    {
+      "id": "rival-driftveil-city",
+      "order": 17,
+      "label": "Rival (Driftveil City)",
+      "location": "Driftveil City",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "bosses": [
+        {
+          "label": "If you picked Snivy",
+          "team": [
+            "Unfezant",
+            "Bouffalant",
+            "Boltund",
+            "Scrafty",
+            "Simipour",
+            "Emboar"
+          ]
+        },
+        {
+          "label": "If you picked Tepig",
+          "team": [
+            "Unfezant",
+            "Bouffalant",
+            "Boltund",
+            "Scrafty",
+            "Simisage",
+            "Samurott"
+          ]
+        },
+        {
+          "label": "If you picked Oshawott",
+          "team": [
+            "Unfezant",
+            "Bouffalant",
+            "Boltund",
+            "Scrafty",
+            "Simisear",
+            "Serperior"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clemont-route-6",
+      "order": 18,
+      "label": "Clemont",
+      "location": "Route 6",
+      "category": "storyBoss",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 38,
+      "documentation": "documented",
+      "milestoneId": "bb2-4",
+      "team": [
+        "Emolga",
+        "Magneton",
+        "Diggersby",
+        "Quilladin",
+        "Luxray",
+        "Heliolisk"
+      ]
+    },
+    {
+      "id": "clay-driftveil-gym",
+      "order": 19,
+      "label": "Clay",
+      "location": "Driftveil Gym",
+      "category": "gym",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 38,
+      "documentation": "documented",
+      "milestoneId": "bb2-4",
+      "team": [
+        "Hippowdon",
+        "Krokorok",
+        "Mudsdale",
+        "Gliscor",
+        "Seismitoad",
+        "Excadrill"
+      ]
+    },
+    {
+      "id": "rival-plasma-frigate-driftveil",
+      "order": 20,
+      "label": "Rival (Plasma Frigate (Driftveil))",
+      "location": "Plasma Frigate (Driftveil)",
+      "category": "storyBoss",
+      "affiliation": "rival",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 45,
+      "documentation": "documented",
+      "milestoneId": "bb2-5",
+      "bosses": [
+        {
+          "label": "If you picked Snivy",
+          "team": [
+            "Scrafty",
+            "Boltund",
+            "Emboar"
+          ]
+        },
+        {
+          "label": "If you picked Tepig",
+          "team": [
+            "Scrafty",
+            "Boltund",
+            "Samurott"
+          ]
+        },
+        {
+          "label": "If you picked Oshawott",
+          "team": [
+            "Scrafty",
+            "Boltund",
+            "Serperior"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cheren-plasma-frigate-driftveil",
+      "order": 21,
+      "label": "Cheren",
+      "location": "Plasma Frigate (Driftveil)",
+      "category": "storyBoss",
+      "affiliation": "independent",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 45,
+      "documentation": "documented",
+      "milestoneId": "bb2-5",
+      "team": [
+        "Bewear",
+        "Ambipom",
+        "Stoutland"
+      ]
+    },
+    {
+      "id": "skyla-mistralton-gym",
+      "order": 22,
+      "label": "Skyla",
+      "location": "Mistralton Gym",
+      "category": "gym",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 45,
+      "documentation": "documented",
+      "milestoneId": "bb2-5",
+      "team": [
+        "Skarmory",
+        "Talonflame",
+        "Braviary",
+        "Kilowattrel",
+        "Swanna",
+        "Altaria"
+      ]
+    },
+    {
+      "id": "korrina-mistralton-gym",
+      "order": 23,
+      "label": "Korrina",
+      "location": "Mistralton Gym",
+      "category": "storyBoss",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 53,
+      "documentation": "documented",
+      "milestoneId": "bb2-6",
+      "team": [
+        "Hawlucha",
+        "Mienshao",
+        "Machamp",
+        "Pangoro",
+        "Conkeldurr",
+        "Lucario"
+      ]
+    },
+    {
+      "id": "bianca-reversal-mountain",
+      "order": 24,
+      "label": "Bianca",
+      "location": "Reversal Mountain",
+      "category": "storyBoss",
+      "affiliation": "independent",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 53,
+      "documentation": "documented",
+      "milestoneId": "bb2-6",
+      "team": [
+        "Musharna",
+        "Stoutland",
+        "Mienfoo"
+      ]
+    },
+    {
+      "id": "rival-undella-town",
+      "order": 25,
+      "label": "Rival (Undella Town)",
+      "location": "Undella Town",
+      "category": "storyBoss",
+      "affiliation": "rival",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 53,
+      "documentation": "documented",
+      "milestoneId": "bb2-6",
+      "team": [
+        "Unfezant",
+        "Simipour",
+        "Bouffalant",
+        "Boltund",
+        "Scrafty",
+        "Emboar"
+      ]
+    },
+    {
+      "id": "cynthia-undella-town",
+      "order": 26,
+      "label": "Cynthia",
+      "location": "Undella Town",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Spiritomb",
+        "Milotic",
+        "Glaceon",
+        "Togekiss",
+        "Lucario",
+        "Garchomp"
+      ]
+    },
+    {
+      "id": "misty-undella-town",
+      "order": 27,
+      "label": "Misty",
+      "location": "Undella Town",
+      "category": "storyBoss",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 53,
+      "documentation": "documented",
+      "milestoneId": "bb2-6",
+      "team": [
+        "Politoed",
+        "Starmie",
+        "Barraskewda",
+        "Primarina",
+        "Quagsire",
+        "Gyarados"
+      ]
+    },
+    {
+      "id": "colress-seaside-cave",
+      "order": 28,
+      "label": "Colress",
+      "location": "Seaside Cave",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Magnezone",
+        "Klinklang",
+        "Rotom-Wash",
+        "Beheeyem",
+        "Porygon-Z",
+        "Metagross"
+      ]
+    },
+    {
+      "id": "rival-lacunosa-town",
+      "order": 29,
+      "label": "Rival (Lacunosa Town)",
+      "location": "Lacunosa Town",
+      "category": "storyBoss",
+      "affiliation": "rival",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 53,
+      "documentation": "documented",
+      "milestoneId": "bb2-6",
+      "bosses": [
+        {
+          "label": "If you picked Snivy",
+          "team": [
+            "Unfezant",
+            "Scrafty",
+            "Emboar"
+          ]
+        },
+        {
+          "label": "If you picked Tepig",
+          "team": [
+            "Unfezant",
+            "Scrafty",
+            "Samurott"
+          ]
+        },
+        {
+          "label": "If you picked Oshawott",
+          "team": [
+            "Unfezant",
+            "Scrafty",
+            "Serperior"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zinzolin-lacunosa-town",
+      "order": 30,
+      "label": "Zinzolin",
+      "location": "Lacunosa Town",
+      "category": "storyBoss",
+      "affiliation": "team-plasma",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 53,
+      "documentation": "documented",
+      "milestoneId": "bb2-6",
+      "team": [
+        "Cryogonal",
+        "Avalugg",
+        "Weavile"
+      ]
+    },
+    {
+      "id": "diantha-shopping-mall",
+      "order": 31,
+      "label": "Diantha",
+      "location": "Shopping Mall",
+      "category": "storyBoss",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 53,
+      "documentation": "documented",
+      "milestoneId": "bb2-6",
+      "team": [
+        "Diancie",
+        "Klefki",
+        "Hawlucha",
+        "Tyrantrum",
+        "Goodra",
+        "Gardevoir"
+      ]
+    },
+    {
+      "id": "drayden-opelucid-gym",
+      "order": 32,
+      "label": "Drayden",
+      "location": "Opelucid Gym",
+      "category": "gym",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 53,
+      "documentation": "documented",
+      "milestoneId": "bb2-6",
+      "team": [
+        "Druddigon",
+        "Flygon",
+        "Goodra",
+        "Kommo-o",
+        "Drampa",
+        "Haxorus"
+      ]
+    },
+    {
+      "id": "shadow-opelucid-city",
+      "order": 33,
+      "label": "Shadow",
+      "location": "Opelucid City",
+      "category": "storyBoss",
+      "affiliation": "team-plasma",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 58,
+      "documentation": "documented",
+      "milestoneId": "bb2-7",
+      "team": [
+        "Sneasler",
+        "Bisharp",
+        "Absol",
+        "Kingambit"
+      ]
+    },
+    {
+      "id": "zinzolin-opelucid-city",
+      "order": 34,
+      "label": "Zinzolin",
+      "location": "Opelucid City",
+      "category": "storyBoss",
+      "affiliation": "team-plasma",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 58,
+      "documentation": "documented",
+      "milestoneId": "bb2-7",
+      "team": [
+        "Cryogonal",
+        "Avalugg",
+        "Cetitan",
+        "Weavile"
+      ]
+    },
+    {
+      "id": "leon-opelucid-city",
+      "order": 35,
+      "label": "Leon",
+      "location": "Opelucid City",
+      "category": "storyBoss",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 58,
+      "documentation": "documented",
+      "milestoneId": "bb2-7",
+      "team": [
+        "Seismitoad",
+        "Aegislash",
+        "Dragapult",
+        "Haxorus",
+        "Rhyperior",
+        "Charizard"
+      ]
+    },
+    {
+      "id": "marlon-humilau-gym",
+      "order": 36,
+      "label": "Marlon",
+      "location": "Humilau Gym",
+      "category": "gym",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 58,
+      "documentation": "documented",
+      "milestoneId": "bb2-7",
+      "team": [
+        "Pelipper",
+        "Carracosta",
+        "Barraskewda",
+        "Wailord",
+        "Starmie",
+        "Jellicent"
+      ]
+    },
+    {
+      "id": "nessa-humilau-gym",
+      "order": 37,
+      "label": "Nessa",
+      "location": "Humilau Gym",
+      "category": "storyBoss",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 74,
+      "documentation": "documented",
+      "milestoneId": "bb2-8",
+      "team": [
+        "Pelipper",
+        "Barraskewda",
+        "Drednaw",
+        "Golisopod",
+        "Kingdra",
+        "Blastoise"
+      ]
+    },
+    {
+      "id": "zinzolin-plasma-frigate-route-21",
+      "order": 38,
+      "label": "Zinzolin",
+      "location": "Plasma Frigate (Route 21)",
+      "category": "storyBoss",
+      "affiliation": "team-plasma",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 74,
+      "documentation": "documented",
+      "milestoneId": "bb2-8",
+      "team": [
+        "Cryogonal",
+        "Cetitan",
+        "Weavile"
+      ]
+    },
+    {
+      "id": "rival-plasma-frigate-route-21",
+      "order": 39,
+      "label": "Rival (Plasma Frigate (Route 21))",
+      "location": "Plasma Frigate (Route 21)",
+      "category": "storyBoss",
+      "affiliation": "rival",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 74,
+      "documentation": "documented",
+      "milestoneId": "bb2-8",
+      "bosses": [
+        {
+          "label": "If you picked Snivy",
+          "team": [
+            "Unfezant",
+            "Scrafty",
+            "Emboar"
+          ]
+        },
+        {
+          "label": "If you picked Tepig",
+          "team": [
+            "Unfezant",
+            "Scrafty",
+            "Samurott"
+          ]
+        },
+        {
+          "label": "If you picked Oshawott",
+          "team": [
+            "Unfezant",
+            "Scrafty",
+            "Serperior"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "colress-plasma-frigate-giant-chasm",
+      "order": 40,
+      "label": "Colress",
+      "location": "Plasma Frigate (Giant Chasm)",
+      "category": "storyBoss",
+      "affiliation": "team-plasma",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 74,
+      "documentation": "documented",
+      "milestoneId": "bb2-8",
+      "team": [
+        "Magnezone",
+        "Vikavolt",
+        "Rotom-Wash",
+        "Beheeyem",
+        "Metagross",
+        "Klinklang"
+      ]
+    },
+    {
+      "id": "shadow-plasma-frigate-giant-chasm",
+      "order": 41,
+      "label": "Shadow",
+      "location": "Plasma Frigate (Giant Chasm)",
+      "category": "storyBoss",
+      "affiliation": "team-plasma",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 74,
+      "documentation": "documented",
+      "milestoneId": "bb2-8",
+      "team": [
+        "Sneasler",
+        "Scizor",
+        "Kingambit",
+        "Absol"
+      ]
+    },
+    {
+      "id": "zinzolin-plasma-frigate-giant-chasm",
+      "order": 42,
+      "label": "Zinzolin",
+      "location": "Plasma Frigate (Giant Chasm)",
+      "category": "storyBoss",
+      "affiliation": "team-plasma",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 74,
+      "documentation": "documented",
+      "milestoneId": "bb2-8",
+      "team": [
+        "Cryogonal",
+        "Avalugg",
+        "Cetitan",
+        "Weavile"
+      ]
+    },
+    {
+      "id": "ghetsis-giant-chasm",
+      "order": 43,
+      "label": "Ghetsis",
+      "location": "Giant Chasm",
+      "category": "storyBoss",
+      "affiliation": "team-plasma",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 74,
+      "documentation": "documented",
+      "milestoneId": "bb2-8",
+      "team": [
+        "Seismitoad",
+        "Cofagrigus",
+        "Toxicroak",
+        "Eelektross",
+        "Malamar",
+        "Hydreigon"
+      ]
+    },
+    {
+      "id": "rival-victory-road",
+      "order": 44,
+      "label": "Rival (Victory Road)",
+      "location": "Victory Road",
+      "category": "storyBoss",
+      "affiliation": "rival",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 74,
+      "documentation": "documented",
+      "milestoneId": "bb2-8",
+      "bosses": [
+        {
+          "label": "If you picked Snivy",
+          "team": [
+            "Unfezant",
+            "Bouffalant",
+            "Boltund",
+            "Scrafty",
+            "Simipour",
+            "Emboar"
+          ]
+        },
+        {
+          "label": "If you picked Tepig",
+          "team": [
+            "Unfezant",
+            "Bouffalant",
+            "Boltund",
+            "Scrafty",
+            "Simisage",
+            "Samurott"
+          ]
+        },
+        {
+          "label": "If you picked Oshawott",
+          "team": [
+            "Unfezant",
+            "Bouffalant",
+            "Boltund",
+            "Scrafty",
+            "Simisear",
+            "Serperior"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shauntal-pokmon-league",
+      "order": 45,
+      "label": "Shauntal",
+      "location": "Pokémon League",
+      "category": "league",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 74,
+      "documentation": "documented",
+      "milestoneId": "bb2-8",
+      "team": [
+        "Cofagrigus",
+        "Golurk",
+        "Drifblim",
+        "Dragapult",
+        "Gengar",
+        "Chandelure"
+      ]
+    },
+    {
+      "id": "marshal-pokmon-league",
+      "order": 46,
+      "label": "Marshal",
+      "location": "Pokémon League",
+      "category": "league",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 74,
+      "documentation": "documented",
+      "milestoneId": "bb2-8",
+      "team": [
+        "Throh",
+        "Sawk",
+        "Mienshao",
+        "Hawlucha",
+        "Conkeldurr",
+        "Lucario"
+      ]
+    },
+    {
+      "id": "grimsley-pokmon-league",
+      "order": 47,
+      "label": "Grimsley",
+      "location": "Pokémon League",
+      "category": "league",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 74,
+      "documentation": "documented",
+      "milestoneId": "bb2-8",
+      "team": [
+        "Liepard",
+        "Krookodile",
+        "Scrafty",
+        "Weavile",
+        "Kingambit",
+        "Absol"
+      ]
+    },
+    {
+      "id": "caitlin-pokmon-league",
+      "order": 48,
+      "label": "Caitlin",
+      "location": "Pokémon League",
+      "category": "league",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 74,
+      "documentation": "documented",
+      "milestoneId": "bb2-8",
+      "team": [
+        "Gothitelle",
+        "Sigilyph",
+        "Reuniclus",
+        "Musharna",
+        "Metagross",
+        "Gardevoir"
+      ]
+    },
+    {
+      "id": "iris-pokmon-league",
+      "order": 49,
+      "label": "Iris",
+      "location": "Pokémon League",
+      "category": "league",
+      "affiliation": "unova-league",
+      "mode": "challenge",
+      "mandatory": true,
+      "levelCap": 74,
+      "documentation": "documented",
+      "milestoneId": "bb2-8",
+      "team": [
+        "Dragonite",
+        "Druddigon",
+        "Hydreigon",
+        "Goodra",
+        "Kommo-o",
+        "Haxorus"
+      ]
+    },
+    {
+      "id": "shauntal-pokmon-league-rematch",
+      "order": 50,
+      "label": "Shauntal",
+      "location": "Pokémon League rematch",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Froslass",
+        "Cofagrigus",
+        "Gengar",
+        "Dragapult",
+        "Spectrier",
+        "Chandelure"
+      ]
+    },
+    {
+      "id": "marshal-pokmon-league-rematch",
+      "order": 51,
+      "label": "Marshal",
+      "location": "Pokémon League rematch",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Throh",
+        "Machamp",
+        "Mienshao",
+        "Conkeldurr",
+        "Urshifu",
+        "Lucario"
+      ]
+    },
+    {
+      "id": "grimsley-pokmon-league-rematch",
+      "order": 52,
+      "label": "Grimsley",
+      "location": "Pokémon League rematch",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Liepard",
+        "Houndoom",
+        "Tyranitar",
+        "Kingambit",
+        "Yveltal",
+        "Absol"
+      ]
+    },
+    {
+      "id": "caitlin-pokmon-league-rematch",
+      "order": 53,
+      "label": "Caitlin",
+      "location": "Pokémon League rematch",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Tapu Lele",
+        "Gothitelle",
+        "Gallade",
+        "Reuniclus",
+        "Metagross",
+        "Gardevoir"
+      ]
+    },
+    {
+      "id": "iris-pokmon-league-rematch",
+      "order": 54,
+      "label": "Iris",
+      "location": "Pokémon League rematch",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Dragonite",
+        "Druddigon",
+        "Hydreigon",
+        "Salamence",
+        "Rayquaza",
+        "Haxorus"
+      ]
+    },
+    {
+      "id": "n-ns-castle",
+      "order": 55,
+      "label": "N",
+      "location": "N's Castle",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Zoroark",
+        "Klinklang",
+        "Archeops",
+        "Carracosta",
+        "Vanilluxe",
+        "Zekrom"
+      ]
+    },
+    {
+      "id": "cheren-pinwheel-forest-inner-forest",
+      "order": 56,
+      "label": "Cheren",
+      "location": "Pinwheel Forest: inner forest",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Stoutland",
+        "Bewear",
+        "Cinccino"
+      ]
+    },
+    {
+      "id": "chili-striaton-city",
+      "order": 57,
+      "label": "Chili",
+      "location": "Striaton City",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Arcanine",
+        "Darmanitan",
+        "Simisear"
+      ]
+    },
+    {
+      "id": "cress-striaton-city",
+      "order": 58,
+      "label": "Cress",
+      "location": "Striaton City",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Basculegion",
+        "Slowking",
+        "Simipour"
+      ]
+    },
+    {
+      "id": "cilan-striaton-city",
+      "order": 59,
+      "label": "Cilan",
+      "location": "Striaton City",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Lilligant",
+        "Ferrothorn",
+        "Simisage"
+      ]
+    },
+    {
+      "id": "guzma-dreamyard",
+      "order": 60,
+      "label": "Guzma",
+      "location": "Dreamyard",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Ariados",
+        "Masquerain",
+        "Golisopod"
+      ]
+    },
+    {
+      "id": "plumeria-dreamyard",
+      "order": 61,
+      "label": "Plumeria",
+      "location": "Dreamyard",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Muk-Alola",
+        "Toxapex",
+        "Salazzle"
+      ]
+    },
+    {
+      "id": "bianca-route-1",
+      "order": 62,
+      "label": "Bianca",
+      "location": "Route 1",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Stoutland",
+        "Chandelure",
+        "Musharna",
+        "Mienshao",
+        "Simisear",
+        "Samurott"
+      ]
+    },
+    {
+      "id": "colress-p2-laboratory",
+      "order": 63,
+      "label": "Colress",
+      "location": "P2 Laboratory",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Magneton",
+        "Rotom-Wash",
+        "Metagross",
+        "Beheeyem",
+        "Magnezone",
+        "Klinklang"
+      ]
+    },
+    {
+      "id": "shadow-icirrus-city",
+      "order": 64,
+      "label": "Shadow",
+      "location": "Icirrus City",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Kingambit",
+        "Weavile",
+        "Samurott-Hisui",
+        "Ceruledge",
+        "Scizor",
+        "Absol"
+      ]
+    },
+    {
+      "id": "shadow-icirrus-city-2",
+      "order": 65,
+      "label": "Shadow",
+      "location": "Icirrus City",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Mienshao",
+        "Accelgor",
+        "Kingambit",
+        "Sneasler",
+        "Decidueye",
+        "Greninja"
+      ]
+    },
+    {
+      "id": "shadow-icirrus-city-3",
+      "order": 66,
+      "label": "Shadow",
+      "location": "Icirrus City",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Zoroark-Hisui",
+        "Kingambit",
+        "Sableye",
+        "Dragapult",
+        "Mimikyu",
+        "Banette"
+      ]
+    },
+    {
+      "id": "jasmine-olivine-city",
+      "order": 67,
+      "label": "Jasmine",
+      "location": "Olivine City",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Magnezone",
+        "Skarmory",
+        "Tinkaton",
+        "Kingambit",
+        "Gholdengo",
+        "Steelix"
+      ]
+    },
+    {
+      "id": "chuck-cianwood-city",
+      "order": 68,
+      "label": "Chuck",
+      "location": "Cianwood City",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Hitmontop",
+        "Annihilape",
+        "Quaquaval",
+        "Machamp",
+        "Medicham",
+        "Poliwrath"
+      ]
+    },
+    {
+      "id": "morty-ecruteak-city",
+      "order": 69,
+      "label": "Morty",
+      "location": "Ecruteak City",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Drifblim",
+        "Dusknoir",
+        "Spiritomb",
+        "Golurk",
+        "Mismagius",
+        "Gengar"
+      ]
+    },
+    {
+      "id": "hilda-bell-tower",
+      "order": 70,
+      "label": "Hilda",
+      "location": "Bell Tower",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Diancie",
+        "Tornadus-Therian",
+        "Iron Leaves",
+        "Dragapult",
+        "Reshiram",
+        "Emboar"
+      ]
+    },
+    {
+      "id": "hilbert-bell-tower",
+      "order": 71,
+      "label": "Hilbert",
+      "location": "Bell Tower",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Genesect",
+        "Thundurus-Therian",
+        "Samurott",
+        "Dragapult",
+        "Reshiram",
+        "Excadrill"
+      ]
+    },
+    {
+      "id": "falkner-violet-city",
+      "order": 72,
+      "label": "Falkner",
+      "location": "Violet City",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Corviknight",
+        "Gliscor",
+        "Togekiss",
+        "Honchkrow",
+        "Staraptor",
+        "Pidgeot"
+      ]
+    },
+    {
+      "id": "bugsy-azalea-town",
+      "order": 73,
+      "label": "Bugsy",
+      "location": "Azalea Town",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Araquanid",
+        "Yanmega",
+        "Kleavor",
+        "Golisopod",
+        "Heracross",
+        "Scizor"
+      ]
+    },
+    {
+      "id": "mable-slowpoke-well",
+      "order": 74,
+      "label": "Mable",
+      "location": "Slowpoke Well",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Metagross",
+        "Drapion",
+        "Klefki",
+        "Houndoom"
+      ]
+    },
+    {
+      "id": "bryony-goldenrod-city",
+      "order": 75,
+      "label": "Bryony",
+      "location": "Goldenrod City",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Liepard",
+        "Vikavolt",
+        "Kingambit",
+        "Manectric"
+      ]
+    },
+    {
+      "id": "lysandre-goldenrod-city",
+      "order": 76,
+      "label": "Lysandre",
+      "location": "Goldenrod City",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Honchkrow",
+        "Aegislash",
+        "Tyrantrum",
+        "Pyroar",
+        "Gyarados"
+      ]
+    },
+    {
+      "id": "whitney-goldenrod-city",
+      "order": 77,
+      "label": "Whitney",
+      "location": "Goldenrod City",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Farigiraf",
+        "Lickilicky",
+        "Clefable",
+        "Bewear",
+        "Miltank",
+        "Lopunny"
+      ]
+    },
+    {
+      "id": "aliana-mahogany-town",
+      "order": 78,
+      "label": "Aliana",
+      "location": "Mahogany Town",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Mightyena",
+        "Druddigon",
+        "Salamence"
+      ]
+    },
+    {
+      "id": "pryce-mahogany-town",
+      "order": 79,
+      "label": "Pryce",
+      "location": "Mahogany Town",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Dewgong",
+        "Avalugg",
+        "Lapras",
+        "Weavile",
+        "Mamoswine",
+        "Abomasnow"
+      ]
+    },
+    {
+      "id": "clair-blackthorn-city",
+      "order": 80,
+      "label": "Clair",
+      "location": "Blackthorn City",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Druddigon",
+        "Gyarados",
+        "Garchomp",
+        "Kommo-o",
+        "Kingdra",
+        "Dragalge"
+      ]
+    },
+    {
+      "id": "will-indigo-plateau",
+      "order": 81,
+      "label": "Will",
+      "location": "Indigo Plateau",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Bronzong",
+        "Xatu",
+        "Farigiraf",
+        "Espathra",
+        "Latios",
+        "Slowbro"
+      ]
+    },
+    {
+      "id": "koga-indigo-plateau",
+      "order": 82,
+      "label": "Koga",
+      "location": "Indigo Plateau",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Glimmora",
+        "Scolipede",
+        "Venomoth",
+        "Crobat",
+        "Pecharunt",
+        "Beedrill"
+      ]
+    },
+    {
+      "id": "bruno-indigo-plateau",
+      "order": 83,
+      "label": "Bruno",
+      "location": "Indigo Plateau",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Hitmontop",
+        "Hitmonlee",
+        "Annihilape",
+        "Iron Hands",
+        "Buzzwole",
+        "Machamp"
+      ]
+    },
+    {
+      "id": "karen-indigo-plateau",
+      "order": 84,
+      "label": "Karen",
+      "location": "Indigo Plateau",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Grimmsnarl",
+        "Weavile",
+        "Honchkrow",
+        "Darkrai",
+        "Houndoom",
+        "Umbreon"
+      ]
+    },
+    {
+      "id": "lance-indigo-plateau",
+      "order": 85,
+      "label": "Lance",
+      "location": "Indigo Plateau",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Garchomp",
+        "Gyarados",
+        "Baxcalibur",
+        "Roaring Moon",
+        "Zygarde",
+        "Dragonite"
+      ]
+    },
+    {
+      "id": "red-mt-silver-summit",
+      "order": 86,
+      "label": "Red",
+      "location": "Mt. Silver Summit",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Pikachu-Original",
+        "Mewtwo",
+        "Venusaur",
+        "Blastoise",
+        "Snorlax",
+        "Charizard"
+      ]
+    },
+    {
+      "id": "cynthia-sinjoh-ruins",
+      "order": 87,
+      "label": "Cynthia",
+      "location": "Sinjoh Ruins",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-johto",
+      "team": [
+        "Spiritomb",
+        "Roserade",
+        "Gastrodon",
+        "Lucario",
+        "Milotic",
+        "Garchomp"
+      ]
+    },
+    {
+      "id": "cyrus-distortion-world",
+      "order": 88,
+      "label": "Cyrus",
+      "location": "Distortion World",
+      "category": "postgame",
+      "affiliation": "postgame",
+      "mode": "challenge",
+      "mandatory": false,
+      "levelCap": 100,
+      "documentation": "documented",
+      "milestoneId": "bb2-post",
+      "team": [
+        "Corviknight",
+        "Sneasler",
+        "Samurott-Hisui",
+        "Ceruledge",
+        "Kingambit",
+        "Baxcalibur"
+      ]
+    }
+  ]
+}

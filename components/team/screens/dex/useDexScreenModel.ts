@@ -5,6 +5,8 @@ import { parseAsString, parseAsStringEnum, useQueryState } from "nuqs";
 import useSWR from "swr";
 
 import { useBuilderStore } from "@/lib/builderStore";
+import { gameQuerySuffix } from "@/lib/games";
+import { readGameCookie } from "@/components/providers/GameSync";
 import { buildSpriteUrls, normalizeName } from "@/lib/domain/names";
 import {
   extractEncounterSpecies,
@@ -90,9 +92,10 @@ export function useDexScreenModel(
     : "national";
   const deferredQuery = useDeferredValue(query);
   const currentTeam = useBuilderStore((state) => state.run.roster.currentTeam);
-  const { data: movesPayload } = useSWR<DexMovesPayload>(tab === "moves" ? "/api/dex?movesList=1" : null, fetcher);
-  const { data: abilitiesPayload } = useSWR<DexAbilitiesPayload>(tab === "abilities" ? "/api/dex?abilitiesList=1" : null, fetcher);
-  const { data: itemsPayload } = useSWR<DexItemsPayload>(tab === "items" ? "/api/dex?itemsList=1" : null, fetcher);
+  const gameQuery = gameQuerySuffix(readGameCookie());
+  const { data: movesPayload } = useSWR<DexMovesPayload>(tab === "moves" ? `/api/dex?movesList=1${gameQuery}` : null, fetcher);
+  const { data: abilitiesPayload } = useSWR<DexAbilitiesPayload>(tab === "abilities" ? `/api/dex?abilitiesList=1${gameQuery}` : null, fetcher);
+  const { data: itemsPayload } = useSWR<DexItemsPayload>(tab === "items" ? `/api/dex?itemsList=1${gameQuery}` : null, fetcher);
 
   const moveEntries = useMemo(() => movesPayload?.entries ?? [], [movesPayload]);
   const abilityEntries = useMemo(() => abilitiesPayload?.entries ?? [], [abilitiesPayload]);
@@ -123,6 +126,11 @@ export function useDexScreenModel(
     });
     return [...deduped.values()];
   }, [data.pokemonList, data.speciesCatalog]);
+
+  const maxDex = useMemo(
+    () => pokemonEntries.reduce((max, pokemon) => Math.max(max, pokemon.dex ?? 0), 0),
+    [pokemonEntries],
+  );
 
   const dexBySpecies = useMemo(() => {
     const next: Record<string, number> = {};
@@ -280,6 +288,7 @@ export function useDexScreenModel(
   }, []);
 
   return {
+    maxDex,
     tab,
     setTab,
     query,

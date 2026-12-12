@@ -1,0 +1,170 @@
+[
+  {
+    "machine": "TM109",
+    "move": "Endure",
+    "where": "Castelia's secret Game Corner prize, 2,000 Coins.",
+    "stage": "Any time",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM96",
+    "move": "Misty Terrain",
+    "where": "Valerie, after her battle outside Elesa's Gym.",
+    "stage": "3 badges · after Burgh",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM97",
+    "move": "Focus Punch",
+    "where": "Chuck, after his Gym battle in Cianwood City.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM98",
+    "move": "Water Pulse",
+    "where": "Goldenrod Dept. Store 5F, $10,000.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM100",
+    "move": "Giga Drain",
+    "where": "Goldenrod Dept. Store 5F, $10,000.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM102",
+    "move": "Shock Wave",
+    "where": "Goldenrod Dept. Store 5F, $10,000.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM105",
+    "move": "Skill Swap",
+    "where": "Goldenrod Dept. Store 5F, $10,000.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM108",
+    "move": "Brine",
+    "where": "Goldenrod Dept. Store 5F, $10,000.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM113",
+    "move": "Recycle",
+    "where": "Goldenrod Dept. Store 5F, $10,000.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM115",
+    "move": "Stealth Rock",
+    "where": "Goldenrod Dept. Store 5F, $10,000.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM116",
+    "move": "Captivate",
+    "where": "Goldenrod Dept. Store 5F, $10,000.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM99",
+    "move": "Bullet Seed",
+    "where": "Route 32, the north end.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM101",
+    "move": "Iron Tail",
+    "where": "Jasmine, after her Gym battle in Olivine City.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM103",
+    "move": "Secret Power",
+    "where": "Lake of Rage.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM104",
+    "move": "Steel Wing",
+    "where": "Route 28, the celebrity's house, for keeping her secret.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM106",
+    "move": "Snatch",
+    "where": "Team Flare's hideout B3F, under Mahogany Town.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM107",
+    "move": "Roost",
+    "where": "Falkner, after his Gym battle in Violet City.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM110",
+    "move": "Dragon Pulse",
+    "where": "Clair, after her Gym battle in Blackthorn City.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM111",
+    "move": "Drain Punch",
+    "where": "Route 39; or Goldenrod Dept. Store's Daily Drawing, first prize on Thursdays.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM112",
+    "move": "Silver Wind",
+    "where": "Goldenrod Dept. Store's Daily Drawing, first prize on Saturdays.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM114",
+    "move": "Avalanche",
+    "where": "Ice Path B2F.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM117",
+    "move": "Dark Pulse",
+    "where": "Victory Road 3F (Johto).",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM118",
+    "move": "Sleep Talk",
+    "where": "Goldenrod Underground, the warehouse.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  },
+  {
+    "machine": "TM119",
+    "move": "Natural Gift",
+    "where": "Goldenrod Dept. Store 5F, $10,000; or Moomoo Farm, the farmer's wife.",
+    "stage": "After the Champion",
+    "group": "New TMs"
+  }
+]

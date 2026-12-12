@@ -24,6 +24,7 @@ import {
 } from "@/components/team/screens/dex/utils";
 import { getBaseSpeciesName } from "@/lib/forms";
 import { useSafeTransitionTypes } from "@/lib/viewTransitions";
+import { useActiveGameConfig } from "@/components/providers/ActiveGameContext";
 
 export function PokemonDexCardExpanded({
   pokemon,
@@ -44,6 +45,7 @@ export function PokemonDexCardExpanded({
   acquisitionGroups: Array<{ title: string; values: string[] }>;
   pokemonHrefBuilder?: (slug: string) => string;
 }) {
+  const gameConfig = useActiveGameConfig();
   const evolutionForwardTransition = useSafeTransitionTypes(["dex-forward"]);
   const hasEvolutionChain = Boolean(evolutions?.some((chain) => chain.length > 1));
   const evolutionChains = hasEvolutionChain ? evolutions ?? [] : [];
@@ -151,7 +153,7 @@ export function PokemonDexCardExpanded({
           ) : null}
 
           {acquisitionGroups.length ? (
-            <InfoBlock label="Obtencion en Redux">
+            <InfoBlock label={`Obtención en ${gameConfig.shortName}`}>
               <div className="space-y-1.5">
                 {acquisitionGroups.map((group) => (
                   <AcquisitionList key={`${pokemon.slug}-${group.title}`} title={group.title} values={group.values} />
@@ -171,7 +173,7 @@ export function PokemonDexCardExpanded({
                     <div className="min-w-0 flex-1">
                       <div className="flex flex-wrap items-center gap-2">
                         <p className="display-face text-[11px] text-text">{form.name}</p>
-                        {getBaseSpeciesName(form.name) === form.name ? <span className="rounded-full border border-line-soft bg-surface-2 px-2 py-0.5 text-[10px] text-text-faint">Base</span> : null}
+                        {(form.isBase ?? getBaseSpeciesName(form.name) === form.name) ? <span className="rounded-full border border-line-soft bg-surface-2 px-2 py-0.5 text-[10px] text-text-faint">Base</span> : null}
                       </div>
                       <div className="mt-1 flex flex-wrap gap-1">
                         {form.types.map((type: string) => <TypeBadge key={`${form.slug}-${type}`} type={type} />)}

@@ -1,3 +1,5 @@
+import type { GameId } from "@/lib/games";
+import type { RunProgression } from "@/lib/runEncounters";
 "use client";
 
 import type { ParsedDocs } from "@/lib/docsSchema";
@@ -5,6 +7,9 @@ import type { RemoteMove, RemotePokemon } from "@/lib/teamAnalysis";
 import type { EditableMember } from "@/lib/builderStore";
 
 export type BuilderDataProps = {
+  game?: GameId;
+  /** Progresión de la run del juego; null/undefined = la de Redux. */
+  progression?: RunProgression | null;
   docs: ParsedDocs;
   speciesOptions: string[];
   speciesCatalog: {

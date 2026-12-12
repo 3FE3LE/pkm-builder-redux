@@ -3,6 +3,7 @@ import { Suspense } from "react";
 
 import { BuilderProvider } from "@/components/BuilderProvider";
 import { getBuilderPageData } from "@/lib/builderPageData";
+import { getRequestGame } from "@/lib/serverGame";
 import { absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -14,12 +15,12 @@ export const metadata: Metadata = {
   },
 };
 
-export default function TeamLayout({
+export default async function TeamLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  const data = getBuilderPageData();
+  const data = getBuilderPageData(await getRequestGame());
 
   return (
     <Suspense fallback={null}>

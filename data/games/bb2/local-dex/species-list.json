@@ -1,0 +1,8728 @@
+[
+  {
+    "name": "Bulbasaur",
+    "slug": "bulbasaur",
+    "dex": 1,
+    "types": [
+      "Grass",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Ivysaur",
+    "slug": "ivysaur",
+    "dex": 2,
+    "types": [
+      "Grass",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Venusaur",
+    "slug": "venusaur",
+    "dex": 3,
+    "types": [
+      "Grass",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Charmander",
+    "slug": "charmander",
+    "dex": 4,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Charmeleon",
+    "slug": "charmeleon",
+    "dex": 5,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Charizard",
+    "slug": "charizard",
+    "dex": 6,
+    "types": [
+      "Fire",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Squirtle",
+    "slug": "squirtle",
+    "dex": 7,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Wartortle",
+    "slug": "wartortle",
+    "dex": 8,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Blastoise",
+    "slug": "blastoise",
+    "dex": 9,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Caterpie",
+    "slug": "caterpie",
+    "dex": 10,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Metapod",
+    "slug": "metapod",
+    "dex": 11,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Butterfree",
+    "slug": "butterfree",
+    "dex": 12,
+    "types": [
+      "Bug",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Weedle",
+    "slug": "weedle",
+    "dex": 13,
+    "types": [
+      "Bug",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Kakuna",
+    "slug": "kakuna",
+    "dex": 14,
+    "types": [
+      "Bug",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Beedrill",
+    "slug": "beedrill",
+    "dex": 15,
+    "types": [
+      "Bug",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Pidgey",
+    "slug": "pidgey",
+    "dex": 16,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Pidgeotto",
+    "slug": "pidgeotto",
+    "dex": 17,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Pidgeot",
+    "slug": "pidgeot",
+    "dex": 18,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Rattata",
+    "slug": "rattata",
+    "dex": 19,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Raticate",
+    "slug": "raticate",
+    "dex": 20,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Spearow",
+    "slug": "spearow",
+    "dex": 21,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Fearow",
+    "slug": "fearow",
+    "dex": 22,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Ekans",
+    "slug": "ekans",
+    "dex": 23,
+    "types": [
+      "Poison"
+    ]
+  },
+  {
+    "name": "Arbok",
+    "slug": "arbok",
+    "dex": 24,
+    "types": [
+      "Poison"
+    ]
+  },
+  {
+    "name": "Pikachu",
+    "slug": "pikachu",
+    "dex": 25,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Raichu",
+    "slug": "raichu",
+    "dex": 26,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Sandshrew",
+    "slug": "sandshrew",
+    "dex": 27,
+    "types": [
+      "Ground"
+    ]
+  },
+  {
+    "name": "Sandslash",
+    "slug": "sandslash",
+    "dex": 28,
+    "types": [
+      "Ground"
+    ]
+  },
+  {
+    "name": "Nidoran-F",
+    "slug": "nidoran-f",
+    "dex": 29,
+    "types": [
+      "Poison"
+    ]
+  },
+  {
+    "name": "Nidorina",
+    "slug": "nidorina",
+    "dex": 30,
+    "types": [
+      "Poison"
+    ]
+  },
+  {
+    "name": "Nidoqueen",
+    "slug": "nidoqueen",
+    "dex": 31,
+    "types": [
+      "Poison",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Nidoran-M",
+    "slug": "nidoran-m",
+    "dex": 32,
+    "types": [
+      "Poison"
+    ]
+  },
+  {
+    "name": "Nidorino",
+    "slug": "nidorino",
+    "dex": 33,
+    "types": [
+      "Poison"
+    ]
+  },
+  {
+    "name": "Nidoking",
+    "slug": "nidoking",
+    "dex": 34,
+    "types": [
+      "Poison",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Clefairy",
+    "slug": "clefairy",
+    "dex": 35,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Clefable",
+    "slug": "clefable",
+    "dex": 36,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Vulpix",
+    "slug": "vulpix",
+    "dex": 37,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Ninetales",
+    "slug": "ninetales",
+    "dex": 38,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Jigglypuff",
+    "slug": "jigglypuff",
+    "dex": 39,
+    "types": [
+      "Normal",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Wigglytuff",
+    "slug": "wigglytuff",
+    "dex": 40,
+    "types": [
+      "Normal",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Zubat",
+    "slug": "zubat",
+    "dex": 41,
+    "types": [
+      "Poison",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Golbat",
+    "slug": "golbat",
+    "dex": 42,
+    "types": [
+      "Poison",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Oddish",
+    "slug": "oddish",
+    "dex": 43,
+    "types": [
+      "Grass",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Gloom",
+    "slug": "gloom",
+    "dex": 44,
+    "types": [
+      "Grass",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Vileplume",
+    "slug": "vileplume",
+    "dex": 45,
+    "types": [
+      "Grass",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Paras",
+    "slug": "paras",
+    "dex": 46,
+    "types": [
+      "Bug",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Parasect",
+    "slug": "parasect",
+    "dex": 47,
+    "types": [
+      "Bug",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Venonat",
+    "slug": "venonat",
+    "dex": 48,
+    "types": [
+      "Bug",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Venomoth",
+    "slug": "venomoth",
+    "dex": 49,
+    "types": [
+      "Bug",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Diglett",
+    "slug": "diglett",
+    "dex": 50,
+    "types": [
+      "Ground"
+    ]
+  },
+  {
+    "name": "Dugtrio",
+    "slug": "dugtrio",
+    "dex": 51,
+    "types": [
+      "Ground"
+    ]
+  },
+  {
+    "name": "Meowth",
+    "slug": "meowth",
+    "dex": 52,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Persian",
+    "slug": "persian",
+    "dex": 53,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Psyduck",
+    "slug": "psyduck",
+    "dex": 54,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Golduck",
+    "slug": "golduck",
+    "dex": 55,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Mankey",
+    "slug": "mankey",
+    "dex": 56,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Primeape",
+    "slug": "primeape",
+    "dex": 57,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Growlithe",
+    "slug": "growlithe",
+    "dex": 58,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Arcanine",
+    "slug": "arcanine",
+    "dex": 59,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Poliwag",
+    "slug": "poliwag",
+    "dex": 60,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Poliwhirl",
+    "slug": "poliwhirl",
+    "dex": 61,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Poliwrath",
+    "slug": "poliwrath",
+    "dex": 62,
+    "types": [
+      "Water",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Abra",
+    "slug": "abra",
+    "dex": 63,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Kadabra",
+    "slug": "kadabra",
+    "dex": 64,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Alakazam",
+    "slug": "alakazam",
+    "dex": 65,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Machop",
+    "slug": "machop",
+    "dex": 66,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Machoke",
+    "slug": "machoke",
+    "dex": 67,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Machamp",
+    "slug": "machamp",
+    "dex": 68,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Bellsprout",
+    "slug": "bellsprout",
+    "dex": 69,
+    "types": [
+      "Grass",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Weepinbell",
+    "slug": "weepinbell",
+    "dex": 70,
+    "types": [
+      "Grass",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Victreebel",
+    "slug": "victreebel",
+    "dex": 71,
+    "types": [
+      "Grass",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Tentacool",
+    "slug": "tentacool",
+    "dex": 72,
+    "types": [
+      "Water",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Tentacruel",
+    "slug": "tentacruel",
+    "dex": 73,
+    "types": [
+      "Water",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Geodude",
+    "slug": "geodude",
+    "dex": 74,
+    "types": [
+      "Rock",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Graveler",
+    "slug": "graveler",
+    "dex": 75,
+    "types": [
+      "Rock",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Golem",
+    "slug": "golem",
+    "dex": 76,
+    "types": [
+      "Rock",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Ponyta",
+    "slug": "ponyta",
+    "dex": 77,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Rapidash",
+    "slug": "rapidash",
+    "dex": 78,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Slowpoke",
+    "slug": "slowpoke",
+    "dex": 79,
+    "types": [
+      "Water",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Slowbro",
+    "slug": "slowbro",
+    "dex": 80,
+    "types": [
+      "Water",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Magnemite",
+    "slug": "magnemite",
+    "dex": 81,
+    "types": [
+      "Electric",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Magneton",
+    "slug": "magneton",
+    "dex": 82,
+    "types": [
+      "Electric",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Farfetch’d",
+    "slug": "farfetchd",
+    "dex": 83,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Doduo",
+    "slug": "doduo",
+    "dex": 84,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Dodrio",
+    "slug": "dodrio",
+    "dex": 85,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Seel",
+    "slug": "seel",
+    "dex": 86,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Dewgong",
+    "slug": "dewgong",
+    "dex": 87,
+    "types": [
+      "Water",
+      "Ice"
+    ]
+  },
+  {
+    "name": "Grimer",
+    "slug": "grimer",
+    "dex": 88,
+    "types": [
+      "Poison"
+    ]
+  },
+  {
+    "name": "Muk",
+    "slug": "muk",
+    "dex": 89,
+    "types": [
+      "Poison"
+    ]
+  },
+  {
+    "name": "Shellder",
+    "slug": "shellder",
+    "dex": 90,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Cloyster",
+    "slug": "cloyster",
+    "dex": 91,
+    "types": [
+      "Water",
+      "Ice"
+    ]
+  },
+  {
+    "name": "Gastly",
+    "slug": "gastly",
+    "dex": 92,
+    "types": [
+      "Ghost",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Haunter",
+    "slug": "haunter",
+    "dex": 93,
+    "types": [
+      "Ghost",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Gengar",
+    "slug": "gengar",
+    "dex": 94,
+    "types": [
+      "Ghost",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Onix",
+    "slug": "onix",
+    "dex": 95,
+    "types": [
+      "Rock",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Drowzee",
+    "slug": "drowzee",
+    "dex": 96,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Hypno",
+    "slug": "hypno",
+    "dex": 97,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Krabby",
+    "slug": "krabby",
+    "dex": 98,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Kingler",
+    "slug": "kingler",
+    "dex": 99,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Voltorb",
+    "slug": "voltorb",
+    "dex": 100,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Electrode",
+    "slug": "electrode",
+    "dex": 101,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Exeggcute",
+    "slug": "exeggcute",
+    "dex": 102,
+    "types": [
+      "Grass",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Exeggutor",
+    "slug": "exeggutor",
+    "dex": 103,
+    "types": [
+      "Grass",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Cubone",
+    "slug": "cubone",
+    "dex": 104,
+    "types": [
+      "Ground"
+    ]
+  },
+  {
+    "name": "Marowak",
+    "slug": "marowak",
+    "dex": 105,
+    "types": [
+      "Ground"
+    ]
+  },
+  {
+    "name": "Hitmonlee",
+    "slug": "hitmonlee",
+    "dex": 106,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Hitmonchan",
+    "slug": "hitmonchan",
+    "dex": 107,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Lickitung",
+    "slug": "lickitung",
+    "dex": 108,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Koffing",
+    "slug": "koffing",
+    "dex": 109,
+    "types": [
+      "Poison"
+    ]
+  },
+  {
+    "name": "Weezing",
+    "slug": "weezing",
+    "dex": 110,
+    "types": [
+      "Poison"
+    ]
+  },
+  {
+    "name": "Rhyhorn",
+    "slug": "rhyhorn",
+    "dex": 111,
+    "types": [
+      "Ground",
+      "Rock"
+    ]
+  },
+  {
+    "name": "Rhydon",
+    "slug": "rhydon",
+    "dex": 112,
+    "types": [
+      "Ground",
+      "Rock"
+    ]
+  },
+  {
+    "name": "Chansey",
+    "slug": "chansey",
+    "dex": 113,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Tangela",
+    "slug": "tangela",
+    "dex": 114,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Kangaskhan",
+    "slug": "kangaskhan",
+    "dex": 115,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Horsea",
+    "slug": "horsea",
+    "dex": 116,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Seadra",
+    "slug": "seadra",
+    "dex": 117,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Goldeen",
+    "slug": "goldeen",
+    "dex": 118,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Seaking",
+    "slug": "seaking",
+    "dex": 119,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Staryu",
+    "slug": "staryu",
+    "dex": 120,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Starmie",
+    "slug": "starmie",
+    "dex": 121,
+    "types": [
+      "Water",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Mr. Mime",
+    "slug": "mr-mime",
+    "dex": 122,
+    "types": [
+      "Psychic",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Scyther",
+    "slug": "scyther",
+    "dex": 123,
+    "types": [
+      "Bug",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Jynx",
+    "slug": "jynx",
+    "dex": 124,
+    "types": [
+      "Ice",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Electabuzz",
+    "slug": "electabuzz",
+    "dex": 125,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Magmar",
+    "slug": "magmar",
+    "dex": 126,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Pinsir",
+    "slug": "pinsir",
+    "dex": 127,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Tauros",
+    "slug": "tauros",
+    "dex": 128,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Magikarp",
+    "slug": "magikarp",
+    "dex": 129,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Gyarados",
+    "slug": "gyarados",
+    "dex": 130,
+    "types": [
+      "Water",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Lapras",
+    "slug": "lapras",
+    "dex": 131,
+    "types": [
+      "Water",
+      "Ice"
+    ]
+  },
+  {
+    "name": "Ditto",
+    "slug": "ditto",
+    "dex": 132,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Eevee",
+    "slug": "eevee",
+    "dex": 133,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Vaporeon",
+    "slug": "vaporeon",
+    "dex": 134,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Jolteon",
+    "slug": "jolteon",
+    "dex": 135,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Flareon",
+    "slug": "flareon",
+    "dex": 136,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Porygon",
+    "slug": "porygon",
+    "dex": 137,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Omanyte",
+    "slug": "omanyte",
+    "dex": 138,
+    "types": [
+      "Rock",
+      "Water"
+    ]
+  },
+  {
+    "name": "Omastar",
+    "slug": "omastar",
+    "dex": 139,
+    "types": [
+      "Rock",
+      "Water"
+    ]
+  },
+  {
+    "name": "Kabuto",
+    "slug": "kabuto",
+    "dex": 140,
+    "types": [
+      "Rock",
+      "Water"
+    ]
+  },
+  {
+    "name": "Kabutops",
+    "slug": "kabutops",
+    "dex": 141,
+    "types": [
+      "Rock",
+      "Water"
+    ]
+  },
+  {
+    "name": "Aerodactyl",
+    "slug": "aerodactyl",
+    "dex": 142,
+    "types": [
+      "Rock",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Snorlax",
+    "slug": "snorlax",
+    "dex": 143,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Articuno",
+    "slug": "articuno",
+    "dex": 144,
+    "types": [
+      "Ice",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Zapdos",
+    "slug": "zapdos",
+    "dex": 145,
+    "types": [
+      "Electric",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Moltres",
+    "slug": "moltres",
+    "dex": 146,
+    "types": [
+      "Fire",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Dratini",
+    "slug": "dratini",
+    "dex": 147,
+    "types": [
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Dragonair",
+    "slug": "dragonair",
+    "dex": 148,
+    "types": [
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Dragonite",
+    "slug": "dragonite",
+    "dex": 149,
+    "types": [
+      "Dragon",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Mewtwo",
+    "slug": "mewtwo",
+    "dex": 150,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Mew",
+    "slug": "mew",
+    "dex": 151,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Chikorita",
+    "slug": "chikorita",
+    "dex": 152,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Bayleef",
+    "slug": "bayleef",
+    "dex": 153,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Meganium",
+    "slug": "meganium",
+    "dex": 154,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Cyndaquil",
+    "slug": "cyndaquil",
+    "dex": 155,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Quilava",
+    "slug": "quilava",
+    "dex": 156,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Typhlosion",
+    "slug": "typhlosion",
+    "dex": 157,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Totodile",
+    "slug": "totodile",
+    "dex": 158,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Croconaw",
+    "slug": "croconaw",
+    "dex": 159,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Feraligatr",
+    "slug": "feraligatr",
+    "dex": 160,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Sentret",
+    "slug": "sentret",
+    "dex": 161,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Furret",
+    "slug": "furret",
+    "dex": 162,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Hoothoot",
+    "slug": "hoothoot",
+    "dex": 163,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Noctowl",
+    "slug": "noctowl",
+    "dex": 164,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Ledyba",
+    "slug": "ledyba",
+    "dex": 165,
+    "types": [
+      "Bug",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Ledian",
+    "slug": "ledian",
+    "dex": 166,
+    "types": [
+      "Bug",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Spinarak",
+    "slug": "spinarak",
+    "dex": 167,
+    "types": [
+      "Bug",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Ariados",
+    "slug": "ariados",
+    "dex": 168,
+    "types": [
+      "Bug",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Crobat",
+    "slug": "crobat",
+    "dex": 169,
+    "types": [
+      "Poison",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Chinchou",
+    "slug": "chinchou",
+    "dex": 170,
+    "types": [
+      "Water",
+      "Electric"
+    ]
+  },
+  {
+    "name": "Lanturn",
+    "slug": "lanturn",
+    "dex": 171,
+    "types": [
+      "Water",
+      "Electric"
+    ]
+  },
+  {
+    "name": "Pichu",
+    "slug": "pichu",
+    "dex": 172,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Cleffa",
+    "slug": "cleffa",
+    "dex": 173,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Igglybuff",
+    "slug": "igglybuff",
+    "dex": 174,
+    "types": [
+      "Normal",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Togepi",
+    "slug": "togepi",
+    "dex": 175,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Togetic",
+    "slug": "togetic",
+    "dex": 176,
+    "types": [
+      "Fairy",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Natu",
+    "slug": "natu",
+    "dex": 177,
+    "types": [
+      "Psychic",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Xatu",
+    "slug": "xatu",
+    "dex": 178,
+    "types": [
+      "Psychic",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Mareep",
+    "slug": "mareep",
+    "dex": 179,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Flaaffy",
+    "slug": "flaaffy",
+    "dex": 180,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Ampharos",
+    "slug": "ampharos",
+    "dex": 181,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Bellossom",
+    "slug": "bellossom",
+    "dex": 182,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Marill",
+    "slug": "marill",
+    "dex": 183,
+    "types": [
+      "Water",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Azumarill",
+    "slug": "azumarill",
+    "dex": 184,
+    "types": [
+      "Water",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Sudowoodo",
+    "slug": "sudowoodo",
+    "dex": 185,
+    "types": [
+      "Rock"
+    ]
+  },
+  {
+    "name": "Politoed",
+    "slug": "politoed",
+    "dex": 186,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Hoppip",
+    "slug": "hoppip",
+    "dex": 187,
+    "types": [
+      "Grass",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Skiploom",
+    "slug": "skiploom",
+    "dex": 188,
+    "types": [
+      "Grass",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Jumpluff",
+    "slug": "jumpluff",
+    "dex": 189,
+    "types": [
+      "Grass",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Aipom",
+    "slug": "aipom",
+    "dex": 190,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Sunkern",
+    "slug": "sunkern",
+    "dex": 191,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Sunflora",
+    "slug": "sunflora",
+    "dex": 192,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Yanma",
+    "slug": "yanma",
+    "dex": 193,
+    "types": [
+      "Bug",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Wooper",
+    "slug": "wooper",
+    "dex": 194,
+    "types": [
+      "Water",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Quagsire",
+    "slug": "quagsire",
+    "dex": 195,
+    "types": [
+      "Water",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Espeon",
+    "slug": "espeon",
+    "dex": 196,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Umbreon",
+    "slug": "umbreon",
+    "dex": 197,
+    "types": [
+      "Dark"
+    ]
+  },
+  {
+    "name": "Murkrow",
+    "slug": "murkrow",
+    "dex": 198,
+    "types": [
+      "Dark",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Slowking",
+    "slug": "slowking",
+    "dex": 199,
+    "types": [
+      "Water",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Misdreavus",
+    "slug": "misdreavus",
+    "dex": 200,
+    "types": [
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Unown",
+    "slug": "unown",
+    "dex": 201,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Wobbuffet",
+    "slug": "wobbuffet",
+    "dex": 202,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Girafarig",
+    "slug": "girafarig",
+    "dex": 203,
+    "types": [
+      "Normal",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Pineco",
+    "slug": "pineco",
+    "dex": 204,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Forretress",
+    "slug": "forretress",
+    "dex": 205,
+    "types": [
+      "Bug",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Dunsparce",
+    "slug": "dunsparce",
+    "dex": 206,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Gligar",
+    "slug": "gligar",
+    "dex": 207,
+    "types": [
+      "Ground",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Steelix",
+    "slug": "steelix",
+    "dex": 208,
+    "types": [
+      "Steel",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Snubbull",
+    "slug": "snubbull",
+    "dex": 209,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Granbull",
+    "slug": "granbull",
+    "dex": 210,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Qwilfish",
+    "slug": "qwilfish",
+    "dex": 211,
+    "types": [
+      "Water",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Scizor",
+    "slug": "scizor",
+    "dex": 212,
+    "types": [
+      "Bug",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Shuckle",
+    "slug": "shuckle",
+    "dex": 213,
+    "types": [
+      "Bug",
+      "Rock"
+    ]
+  },
+  {
+    "name": "Heracross",
+    "slug": "heracross",
+    "dex": 214,
+    "types": [
+      "Bug",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Sneasel",
+    "slug": "sneasel",
+    "dex": 215,
+    "types": [
+      "Dark",
+      "Ice"
+    ]
+  },
+  {
+    "name": "Teddiursa",
+    "slug": "teddiursa",
+    "dex": 216,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Ursaring",
+    "slug": "ursaring",
+    "dex": 217,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Slugma",
+    "slug": "slugma",
+    "dex": 218,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Magcargo",
+    "slug": "magcargo",
+    "dex": 219,
+    "types": [
+      "Fire",
+      "Rock"
+    ]
+  },
+  {
+    "name": "Swinub",
+    "slug": "swinub",
+    "dex": 220,
+    "types": [
+      "Ice",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Piloswine",
+    "slug": "piloswine",
+    "dex": 221,
+    "types": [
+      "Ice",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Corsola",
+    "slug": "corsola",
+    "dex": 222,
+    "types": [
+      "Water",
+      "Rock"
+    ]
+  },
+  {
+    "name": "Remoraid",
+    "slug": "remoraid",
+    "dex": 223,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Octillery",
+    "slug": "octillery",
+    "dex": 224,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Delibird",
+    "slug": "delibird",
+    "dex": 225,
+    "types": [
+      "Ice",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Mantine",
+    "slug": "mantine",
+    "dex": 226,
+    "types": [
+      "Water",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Skarmory",
+    "slug": "skarmory",
+    "dex": 227,
+    "types": [
+      "Steel",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Houndour",
+    "slug": "houndour",
+    "dex": 228,
+    "types": [
+      "Dark",
+      "Fire"
+    ]
+  },
+  {
+    "name": "Houndoom",
+    "slug": "houndoom",
+    "dex": 229,
+    "types": [
+      "Dark",
+      "Fire"
+    ]
+  },
+  {
+    "name": "Kingdra",
+    "slug": "kingdra",
+    "dex": 230,
+    "types": [
+      "Water",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Phanpy",
+    "slug": "phanpy",
+    "dex": 231,
+    "types": [
+      "Ground"
+    ]
+  },
+  {
+    "name": "Donphan",
+    "slug": "donphan",
+    "dex": 232,
+    "types": [
+      "Ground"
+    ]
+  },
+  {
+    "name": "Porygon2",
+    "slug": "porygon2",
+    "dex": 233,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Stantler",
+    "slug": "stantler",
+    "dex": 234,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Smeargle",
+    "slug": "smeargle",
+    "dex": 235,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Tyrogue",
+    "slug": "tyrogue",
+    "dex": 236,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Hitmontop",
+    "slug": "hitmontop",
+    "dex": 237,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Smoochum",
+    "slug": "smoochum",
+    "dex": 238,
+    "types": [
+      "Ice",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Elekid",
+    "slug": "elekid",
+    "dex": 239,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Magby",
+    "slug": "magby",
+    "dex": 240,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Miltank",
+    "slug": "miltank",
+    "dex": 241,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Blissey",
+    "slug": "blissey",
+    "dex": 242,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Raikou",
+    "slug": "raikou",
+    "dex": 243,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Entei",
+    "slug": "entei",
+    "dex": 244,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Suicune",
+    "slug": "suicune",
+    "dex": 245,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Larvitar",
+    "slug": "larvitar",
+    "dex": 246,
+    "types": [
+      "Rock",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Pupitar",
+    "slug": "pupitar",
+    "dex": 247,
+    "types": [
+      "Rock",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Tyranitar",
+    "slug": "tyranitar",
+    "dex": 248,
+    "types": [
+      "Rock",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Lugia",
+    "slug": "lugia",
+    "dex": 249,
+    "types": [
+      "Psychic",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Ho-Oh",
+    "slug": "ho-oh",
+    "dex": 250,
+    "types": [
+      "Fire",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Celebi",
+    "slug": "celebi",
+    "dex": 251,
+    "types": [
+      "Psychic",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Treecko",
+    "slug": "treecko",
+    "dex": 252,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Grovyle",
+    "slug": "grovyle",
+    "dex": 253,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Sceptile",
+    "slug": "sceptile",
+    "dex": 254,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Torchic",
+    "slug": "torchic",
+    "dex": 255,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Combusken",
+    "slug": "combusken",
+    "dex": 256,
+    "types": [
+      "Fire",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Blaziken",
+    "slug": "blaziken",
+    "dex": 257,
+    "types": [
+      "Fire",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Mudkip",
+    "slug": "mudkip",
+    "dex": 258,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Marshtomp",
+    "slug": "marshtomp",
+    "dex": 259,
+    "types": [
+      "Water",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Swampert",
+    "slug": "swampert",
+    "dex": 260,
+    "types": [
+      "Water",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Poochyena",
+    "slug": "poochyena",
+    "dex": 261,
+    "types": [
+      "Dark"
+    ]
+  },
+  {
+    "name": "Mightyena",
+    "slug": "mightyena",
+    "dex": 262,
+    "types": [
+      "Dark"
+    ]
+  },
+  {
+    "name": "Zigzagoon",
+    "slug": "zigzagoon",
+    "dex": 263,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Linoone",
+    "slug": "linoone",
+    "dex": 264,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Wurmple",
+    "slug": "wurmple",
+    "dex": 265,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Silcoon",
+    "slug": "silcoon",
+    "dex": 266,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Beautifly",
+    "slug": "beautifly",
+    "dex": 267,
+    "types": [
+      "Bug",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Cascoon",
+    "slug": "cascoon",
+    "dex": 268,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Dustox",
+    "slug": "dustox",
+    "dex": 269,
+    "types": [
+      "Bug",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Lotad",
+    "slug": "lotad",
+    "dex": 270,
+    "types": [
+      "Water",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Lombre",
+    "slug": "lombre",
+    "dex": 271,
+    "types": [
+      "Water",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Ludicolo",
+    "slug": "ludicolo",
+    "dex": 272,
+    "types": [
+      "Water",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Seedot",
+    "slug": "seedot",
+    "dex": 273,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Nuzleaf",
+    "slug": "nuzleaf",
+    "dex": 274,
+    "types": [
+      "Grass",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Shiftry",
+    "slug": "shiftry",
+    "dex": 275,
+    "types": [
+      "Grass",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Taillow",
+    "slug": "taillow",
+    "dex": 276,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Swellow",
+    "slug": "swellow",
+    "dex": 277,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Wingull",
+    "slug": "wingull",
+    "dex": 278,
+    "types": [
+      "Water",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Pelipper",
+    "slug": "pelipper",
+    "dex": 279,
+    "types": [
+      "Water",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Ralts",
+    "slug": "ralts",
+    "dex": 280,
+    "types": [
+      "Psychic",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Kirlia",
+    "slug": "kirlia",
+    "dex": 281,
+    "types": [
+      "Psychic",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Gardevoir",
+    "slug": "gardevoir",
+    "dex": 282,
+    "types": [
+      "Psychic",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Surskit",
+    "slug": "surskit",
+    "dex": 283,
+    "types": [
+      "Bug",
+      "Water"
+    ]
+  },
+  {
+    "name": "Masquerain",
+    "slug": "masquerain",
+    "dex": 284,
+    "types": [
+      "Bug",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Shroomish",
+    "slug": "shroomish",
+    "dex": 285,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Breloom",
+    "slug": "breloom",
+    "dex": 286,
+    "types": [
+      "Grass",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Slakoth",
+    "slug": "slakoth",
+    "dex": 287,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Vigoroth",
+    "slug": "vigoroth",
+    "dex": 288,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Slaking",
+    "slug": "slaking",
+    "dex": 289,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Nincada",
+    "slug": "nincada",
+    "dex": 290,
+    "types": [
+      "Bug",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Ninjask",
+    "slug": "ninjask",
+    "dex": 291,
+    "types": [
+      "Bug",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Shedinja",
+    "slug": "shedinja",
+    "dex": 292,
+    "types": [
+      "Bug",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Whismur",
+    "slug": "whismur",
+    "dex": 293,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Loudred",
+    "slug": "loudred",
+    "dex": 294,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Exploud",
+    "slug": "exploud",
+    "dex": 295,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Makuhita",
+    "slug": "makuhita",
+    "dex": 296,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Hariyama",
+    "slug": "hariyama",
+    "dex": 297,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Azurill",
+    "slug": "azurill",
+    "dex": 298,
+    "types": [
+      "Normal",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Nosepass",
+    "slug": "nosepass",
+    "dex": 299,
+    "types": [
+      "Rock"
+    ]
+  },
+  {
+    "name": "Skitty",
+    "slug": "skitty",
+    "dex": 300,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Delcatty",
+    "slug": "delcatty",
+    "dex": 301,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Sableye",
+    "slug": "sableye",
+    "dex": 302,
+    "types": [
+      "Dark",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Mawile",
+    "slug": "mawile",
+    "dex": 303,
+    "types": [
+      "Steel",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Aron",
+    "slug": "aron",
+    "dex": 304,
+    "types": [
+      "Steel",
+      "Rock"
+    ]
+  },
+  {
+    "name": "Lairon",
+    "slug": "lairon",
+    "dex": 305,
+    "types": [
+      "Steel",
+      "Rock"
+    ]
+  },
+  {
+    "name": "Aggron",
+    "slug": "aggron",
+    "dex": 306,
+    "types": [
+      "Steel",
+      "Rock"
+    ]
+  },
+  {
+    "name": "Meditite",
+    "slug": "meditite",
+    "dex": 307,
+    "types": [
+      "Fighting",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Medicham",
+    "slug": "medicham",
+    "dex": 308,
+    "types": [
+      "Fighting",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Electrike",
+    "slug": "electrike",
+    "dex": 309,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Manectric",
+    "slug": "manectric",
+    "dex": 310,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Plusle",
+    "slug": "plusle",
+    "dex": 311,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Minun",
+    "slug": "minun",
+    "dex": 312,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Volbeat",
+    "slug": "volbeat",
+    "dex": 313,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Illumise",
+    "slug": "illumise",
+    "dex": 314,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Roselia",
+    "slug": "roselia",
+    "dex": 315,
+    "types": [
+      "Grass",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Gulpin",
+    "slug": "gulpin",
+    "dex": 316,
+    "types": [
+      "Poison"
+    ]
+  },
+  {
+    "name": "Swalot",
+    "slug": "swalot",
+    "dex": 317,
+    "types": [
+      "Poison"
+    ]
+  },
+  {
+    "name": "Carvanha",
+    "slug": "carvanha",
+    "dex": 318,
+    "types": [
+      "Water",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Sharpedo",
+    "slug": "sharpedo",
+    "dex": 319,
+    "types": [
+      "Water",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Wailmer",
+    "slug": "wailmer",
+    "dex": 320,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Wailord",
+    "slug": "wailord",
+    "dex": 321,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Numel",
+    "slug": "numel",
+    "dex": 322,
+    "types": [
+      "Fire",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Camerupt",
+    "slug": "camerupt",
+    "dex": 323,
+    "types": [
+      "Fire",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Torkoal",
+    "slug": "torkoal",
+    "dex": 324,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Spoink",
+    "slug": "spoink",
+    "dex": 325,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Grumpig",
+    "slug": "grumpig",
+    "dex": 326,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Spinda",
+    "slug": "spinda",
+    "dex": 327,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Trapinch",
+    "slug": "trapinch",
+    "dex": 328,
+    "types": [
+      "Ground"
+    ]
+  },
+  {
+    "name": "Vibrava",
+    "slug": "vibrava",
+    "dex": 329,
+    "types": [
+      "Ground",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Flygon",
+    "slug": "flygon",
+    "dex": 330,
+    "types": [
+      "Ground",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Cacnea",
+    "slug": "cacnea",
+    "dex": 331,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Cacturne",
+    "slug": "cacturne",
+    "dex": 332,
+    "types": [
+      "Grass",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Swablu",
+    "slug": "swablu",
+    "dex": 333,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Altaria",
+    "slug": "altaria",
+    "dex": 334,
+    "types": [
+      "Dragon",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Zangoose",
+    "slug": "zangoose",
+    "dex": 335,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Seviper",
+    "slug": "seviper",
+    "dex": 336,
+    "types": [
+      "Poison"
+    ]
+  },
+  {
+    "name": "Lunatone",
+    "slug": "lunatone",
+    "dex": 337,
+    "types": [
+      "Rock",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Solrock",
+    "slug": "solrock",
+    "dex": 338,
+    "types": [
+      "Rock",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Barboach",
+    "slug": "barboach",
+    "dex": 339,
+    "types": [
+      "Water",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Whiscash",
+    "slug": "whiscash",
+    "dex": 340,
+    "types": [
+      "Water",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Corphish",
+    "slug": "corphish",
+    "dex": 341,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Crawdaunt",
+    "slug": "crawdaunt",
+    "dex": 342,
+    "types": [
+      "Water",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Baltoy",
+    "slug": "baltoy",
+    "dex": 343,
+    "types": [
+      "Ground",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Claydol",
+    "slug": "claydol",
+    "dex": 344,
+    "types": [
+      "Ground",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Lileep",
+    "slug": "lileep",
+    "dex": 345,
+    "types": [
+      "Rock",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Cradily",
+    "slug": "cradily",
+    "dex": 346,
+    "types": [
+      "Rock",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Anorith",
+    "slug": "anorith",
+    "dex": 347,
+    "types": [
+      "Rock",
+      "Bug"
+    ]
+  },
+  {
+    "name": "Armaldo",
+    "slug": "armaldo",
+    "dex": 348,
+    "types": [
+      "Rock",
+      "Bug"
+    ]
+  },
+  {
+    "name": "Feebas",
+    "slug": "feebas",
+    "dex": 349,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Milotic",
+    "slug": "milotic",
+    "dex": 350,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Castform",
+    "slug": "castform",
+    "dex": 351,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Kecleon",
+    "slug": "kecleon",
+    "dex": 352,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Shuppet",
+    "slug": "shuppet",
+    "dex": 353,
+    "types": [
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Banette",
+    "slug": "banette",
+    "dex": 354,
+    "types": [
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Duskull",
+    "slug": "duskull",
+    "dex": 355,
+    "types": [
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Dusclops",
+    "slug": "dusclops",
+    "dex": 356,
+    "types": [
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Tropius",
+    "slug": "tropius",
+    "dex": 357,
+    "types": [
+      "Grass",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Chimecho",
+    "slug": "chimecho",
+    "dex": 358,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Absol",
+    "slug": "absol",
+    "dex": 359,
+    "types": [
+      "Dark"
+    ]
+  },
+  {
+    "name": "Wynaut",
+    "slug": "wynaut",
+    "dex": 360,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Snorunt",
+    "slug": "snorunt",
+    "dex": 361,
+    "types": [
+      "Ice"
+    ]
+  },
+  {
+    "name": "Glalie",
+    "slug": "glalie",
+    "dex": 362,
+    "types": [
+      "Ice"
+    ]
+  },
+  {
+    "name": "Spheal",
+    "slug": "spheal",
+    "dex": 363,
+    "types": [
+      "Ice",
+      "Water"
+    ]
+  },
+  {
+    "name": "Sealeo",
+    "slug": "sealeo",
+    "dex": 364,
+    "types": [
+      "Ice",
+      "Water"
+    ]
+  },
+  {
+    "name": "Walrein",
+    "slug": "walrein",
+    "dex": 365,
+    "types": [
+      "Ice",
+      "Water"
+    ]
+  },
+  {
+    "name": "Clamperl",
+    "slug": "clamperl",
+    "dex": 366,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Huntail",
+    "slug": "huntail",
+    "dex": 367,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Gorebyss",
+    "slug": "gorebyss",
+    "dex": 368,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Relicanth",
+    "slug": "relicanth",
+    "dex": 369,
+    "types": [
+      "Water",
+      "Rock"
+    ]
+  },
+  {
+    "name": "Luvdisc",
+    "slug": "luvdisc",
+    "dex": 370,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Bagon",
+    "slug": "bagon",
+    "dex": 371,
+    "types": [
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Shelgon",
+    "slug": "shelgon",
+    "dex": 372,
+    "types": [
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Salamence",
+    "slug": "salamence",
+    "dex": 373,
+    "types": [
+      "Dragon",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Beldum",
+    "slug": "beldum",
+    "dex": 374,
+    "types": [
+      "Steel",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Metang",
+    "slug": "metang",
+    "dex": 375,
+    "types": [
+      "Steel",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Metagross",
+    "slug": "metagross",
+    "dex": 376,
+    "types": [
+      "Steel",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Regirock",
+    "slug": "regirock",
+    "dex": 377,
+    "types": [
+      "Rock"
+    ]
+  },
+  {
+    "name": "Regice",
+    "slug": "regice",
+    "dex": 378,
+    "types": [
+      "Ice"
+    ]
+  },
+  {
+    "name": "Registeel",
+    "slug": "registeel",
+    "dex": 379,
+    "types": [
+      "Steel"
+    ]
+  },
+  {
+    "name": "Latias",
+    "slug": "latias",
+    "dex": 380,
+    "types": [
+      "Dragon",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Latios",
+    "slug": "latios",
+    "dex": 381,
+    "types": [
+      "Dragon",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Kyogre",
+    "slug": "kyogre",
+    "dex": 382,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Groudon",
+    "slug": "groudon",
+    "dex": 383,
+    "types": [
+      "Ground"
+    ]
+  },
+  {
+    "name": "Rayquaza",
+    "slug": "rayquaza",
+    "dex": 384,
+    "types": [
+      "Dragon",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Jirachi",
+    "slug": "jirachi",
+    "dex": 385,
+    "types": [
+      "Steel",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Deoxys",
+    "slug": "deoxys",
+    "dex": 386,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Turtwig",
+    "slug": "turtwig",
+    "dex": 387,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Grotle",
+    "slug": "grotle",
+    "dex": 388,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Torterra",
+    "slug": "torterra",
+    "dex": 389,
+    "types": [
+      "Grass",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Chimchar",
+    "slug": "chimchar",
+    "dex": 390,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Monferno",
+    "slug": "monferno",
+    "dex": 391,
+    "types": [
+      "Fire",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Infernape",
+    "slug": "infernape",
+    "dex": 392,
+    "types": [
+      "Fire",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Piplup",
+    "slug": "piplup",
+    "dex": 393,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Prinplup",
+    "slug": "prinplup",
+    "dex": 394,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Empoleon",
+    "slug": "empoleon",
+    "dex": 395,
+    "types": [
+      "Water",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Starly",
+    "slug": "starly",
+    "dex": 396,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Staravia",
+    "slug": "staravia",
+    "dex": 397,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Staraptor",
+    "slug": "staraptor",
+    "dex": 398,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Bidoof",
+    "slug": "bidoof",
+    "dex": 399,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Bibarel",
+    "slug": "bibarel",
+    "dex": 400,
+    "types": [
+      "Normal",
+      "Water"
+    ]
+  },
+  {
+    "name": "Kricketot",
+    "slug": "kricketot",
+    "dex": 401,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Kricketune",
+    "slug": "kricketune",
+    "dex": 402,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Shinx",
+    "slug": "shinx",
+    "dex": 403,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Luxio",
+    "slug": "luxio",
+    "dex": 404,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Luxray",
+    "slug": "luxray",
+    "dex": 405,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Budew",
+    "slug": "budew",
+    "dex": 406,
+    "types": [
+      "Grass",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Roserade",
+    "slug": "roserade",
+    "dex": 407,
+    "types": [
+      "Grass",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Cranidos",
+    "slug": "cranidos",
+    "dex": 408,
+    "types": [
+      "Rock"
+    ]
+  },
+  {
+    "name": "Rampardos",
+    "slug": "rampardos",
+    "dex": 409,
+    "types": [
+      "Rock"
+    ]
+  },
+  {
+    "name": "Shieldon",
+    "slug": "shieldon",
+    "dex": 410,
+    "types": [
+      "Rock",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Bastiodon",
+    "slug": "bastiodon",
+    "dex": 411,
+    "types": [
+      "Rock",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Burmy",
+    "slug": "burmy",
+    "dex": 412,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Wormadam",
+    "slug": "wormadam",
+    "dex": 413,
+    "types": [
+      "Bug",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Mothim",
+    "slug": "mothim",
+    "dex": 414,
+    "types": [
+      "Bug",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Combee",
+    "slug": "combee",
+    "dex": 415,
+    "types": [
+      "Bug",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Vespiquen",
+    "slug": "vespiquen",
+    "dex": 416,
+    "types": [
+      "Bug",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Pachirisu",
+    "slug": "pachirisu",
+    "dex": 417,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Buizel",
+    "slug": "buizel",
+    "dex": 418,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Floatzel",
+    "slug": "floatzel",
+    "dex": 419,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Cherubi",
+    "slug": "cherubi",
+    "dex": 420,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Cherrim",
+    "slug": "cherrim",
+    "dex": 421,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Shellos",
+    "slug": "shellos",
+    "dex": 422,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Gastrodon",
+    "slug": "gastrodon",
+    "dex": 423,
+    "types": [
+      "Water",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Ambipom",
+    "slug": "ambipom",
+    "dex": 424,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Drifloon",
+    "slug": "drifloon",
+    "dex": 425,
+    "types": [
+      "Ghost",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Drifblim",
+    "slug": "drifblim",
+    "dex": 426,
+    "types": [
+      "Ghost",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Buneary",
+    "slug": "buneary",
+    "dex": 427,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Lopunny",
+    "slug": "lopunny",
+    "dex": 428,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Mismagius",
+    "slug": "mismagius",
+    "dex": 429,
+    "types": [
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Honchkrow",
+    "slug": "honchkrow",
+    "dex": 430,
+    "types": [
+      "Dark",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Glameow",
+    "slug": "glameow",
+    "dex": 431,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Purugly",
+    "slug": "purugly",
+    "dex": 432,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Chingling",
+    "slug": "chingling",
+    "dex": 433,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Stunky",
+    "slug": "stunky",
+    "dex": 434,
+    "types": [
+      "Poison",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Skuntank",
+    "slug": "skuntank",
+    "dex": 435,
+    "types": [
+      "Poison",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Bronzor",
+    "slug": "bronzor",
+    "dex": 436,
+    "types": [
+      "Steel",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Bronzong",
+    "slug": "bronzong",
+    "dex": 437,
+    "types": [
+      "Steel",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Bonsly",
+    "slug": "bonsly",
+    "dex": 438,
+    "types": [
+      "Rock"
+    ]
+  },
+  {
+    "name": "Mime Jr.",
+    "slug": "mime-jr",
+    "dex": 439,
+    "types": [
+      "Psychic",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Happiny",
+    "slug": "happiny",
+    "dex": 440,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Chatot",
+    "slug": "chatot",
+    "dex": 441,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Spiritomb",
+    "slug": "spiritomb",
+    "dex": 442,
+    "types": [
+      "Ghost",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Gible",
+    "slug": "gible",
+    "dex": 443,
+    "types": [
+      "Dragon",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Gabite",
+    "slug": "gabite",
+    "dex": 444,
+    "types": [
+      "Dragon",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Garchomp",
+    "slug": "garchomp",
+    "dex": 445,
+    "types": [
+      "Dragon",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Munchlax",
+    "slug": "munchlax",
+    "dex": 446,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Riolu",
+    "slug": "riolu",
+    "dex": 447,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Lucario",
+    "slug": "lucario",
+    "dex": 448,
+    "types": [
+      "Fighting",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Hippopotas",
+    "slug": "hippopotas",
+    "dex": 449,
+    "types": [
+      "Ground"
+    ]
+  },
+  {
+    "name": "Hippowdon",
+    "slug": "hippowdon",
+    "dex": 450,
+    "types": [
+      "Ground"
+    ]
+  },
+  {
+    "name": "Skorupi",
+    "slug": "skorupi",
+    "dex": 451,
+    "types": [
+      "Poison",
+      "Bug"
+    ]
+  },
+  {
+    "name": "Drapion",
+    "slug": "drapion",
+    "dex": 452,
+    "types": [
+      "Poison",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Croagunk",
+    "slug": "croagunk",
+    "dex": 453,
+    "types": [
+      "Poison",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Toxicroak",
+    "slug": "toxicroak",
+    "dex": 454,
+    "types": [
+      "Poison",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Carnivine",
+    "slug": "carnivine",
+    "dex": 455,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Finneon",
+    "slug": "finneon",
+    "dex": 456,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Lumineon",
+    "slug": "lumineon",
+    "dex": 457,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Mantyke",
+    "slug": "mantyke",
+    "dex": 458,
+    "types": [
+      "Water",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Snover",
+    "slug": "snover",
+    "dex": 459,
+    "types": [
+      "Grass",
+      "Ice"
+    ]
+  },
+  {
+    "name": "Abomasnow",
+    "slug": "abomasnow",
+    "dex": 460,
+    "types": [
+      "Grass",
+      "Ice"
+    ]
+  },
+  {
+    "name": "Weavile",
+    "slug": "weavile",
+    "dex": 461,
+    "types": [
+      "Dark",
+      "Ice"
+    ]
+  },
+  {
+    "name": "Magnezone",
+    "slug": "magnezone",
+    "dex": 462,
+    "types": [
+      "Electric",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Lickilicky",
+    "slug": "lickilicky",
+    "dex": 463,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Rhyperior",
+    "slug": "rhyperior",
+    "dex": 464,
+    "types": [
+      "Ground",
+      "Rock"
+    ]
+  },
+  {
+    "name": "Tangrowth",
+    "slug": "tangrowth",
+    "dex": 465,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Electivire",
+    "slug": "electivire",
+    "dex": 466,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Magmortar",
+    "slug": "magmortar",
+    "dex": 467,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Togekiss",
+    "slug": "togekiss",
+    "dex": 468,
+    "types": [
+      "Fairy",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Yanmega",
+    "slug": "yanmega",
+    "dex": 469,
+    "types": [
+      "Bug",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Leafeon",
+    "slug": "leafeon",
+    "dex": 470,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Glaceon",
+    "slug": "glaceon",
+    "dex": 471,
+    "types": [
+      "Ice"
+    ]
+  },
+  {
+    "name": "Gliscor",
+    "slug": "gliscor",
+    "dex": 472,
+    "types": [
+      "Ground",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Mamoswine",
+    "slug": "mamoswine",
+    "dex": 473,
+    "types": [
+      "Ice",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Porygon-Z",
+    "slug": "porygon-z",
+    "dex": 474,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Gallade",
+    "slug": "gallade",
+    "dex": 475,
+    "types": [
+      "Psychic",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Probopass",
+    "slug": "probopass",
+    "dex": 476,
+    "types": [
+      "Rock",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Dusknoir",
+    "slug": "dusknoir",
+    "dex": 477,
+    "types": [
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Froslass",
+    "slug": "froslass",
+    "dex": 478,
+    "types": [
+      "Ice",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Rotom",
+    "slug": "rotom",
+    "dex": 479,
+    "types": [
+      "Electric",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Uxie",
+    "slug": "uxie",
+    "dex": 480,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Mesprit",
+    "slug": "mesprit",
+    "dex": 481,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Azelf",
+    "slug": "azelf",
+    "dex": 482,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Dialga",
+    "slug": "dialga",
+    "dex": 483,
+    "types": [
+      "Steel",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Palkia",
+    "slug": "palkia",
+    "dex": 484,
+    "types": [
+      "Water",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Heatran",
+    "slug": "heatran",
+    "dex": 485,
+    "types": [
+      "Fire",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Regigigas",
+    "slug": "regigigas",
+    "dex": 486,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Giratina",
+    "slug": "giratina",
+    "dex": 487,
+    "types": [
+      "Ghost",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Cresselia",
+    "slug": "cresselia",
+    "dex": 488,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Phione",
+    "slug": "phione",
+    "dex": 489,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Manaphy",
+    "slug": "manaphy",
+    "dex": 490,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Darkrai",
+    "slug": "darkrai",
+    "dex": 491,
+    "types": [
+      "Dark"
+    ]
+  },
+  {
+    "name": "Shaymin",
+    "slug": "shaymin",
+    "dex": 492,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Arceus",
+    "slug": "arceus",
+    "dex": 493,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Victini",
+    "slug": "victini",
+    "dex": 494,
+    "types": [
+      "Psychic",
+      "Fire"
+    ]
+  },
+  {
+    "name": "Snivy",
+    "slug": "snivy",
+    "dex": 495,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Servine",
+    "slug": "servine",
+    "dex": 496,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Serperior",
+    "slug": "serperior",
+    "dex": 497,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Tepig",
+    "slug": "tepig",
+    "dex": 498,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Pignite",
+    "slug": "pignite",
+    "dex": 499,
+    "types": [
+      "Fire",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Emboar",
+    "slug": "emboar",
+    "dex": 500,
+    "types": [
+      "Fire",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Oshawott",
+    "slug": "oshawott",
+    "dex": 501,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Dewott",
+    "slug": "dewott",
+    "dex": 502,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Samurott",
+    "slug": "samurott",
+    "dex": 503,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Patrat",
+    "slug": "patrat",
+    "dex": 504,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Watchog",
+    "slug": "watchog",
+    "dex": 505,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Lillipup",
+    "slug": "lillipup",
+    "dex": 506,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Herdier",
+    "slug": "herdier",
+    "dex": 507,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Stoutland",
+    "slug": "stoutland",
+    "dex": 508,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Purrloin",
+    "slug": "purrloin",
+    "dex": 509,
+    "types": [
+      "Dark"
+    ]
+  },
+  {
+    "name": "Liepard",
+    "slug": "liepard",
+    "dex": 510,
+    "types": [
+      "Dark"
+    ]
+  },
+  {
+    "name": "Pansage",
+    "slug": "pansage",
+    "dex": 511,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Simisage",
+    "slug": "simisage",
+    "dex": 512,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Pansear",
+    "slug": "pansear",
+    "dex": 513,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Simisear",
+    "slug": "simisear",
+    "dex": 514,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Panpour",
+    "slug": "panpour",
+    "dex": 515,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Simipour",
+    "slug": "simipour",
+    "dex": 516,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Munna",
+    "slug": "munna",
+    "dex": 517,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Musharna",
+    "slug": "musharna",
+    "dex": 518,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Pidove",
+    "slug": "pidove",
+    "dex": 519,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Tranquill",
+    "slug": "tranquill",
+    "dex": 520,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Unfezant",
+    "slug": "unfezant",
+    "dex": 521,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Blitzle",
+    "slug": "blitzle",
+    "dex": 522,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Zebstrika",
+    "slug": "zebstrika",
+    "dex": 523,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Roggenrola",
+    "slug": "roggenrola",
+    "dex": 524,
+    "types": [
+      "Rock"
+    ]
+  },
+  {
+    "name": "Boldore",
+    "slug": "boldore",
+    "dex": 525,
+    "types": [
+      "Rock"
+    ]
+  },
+  {
+    "name": "Gigalith",
+    "slug": "gigalith",
+    "dex": 526,
+    "types": [
+      "Rock"
+    ]
+  },
+  {
+    "name": "Woobat",
+    "slug": "woobat",
+    "dex": 527,
+    "types": [
+      "Psychic",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Swoobat",
+    "slug": "swoobat",
+    "dex": 528,
+    "types": [
+      "Psychic",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Drilbur",
+    "slug": "drilbur",
+    "dex": 529,
+    "types": [
+      "Ground"
+    ]
+  },
+  {
+    "name": "Excadrill",
+    "slug": "excadrill",
+    "dex": 530,
+    "types": [
+      "Ground",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Audino",
+    "slug": "audino",
+    "dex": 531,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Timburr",
+    "slug": "timburr",
+    "dex": 532,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Gurdurr",
+    "slug": "gurdurr",
+    "dex": 533,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Conkeldurr",
+    "slug": "conkeldurr",
+    "dex": 534,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Tympole",
+    "slug": "tympole",
+    "dex": 535,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Palpitoad",
+    "slug": "palpitoad",
+    "dex": 536,
+    "types": [
+      "Water",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Seismitoad",
+    "slug": "seismitoad",
+    "dex": 537,
+    "types": [
+      "Water",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Throh",
+    "slug": "throh",
+    "dex": 538,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Sawk",
+    "slug": "sawk",
+    "dex": 539,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Sewaddle",
+    "slug": "sewaddle",
+    "dex": 540,
+    "types": [
+      "Bug",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Swadloon",
+    "slug": "swadloon",
+    "dex": 541,
+    "types": [
+      "Bug",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Leavanny",
+    "slug": "leavanny",
+    "dex": 542,
+    "types": [
+      "Bug",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Venipede",
+    "slug": "venipede",
+    "dex": 543,
+    "types": [
+      "Bug",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Whirlipede",
+    "slug": "whirlipede",
+    "dex": 544,
+    "types": [
+      "Bug",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Scolipede",
+    "slug": "scolipede",
+    "dex": 545,
+    "types": [
+      "Bug",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Cottonee",
+    "slug": "cottonee",
+    "dex": 546,
+    "types": [
+      "Grass",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Whimsicott",
+    "slug": "whimsicott",
+    "dex": 547,
+    "types": [
+      "Grass",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Petilil",
+    "slug": "petilil",
+    "dex": 548,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Lilligant",
+    "slug": "lilligant",
+    "dex": 549,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Basculin",
+    "slug": "basculin",
+    "dex": 550,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Sandile",
+    "slug": "sandile",
+    "dex": 551,
+    "types": [
+      "Ground",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Krokorok",
+    "slug": "krokorok",
+    "dex": 552,
+    "types": [
+      "Ground",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Krookodile",
+    "slug": "krookodile",
+    "dex": 553,
+    "types": [
+      "Ground",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Darumaka",
+    "slug": "darumaka",
+    "dex": 554,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Darmanitan",
+    "slug": "darmanitan",
+    "dex": 555,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Maractus",
+    "slug": "maractus",
+    "dex": 556,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Dwebble",
+    "slug": "dwebble",
+    "dex": 557,
+    "types": [
+      "Bug",
+      "Rock"
+    ]
+  },
+  {
+    "name": "Crustle",
+    "slug": "crustle",
+    "dex": 558,
+    "types": [
+      "Bug",
+      "Rock"
+    ]
+  },
+  {
+    "name": "Scraggy",
+    "slug": "scraggy",
+    "dex": 559,
+    "types": [
+      "Dark",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Scrafty",
+    "slug": "scrafty",
+    "dex": 560,
+    "types": [
+      "Dark",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Sigilyph",
+    "slug": "sigilyph",
+    "dex": 561,
+    "types": [
+      "Psychic",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Yamask",
+    "slug": "yamask",
+    "dex": 562,
+    "types": [
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Cofagrigus",
+    "slug": "cofagrigus",
+    "dex": 563,
+    "types": [
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Tirtouga",
+    "slug": "tirtouga",
+    "dex": 564,
+    "types": [
+      "Water",
+      "Rock"
+    ]
+  },
+  {
+    "name": "Carracosta",
+    "slug": "carracosta",
+    "dex": 565,
+    "types": [
+      "Water",
+      "Rock"
+    ]
+  },
+  {
+    "name": "Archen",
+    "slug": "archen",
+    "dex": 566,
+    "types": [
+      "Rock",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Archeops",
+    "slug": "archeops",
+    "dex": 567,
+    "types": [
+      "Rock",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Trubbish",
+    "slug": "trubbish",
+    "dex": 568,
+    "types": [
+      "Poison"
+    ]
+  },
+  {
+    "name": "Garbodor",
+    "slug": "garbodor",
+    "dex": 569,
+    "types": [
+      "Poison"
+    ]
+  },
+  {
+    "name": "Zorua",
+    "slug": "zorua",
+    "dex": 570,
+    "types": [
+      "Dark"
+    ]
+  },
+  {
+    "name": "Zoroark",
+    "slug": "zoroark",
+    "dex": 571,
+    "types": [
+      "Dark"
+    ]
+  },
+  {
+    "name": "Minccino",
+    "slug": "minccino",
+    "dex": 572,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Cinccino",
+    "slug": "cinccino",
+    "dex": 573,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Gothita",
+    "slug": "gothita",
+    "dex": 574,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Gothorita",
+    "slug": "gothorita",
+    "dex": 575,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Gothitelle",
+    "slug": "gothitelle",
+    "dex": 576,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Solosis",
+    "slug": "solosis",
+    "dex": 577,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Duosion",
+    "slug": "duosion",
+    "dex": 578,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Reuniclus",
+    "slug": "reuniclus",
+    "dex": 579,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Ducklett",
+    "slug": "ducklett",
+    "dex": 580,
+    "types": [
+      "Water",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Swanna",
+    "slug": "swanna",
+    "dex": 581,
+    "types": [
+      "Water",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Vanillite",
+    "slug": "vanillite",
+    "dex": 582,
+    "types": [
+      "Ice"
+    ]
+  },
+  {
+    "name": "Vanillish",
+    "slug": "vanillish",
+    "dex": 583,
+    "types": [
+      "Ice"
+    ]
+  },
+  {
+    "name": "Vanilluxe",
+    "slug": "vanilluxe",
+    "dex": 584,
+    "types": [
+      "Ice"
+    ]
+  },
+  {
+    "name": "Deerling",
+    "slug": "deerling",
+    "dex": 585,
+    "types": [
+      "Normal",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Sawsbuck",
+    "slug": "sawsbuck",
+    "dex": 586,
+    "types": [
+      "Normal",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Emolga",
+    "slug": "emolga",
+    "dex": 587,
+    "types": [
+      "Electric",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Karrablast",
+    "slug": "karrablast",
+    "dex": 588,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Escavalier",
+    "slug": "escavalier",
+    "dex": 589,
+    "types": [
+      "Bug",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Foongus",
+    "slug": "foongus",
+    "dex": 590,
+    "types": [
+      "Grass",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Amoonguss",
+    "slug": "amoonguss",
+    "dex": 591,
+    "types": [
+      "Grass",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Frillish",
+    "slug": "frillish",
+    "dex": 592,
+    "types": [
+      "Water",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Jellicent",
+    "slug": "jellicent",
+    "dex": 593,
+    "types": [
+      "Water",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Alomomola",
+    "slug": "alomomola",
+    "dex": 594,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Joltik",
+    "slug": "joltik",
+    "dex": 595,
+    "types": [
+      "Bug",
+      "Electric"
+    ]
+  },
+  {
+    "name": "Galvantula",
+    "slug": "galvantula",
+    "dex": 596,
+    "types": [
+      "Bug",
+      "Electric"
+    ]
+  },
+  {
+    "name": "Ferroseed",
+    "slug": "ferroseed",
+    "dex": 597,
+    "types": [
+      "Grass",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Ferrothorn",
+    "slug": "ferrothorn",
+    "dex": 598,
+    "types": [
+      "Grass",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Klink",
+    "slug": "klink",
+    "dex": 599,
+    "types": [
+      "Steel"
+    ]
+  },
+  {
+    "name": "Klang",
+    "slug": "klang",
+    "dex": 600,
+    "types": [
+      "Steel"
+    ]
+  },
+  {
+    "name": "Klinklang",
+    "slug": "klinklang",
+    "dex": 601,
+    "types": [
+      "Steel"
+    ]
+  },
+  {
+    "name": "Tynamo",
+    "slug": "tynamo",
+    "dex": 602,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Eelektrik",
+    "slug": "eelektrik",
+    "dex": 603,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Eelektross",
+    "slug": "eelektross",
+    "dex": 604,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Elgyem",
+    "slug": "elgyem",
+    "dex": 605,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Beheeyem",
+    "slug": "beheeyem",
+    "dex": 606,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Litwick",
+    "slug": "litwick",
+    "dex": 607,
+    "types": [
+      "Ghost",
+      "Fire"
+    ]
+  },
+  {
+    "name": "Lampent",
+    "slug": "lampent",
+    "dex": 608,
+    "types": [
+      "Ghost",
+      "Fire"
+    ]
+  },
+  {
+    "name": "Chandelure",
+    "slug": "chandelure",
+    "dex": 609,
+    "types": [
+      "Ghost",
+      "Fire"
+    ]
+  },
+  {
+    "name": "Axew",
+    "slug": "axew",
+    "dex": 610,
+    "types": [
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Fraxure",
+    "slug": "fraxure",
+    "dex": 611,
+    "types": [
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Haxorus",
+    "slug": "haxorus",
+    "dex": 612,
+    "types": [
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Cubchoo",
+    "slug": "cubchoo",
+    "dex": 613,
+    "types": [
+      "Ice"
+    ]
+  },
+  {
+    "name": "Beartic",
+    "slug": "beartic",
+    "dex": 614,
+    "types": [
+      "Ice"
+    ]
+  },
+  {
+    "name": "Cryogonal",
+    "slug": "cryogonal",
+    "dex": 615,
+    "types": [
+      "Ice"
+    ]
+  },
+  {
+    "name": "Shelmet",
+    "slug": "shelmet",
+    "dex": 616,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Accelgor",
+    "slug": "accelgor",
+    "dex": 617,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Stunfisk",
+    "slug": "stunfisk",
+    "dex": 618,
+    "types": [
+      "Ground",
+      "Electric"
+    ]
+  },
+  {
+    "name": "Mienfoo",
+    "slug": "mienfoo",
+    "dex": 619,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Mienshao",
+    "slug": "mienshao",
+    "dex": 620,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Druddigon",
+    "slug": "druddigon",
+    "dex": 621,
+    "types": [
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Golett",
+    "slug": "golett",
+    "dex": 622,
+    "types": [
+      "Ground",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Golurk",
+    "slug": "golurk",
+    "dex": 623,
+    "types": [
+      "Ground",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Pawniard",
+    "slug": "pawniard",
+    "dex": 624,
+    "types": [
+      "Dark",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Bisharp",
+    "slug": "bisharp",
+    "dex": 625,
+    "types": [
+      "Dark",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Bouffalant",
+    "slug": "bouffalant",
+    "dex": 626,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Rufflet",
+    "slug": "rufflet",
+    "dex": 627,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Braviary",
+    "slug": "braviary",
+    "dex": 628,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Vullaby",
+    "slug": "vullaby",
+    "dex": 629,
+    "types": [
+      "Dark",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Mandibuzz",
+    "slug": "mandibuzz",
+    "dex": 630,
+    "types": [
+      "Dark",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Heatmor",
+    "slug": "heatmor",
+    "dex": 631,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Durant",
+    "slug": "durant",
+    "dex": 632,
+    "types": [
+      "Bug",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Deino",
+    "slug": "deino",
+    "dex": 633,
+    "types": [
+      "Dark",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Zweilous",
+    "slug": "zweilous",
+    "dex": 634,
+    "types": [
+      "Dark",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Hydreigon",
+    "slug": "hydreigon",
+    "dex": 635,
+    "types": [
+      "Dark",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Larvesta",
+    "slug": "larvesta",
+    "dex": 636,
+    "types": [
+      "Bug",
+      "Fire"
+    ]
+  },
+  {
+    "name": "Volcarona",
+    "slug": "volcarona",
+    "dex": 637,
+    "types": [
+      "Bug",
+      "Fire"
+    ]
+  },
+  {
+    "name": "Cobalion",
+    "slug": "cobalion",
+    "dex": 638,
+    "types": [
+      "Steel",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Terrakion",
+    "slug": "terrakion",
+    "dex": 639,
+    "types": [
+      "Rock",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Virizion",
+    "slug": "virizion",
+    "dex": 640,
+    "types": [
+      "Grass",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Tornadus",
+    "slug": "tornadus",
+    "dex": 641,
+    "types": [
+      "Flying"
+    ]
+  },
+  {
+    "name": "Thundurus",
+    "slug": "thundurus",
+    "dex": 642,
+    "types": [
+      "Electric",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Reshiram",
+    "slug": "reshiram",
+    "dex": 643,
+    "types": [
+      "Dragon",
+      "Fire"
+    ]
+  },
+  {
+    "name": "Zekrom",
+    "slug": "zekrom",
+    "dex": 644,
+    "types": [
+      "Dragon",
+      "Electric"
+    ]
+  },
+  {
+    "name": "Landorus",
+    "slug": "landorus",
+    "dex": 645,
+    "types": [
+      "Ground",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Kyurem",
+    "slug": "kyurem",
+    "dex": 646,
+    "types": [
+      "Dragon",
+      "Ice"
+    ]
+  },
+  {
+    "name": "Keldeo",
+    "slug": "keldeo",
+    "dex": 647,
+    "types": [
+      "Water",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Meloetta",
+    "slug": "meloetta",
+    "dex": 648,
+    "types": [
+      "Normal",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Genesect",
+    "slug": "genesect",
+    "dex": 649,
+    "types": [
+      "Bug",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Chespin",
+    "slug": "chespin",
+    "dex": 650,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Quilladin",
+    "slug": "quilladin",
+    "dex": 651,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Chesnaught",
+    "slug": "chesnaught",
+    "dex": 652,
+    "types": [
+      "Grass",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Fennekin",
+    "slug": "fennekin",
+    "dex": 653,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Braixen",
+    "slug": "braixen",
+    "dex": 654,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Delphox",
+    "slug": "delphox",
+    "dex": 655,
+    "types": [
+      "Fire",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Froakie",
+    "slug": "froakie",
+    "dex": 656,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Frogadier",
+    "slug": "frogadier",
+    "dex": 657,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Greninja",
+    "slug": "greninja",
+    "dex": 658,
+    "types": [
+      "Water",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Bunnelby",
+    "slug": "bunnelby",
+    "dex": 659,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Diggersby",
+    "slug": "diggersby",
+    "dex": 660,
+    "types": [
+      "Normal",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Fletchling",
+    "slug": "fletchling",
+    "dex": 661,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Fletchinder",
+    "slug": "fletchinder",
+    "dex": 662,
+    "types": [
+      "Fire",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Talonflame",
+    "slug": "talonflame",
+    "dex": 663,
+    "types": [
+      "Fire",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Scatterbug",
+    "slug": "scatterbug",
+    "dex": 664,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Spewpa",
+    "slug": "spewpa",
+    "dex": 665,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Vivillon",
+    "slug": "vivillon",
+    "dex": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Litleo",
+    "slug": "litleo",
+    "dex": 667,
+    "types": [
+      "Fire",
+      "Normal"
+    ]
+  },
+  {
+    "name": "Pyroar",
+    "slug": "pyroar",
+    "dex": 668,
+    "types": [
+      "Fire",
+      "Normal"
+    ]
+  },
+  {
+    "name": "Flabébé",
+    "slug": "flabébé",
+    "dex": 669,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Floette",
+    "slug": "floette",
+    "dex": 670,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Florges",
+    "slug": "florges",
+    "dex": 671,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Skiddo",
+    "slug": "skiddo",
+    "dex": 672,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Gogoat",
+    "slug": "gogoat",
+    "dex": 673,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Pancham",
+    "slug": "pancham",
+    "dex": 674,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Pangoro",
+    "slug": "pangoro",
+    "dex": 675,
+    "types": [
+      "Fighting",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Furfrou",
+    "slug": "furfrou",
+    "dex": 676,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Espurr",
+    "slug": "espurr",
+    "dex": 677,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Meowstic",
+    "slug": "meowstic",
+    "dex": 678,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Honedge",
+    "slug": "honedge",
+    "dex": 679,
+    "types": [
+      "Steel",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Doublade",
+    "slug": "doublade",
+    "dex": 680,
+    "types": [
+      "Steel",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Aegislash",
+    "slug": "aegislash",
+    "dex": 681,
+    "types": [
+      "Steel",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Spritzee",
+    "slug": "spritzee",
+    "dex": 682,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Aromatisse",
+    "slug": "aromatisse",
+    "dex": 683,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Swirlix",
+    "slug": "swirlix",
+    "dex": 684,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Slurpuff",
+    "slug": "slurpuff",
+    "dex": 685,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Inkay",
+    "slug": "inkay",
+    "dex": 686,
+    "types": [
+      "Dark",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Malamar",
+    "slug": "malamar",
+    "dex": 687,
+    "types": [
+      "Dark",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Binacle",
+    "slug": "binacle",
+    "dex": 688,
+    "types": [
+      "Rock",
+      "Water"
+    ]
+  },
+  {
+    "name": "Barbaracle",
+    "slug": "barbaracle",
+    "dex": 689,
+    "types": [
+      "Rock",
+      "Water"
+    ]
+  },
+  {
+    "name": "Skrelp",
+    "slug": "skrelp",
+    "dex": 690,
+    "types": [
+      "Poison",
+      "Water"
+    ]
+  },
+  {
+    "name": "Dragalge",
+    "slug": "dragalge",
+    "dex": 691,
+    "types": [
+      "Poison",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Clauncher",
+    "slug": "clauncher",
+    "dex": 692,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Clawitzer",
+    "slug": "clawitzer",
+    "dex": 693,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Helioptile",
+    "slug": "helioptile",
+    "dex": 694,
+    "types": [
+      "Electric",
+      "Normal"
+    ]
+  },
+  {
+    "name": "Heliolisk",
+    "slug": "heliolisk",
+    "dex": 695,
+    "types": [
+      "Electric",
+      "Normal"
+    ]
+  },
+  {
+    "name": "Tyrunt",
+    "slug": "tyrunt",
+    "dex": 696,
+    "types": [
+      "Rock",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Tyrantrum",
+    "slug": "tyrantrum",
+    "dex": 697,
+    "types": [
+      "Rock",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Amaura",
+    "slug": "amaura",
+    "dex": 698,
+    "types": [
+      "Rock",
+      "Ice"
+    ]
+  },
+  {
+    "name": "Aurorus",
+    "slug": "aurorus",
+    "dex": 699,
+    "types": [
+      "Rock",
+      "Ice"
+    ]
+  },
+  {
+    "name": "Sylveon",
+    "slug": "sylveon",
+    "dex": 700,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Hawlucha",
+    "slug": "hawlucha",
+    "dex": 701,
+    "types": [
+      "Fighting",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Dedenne",
+    "slug": "dedenne",
+    "dex": 702,
+    "types": [
+      "Electric",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Carbink",
+    "slug": "carbink",
+    "dex": 703,
+    "types": [
+      "Rock",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Goomy",
+    "slug": "goomy",
+    "dex": 704,
+    "types": [
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Sliggoo",
+    "slug": "sliggoo",
+    "dex": 705,
+    "types": [
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Goodra",
+    "slug": "goodra",
+    "dex": 706,
+    "types": [
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Klefki",
+    "slug": "klefki",
+    "dex": 707,
+    "types": [
+      "Steel",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Phantump",
+    "slug": "phantump",
+    "dex": 708,
+    "types": [
+      "Ghost",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Trevenant",
+    "slug": "trevenant",
+    "dex": 709,
+    "types": [
+      "Ghost",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Pumpkaboo",
+    "slug": "pumpkaboo",
+    "dex": 710,
+    "types": [
+      "Ghost",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Gourgeist",
+    "slug": "gourgeist",
+    "dex": 711,
+    "types": [
+      "Ghost",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Bergmite",
+    "slug": "bergmite",
+    "dex": 712,
+    "types": [
+      "Ice"
+    ]
+  },
+  {
+    "name": "Avalugg",
+    "slug": "avalugg",
+    "dex": 713,
+    "types": [
+      "Ice"
+    ]
+  },
+  {
+    "name": "Noibat",
+    "slug": "noibat",
+    "dex": 714,
+    "types": [
+      "Flying",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Noivern",
+    "slug": "noivern",
+    "dex": 715,
+    "types": [
+      "Flying",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Xerneas",
+    "slug": "xerneas",
+    "dex": 716,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Yveltal",
+    "slug": "yveltal",
+    "dex": 717,
+    "types": [
+      "Dark",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Zygarde",
+    "slug": "zygarde",
+    "dex": 718,
+    "types": [
+      "Dragon",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Diancie",
+    "slug": "diancie",
+    "dex": 719,
+    "types": [
+      "Rock",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Hoopa",
+    "slug": "hoopa",
+    "dex": 720,
+    "types": [
+      "Psychic",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Volcanion",
+    "slug": "volcanion",
+    "dex": 721,
+    "types": [
+      "Fire",
+      "Water"
+    ]
+  },
+  {
+    "name": "Rowlet",
+    "slug": "rowlet",
+    "dex": 722,
+    "types": [
+      "Grass",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Dartrix",
+    "slug": "dartrix",
+    "dex": 723,
+    "types": [
+      "Grass",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Decidueye",
+    "slug": "decidueye",
+    "dex": 724,
+    "types": [
+      "Grass",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Litten",
+    "slug": "litten",
+    "dex": 725,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Torracat",
+    "slug": "torracat",
+    "dex": 726,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Incineroar",
+    "slug": "incineroar",
+    "dex": 727,
+    "types": [
+      "Fire",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Popplio",
+    "slug": "popplio",
+    "dex": 728,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Brionne",
+    "slug": "brionne",
+    "dex": 729,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Primarina",
+    "slug": "primarina",
+    "dex": 730,
+    "types": [
+      "Water",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Pikipek",
+    "slug": "pikipek",
+    "dex": 731,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Trumbeak",
+    "slug": "trumbeak",
+    "dex": 732,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Toucannon",
+    "slug": "toucannon",
+    "dex": 733,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Yungoos",
+    "slug": "yungoos",
+    "dex": 734,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Gumshoos",
+    "slug": "gumshoos",
+    "dex": 735,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Grubbin",
+    "slug": "grubbin",
+    "dex": 736,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Charjabug",
+    "slug": "charjabug",
+    "dex": 737,
+    "types": [
+      "Bug",
+      "Electric"
+    ]
+  },
+  {
+    "name": "Vikavolt",
+    "slug": "vikavolt",
+    "dex": 738,
+    "types": [
+      "Bug",
+      "Electric"
+    ]
+  },
+  {
+    "name": "Crabrawler",
+    "slug": "crabrawler",
+    "dex": 739,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Crabominable",
+    "slug": "crabominable",
+    "dex": 740,
+    "types": [
+      "Fighting",
+      "Ice"
+    ]
+  },
+  {
+    "name": "Oricorio",
+    "slug": "oricorio",
+    "dex": 741,
+    "types": [
+      "Fire",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Cutiefly",
+    "slug": "cutiefly",
+    "dex": 742,
+    "types": [
+      "Bug",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Ribombee",
+    "slug": "ribombee",
+    "dex": 743,
+    "types": [
+      "Bug",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Rockruff",
+    "slug": "rockruff",
+    "dex": 744,
+    "types": [
+      "Rock"
+    ]
+  },
+  {
+    "name": "Lycanroc",
+    "slug": "lycanroc",
+    "dex": 745,
+    "types": [
+      "Rock"
+    ]
+  },
+  {
+    "name": "Wishiwashi",
+    "slug": "wishiwashi",
+    "dex": 746,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Mareanie",
+    "slug": "mareanie",
+    "dex": 747,
+    "types": [
+      "Poison",
+      "Water"
+    ]
+  },
+  {
+    "name": "Toxapex",
+    "slug": "toxapex",
+    "dex": 748,
+    "types": [
+      "Poison",
+      "Water"
+    ]
+  },
+  {
+    "name": "Mudbray",
+    "slug": "mudbray",
+    "dex": 749,
+    "types": [
+      "Ground"
+    ]
+  },
+  {
+    "name": "Mudsdale",
+    "slug": "mudsdale",
+    "dex": 750,
+    "types": [
+      "Ground"
+    ]
+  },
+  {
+    "name": "Dewpider",
+    "slug": "dewpider",
+    "dex": 751,
+    "types": [
+      "Water",
+      "Bug"
+    ]
+  },
+  {
+    "name": "Araquanid",
+    "slug": "araquanid",
+    "dex": 752,
+    "types": [
+      "Water",
+      "Bug"
+    ]
+  },
+  {
+    "name": "Fomantis",
+    "slug": "fomantis",
+    "dex": 753,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Lurantis",
+    "slug": "lurantis",
+    "dex": 754,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Morelull",
+    "slug": "morelull",
+    "dex": 755,
+    "types": [
+      "Grass",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Shiinotic",
+    "slug": "shiinotic",
+    "dex": 756,
+    "types": [
+      "Grass",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Salandit",
+    "slug": "salandit",
+    "dex": 757,
+    "types": [
+      "Poison",
+      "Fire"
+    ]
+  },
+  {
+    "name": "Salazzle",
+    "slug": "salazzle",
+    "dex": 758,
+    "types": [
+      "Poison",
+      "Fire"
+    ]
+  },
+  {
+    "name": "Stufful",
+    "slug": "stufful",
+    "dex": 759,
+    "types": [
+      "Normal",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Bewear",
+    "slug": "bewear",
+    "dex": 760,
+    "types": [
+      "Normal",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Bounsweet",
+    "slug": "bounsweet",
+    "dex": 761,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Steenee",
+    "slug": "steenee",
+    "dex": 762,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Tsareena",
+    "slug": "tsareena",
+    "dex": 763,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Comfey",
+    "slug": "comfey",
+    "dex": 764,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Oranguru",
+    "slug": "oranguru",
+    "dex": 765,
+    "types": [
+      "Normal",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Passimian",
+    "slug": "passimian",
+    "dex": 766,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Wimpod",
+    "slug": "wimpod",
+    "dex": 767,
+    "types": [
+      "Bug",
+      "Water"
+    ]
+  },
+  {
+    "name": "Golisopod",
+    "slug": "golisopod",
+    "dex": 768,
+    "types": [
+      "Bug",
+      "Water"
+    ]
+  },
+  {
+    "name": "Sandygast",
+    "slug": "sandygast",
+    "dex": 769,
+    "types": [
+      "Ghost",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Palossand",
+    "slug": "palossand",
+    "dex": 770,
+    "types": [
+      "Ghost",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Pyukumuku",
+    "slug": "pyukumuku",
+    "dex": 771,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Type: Null",
+    "slug": "type-null",
+    "dex": 772,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Silvally",
+    "slug": "silvally",
+    "dex": 773,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Minior",
+    "slug": "minior",
+    "dex": 774,
+    "types": [
+      "Rock",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Komala",
+    "slug": "komala",
+    "dex": 775,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Turtonator",
+    "slug": "turtonator",
+    "dex": 776,
+    "types": [
+      "Fire",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Togedemaru",
+    "slug": "togedemaru",
+    "dex": 777,
+    "types": [
+      "Electric",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Mimikyu",
+    "slug": "mimikyu",
+    "dex": 778,
+    "types": [
+      "Ghost",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Bruxish",
+    "slug": "bruxish",
+    "dex": 779,
+    "types": [
+      "Water",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Drampa",
+    "slug": "drampa",
+    "dex": 780,
+    "types": [
+      "Normal",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Dhelmise",
+    "slug": "dhelmise",
+    "dex": 781,
+    "types": [
+      "Ghost",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Jangmo-o",
+    "slug": "jangmo-o",
+    "dex": 782,
+    "types": [
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Hakamo-o",
+    "slug": "hakamo-o",
+    "dex": 783,
+    "types": [
+      "Dragon",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Kommo-o",
+    "slug": "kommo-o",
+    "dex": 784,
+    "types": [
+      "Dragon",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Tapu Koko",
+    "slug": "tapu-koko",
+    "dex": 785,
+    "types": [
+      "Electric",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Tapu Lele",
+    "slug": "tapu-lele",
+    "dex": 786,
+    "types": [
+      "Psychic",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Tapu Bulu",
+    "slug": "tapu-bulu",
+    "dex": 787,
+    "types": [
+      "Grass",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Tapu Fini",
+    "slug": "tapu-fini",
+    "dex": 788,
+    "types": [
+      "Water",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Cosmog",
+    "slug": "cosmog",
+    "dex": 789,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Cosmoem",
+    "slug": "cosmoem",
+    "dex": 790,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Solgaleo",
+    "slug": "solgaleo",
+    "dex": 791,
+    "types": [
+      "Psychic",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Lunala",
+    "slug": "lunala",
+    "dex": 792,
+    "types": [
+      "Psychic",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Nihilego",
+    "slug": "nihilego",
+    "dex": 793,
+    "types": [
+      "Rock",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Buzzwole",
+    "slug": "buzzwole",
+    "dex": 794,
+    "types": [
+      "Bug",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Pheromosa",
+    "slug": "pheromosa",
+    "dex": 795,
+    "types": [
+      "Bug",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Xurkitree",
+    "slug": "xurkitree",
+    "dex": 796,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Celesteela",
+    "slug": "celesteela",
+    "dex": 797,
+    "types": [
+      "Steel",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Kartana",
+    "slug": "kartana",
+    "dex": 798,
+    "types": [
+      "Grass",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Guzzlord",
+    "slug": "guzzlord",
+    "dex": 799,
+    "types": [
+      "Dark",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Necrozma",
+    "slug": "necrozma",
+    "dex": 800,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Magearna",
+    "slug": "magearna",
+    "dex": 801,
+    "types": [
+      "Steel",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Marshadow",
+    "slug": "marshadow",
+    "dex": 802,
+    "types": [
+      "Fighting",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Poipole",
+    "slug": "poipole",
+    "dex": 803,
+    "types": [
+      "Poison"
+    ]
+  },
+  {
+    "name": "Naganadel",
+    "slug": "naganadel",
+    "dex": 804,
+    "types": [
+      "Poison",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Stakataka",
+    "slug": "stakataka",
+    "dex": 805,
+    "types": [
+      "Rock",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Blacephalon",
+    "slug": "blacephalon",
+    "dex": 806,
+    "types": [
+      "Fire",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Zeraora",
+    "slug": "zeraora",
+    "dex": 807,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Meltan",
+    "slug": "meltan",
+    "dex": 808,
+    "types": [
+      "Steel"
+    ]
+  },
+  {
+    "name": "Melmetal",
+    "slug": "melmetal",
+    "dex": 809,
+    "types": [
+      "Steel"
+    ]
+  },
+  {
+    "name": "Grookey",
+    "slug": "grookey",
+    "dex": 810,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Thwackey",
+    "slug": "thwackey",
+    "dex": 811,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Rillaboom",
+    "slug": "rillaboom",
+    "dex": 812,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Scorbunny",
+    "slug": "scorbunny",
+    "dex": 813,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Raboot",
+    "slug": "raboot",
+    "dex": 814,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Cinderace",
+    "slug": "cinderace",
+    "dex": 815,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Sobble",
+    "slug": "sobble",
+    "dex": 816,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Drizzile",
+    "slug": "drizzile",
+    "dex": 817,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Inteleon",
+    "slug": "inteleon",
+    "dex": 818,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Skwovet",
+    "slug": "skwovet",
+    "dex": 819,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Greedent",
+    "slug": "greedent",
+    "dex": 820,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Rookidee",
+    "slug": "rookidee",
+    "dex": 821,
+    "types": [
+      "Flying"
+    ]
+  },
+  {
+    "name": "Corvisquire",
+    "slug": "corvisquire",
+    "dex": 822,
+    "types": [
+      "Flying"
+    ]
+  },
+  {
+    "name": "Corviknight",
+    "slug": "corviknight",
+    "dex": 823,
+    "types": [
+      "Flying",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Blipbug",
+    "slug": "blipbug",
+    "dex": 824,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Dottler",
+    "slug": "dottler",
+    "dex": 825,
+    "types": [
+      "Bug",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Orbeetle",
+    "slug": "orbeetle",
+    "dex": 826,
+    "types": [
+      "Bug",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Nickit",
+    "slug": "nickit",
+    "dex": 827,
+    "types": [
+      "Dark"
+    ]
+  },
+  {
+    "name": "Thievul",
+    "slug": "thievul",
+    "dex": 828,
+    "types": [
+      "Dark"
+    ]
+  },
+  {
+    "name": "Gossifleur",
+    "slug": "gossifleur",
+    "dex": 829,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Eldegoss",
+    "slug": "eldegoss",
+    "dex": 830,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Wooloo",
+    "slug": "wooloo",
+    "dex": 831,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Dubwool",
+    "slug": "dubwool",
+    "dex": 832,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Chewtle",
+    "slug": "chewtle",
+    "dex": 833,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Drednaw",
+    "slug": "drednaw",
+    "dex": 834,
+    "types": [
+      "Water",
+      "Rock"
+    ]
+  },
+  {
+    "name": "Yamper",
+    "slug": "yamper",
+    "dex": 835,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Boltund",
+    "slug": "boltund",
+    "dex": 836,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Rolycoly",
+    "slug": "rolycoly",
+    "dex": 837,
+    "types": [
+      "Rock"
+    ]
+  },
+  {
+    "name": "Carkol",
+    "slug": "carkol",
+    "dex": 838,
+    "types": [
+      "Rock",
+      "Fire"
+    ]
+  },
+  {
+    "name": "Coalossal",
+    "slug": "coalossal",
+    "dex": 839,
+    "types": [
+      "Rock",
+      "Fire"
+    ]
+  },
+  {
+    "name": "Applin",
+    "slug": "applin",
+    "dex": 840,
+    "types": [
+      "Grass",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Flapple",
+    "slug": "flapple",
+    "dex": 841,
+    "types": [
+      "Grass",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Appletun",
+    "slug": "appletun",
+    "dex": 842,
+    "types": [
+      "Grass",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Silicobra",
+    "slug": "silicobra",
+    "dex": 843,
+    "types": [
+      "Ground"
+    ]
+  },
+  {
+    "name": "Sandaconda",
+    "slug": "sandaconda",
+    "dex": 844,
+    "types": [
+      "Ground"
+    ]
+  },
+  {
+    "name": "Cramorant",
+    "slug": "cramorant",
+    "dex": 845,
+    "types": [
+      "Flying",
+      "Water"
+    ]
+  },
+  {
+    "name": "Arrokuda",
+    "slug": "arrokuda",
+    "dex": 846,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Barraskewda",
+    "slug": "barraskewda",
+    "dex": 847,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Toxel",
+    "slug": "toxel",
+    "dex": 848,
+    "types": [
+      "Electric",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Toxtricity",
+    "slug": "toxtricity",
+    "dex": 849,
+    "types": [
+      "Electric",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Sizzlipede",
+    "slug": "sizzlipede",
+    "dex": 850,
+    "types": [
+      "Fire",
+      "Bug"
+    ]
+  },
+  {
+    "name": "Centiskorch",
+    "slug": "centiskorch",
+    "dex": 851,
+    "types": [
+      "Fire",
+      "Bug"
+    ]
+  },
+  {
+    "name": "Clobbopus",
+    "slug": "clobbopus",
+    "dex": 852,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Grapploct",
+    "slug": "grapploct",
+    "dex": 853,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Sinistea",
+    "slug": "sinistea",
+    "dex": 854,
+    "types": [
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Polteageist",
+    "slug": "polteageist",
+    "dex": 855,
+    "types": [
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Hatenna",
+    "slug": "hatenna",
+    "dex": 856,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Hattrem",
+    "slug": "hattrem",
+    "dex": 857,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Hatterene",
+    "slug": "hatterene",
+    "dex": 858,
+    "types": [
+      "Psychic",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Impidimp",
+    "slug": "impidimp",
+    "dex": 859,
+    "types": [
+      "Dark",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Morgrem",
+    "slug": "morgrem",
+    "dex": 860,
+    "types": [
+      "Dark",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Grimmsnarl",
+    "slug": "grimmsnarl",
+    "dex": 861,
+    "types": [
+      "Dark",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Obstagoon",
+    "slug": "obstagoon",
+    "dex": 862,
+    "types": [
+      "Dark",
+      "Normal"
+    ]
+  },
+  {
+    "name": "Perrserker",
+    "slug": "perrserker",
+    "dex": 863,
+    "types": [
+      "Steel"
+    ]
+  },
+  {
+    "name": "Cursola",
+    "slug": "cursola",
+    "dex": 864,
+    "types": [
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Sirfetch’d",
+    "slug": "sirfetchd",
+    "dex": 865,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Mr. Rime",
+    "slug": "mr-rime",
+    "dex": 866,
+    "types": [
+      "Ice",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Runerigus",
+    "slug": "runerigus",
+    "dex": 867,
+    "types": [
+      "Ground",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Milcery",
+    "slug": "milcery",
+    "dex": 868,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Alcremie",
+    "slug": "alcremie",
+    "dex": 869,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Falinks",
+    "slug": "falinks",
+    "dex": 870,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Pincurchin",
+    "slug": "pincurchin",
+    "dex": 871,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Snom",
+    "slug": "snom",
+    "dex": 872,
+    "types": [
+      "Ice",
+      "Bug"
+    ]
+  },
+  {
+    "name": "Frosmoth",
+    "slug": "frosmoth",
+    "dex": 873,
+    "types": [
+      "Ice",
+      "Bug"
+    ]
+  },
+  {
+    "name": "Stonjourner",
+    "slug": "stonjourner",
+    "dex": 874,
+    "types": [
+      "Rock"
+    ]
+  },
+  {
+    "name": "Eiscue",
+    "slug": "eiscue",
+    "dex": 875,
+    "types": [
+      "Ice"
+    ]
+  },
+  {
+    "name": "Indeedee",
+    "slug": "indeedee",
+    "dex": 876,
+    "types": [
+      "Psychic",
+      "Normal"
+    ]
+  },
+  {
+    "name": "Morpeko",
+    "slug": "morpeko",
+    "dex": 877,
+    "types": [
+      "Electric",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Cufant",
+    "slug": "cufant",
+    "dex": 878,
+    "types": [
+      "Steel"
+    ]
+  },
+  {
+    "name": "Copperajah",
+    "slug": "copperajah",
+    "dex": 879,
+    "types": [
+      "Steel"
+    ]
+  },
+  {
+    "name": "Dracozolt",
+    "slug": "dracozolt",
+    "dex": 880,
+    "types": [
+      "Electric",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Arctozolt",
+    "slug": "arctozolt",
+    "dex": 881,
+    "types": [
+      "Electric",
+      "Ice"
+    ]
+  },
+  {
+    "name": "Dracovish",
+    "slug": "dracovish",
+    "dex": 882,
+    "types": [
+      "Water",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Arctovish",
+    "slug": "arctovish",
+    "dex": 883,
+    "types": [
+      "Water",
+      "Ice"
+    ]
+  },
+  {
+    "name": "Duraludon",
+    "slug": "duraludon",
+    "dex": 884,
+    "types": [
+      "Steel",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Dreepy",
+    "slug": "dreepy",
+    "dex": 885,
+    "types": [
+      "Dragon",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Drakloak",
+    "slug": "drakloak",
+    "dex": 886,
+    "types": [
+      "Dragon",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Dragapult",
+    "slug": "dragapult",
+    "dex": 887,
+    "types": [
+      "Dragon",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Zacian",
+    "slug": "zacian",
+    "dex": 888,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Zamazenta",
+    "slug": "zamazenta",
+    "dex": 889,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Eternatus",
+    "slug": "eternatus",
+    "dex": 890,
+    "types": [
+      "Poison",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Kubfu",
+    "slug": "kubfu",
+    "dex": 891,
+    "types": [
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Urshifu",
+    "slug": "urshifu",
+    "dex": 892,
+    "types": [
+      "Fighting",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Zarude",
+    "slug": "zarude",
+    "dex": 893,
+    "types": [
+      "Dark",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Regieleki",
+    "slug": "regieleki",
+    "dex": 894,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Regidrago",
+    "slug": "regidrago",
+    "dex": 895,
+    "types": [
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Glastrier",
+    "slug": "glastrier",
+    "dex": 896,
+    "types": [
+      "Ice"
+    ]
+  },
+  {
+    "name": "Spectrier",
+    "slug": "spectrier",
+    "dex": 897,
+    "types": [
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Calyrex",
+    "slug": "calyrex",
+    "dex": 898,
+    "types": [
+      "Psychic",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Wyrdeer",
+    "slug": "wyrdeer",
+    "dex": 899,
+    "types": [
+      "Normal",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Kleavor",
+    "slug": "kleavor",
+    "dex": 900,
+    "types": [
+      "Bug",
+      "Rock"
+    ]
+  },
+  {
+    "name": "Ursaluna",
+    "slug": "ursaluna",
+    "dex": 901,
+    "types": [
+      "Ground",
+      "Normal"
+    ]
+  },
+  {
+    "name": "Basculegion",
+    "slug": "basculegion",
+    "dex": 902,
+    "types": [
+      "Water",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Sneasler",
+    "slug": "sneasler",
+    "dex": 903,
+    "types": [
+      "Fighting",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Overqwil",
+    "slug": "overqwil",
+    "dex": 904,
+    "types": [
+      "Dark",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Enamorus",
+    "slug": "enamorus",
+    "dex": 905,
+    "types": [
+      "Fairy",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Sprigatito",
+    "slug": "sprigatito",
+    "dex": 906,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Floragato",
+    "slug": "floragato",
+    "dex": 907,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Meowscarada",
+    "slug": "meowscarada",
+    "dex": 908,
+    "types": [
+      "Grass",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Fuecoco",
+    "slug": "fuecoco",
+    "dex": 909,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Crocalor",
+    "slug": "crocalor",
+    "dex": 910,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Skeledirge",
+    "slug": "skeledirge",
+    "dex": 911,
+    "types": [
+      "Fire",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Quaxly",
+    "slug": "quaxly",
+    "dex": 912,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Quaxwell",
+    "slug": "quaxwell",
+    "dex": 913,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Quaquaval",
+    "slug": "quaquaval",
+    "dex": 914,
+    "types": [
+      "Water",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Lechonk",
+    "slug": "lechonk",
+    "dex": 915,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Oinkologne",
+    "slug": "oinkologne",
+    "dex": 916,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Tarountula",
+    "slug": "tarountula",
+    "dex": 917,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Spidops",
+    "slug": "spidops",
+    "dex": 918,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Nymble",
+    "slug": "nymble",
+    "dex": 919,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Lokix",
+    "slug": "lokix",
+    "dex": 920,
+    "types": [
+      "Bug",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Pawmi",
+    "slug": "pawmi",
+    "dex": 921,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Pawmo",
+    "slug": "pawmo",
+    "dex": 922,
+    "types": [
+      "Electric",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Pawmot",
+    "slug": "pawmot",
+    "dex": 923,
+    "types": [
+      "Electric",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Tandemaus",
+    "slug": "tandemaus",
+    "dex": 924,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Maushold",
+    "slug": "maushold",
+    "dex": 925,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Fidough",
+    "slug": "fidough",
+    "dex": 926,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Dachsbun",
+    "slug": "dachsbun",
+    "dex": 927,
+    "types": [
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Smoliv",
+    "slug": "smoliv",
+    "dex": 928,
+    "types": [
+      "Grass",
+      "Normal"
+    ]
+  },
+  {
+    "name": "Dolliv",
+    "slug": "dolliv",
+    "dex": 929,
+    "types": [
+      "Grass",
+      "Normal"
+    ]
+  },
+  {
+    "name": "Arboliva",
+    "slug": "arboliva",
+    "dex": 930,
+    "types": [
+      "Grass",
+      "Normal"
+    ]
+  },
+  {
+    "name": "Squawkabilly",
+    "slug": "squawkabilly",
+    "dex": 931,
+    "types": [
+      "Normal",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Nacli",
+    "slug": "nacli",
+    "dex": 932,
+    "types": [
+      "Rock"
+    ]
+  },
+  {
+    "name": "Naclstack",
+    "slug": "naclstack",
+    "dex": 933,
+    "types": [
+      "Rock"
+    ]
+  },
+  {
+    "name": "Garganacl",
+    "slug": "garganacl",
+    "dex": 934,
+    "types": [
+      "Rock"
+    ]
+  },
+  {
+    "name": "Charcadet",
+    "slug": "charcadet",
+    "dex": 935,
+    "types": [
+      "Fire"
+    ]
+  },
+  {
+    "name": "Armarouge",
+    "slug": "armarouge",
+    "dex": 936,
+    "types": [
+      "Fire",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Ceruledge",
+    "slug": "ceruledge",
+    "dex": 937,
+    "types": [
+      "Fire",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Tadbulb",
+    "slug": "tadbulb",
+    "dex": 938,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Bellibolt",
+    "slug": "bellibolt",
+    "dex": 939,
+    "types": [
+      "Electric"
+    ]
+  },
+  {
+    "name": "Wattrel",
+    "slug": "wattrel",
+    "dex": 940,
+    "types": [
+      "Electric",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Kilowattrel",
+    "slug": "kilowattrel",
+    "dex": 941,
+    "types": [
+      "Electric",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Maschiff",
+    "slug": "maschiff",
+    "dex": 942,
+    "types": [
+      "Dark"
+    ]
+  },
+  {
+    "name": "Mabosstiff",
+    "slug": "mabosstiff",
+    "dex": 943,
+    "types": [
+      "Dark"
+    ]
+  },
+  {
+    "name": "Shroodle",
+    "slug": "shroodle",
+    "dex": 944,
+    "types": [
+      "Poison",
+      "Normal"
+    ]
+  },
+  {
+    "name": "Grafaiai",
+    "slug": "grafaiai",
+    "dex": 945,
+    "types": [
+      "Poison",
+      "Normal"
+    ]
+  },
+  {
+    "name": "Bramblin",
+    "slug": "bramblin",
+    "dex": 946,
+    "types": [
+      "Grass",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Brambleghast",
+    "slug": "brambleghast",
+    "dex": 947,
+    "types": [
+      "Grass",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Toedscool",
+    "slug": "toedscool",
+    "dex": 948,
+    "types": [
+      "Ground",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Toedscruel",
+    "slug": "toedscruel",
+    "dex": 949,
+    "types": [
+      "Ground",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Klawf",
+    "slug": "klawf",
+    "dex": 950,
+    "types": [
+      "Rock"
+    ]
+  },
+  {
+    "name": "Capsakid",
+    "slug": "capsakid",
+    "dex": 951,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Scovillain",
+    "slug": "scovillain",
+    "dex": 952,
+    "types": [
+      "Grass",
+      "Fire"
+    ]
+  },
+  {
+    "name": "Rellor",
+    "slug": "rellor",
+    "dex": 953,
+    "types": [
+      "Bug"
+    ]
+  },
+  {
+    "name": "Rabsca",
+    "slug": "rabsca",
+    "dex": 954,
+    "types": [
+      "Bug",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Flittle",
+    "slug": "flittle",
+    "dex": 955,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Espathra",
+    "slug": "espathra",
+    "dex": 956,
+    "types": [
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Tinkatink",
+    "slug": "tinkatink",
+    "dex": 957,
+    "types": [
+      "Fairy",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Tinkatuff",
+    "slug": "tinkatuff",
+    "dex": 958,
+    "types": [
+      "Fairy",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Tinkaton",
+    "slug": "tinkaton",
+    "dex": 959,
+    "types": [
+      "Fairy",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Wiglett",
+    "slug": "wiglett",
+    "dex": 960,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Wugtrio",
+    "slug": "wugtrio",
+    "dex": 961,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Bombirdier",
+    "slug": "bombirdier",
+    "dex": 962,
+    "types": [
+      "Flying",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Finizen",
+    "slug": "finizen",
+    "dex": 963,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Palafin",
+    "slug": "palafin",
+    "dex": 964,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Varoom",
+    "slug": "varoom",
+    "dex": 965,
+    "types": [
+      "Steel",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Revavroom",
+    "slug": "revavroom",
+    "dex": 966,
+    "types": [
+      "Steel",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Cyclizar",
+    "slug": "cyclizar",
+    "dex": 967,
+    "types": [
+      "Dragon",
+      "Normal"
+    ]
+  },
+  {
+    "name": "Orthworm",
+    "slug": "orthworm",
+    "dex": 968,
+    "types": [
+      "Steel"
+    ]
+  },
+  {
+    "name": "Glimmet",
+    "slug": "glimmet",
+    "dex": 969,
+    "types": [
+      "Rock",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Glimmora",
+    "slug": "glimmora",
+    "dex": 970,
+    "types": [
+      "Rock",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Greavard",
+    "slug": "greavard",
+    "dex": 971,
+    "types": [
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Houndstone",
+    "slug": "houndstone",
+    "dex": 972,
+    "types": [
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Flamigo",
+    "slug": "flamigo",
+    "dex": 973,
+    "types": [
+      "Flying",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Cetoddle",
+    "slug": "cetoddle",
+    "dex": 974,
+    "types": [
+      "Ice"
+    ]
+  },
+  {
+    "name": "Cetitan",
+    "slug": "cetitan",
+    "dex": 975,
+    "types": [
+      "Ice"
+    ]
+  },
+  {
+    "name": "Veluza",
+    "slug": "veluza",
+    "dex": 976,
+    "types": [
+      "Water",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Dondozo",
+    "slug": "dondozo",
+    "dex": 977,
+    "types": [
+      "Water"
+    ]
+  },
+  {
+    "name": "Tatsugiri",
+    "slug": "tatsugiri",
+    "dex": 978,
+    "types": [
+      "Dragon",
+      "Water"
+    ]
+  },
+  {
+    "name": "Annihilape",
+    "slug": "annihilape",
+    "dex": 979,
+    "types": [
+      "Fighting",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Clodsire",
+    "slug": "clodsire",
+    "dex": 980,
+    "types": [
+      "Poison",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Farigiraf",
+    "slug": "farigiraf",
+    "dex": 981,
+    "types": [
+      "Normal",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Dudunsparce",
+    "slug": "dudunsparce",
+    "dex": 982,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Kingambit",
+    "slug": "kingambit",
+    "dex": 983,
+    "types": [
+      "Dark",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Great Tusk",
+    "slug": "great-tusk",
+    "dex": 984,
+    "types": [
+      "Ground",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Scream Tail",
+    "slug": "scream-tail",
+    "dex": 985,
+    "types": [
+      "Fairy",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Brute Bonnet",
+    "slug": "brute-bonnet",
+    "dex": 986,
+    "types": [
+      "Grass",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Flutter Mane",
+    "slug": "flutter-mane",
+    "dex": 987,
+    "types": [
+      "Ghost",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Slither Wing",
+    "slug": "slither-wing",
+    "dex": 988,
+    "types": [
+      "Bug",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Sandy Shocks",
+    "slug": "sandy-shocks",
+    "dex": 989,
+    "types": [
+      "Electric",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Iron Treads",
+    "slug": "iron-treads",
+    "dex": 990,
+    "types": [
+      "Ground",
+      "Steel"
+    ]
+  },
+  {
+    "name": "Iron Bundle",
+    "slug": "iron-bundle",
+    "dex": 991,
+    "types": [
+      "Ice",
+      "Water"
+    ]
+  },
+  {
+    "name": "Iron Hands",
+    "slug": "iron-hands",
+    "dex": 992,
+    "types": [
+      "Fighting",
+      "Electric"
+    ]
+  },
+  {
+    "name": "Iron Jugulis",
+    "slug": "iron-jugulis",
+    "dex": 993,
+    "types": [
+      "Dark",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Iron Moth",
+    "slug": "iron-moth",
+    "dex": 994,
+    "types": [
+      "Fire",
+      "Poison"
+    ]
+  },
+  {
+    "name": "Iron Thorns",
+    "slug": "iron-thorns",
+    "dex": 995,
+    "types": [
+      "Rock",
+      "Electric"
+    ]
+  },
+  {
+    "name": "Frigibax",
+    "slug": "frigibax",
+    "dex": 996,
+    "types": [
+      "Dragon",
+      "Ice"
+    ]
+  },
+  {
+    "name": "Arctibax",
+    "slug": "arctibax",
+    "dex": 997,
+    "types": [
+      "Dragon",
+      "Ice"
+    ]
+  },
+  {
+    "name": "Baxcalibur",
+    "slug": "baxcalibur",
+    "dex": 998,
+    "types": [
+      "Dragon",
+      "Ice"
+    ]
+  },
+  {
+    "name": "Gimmighoul",
+    "slug": "gimmighoul",
+    "dex": 999,
+    "types": [
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Gholdengo",
+    "slug": "gholdengo",
+    "dex": 1000,
+    "types": [
+      "Steel",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Wo-Chien",
+    "slug": "wo-chien",
+    "dex": 1001,
+    "types": [
+      "Dark",
+      "Grass"
+    ]
+  },
+  {
+    "name": "Chien-Pao",
+    "slug": "chien-pao",
+    "dex": 1002,
+    "types": [
+      "Dark",
+      "Ice"
+    ]
+  },
+  {
+    "name": "Ting-Lu",
+    "slug": "ting-lu",
+    "dex": 1003,
+    "types": [
+      "Dark",
+      "Ground"
+    ]
+  },
+  {
+    "name": "Chi-Yu",
+    "slug": "chi-yu",
+    "dex": 1004,
+    "types": [
+      "Dark",
+      "Fire"
+    ]
+  },
+  {
+    "name": "Roaring Moon",
+    "slug": "roaring-moon",
+    "dex": 1005,
+    "types": [
+      "Dragon",
+      "Dark"
+    ]
+  },
+  {
+    "name": "Iron Valiant",
+    "slug": "iron-valiant",
+    "dex": 1006,
+    "types": [
+      "Fairy",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Koraidon",
+    "slug": "koraidon",
+    "dex": 1007,
+    "types": [
+      "Fighting",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Miraidon",
+    "slug": "miraidon",
+    "dex": 1008,
+    "types": [
+      "Electric",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Walking Wake",
+    "slug": "walking-wake",
+    "dex": 1009,
+    "types": [
+      "Water",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Iron Leaves",
+    "slug": "iron-leaves",
+    "dex": 1010,
+    "types": [
+      "Grass",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Dipplin",
+    "slug": "dipplin",
+    "dex": 1011,
+    "types": [
+      "Grass",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Poltchageist",
+    "slug": "poltchageist",
+    "dex": 1012,
+    "types": [
+      "Grass",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Sinistcha",
+    "slug": "sinistcha",
+    "dex": 1013,
+    "types": [
+      "Grass",
+      "Ghost"
+    ]
+  },
+  {
+    "name": "Okidogi",
+    "slug": "okidogi",
+    "dex": 1014,
+    "types": [
+      "Poison",
+      "Fighting"
+    ]
+  },
+  {
+    "name": "Munkidori",
+    "slug": "munkidori",
+    "dex": 1015,
+    "types": [
+      "Poison",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Fezandipiti",
+    "slug": "fezandipiti",
+    "dex": 1016,
+    "types": [
+      "Poison",
+      "Fairy"
+    ]
+  },
+  {
+    "name": "Ogerpon",
+    "slug": "ogerpon",
+    "dex": 1017,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "name": "Archaludon",
+    "slug": "archaludon",
+    "dex": 1018,
+    "types": [
+      "Steel",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Hydrapple",
+    "slug": "hydrapple",
+    "dex": 1019,
+    "types": [
+      "Grass",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Gouging Fire",
+    "slug": "gouging-fire",
+    "dex": 1020,
+    "types": [
+      "Fire",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Raging Bolt",
+    "slug": "raging-bolt",
+    "dex": 1021,
+    "types": [
+      "Electric",
+      "Dragon"
+    ]
+  },
+  {
+    "name": "Iron Boulder",
+    "slug": "iron-boulder",
+    "dex": 1022,
+    "types": [
+      "Rock",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Iron Crown",
+    "slug": "iron-crown",
+    "dex": 1023,
+    "types": [
+      "Steel",
+      "Psychic"
+    ]
+  },
+  {
+    "name": "Terapagos",
+    "slug": "terapagos",
+    "dex": 1024,
+    "types": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "Pecharunt",
+    "slug": "pecharunt",
+    "dex": 1025,
+    "types": [
+      "Poison",
+      "Ghost"
+    ]
+  }
+]
