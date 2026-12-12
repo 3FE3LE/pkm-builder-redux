@@ -1,6 +1,6 @@
 "use client";
 
-import { ViewTransition, useState } from "react";
+import { ViewTransition, useEffect, useRef, useState } from "react";
 import clsx from 'clsx';
 import {
   CircleArrowUp,
@@ -42,11 +42,49 @@ function LevelControls({
   onRequestEvolution: () => void;
   transitionMemberId?: string;
 }) {
+  // Mientras se arrastra, el slider usa un valor local: guardar el nivel en el store
+  // recalcula todo el builder (stats, cobertura, recomendaciones) en cada paso.
+  // Se guarda al soltar o tras una pausa corta.
+  const [draftLevel, setDraftLevel] = useState<number | null>(null);
+  const commitTimerRef = useRef<number | null>(null);
+  const displayedLevel = draftLevel ?? currentLevel;
+
+  useEffect(
+    () => () => {
+      if (commitTimerRef.current !== null) {
+        window.clearTimeout(commitTimerRef.current);
+      }
+    },
+    [],
+  );
+
+  function commitLevel(level: number | null = draftLevel) {
+    if (commitTimerRef.current !== null) {
+      window.clearTimeout(commitTimerRef.current);
+      commitTimerRef.current = null;
+    }
+    if (level === null) {
+      return;
+    }
+    setDraftLevel(null);
+    if (level !== currentLevel) {
+      updateEditorMember((current) => ({ ...current, level }));
+    }
+  }
+
+  function handleDrag(level: number) {
+    setDraftLevel(level);
+    if (commitTimerRef.current !== null) {
+      window.clearTimeout(commitTimerRef.current);
+    }
+    commitTimerRef.current = window.setTimeout(() => commitLevel(level), 250);
+  }
+
   return (
     <>
       <div className="micro-copy flex items-center justify-between gap-3 text-muted">
         <span className="display-face text-xs text-muted">Nivel</span>
-        <span className="display-face text-sm text-accent">Lv {currentLevel}</span>
+        <span className="display-face text-sm text-accent">Lv {displayedLevel}</span>
       </div>
       <div className="mt-2 flex items-center gap-2">
         <div className="min-w-0 flex-1">
@@ -54,13 +92,11 @@ function LevelControls({
             type="range"
             min={1}
             max={100}
-            value={currentLevel}
-            onChange={(event) =>
-              updateEditorMember((current) => ({
-                ...current,
-                level: Number(event.target.value),
-              }))
-            }
+            value={displayedLevel}
+            onChange={(event) => handleDrag(Number(event.target.value))}
+            onPointerUp={() => commitLevel()}
+            onKeyUp={() => commitLevel()}
+            onBlur={() => commitLevel()}
             className="h-2.5 w-full cursor-pointer accent-accent"
           />
           <div className="micro-label mt-1 flex items-center justify-between text-muted">
@@ -71,7 +107,7 @@ function LevelControls({
         </div>
         <SpreadInput
           label="LV"
-          value={currentLevel}
+          value={displayedLevel}
           max={100}
           hideLabel
           onChange={(next) =>
