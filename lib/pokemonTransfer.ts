@@ -1,5 +1,6 @@
 import { genderOptions, natureOptions } from "@/lib/builderForm";
 import { createEditable, type EditableMember } from "@/lib/builderStore";
+import { DEFAULT_GAME_ID, type GameId } from "@/lib/games";
 import { absoluteUrl } from "@/lib/site";
 import abilityNameList from "@/data/reference/ability-name-list-gen5.json";
 import itemNameList from "@/data/reference/item-name-list-gen5.json";
@@ -12,6 +13,11 @@ const SPREAD_KEYS = ["hp", "atk", "def", "spa", "spd", "spe"] as const;
 const abilityNameIndex = buildNameIndex(abilityNameList);
 const itemNameIndex = buildNameIndex(itemNameList);
 const moveNameIndex = buildNameIndex(moveNameList);
+/**
+ * Código corto del juego dentro del token. Redux va vacío para que los tokens
+ * anteriores (sin campo de juego) se sigan leyendo como Redux.
+ */
+const GAME_TOKEN_CODES: Record<GameId, string> = { redux: "", bb2: "b" };
 
 type ExportableMember = Omit<EditableMember, "id">;
 
@@ -44,12 +50,12 @@ const portableMemberSchema = z.object({
   }),
 });
 
-export function exportPokemonToHash(member: EditableMember) {
-  return `${TOKEN_PREFIX_V3}.${encodeBase64Url(serializeMemberV3(toExportableMember(member)))}`;
+export function exportPokemonToHash(member: EditableMember, game: GameId = DEFAULT_GAME_ID) {
+  return `${TOKEN_PREFIX_V3}.${encodeBase64Url(serializeMemberV3(toExportableMember(member), game))}`;
 }
 
-export function buildPokemonShareUrl(member: EditableMember) {
-  const token = getBareToken(exportPokemonToHash(member));
+export function buildPokemonShareUrl(member: EditableMember, game: GameId = DEFAULT_GAME_ID) {
+  const token = getBareToken(exportPokemonToHash(member, game));
   const path = `/team/share/${token}`;
   const browserOrigin =
     typeof window !== "undefined" && window.location?.origin
@@ -74,12 +80,14 @@ export function importPokemonFromHash(input: string) {
 
 function importV3Token(body: string) {
   try {
-    const parsed = portableMemberSchema.safeParse(deserializeMemberV3(decodeBase64Url(body)));
+    const { member, game } = deserializeMemberV3(decodeBase64Url(body));
+    const parsed = portableMemberSchema.safeParse(member);
     if (!parsed.success) {
       return invalidFormat();
     }
     return {
       ok: true as const,
+      game,
       member: hydrateImportedMember(parsed.data),
     };
   } catch {
@@ -107,7 +115,7 @@ function toExportableMember(member: EditableMember): ExportableMember {
   };
 }
 
-function serializeMemberV3(member: ExportableMember) {
+function serializeMemberV3(member: ExportableMember, game: GameId) {
   const flags = Number(member.locked) | (Number(member.shiny) << 1);
   const genderIndex = genderOptions.indexOf(member.gender);
   const natureIndex = natureOptions.indexOf(member.nature as (typeof natureOptions)[number]);
@@ -124,18 +132,20 @@ function serializeMemberV3(member: ExportableMember) {
     member.moves.map((move) => encodeNamedValue(move, moveNameIndex)).join("^"),
     packSpread(member.ivs),
     packSpread(member.evs),
+    // Solo se añade si no es Redux: los tokens de Redux quedan idénticos a los anteriores.
+    ...(GAME_TOKEN_CODES[game] ? [GAME_TOKEN_CODES[game]] : []),
   ].join("~");
 }
 
-function deserializeMemberV3(serialized: string): ExportableMember {
-  const [species, nickname, flagsText, levelText, genderText, natureText, ability, item, movesText, ivsText, evsText] =
+function deserializeMemberV3(serialized: string): { member: ExportableMember; game: GameId } {
+  const [species, nickname, flagsText, levelText, genderText, natureText, ability, item, movesText, ivsText, evsText, gameText] =
     serialized.split("~");
 
   const flags = parseBase36(flagsText, 0);
   const genderIndex = parseBase36(genderText, 0);
   const natureIndex = parseBase36(natureText, 0);
 
-  return {
+  const member: ExportableMember = {
     species: species ?? "",
     nickname: nickname || species || "",
     locked: Boolean(flags & 1),
@@ -149,6 +159,12 @@ function deserializeMemberV3(serialized: string): ExportableMember {
     ivs: unpackSpread(ivsText, 31),
     evs: unpackSpread(evsText, 252),
   };
+  return { member, game: decodeGame(gameText) };
+}
+
+function decodeGame(code: string | undefined): GameId {
+  const match = (Object.keys(GAME_TOKEN_CODES) as GameId[]).find((game) => GAME_TOKEN_CODES[game] === (code ?? ""));
+  return match ?? DEFAULT_GAME_ID;
 }
 
 function hydrateImportedMember(member: ExportableMember): EditableMember {
@@ -295,8 +311,9 @@ export function inspectPokemonTransfer(input: string) {
     return null;
   }
 
-  const { member } = imported;
+  const { member, game } = imported;
   return {
+    game,
     species: member.species,
     nickname: member.nickname,
     shiny: member.shiny,

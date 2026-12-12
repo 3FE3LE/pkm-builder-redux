@@ -5,12 +5,13 @@ import { useParams, useRouter, useSearchParams } from "next/navigation";
 
 import { LoadingState } from "@/components/team/screens/LoadingState";
 import { WorkspaceScreen } from "@/components/team/screens/WorkspaceScreen";
-import { useTeamRoster, useTeamSession } from "@/components/BuilderProvider";
+import { useTeamSession } from "@/components/BuilderProvider";
+import { writeGameCookie } from "@/components/providers/GameSync";
+import { useBuilderStore } from "@/lib/builderStore";
 import { importPokemonFromHash } from "@/lib/pokemonTransfer";
 
 export function WorkspaceRoute() {
   const session = useTeamSession();
-  const team = useTeamRoster();
   const router = useRouter();
   const params = useParams<{ token?: string }>();
   const searchParams = useSearchParams();
@@ -31,9 +32,16 @@ export function WorkspaceRoute() {
     handledImportRef.current = sharedImportToken;
     const imported = importPokemonFromHash(sharedImportToken);
     if (imported.ok) {
-      team.actions.saveMemberToPc(imported.member);
-      if (!session.builderStarted) {
-        session.actions.setBuilderStarted(true);
+      const store = useBuilderStore.getState();
+      if (store.run.game !== imported.game) {
+        // El Pokémon se guarda en la run de su juego para que se apliquen sus reglas.
+        store.switchGame(imported.game);
+        writeGameCookie(imported.game);
+      }
+      const current = useBuilderStore.getState();
+      current.saveMemberToPc(imported.member);
+      if (!current.run.started) {
+        current.setBuilderStarted(true);
       }
     }
 
@@ -45,11 +53,8 @@ export function WorkspaceRoute() {
     params,
     router,
     searchParams,
-    session.builderStarted,
     session.hydrated,
-    session.actions,
     sharedImportToken,
-    team.actions,
   ]);
 
   if (!session.hydrated) {

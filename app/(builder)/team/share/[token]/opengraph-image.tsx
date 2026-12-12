@@ -1,9 +1,9 @@
 import { ImageResponse } from "next/og";
 
 import { getBuilderPageData } from "@/lib/builderPageData";
+import { GAMES } from "@/lib/games";
 import { buildSpriteUrls, normalizeName } from "@/lib/domain/names";
 import { inspectPokemonTransfer } from "@/lib/pokemonTransfer";
-import { getRequestGame } from "@/lib/serverGame";
 
 export const size = {
   width: 1200,
@@ -19,7 +19,7 @@ export default async function ShareOpenGraphImage({
 }) {
   const { token } = await params;
   const shared = inspectPokemonTransfer(token);
-  const data = getBuilderPageData(await getRequestGame());
+  const data = getBuilderPageData(shared?.game);
   const speciesMeta = shared
     ? data.speciesCatalog.find((entry) => normalizeName(entry.name) === normalizeName(shared.species))
     : null;
@@ -91,7 +91,7 @@ export default async function ShareOpenGraphImage({
               >
                 Shared Pokemon
               </span>
-              <span>BW2 Hack Team Builder</span>
+              <span>{shared ? GAMES[shared.game].fullName : "BW2 Hack Team Builder"}</span>
             </div>
 
             <div

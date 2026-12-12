@@ -9,10 +9,32 @@ const mocked = vi.hoisted(() => ({
   routerReplace: vi.fn(),
   saveMemberToPc: vi.fn(),
   setBuilderStarted: vi.fn(),
+  switchGame: vi.fn(),
+  writeGameCookie: vi.fn(),
+  run: { game: "redux", started: true },
   importPokemonFromHash: vi.fn((_: string) => ({
     ok: true as const,
+    game: "redux",
     member: { id: "imported-1", species: "Lucario" },
   })),
+}));
+
+vi.mock("@/lib/builderStore", () => ({
+  useBuilderStore: {
+    getState: () => ({
+      run: mocked.run,
+      switchGame: (game: string) => {
+        mocked.switchGame(game);
+        mocked.run = { game, started: false };
+      },
+      saveMemberToPc: mocked.saveMemberToPc,
+      setBuilderStarted: mocked.setBuilderStarted,
+    }),
+  },
+}));
+
+vi.mock("@/components/providers/GameSync", () => ({
+  writeGameCookie: mocked.writeGameCookie,
 }));
 
 vi.mock("next/navigation", () => ({
@@ -33,11 +55,6 @@ vi.mock("@/components/BuilderProvider", () => ({
     builderStarted: mocked.builderStarted,
     actions: {
       setBuilderStarted: mocked.setBuilderStarted,
-    },
-  }),
-  useTeamRoster: () => ({
-    actions: {
-      saveMemberToPc: mocked.saveMemberToPc,
     },
   }),
 }));
@@ -71,9 +88,13 @@ describe("WorkspaceRoute", () => {
     mocked.routerReplace.mockReset();
     mocked.saveMemberToPc.mockReset();
     mocked.setBuilderStarted.mockReset();
+    mocked.switchGame.mockReset();
+    mocked.writeGameCookie.mockReset();
+    mocked.run = { game: "redux", started: true };
     mocked.importPokemonFromHash.mockReset();
     mocked.importPokemonFromHash.mockReturnValue({
       ok: true,
+      game: "redux",
       member: { id: "imported-1", species: "Lucario" },
     });
   });
@@ -124,5 +145,33 @@ describe("WorkspaceRoute", () => {
       expect(mocked.saveMemberToPc).toHaveBeenCalledWith(expect.objectContaining({ species: "Lucario" }));
       expect(mocked.routerReplace).toHaveBeenCalledWith("/team");
     });
+  });
+
+  it("switches to the shared pokemon's game before saving it", async () => {
+    mocked.params = { token: "bb2-token" };
+    mocked.importPokemonFromHash.mockReturnValue({
+      ok: true,
+      game: "bb2",
+      member: { id: "imported-2", species: "Pikachu-Cosplay" },
+    });
+
+    render(<WorkspaceRoute />);
+
+    await waitFor(() => {
+      expect(mocked.switchGame).toHaveBeenCalledWith("bb2");
+      expect(mocked.writeGameCookie).toHaveBeenCalledWith("bb2");
+      expect(mocked.saveMemberToPc).toHaveBeenCalledWith(expect.objectContaining({ species: "Pikachu-Cosplay" }));
+      expect(mocked.setBuilderStarted).toHaveBeenCalledWith(true);
+    });
+  });
+
+  it("keeps the current run when the shared pokemon is from the same game", async () => {
+    mocked.params = { token: "route-token" };
+
+    render(<WorkspaceRoute />);
+
+    await waitFor(() => expect(mocked.saveMemberToPc).toHaveBeenCalled());
+    expect(mocked.switchGame).not.toHaveBeenCalled();
+    expect(mocked.writeGameCookie).not.toHaveBeenCalled();
   });
 });
