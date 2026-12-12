@@ -1,6 +1,6 @@
 "use client";
 
-import { ViewTransition, useEffect, useRef, useState } from "react";
+import { ViewTransition, useCallback, useRef, useState } from "react";
 import clsx from 'clsx';
 import {
   CircleArrowUp,
@@ -46,39 +46,49 @@ function LevelControls({
   // recalcula todo el builder (stats, cobertura, recomendaciones) en cada paso.
   // Se guarda al soltar o tras una pausa corta.
   const [draftLevel, setDraftLevel] = useState<number | null>(null);
-  const commitTimerRef = useRef<number | null>(null);
   const displayedLevel = draftLevel ?? currentLevel;
-
-  useEffect(
-    () => () => {
-      if (commitTimerRef.current !== null) {
-        window.clearTimeout(commitTimerRef.current);
-      }
-    },
-    [],
-  );
-
-  function commitLevel(level: number | null = draftLevel) {
+  const commitTimerRef = useRef<number | null>(null);
+  const draftLevelRef = useRef<number | null>(null);
+  const clearCommitTimer = useCallback(() => {
     if (commitTimerRef.current !== null) {
       window.clearTimeout(commitTimerRef.current);
       commitTimerRef.current = null;
     }
+  }, []);
+
+  const commitLevel = useCallback(() => {
+    clearCommitTimer();
+    const level = draftLevelRef.current;
     if (level === null) {
       return;
     }
+    draftLevelRef.current = null;
     setDraftLevel(null);
     if (level !== currentLevel) {
       updateEditorMember((current) => ({ ...current, level }));
     }
-  }
+  }, [clearCommitTimer, currentLevel, updateEditorMember]);
 
-  function handleDrag(level: number) {
-    setDraftLevel(level);
-    if (commitTimerRef.current !== null) {
-      window.clearTimeout(commitTimerRef.current);
-    }
-    commitTimerRef.current = window.setTimeout(() => commitLevel(level), 250);
-  }
+  const handleDrag = useCallback(
+    (level: number) => {
+      draftLevelRef.current = level;
+      setDraftLevel(level);
+      clearCommitTimer();
+      commitTimerRef.current = window.setTimeout(commitLevel, 250);
+    },
+    [clearCommitTimer, commitLevel],
+  );
+
+  // Ref callback con cleanup (React 19): limpia el timer si el slider se desmonta.
+  const sliderRef = useCallback(
+    (node: HTMLInputElement | null) => {
+      if (!node) {
+        return;
+      }
+      return clearCommitTimer;
+    },
+    [clearCommitTimer],
+  );
 
   return (
     <>
@@ -89,14 +99,15 @@ function LevelControls({
       <div className="mt-2 flex items-center gap-2">
         <div className="min-w-0 flex-1">
           <input
+            ref={sliderRef}
             type="range"
             min={1}
             max={100}
             value={displayedLevel}
             onChange={(event) => handleDrag(Number(event.target.value))}
-            onPointerUp={() => commitLevel()}
-            onKeyUp={() => commitLevel()}
-            onBlur={() => commitLevel()}
+            onPointerUp={commitLevel}
+            onKeyUp={commitLevel}
+            onBlur={commitLevel}
             className="h-2.5 w-full cursor-pointer accent-accent"
           />
           <div className="micro-label mt-1 flex items-center justify-between text-muted">
