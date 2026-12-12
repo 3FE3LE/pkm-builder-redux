@@ -5,7 +5,7 @@ import Image from "next/image";
 import { motion } from "motion/react";
 
 export function AppLoadingScreen({
-  label = "Cargando Redux Builder",
+  label = "Cargando Team Builder",
   detail = "Preparando datos, hidración y navegación.",
   fullscreen = false,
 }: {

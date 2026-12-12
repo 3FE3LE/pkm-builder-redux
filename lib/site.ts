@@ -1,26 +1,22 @@
+import { GAME_LANDING_LIST } from "@/lib/gameLanding";
+
 const FALLBACK_SITE_URL = "https://pkmbuilder-redux.17suit.com";
 
 export const siteConfig = {
-  name: "Pokemon Blaze Black 2 / Volt White 2 Redux Team Builder",
-  shortName: "Redux Team Builder",
+  name: "Pokémon ROM Hack Team Builder: Blaze Black 2 Redux y Boundless Black 2",
+  shortName: "BW2 Hack Team Builder",
+  /** Título por defecto (home y páginas sin título propio). */
+  defaultTitle: "Team Builder para Blaze Black 2 Redux, Volt White 2 Redux y Boundless Black 2",
   description:
-    "Team builder, route planner y run guide para Pokemon Blaze Black 2 Redux y Volt White 2 Redux, con roster planner, coverage, matchups y checkpoints.",
+    "Team builder y guía de run para los ROM hacks de Pokémon Black 2 / White 2: Blaze Black 2 Redux, Volt White 2 Redux y Boundless Black 2. Roster, cobertura, matchups, dex del hack y checkpoints.",
   siteUrl:
     process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, "") || FALLBACK_SITE_URL,
   keywords: [
-    "pokemon blaze black 2 redux",
-    "pokemon volt white 2 redux",
-    "blaze black 2 redux team builder",
-    "volt white 2 redux team builder",
-    "pokemon black blaze",
-    "pokemon bolwhite 2 redux",
-    "pokemon blaze black 2 guide",
-    "pokemon volt white 2 guide",
-    "pokemon blaze black 2 docs",
-    "volt white 2 redux docs",
-    "pokemon redux team planner",
+    "pokemon rom hack team builder",
+    "black 2 rom hack team builder",
+    "pokemon team planner",
     "pokemon challenge mode planner",
-    "pokemon unova redux builder",
+    ...GAME_LANDING_LIST.flatMap((landing) => landing.keywords.slice(0, 4)),
   ],
 } as const;
 

@@ -34,8 +34,9 @@ describe("site", () => {
     const { absoluteUrl, siteConfig } = await loadSiteModule();
 
     expect(siteConfig.siteUrl).toBe("https://pkmbuilder-redux.17suit.com");
-    expect(siteConfig.shortName).toBe("Redux Team Builder");
+    expect(siteConfig.shortName).toBe("BW2 Hack Team Builder");
     expect(siteConfig.keywords).toContain("pokemon blaze black 2 redux");
+    expect(siteConfig.keywords).toContain("pokemon boundless black 2");
     expect(absoluteUrl("robots.txt")).toBe(
       "https://pkmbuilder-redux.17suit.com/robots.txt",
     );

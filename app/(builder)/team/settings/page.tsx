@@ -6,7 +6,7 @@ import { absoluteUrl, siteConfig } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Builder Settings",
   description:
-    "Configura preferencias del team builder para Blaze Black 2 Redux y Volt White 2 Redux, incluyendo restricciones y contexto de analisis.",
+    "Configura preferencias del team builder para Blaze Black 2 Redux, Volt White 2 Redux y Boundless Black 2, incluyendo restricciones y contexto de analisis.",
   keywords: [
     ...siteConfig.keywords,
     "pokemon builder settings",

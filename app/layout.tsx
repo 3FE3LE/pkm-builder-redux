@@ -21,8 +21,8 @@ import { cn } from "@/lib/utils";
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
   title: {
-    default: "Pokemon Blaze Black 2 Redux / Volt White 2 Redux Team Builder",
-    template: "%s | Redux Team Builder",
+    default: siteConfig.defaultTitle,
+    template: `%s | ${siteConfig.shortName}`,
   },
   description: siteConfig.description,
   keywords: [...siteConfig.keywords],
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     type: "website",
     url: absoluteUrl("/home"),
     siteName: siteConfig.shortName,
-    title: "Pokemon Blaze Black 2 Redux / Volt White 2 Redux Team Builder",
+    title: siteConfig.defaultTitle,
     description: siteConfig.description,
     locale: "es_ES",
     images: [
@@ -42,13 +42,13 @@ export const metadata: Metadata = {
         url: absoluteUrl("/opengraph-image"),
         width: 1200,
         height: 630,
-        alt: "Pokemon Blaze Black 2 Redux / Volt White 2 Redux Team Builder",
+        alt: siteConfig.defaultTitle,
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pokemon Blaze Black 2 Redux / Volt White 2 Redux Team Builder",
+    title: siteConfig.defaultTitle,
     description: siteConfig.description,
     images: [absoluteUrl("/opengraph-image")],
   },

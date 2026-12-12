@@ -91,7 +91,7 @@ export default async function ShareOpenGraphImage({
               >
                 Shared Pokemon
               </span>
-              <span>Redux Team Builder</span>
+              <span>BW2 Hack Team Builder</span>
             </div>
 
             <div

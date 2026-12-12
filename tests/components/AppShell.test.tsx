@@ -51,7 +51,7 @@ describe("App shell", () => {
   it("renders the footer with repository link", () => {
     render(<AppFooter />);
 
-    expect(screen.getByText("Redux Team Builder")).toBeTruthy();
+    expect(screen.getByText(/BW2 Hack Team Builder/)).toBeTruthy();
     const repoLink = screen.getByRole("link", { name: "GitHub Repository" });
     expect(repoLink.getAttribute("href")).toBe("https://github.com/3FE3LE/pkm-builder-redux");
   });
