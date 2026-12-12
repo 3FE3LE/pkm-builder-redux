@@ -164,7 +164,7 @@ describe("IvCalculatorSection", () => {
   });
 
   it("prefills species, renders stats and moves, and adds a prepared member with success feedback", async () => {
-    const user = userEvent.setup();
+    const user = userEvent.setup({ delay: null });
     const onAddPreparedMember = vi.fn(() => ({ ok: true as const, reason: "pc" as const }));
 
     render(
@@ -221,7 +221,7 @@ describe("IvCalculatorSection", () => {
   });
 
   it("shows duplicate/full feedback and clears it after form changes", async () => {
-    const user = userEvent.setup();
+    const user = userEvent.setup({ delay: null });
     const onAddPreparedMember = vi
       .fn()
       .mockReturnValueOnce({ ok: false, reason: "duplicate" as const })

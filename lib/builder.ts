@@ -117,8 +117,8 @@ export const starterHeadlines: Record<GameId, Record<StarterKey, string>> = {
   },
   bb2: {
     snivy: "Serperior Grass con Contrary: Leaf Storm y boosts invertidos para hacer snowball.",
-    tepig: "Emboar Fire/Fighting con Reckless: wallbreaker físico con presión inmediata.",
-    oshawott: "Samurott Water con Shell Armor: atacante estable que aguanta toda la historia.",
+    tepig: "Emboar Fire/Fighting con Reckless: wallbreaker físico, y con Emboarite tiene mega.",
+    oshawott: "Samurott Water con Shell Armor, o Hisui Water/Dark con Sharpness usando Dusk Stone en Dewott.",
   },
 };
 

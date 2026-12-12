@@ -279,7 +279,7 @@ describe("DexScreen", () => {
   });
 
   it("renders pokemon data and filters it by query", async () => {
-    const user = userEvent.setup();
+    const user = userEvent.setup({ delay: null });
 
     render(<DexScreen data={dexListData} />);
 
@@ -293,7 +293,7 @@ describe("DexScreen", () => {
   });
 
   it("places the search input above the tabs and clears it with the clear button", async () => {
-    const user = userEvent.setup();
+    const user = userEvent.setup({ delay: null });
 
     render(<DexScreen data={dexListData} />);
 
@@ -313,7 +313,7 @@ describe("DexScreen", () => {
   });
 
   it("switches to abilities and items with their linked data", async () => {
-    const user = userEvent.setup();
+    const user = userEvent.setup({ delay: null });
 
     render(<DexScreen data={dexListData} />);
 

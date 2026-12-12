@@ -482,7 +482,7 @@ describe("WorkspaceScreen", () => {
   });
 
   it("renders builder workspace and wires roster, add-member, drag, pc, and evolution actions", async () => {
-    const user = userEvent.setup();
+    const user = userEvent.setup({ delay: null });
 
     render(<WorkspaceScreen />);
 
@@ -579,7 +579,7 @@ describe("WorkspaceScreen", () => {
   });
 
   it("renders copilot workspace and keeps editor-open false in the routed page model", async () => {
-    const user = userEvent.setup();
+    const user = userEvent.setup({ delay: null });
     mocked.workspaceTab = "copilot";
     mocked.pathname = "/team/pokemon/member-1";
     mocked.editorSegment = "member-1";
@@ -602,7 +602,7 @@ describe("WorkspaceScreen", () => {
   });
 
   it("changes tabs and short-circuits failed add/remove/library actions", async () => {
-    const user = userEvent.setup();
+    const user = userEvent.setup({ delay: null });
     mocked.addPreparedMember.mockReturnValue({ ok: false, reason: "full" });
     mocked.removeMember.mockReturnValue(false);
     mocked.addLibraryMemberToComposition.mockReturnValue(false);
@@ -626,7 +626,7 @@ describe("WorkspaceScreen", () => {
   });
 
   it("ignores compare assignment when the dragged roster member does not exist and forwards tab changes", async () => {
-    const user = userEvent.setup();
+    const user = userEvent.setup({ delay: null });
     providerState.team.currentTeam = providerState.team.currentTeam.filter((member) => member.id !== "member-1");
 
     render(<WorkspaceScreen />);
@@ -658,7 +658,7 @@ describe("WorkspaceScreen", () => {
   });
 
   it("renders drag overlay fallbacks when the dragged member has no nickname or resolved profile", async () => {
-    const user = userEvent.setup();
+    const user = userEvent.setup({ delay: null });
     providerState.team.currentTeam = [
       {
         id: "member-1",
