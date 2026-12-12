@@ -92,8 +92,79 @@ function buildDexDetailContext(game: GameId) {
     }),
   );
 
-  return { DEX_PAGE_DATA, DEX_SPECIES_LOOKUP, DEX_DETAIL_BASE_BY_SLUG };
+  const DEX_FORM_DETAIL_BY_SLUG = new Map<string, DexFormDetail | null>();
+
+  /**
+   * Ficha de una forma alternativa (p. ej. Pikachu-Cosplay, Rotom-Wash): usa los datos
+   * propios de la forma (tipos, stats, habilidades, movimientos) y comparte con la especie
+   * base la navegación, la evolución y la obtención.
+   */
+  function getFormDetail(slug: string): DexFormDetail | null {
+    if (DEX_FORM_DETAIL_BY_SLUG.has(slug)) {
+      return DEX_FORM_DETAIL_BY_SLUG.get(slug) ?? null;
+    }
+    const formPokemon = DEX_PAGE_DATA.pokemonIndex[slug] as
+      | (DexPokemonEntry & { dex?: number; slug?: string; name?: string })
+      | undefined;
+    const formName = formPokemon?.name;
+    const baseName = formName ? getBaseSpeciesName(formName, DEX_PAGE_DATA.pokemonIndex) : null;
+    const species =
+      baseName && normalizeName(baseName) !== slug
+        ? DEX_SPECIES_LOOKUP.byNormalizedName.get(normalizeName(baseName)) ?? null
+        : null;
+    const baseDetail = species ? DEX_DETAIL_BASE_BY_SLUG.get(species.slug) : undefined;
+    if (!formPokemon || !formName || !species || !baseDetail) {
+      DEX_FORM_DETAIL_BY_SLUG.set(slug, null);
+      return null;
+    }
+    const canonicalPokemon = DEX_PAGE_DATA.canonicalPokemonIndex[slug];
+    const sprites = buildSpriteUrls(formName, formPokemon.dex ?? species.dex);
+    const formSlug = formPokemon.slug ?? slug;
+    const detail: DexFormDetail = {
+      species,
+      base: {
+        ...baseDetail,
+        pokemon: {
+          dex: formPokemon.dex ?? species.dex,
+          name: formName,
+          slug: formSlug,
+          types: formPokemon.types ?? [],
+          spriteUrl: sprites.spriteUrl,
+          animatedSpriteUrl: sprites.animatedSpriteUrl,
+          stats: formPokemon.stats,
+          generation: formPokemon.generation ?? baseDetail.pokemon.generation,
+          category: formPokemon.category ?? baseDetail.pokemon.category,
+          height: formPokemon.height,
+          weight: formPokemon.weight,
+          flavorText: formPokemon.flavorText ?? baseDetail.pokemon.flavorText,
+          canonicalStats: canonicalPokemon?.stats,
+          abilities: formPokemon.abilities ?? [],
+          nextEvolutions: formPokemon.nextEvolutions ?? [],
+          evolutionDetails: formPokemon.evolutionDetails ?? [],
+          learnsets: formPokemon.learnsets,
+        },
+        forms: baseDetail.forms.map((form) => ({ ...form, current: form.slug === formSlug })),
+        moveDetailsByName: buildMoveDetailsByName(DEX_PAGE_DATA.moveIndex, formPokemon.learnsets),
+      },
+    };
+    DEX_FORM_DETAIL_BY_SLUG.set(slug, detail);
+    return detail;
+  }
+
+  return { DEX_PAGE_DATA, DEX_SPECIES_LOOKUP, DEX_DETAIL_BASE_BY_SLUG, getFormDetail };
 }
+
+type DexSpeciesLookupEntry = ReturnType<typeof getSpeciesLookup>["bySlug"] extends Map<string, infer V> ? V : never;
+type DexBaseDetail = {
+  pokemon: DexDetailPageData["pokemon"];
+  forms: DexDetailPageData["forms"];
+  evolutions: DexDetailPageData["evolutions"];
+  wildEncounters: DexDetailPageData["wildEncounters"];
+  gifts: DexDetailPageData["gifts"];
+  trades: DexDetailPageData["trades"];
+  moveDetailsByName: DexDetailPageData["moveDetailsByName"];
+};
+type DexFormDetail = { species: DexSpeciesLookupEntry; base: DexBaseDetail };
 
 export type DexDetailPageData = {
   game: GameId;
@@ -122,6 +193,7 @@ export type DexDetailPageData = {
   dexQuery: string;
   forms: Array<{
     isBase?: boolean;
+    current?: boolean;
     name: string;
     slug: string;
     types: string[];
@@ -155,19 +227,27 @@ export function getDexPokemonDetailPageData(
 }
 
 export function getDexSpeciesRouteEntry(slug: string, game: GameId = DEFAULT_GAME_ID) {
-  const { DEX_SPECIES_LOOKUP } = getDexDetailContext(game);
+  const { DEX_SPECIES_LOOKUP, getFormDetail } = getDexDetailContext(game);
   const resolvedSlug = normalizeValue(slug);
-  return DEX_SPECIES_LOOKUP.bySlug.get(resolvedSlug) ?? DEX_SPECIES_LOOKUP.byNormalizedName.get(resolvedSlug) ?? null;
+  const species =
+    DEX_SPECIES_LOOKUP.bySlug.get(resolvedSlug) ?? DEX_SPECIES_LOOKUP.byNormalizedName.get(resolvedSlug);
+  if (species) {
+    return species;
+  }
+  const form = getFormDetail(resolvedSlug);
+  return form ? { ...form.species, name: form.base.pokemon.name, slug: form.base.pokemon.slug } : null;
 }
 
 const getDexPokemonDetailPageDataCached = cache(
   (slug: string, serializedSearchParams: string, game: GameId): DexDetailPageData | null => {
-    const { DEX_SPECIES_LOOKUP, DEX_DETAIL_BASE_BY_SLUG } = getDexDetailContext(game);
+    const { DEX_SPECIES_LOOKUP, DEX_DETAIL_BASE_BY_SLUG, getFormDetail } = getDexDetailContext(game);
     const searchParams = deserializeSearchParams(serializedSearchParams);
     const resolvedSlug = normalizeValue(slug);
-    const species =
+    const directSpecies =
       DEX_SPECIES_LOOKUP.bySlug.get(resolvedSlug) ??
       DEX_SPECIES_LOOKUP.byNormalizedName.get(resolvedSlug);
+    const formDetail = directSpecies ? null : getFormDetail(resolvedSlug);
+    const species = directSpecies ?? formDetail?.species;
 
     if (!species) {
       return null;
@@ -195,7 +275,15 @@ const getDexPokemonDetailPageDataCached = cache(
       currentIndex >= 0 && currentIndex < orderedSpecies.length - 1
         ? toNavEntry(orderedSpecies[currentIndex + 1])
         : null;
-    const baseDetail = DEX_DETAIL_BASE_BY_SLUG.get(species.slug);
+    const speciesDetail = DEX_DETAIL_BASE_BY_SLUG.get(species.slug);
+    const baseDetail = formDetail
+      ? formDetail.base
+      : speciesDetail
+        ? {
+            ...speciesDetail,
+            forms: speciesDetail.forms.map((form) => ({ ...form, current: form.slug === species.slug })),
+          }
+        : null;
     if (!baseDetail) {
       return null;
     }

@@ -1,5 +1,6 @@
 "use client";
 
+import clsx from "clsx";
 import Link from "next/link";
 import { ViewTransition } from "react";
 
@@ -165,29 +166,52 @@ export function PokemonDexCardExpanded({
           {forms?.length ? (
             <InfoBlock label="Formas">
               <div className="space-y-1.5">
-                {forms.map((form) => (
-                  <div key={form.slug} className="flex items-start gap-2.5 rounded-[0.7rem] border border-line-soft bg-surface-3 px-2.5 py-2">
-                    <div className="relative flex h-12 w-12 items-center justify-center overflow-hidden rounded-[0.7rem] border border-white/10 bg-surface-2">
-                      <PokemonSprite species={form.name} spriteUrl={form.spriteUrl} animatedSpriteUrl={undefined} size="small" chrome="plain" />
+                {forms.map((form) => {
+                  const isCurrent = Boolean(form.current);
+                  const cardClassName = clsx(
+                    "flex items-start gap-2.5 rounded-[0.7rem] border px-2.5 py-2 transition",
+                    isCurrent
+                      ? "border-primary-line-emphasis bg-primary-fill"
+                      : "border-line-soft bg-surface-3 hover:border-primary-line-emphasis hover:bg-primary-fill",
+                  );
+                  const content = (
+                    <>
+                      <div className="relative flex h-12 w-12 items-center justify-center overflow-hidden rounded-[0.7rem] border border-white/10 bg-surface-2">
+                        <PokemonSprite species={form.name} spriteUrl={form.spriteUrl} animatedSpriteUrl={undefined} size="small" chrome="plain" />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <p className="display-face text-[11px] text-text">{form.name}</p>
+                          {(form.isBase ?? getBaseSpeciesName(form.name) === form.name) ? <span className="rounded-full border border-line-soft bg-surface-2 px-2 py-0.5 text-[10px] text-text-faint">Base</span> : null}
+                        </div>
+                        <div className="mt-1 flex flex-wrap gap-1">
+                          {form.types.map((type: string) => <TypeBadge key={`${form.slug}-${type}`} type={type} />)}
+                        </div>
+                        <div className="mt-1.5 flex flex-wrap gap-1">
+                          {sanitizeAbilityList(form.abilities).map((ability) => <span key={`${form.slug}-${ability}`} className="rounded-full border border-line-soft bg-surface-2 px-2.5 py-1 text-[11px] text-text-faint">{ability}</span>)}
+                        </div>
+                        <div className="mt-1.5 flex flex-wrap gap-1">
+                          <StatChip label={`BST ${form.stats?.bst ?? "-"}`} />
+                          <StatChip label={`Spe ${form.stats?.spe ?? "-"}`} />
+                        </div>
+                      </div>
+                    </>
+                  );
+                  return isCurrent ? (
+                    <div key={form.slug} className={cardClassName} aria-current="page">
+                      {content}
                     </div>
-                    <div className="min-w-0 flex-1">
-                      <div className="flex flex-wrap items-center gap-2">
-                        <p className="display-face text-[11px] text-text">{form.name}</p>
-                        {(form.isBase ?? getBaseSpeciesName(form.name) === form.name) ? <span className="rounded-full border border-line-soft bg-surface-2 px-2 py-0.5 text-[10px] text-text-faint">Base</span> : null}
-                      </div>
-                      <div className="mt-1 flex flex-wrap gap-1">
-                        {form.types.map((type: string) => <TypeBadge key={`${form.slug}-${type}`} type={type} />)}
-                      </div>
-                      <div className="mt-1.5 flex flex-wrap gap-1">
-                        {sanitizeAbilityList(form.abilities).map((ability) => <span key={`${form.slug}-${ability}`} className="rounded-full border border-line-soft bg-surface-2 px-2.5 py-1 text-[11px] text-text-faint">{ability}</span>)}
-                      </div>
-                      <div className="mt-1.5 flex flex-wrap gap-1">
-                        <StatChip label={`BST ${form.stats?.bst ?? "-"}`} />
-                        <StatChip label={`Spe ${form.stats?.spe ?? "-"}`} />
-                      </div>
-                    </div>
-                  </div>
-                ))}
+                  ) : (
+                    <Link
+                      key={form.slug}
+                      href={(pokemonHrefBuilder ?? ((slug) => `/team/dex/pokemon/${slug}${dexQuery}`))(form.slug)}
+                      transitionTypes={evolutionForwardTransition}
+                      className={cardClassName}
+                    >
+                      {content}
+                    </Link>
+                  );
+                })}
               </div>
             </InfoBlock>
           ) : null}
