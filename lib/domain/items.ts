@@ -14,6 +14,7 @@ const HELD_CATEGORY_KEYWORDS = [
   "scarf",
   "picky healing",
   "effort training",
+  "mega stone",
 ] as const;
 
 export function isHeldItem(item: ItemLike): boolean {

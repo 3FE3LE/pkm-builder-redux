@@ -494,7 +494,13 @@ export function getLocalItemIndex(game: GameId = DEFAULT_GAME_ID): ItemIndex {
       cache.itemIndex = localIndex;
     } else {
       const canonical = (readReferenceJson(game, files.itemsCanonical) as Record<string, any> | null) ?? {};
-      const overrides = (readReferenceJson(game, files.itemOverrides) as Record<string, any> | null) ?? {};
+      const romItems = files.romItems
+        ? ((readReferenceJson(game, files.romItems) as Record<string, any> | null) ?? {})
+        : {};
+      const overrides = {
+        ...romItems,
+        ...((readReferenceJson(game, files.itemOverrides) as Record<string, any> | null) ?? {}),
+      };
       cache.itemIndex = Object.fromEntries(
         Object.entries(canonical).map(([key, entry]) => [
           key,
@@ -762,6 +768,9 @@ function buildPokemonIndex(
           }
         : {}),
       ...(reduxOverrides?.[key]?.tag ? { tag: reduxOverrides[key].tag } : {}),
+      // La ROM manda sobre qué objeto/movimiento activa la forma (megas, Gigamax).
+      ...(reduxOverrides?.[key]?.requiredItem ? { requiredItem: reduxOverrides[key].requiredItem } : {}),
+      ...(reduxOverrides?.[key]?.requiredMove ? { requiredMove: reduxOverrides[key].requiredMove } : {}),
     };
 
     index[key] = hydrated;

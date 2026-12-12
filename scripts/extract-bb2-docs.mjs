@@ -329,12 +329,25 @@ function buildRomPokemon(dexdata, canonical, moveById) {
 
   // 2. Evoluciones desde las aristas de la ROM.
   const evolutionsByKey = new Map();
+  // Cambios de forma dentro de la especie: "Holding Charizardite G", "Knowing Dragon Ascent".
+  const formRequirements = new Map();
   for (const [fromKey, toKey, condition] of dexdata.edges) {
     const target = byKey.get(toKey);
     const source = byKey.get(fromKey);
     if (!target || !source) continue;
     // Aristas dentro de la misma especie = cambios de forma (megas, etc.), no evoluciones.
-    if (target.base.slug === source.base.slug) continue;
+    if (target.base.slug === source.base.slug) {
+      const text = String(condition ?? "");
+      const requiredItem = /^Holding (.+)$/.exec(text)?.[1]?.trim();
+      const requiredMove = /^Knowing (.+)$/.exec(text)?.[1]?.trim();
+      if (requiredItem || requiredMove) {
+        formRequirements.set(toKey, {
+          ...(requiredItem ? { requiredItem } : {}),
+          ...(requiredMove ? { requiredMove } : {}),
+        });
+      }
+      continue;
+    }
     const list = evolutionsByKey.get(fromKey) ?? [];
     list.push(mapEdgeToEvolution(target.name, condition));
     evolutionsByKey.set(fromKey, list);
@@ -368,12 +381,14 @@ function buildRomPokemon(dexdata, canonical, moveById) {
     const eggMoves = (mon.egg ?? []).map(moveName).filter(Boolean);
     const evolutionDetails = evolutionsByKey.get(mon.k) ?? [];
 
+    const requirement = formRequirements.get(mon.k) ?? {};
     const override = {
       dex: resolved.dex,
       species: resolved.name,
       slug: resolved.slug,
       romName: mon.n,
       ...(mon.tag ? { tag: mon.tag } : {}),
+      ...requirement,
       complete: { types, stats, abilities },
       learnsets: { levelUp, machines, eggMoves, replaceMachines: true },
       nextEvolutions: evolutionDetails.map((detail) => detail.target),
@@ -397,6 +412,7 @@ function buildRomPokemon(dexdata, canonical, moveById) {
         weight: baseRecord.weight ?? null,
         isMega: mon.tag === "Mega",
         isPrimal: mon.tag === "Primal",
+        ...requirement,
         romOnly: true,
       };
     }
@@ -416,6 +432,37 @@ function buildRomPokemon(dexdata, canonical, moveById) {
   }
 
   return { overrides, resolvedCount: byKey.size };
+}
+
+/**
+ * Objetos de cambio de forma que la base moderna no tiene (Charizardite G, …),
+ * con el mismo formato que items-canonical.json.
+ */
+export function buildRomFormItems(pokemonOverrides, modernItems) {
+  const knownNames = new Set(Object.values(modernItems).map((item) => item.name));
+  const items = {};
+  for (const override of Object.values(pokemonOverrides)) {
+    const itemName = override?.requiredItem;
+    if (!itemName || knownNames.has(itemName)) continue;
+    const baseName = override.entry?.baseSpecies ?? override.species.split("-")[0];
+    const slug = normalize(itemName);
+    const existing = items[slug];
+    const megaStone = { ...(existing?.megaStone ?? {}), [baseName]: override.species };
+    items[slug] = {
+      slug,
+      name: itemName,
+      category: "Mega Stones",
+      cost: null,
+      flingPower: null,
+      flingEffect: null,
+      consumable: false,
+      effect: `Si lo lleva ${baseName}, cambia a ${override.romName ?? override.species} en combate.`,
+      megaStone,
+      sprite: null,
+      romOnly: true,
+    };
+  }
+  return items;
 }
 
 /** Busca el nombre de especie de la app para un nombre que aparece en el HTML. */
@@ -822,6 +869,7 @@ async function main() {
   const canonical = await readJson(path.join(REFERENCE_DIR, "pokemon-canonical.json"), null);
   const modernMoves = await readJson(path.join(REFERENCE_DIR, "moves-canonical.json"), {});
   const modernAbilities = await readJson(path.join(REFERENCE_DIR, "abilities-canonical.json"), {});
+  const modernItems = await readJson(path.join(REFERENCE_DIR, "items-canonical.json"), {});
   if (!canonical) {
     throw new Error("Falta la base moderna: corre `pnpm fetch:bb2` primero.");
   }
@@ -868,6 +916,7 @@ async function main() {
 
   await writeJson(path.join(REFERENCE_DIR, "pokemon-overrides.json"), pokemonOverrides, { compact: true });
   await writeJson(path.join(REFERENCE_DIR, "ability-overrides.json"), buildAbilityOverrides(dexdata, modernAbilities));
+  await writeJson(path.join(REFERENCE_DIR, "rom-items.json"), buildRomFormItems(pokemonOverrides, modernItems));
   await writeJson(path.join(REFERENCE_DIR, "wild-areas.json"), wildAreas);
   await writeJson(path.join(REFERENCE_DIR, "gift-pokemon.json"), gifts);
   await writeJson(path.join(REFERENCE_DIR, "trade-pokemon.json"), []);

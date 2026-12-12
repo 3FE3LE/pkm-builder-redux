@@ -73,7 +73,12 @@ const FORM_TO_BASE = Object.fromEntries(
   ),
 ) as Record<string, string>;
 
-type FormIndexEntry = { name?: string; baseSpecies?: string | null; tag?: string | null };
+type FormIndexEntry = {
+  name?: string;
+  baseSpecies?: string | null;
+  tag?: string | null;
+  requiredItem?: string | null;
+};
 type FormIndex = Record<string, unknown>;
 
 const formGroupsCache = new WeakMap<FormIndex, Map<string, string[]>>();
@@ -149,4 +154,55 @@ export function getAvailableFormsForSpecies(species: string, pokemonIndex?: Form
   }
   const base = getBaseSpeciesName(species);
   return [...(FORM_FAMILIES[base as keyof typeof FORM_FAMILIES] ?? [base])];
+}
+
+/** Objeto que activa la forma (mega stone, orbe, memoria…), si la forma lo requiere. */
+export function getFormRequiredItem(species: string, pokemonIndex?: FormIndex | null) {
+  const entry = pokemonIndex?.[normalizeFormKey(species)] as FormIndexEntry | undefined;
+  return entry?.requiredItem || null;
+}
+
+/**
+ * Mantiene forma y objeto coherentes: una forma que depende de un objeto
+ * (megas, Gigamax de BB2, primigenias, memorias…) solo existe si lo lleva.
+ * - Elegir esa forma equipa su objeto.
+ * - Equipar el objeto cambia a su forma; quitarlo vuelve a la forma base.
+ * - Volver a una forma sin requisito suelta el objeto de la otra forma.
+ */
+export function reconcileHeldItemForm<T extends { species: string; item: string }>(
+  previous: T,
+  next: T,
+  pokemonIndex?: FormIndex | null,
+): T {
+  if (!hasModernForms(pokemonIndex) || !next.species) {
+    return next;
+  }
+  const itemForms = getAvailableFormsForSpecies(next.species, pokemonIndex)
+    .map((form) => ({ form, item: getFormRequiredItem(form, pokemonIndex) }))
+    .filter((entry): entry is { form: string; item: string } => Boolean(entry.item));
+  if (!itemForms.length) {
+    return next;
+  }
+
+  const required = getFormRequiredItem(next.species, pokemonIndex);
+  const sameFamily =
+    previous.species && getBaseSpeciesName(previous.species, pokemonIndex) === getBaseSpeciesName(next.species, pokemonIndex);
+
+  if (previous.species !== next.species && sameFamily) {
+    if (required) {
+      return next.item === required ? next : { ...next, item: required };
+    }
+    return itemForms.some((entry) => entry.item === next.item) ? { ...next, item: "" } : next;
+  }
+
+  if (previous.item !== next.item || previous.species !== next.species) {
+    const target = itemForms.find((entry) => entry.item === next.item)?.form;
+    if (target) {
+      return target === next.species ? next : { ...next, species: target };
+    }
+    if (required) {
+      return { ...next, species: getBaseSpeciesName(next.species, pokemonIndex) };
+    }
+  }
+  return next;
 }

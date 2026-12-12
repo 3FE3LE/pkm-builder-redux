@@ -20,7 +20,7 @@ import type { EditableMember } from "@/lib/builderStore";
 import { createEditable } from "@/lib/builderStore";
 import type { BattleWeather } from "@/lib/domain/battle";
 import type { EvolutionEligibility } from "@/lib/domain/evolutionEligibility";
-import { getAvailableFormsForSpecies, getBaseSpeciesName } from "@/lib/forms";
+import { getAvailableFormsForSpecies, getBaseSpeciesName, reconcileHeldItemForm } from "@/lib/forms";
 import { buildMemberLens } from "@/lib/domain/memberLens";
 import type { MemberRoleRecommendation } from "@/lib/domain/roleAnalysis";
 import { getTeamEditorTransitionName } from "@/lib/teamEditorViewTransition";
@@ -158,7 +158,7 @@ export function EditorPage({
   function updateEditorMember(
     updater: (current: EditableMember) => EditableMember,
   ) {
-    const next = updater(member);
+    const next = reconcileHeldItemForm(member, updater(member), pokemonIndex);
     const parsed = editableMemberSchema.safeParse(next);
     onChange(parsed.success ? parsed.data : next);
   }

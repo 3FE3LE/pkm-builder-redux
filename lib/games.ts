@@ -19,6 +19,8 @@ export type GameDataFiles = {
   movesCanonical: string;
   itemsCanonical: string;
   itemOverrides: string;
+  /** Objetos generados de la ROM que la base no trae (piedras de forma). */
+  romItems?: string;
   abilitiesCanonical: string;
   abilityOverrides: string;
 };
@@ -77,6 +79,7 @@ export const GAMES: Record<GameId, GameConfig> = {
       movesCanonical: "moves-canonical.json",
       itemsCanonical: "items-canonical.json",
       itemOverrides: "item-overrides.json",
+      romItems: "rom-items.json",
       abilitiesCanonical: "abilities-canonical.json",
       abilityOverrides: "ability-overrides.json",
     },
