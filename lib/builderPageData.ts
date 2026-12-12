@@ -12,6 +12,7 @@ import {
   getLocalSpeciesList,
 } from "@/lib/localDex";
 import { DEFAULT_GAME_ID, type GameId } from "@/lib/games";
+import { packPokemonIndex } from "@/lib/learnsetPack";
 import type { RemoteMove, RemotePokemon } from "@/lib/teamAnalysis";
 import { getRunProgression, getWorldData } from "@/lib/worldData";
 
@@ -36,6 +37,25 @@ function logDexServerPerf(
   });
 }
 
+const packedIndexCache = new WeakMap<object, ReturnType<typeof packPokemonIndex<Record<string, RemotePokemon>>>>();
+
+/**
+ * Índice del builder sin learnsets + learnsets empaquetados (ver lib/learnsetPack).
+ * Se calcula una vez por índice cargado, no por request.
+ */
+function getPackedPokemonIndex(game: GameId) {
+  const source = getLocalPokemonIndex(game) as Record<string, RemotePokemon>;
+  let packed = packedIndexCache.get(source);
+  if (!packed) {
+    const stripped = Object.fromEntries(
+      Object.entries(source).map(([key, entry]) => [key, stripPokemonDexNotes(entry)]),
+    ) as Record<string, RemotePokemon>;
+    packed = packPokemonIndex(stripped);
+    packedIndexCache.set(source, packed);
+  }
+  return { pokemonIndex: packed.pokemonIndex as Record<string, RemotePokemon>, learnsetPack: packed.learnsetPack };
+}
+
 export const getBuilderPageData = cache(function getBuilderPageData(game: GameId = DEFAULT_GAME_ID) {
   const docs = parseDocumentation(game) as ReturnType<typeof parseDocumentation> & {
     worldData: ReturnType<typeof getWorldData>;
@@ -54,12 +74,7 @@ export const getBuilderPageData = cache(function getBuilderPageData(game: GameId
       return [key, rest];
     }),
   ) as Record<string, RemotePokemon>;
-  const pokemonIndex = Object.fromEntries(
-    Object.entries(getLocalPokemonIndex(game) as Record<string, RemotePokemon>).map(([key, entry]) => [
-      key,
-      stripPokemonDexNotes(entry),
-    ]),
-  ) as Record<string, RemotePokemon>;
+  const { pokemonIndex, learnsetPack } = getPackedPokemonIndex(game);
   const speciesOptions = speciesCatalog.map((entry) => entry.name);
   const abilityCatalog = Object.values(
     getLocalAbilityIndex(game) as Record<string, { name: string; effect?: string }>,
@@ -73,6 +88,7 @@ export const getBuilderPageData = cache(function getBuilderPageData(game: GameId
 
   return {
     game,
+    learnsetPack,
     progression: getRunProgression(game),
     docs,
     speciesOptions,

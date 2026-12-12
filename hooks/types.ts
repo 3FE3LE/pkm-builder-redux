@@ -1,4 +1,5 @@
 import type { GameId } from "@/lib/games";
+import type { LearnsetPack } from "@/lib/learnsetPack";
 import type { RunProgression } from "@/lib/runEncounters";
 "use client";
 
@@ -21,6 +22,8 @@ export type BuilderDataProps = {
   moveIndex: Record<string, RemoteMove>;
   canonicalPokemonIndex: Record<string, RemotePokemon>;
   pokemonIndex: Record<string, RemotePokemon>;
+  /** Learnsets empaquetados aparte del índice (ver lib/learnsetPack); el provider los reintegra. */
+  learnsetPack?: LearnsetPack | null;
   abilityCatalog: { name: string; effect?: string }[];
   itemCatalog: {
     name: string;

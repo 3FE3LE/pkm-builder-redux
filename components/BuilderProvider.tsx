@@ -9,6 +9,7 @@ import {
 } from "@/components/BuilderController";
 import { ActiveGameProvider } from "@/components/providers/ActiveGameContext";
 import type { BuilderDataProps } from "@/hooks/types";
+import { unpackPokemonIndex } from "@/lib/learnsetPack";
 import { getRunEncounterCatalog } from "@/lib/runEncounters";
 
 type BuilderContextValue = BuilderController;
@@ -24,8 +25,16 @@ const EvolutionContext = createContext<BuilderContextValue["evolution"] | null>(
 
 export function BuilderProvider({
   children,
-  ...data
+  pokemonIndex: packedPokemonIndex,
+  learnsetPack,
+  ...rest
 }: BuilderDataProps & { children: ReactNode }) {
+  // Se reconstruye una sola vez por payload: los learnsets llegan aparte y compactos.
+  const pokemonIndex = useMemo(
+    () => unpackPokemonIndex(packedPokemonIndex, learnsetPack),
+    [packedPokemonIndex, learnsetPack],
+  );
+  const data: BuilderDataProps = { ...rest, pokemonIndex };
   const pathname = usePathname() ?? "";
   const isDexRoute = pathname.startsWith("/team/dex");
 
