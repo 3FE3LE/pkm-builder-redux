@@ -80,6 +80,8 @@ vi.mock("@/lib/runEncounters", () => ({
   getNextRelevantEncounter: () => null,
   mapEncounterOrderToMilestoneId: () => "floccesy",
   getFurthestMilestoneId: (current: string, upcoming: string | null) => upcoming ?? current,
+  getFurthestMilestoneIdIn: (_progression: unknown, current: string, upcoming: string | null) => upcoming ?? current,
+  getEncounterMilestoneId: () => "floccesy",
   getContextualSourceAreasForMilestone: () => [],
 }));
 

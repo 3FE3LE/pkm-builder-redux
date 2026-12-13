@@ -63,4 +63,31 @@ describe("pokemonTransfer", () => {
     }
     expect(imported.error).toContain("inválido");
   });
+
+  it("keeps the game inside the token so the right rules apply on import", () => {
+    const member: EditableMember = {
+      id: "member-2",
+      species: "Pikachu-Cosplay",
+      nickname: "Pikachu-Cosplay",
+      locked: false,
+      shiny: false,
+      level: 30,
+      gender: "female",
+      nature: "Timid",
+      ability: "Costar",
+      item: "Light Ball",
+      moves: ["Thunderbolt"],
+      ivs: { hp: 31, atk: 31, def: 31, spa: 31, spd: 31, spe: 31 },
+      evs: { hp: 0, atk: 0, def: 0, spa: 0, spd: 0, spe: 0 },
+    };
+
+    const bb2 = importPokemonFromHash(buildPokemonShareUrl(member, "bb2"));
+    const redux = importPokemonFromHash(exportPokemonToHash(member, "redux"));
+
+    expect(bb2.ok && bb2.game).toBe("bb2");
+    expect(bb2.ok && bb2.member.ability).toBe("Costar");
+    expect(redux.ok && redux.game).toBe("redux");
+    // Los tokens de Redux no cambian respecto al formato anterior (sin campo de juego).
+    expect(exportPokemonToHash(member, "redux")).toBe(exportPokemonToHash(member));
+  });
 });

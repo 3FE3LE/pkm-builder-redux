@@ -20,5 +20,6 @@ export {
   MiniPill,
   SpreadInput,
   StatBar,
+  StatScaleLegend,
   StatCard,
 } from "@/components/team/shared/StatWidgets";

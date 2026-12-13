@@ -291,7 +291,7 @@ const EVOLUTION_CONSTRAINT_OPTIONS: {
 }[] = [
   { key: "level", label: "Nivel", description: "Bloquea evoluciones que todavia no alcanzan el nivel requerido." },
   { key: "gender", label: "Sexo", description: "Respeta evoluciones macho/hembra cuando aplique." },
-  { key: "timeOfDay", label: "Hora del dia", description: "Usa la hora local del navegador para day y night." },
+  { key: "timeOfDay", label: "Hora del día", description: "Usa la hora local del navegador para distinguir día y noche." },
 ];
 
 const RECOMMENDATION_FILTER_OPTIONS: {

@@ -16,7 +16,7 @@ import {
   projectResolvedMemberForEvolution,
   shouldAutoPromptEvolution,
 } from "@/lib/domain/evolutionProjection";
-import { getAvailableFormsForSpecies } from "@/lib/forms";
+import { getAvailableFormsForSpecies, reconcileHeldItemForm } from "@/lib/forms";
 import type { ResolvedTeamMember } from "@/lib/teamAnalysis";
 
 import type { SpeciesCatalogEntry } from "@/components/team/editor/types";
@@ -88,7 +88,7 @@ export function useEditorMemberState({
 
   const currentLevel = Number(member.level ?? 1);
   const currentSpecies = String(member.species ?? "");
-  const formOptions = getAvailableFormsForSpecies(currentSpecies);
+  const formOptions = getAvailableFormsForSpecies(currentSpecies, pokemonIndex);
   const parsedValues = editableMemberSchema.safeParse(member);
   const issues = parsedValues.success ? [] : parsedValues.error.issues;
   const getIssue = (path: string) => issues.find((issue) => issue.path.join(".") === path)?.message;
@@ -135,7 +135,8 @@ export function useEditorMemberState({
   }
 
   function updateEditorMember(updater: (current: EditableMember) => EditableMember) {
-    const next = updater(member);
+    // Megas/Gigantamax: la forma y su objeto se mantienen sincronizados.
+    const next = reconcileHeldItemForm(member, updater(member), pokemonIndex);
     const nextLevel = Number(next.level ?? currentLevel);
     const speciesChanged = next.species !== member.species;
     const unlockedMoves =

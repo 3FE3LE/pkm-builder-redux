@@ -12,6 +12,7 @@ import {
   MiniPill,
   SpreadInput,
   StatBar,
+  StatScaleLegend,
 } from '@/components/team/UI';
 import { statKeys } from '@/lib/builderForm';
 import {
@@ -99,6 +100,7 @@ export function StatsSection({
   const previewStatModifiers = useMemo(
     () =>
       getStatModifiers({
+        species: String(member.species ?? ""),
         itemName: currentItem,
         itemEffect: previewItemDetails?.effect,
         abilityName: currentAbility,
@@ -111,6 +113,7 @@ export function StatsSection({
       currentAbility,
       currentItem,
       hasEvolution,
+      member.species,
       previewAbilityDetails?.effect,
       previewItemDetails?.effect,
       resolved?.resolvedTypes,
@@ -157,7 +160,7 @@ export function StatsSection({
           <MiniPill>BST {resolved.resolvedStats.bst}</MiniPill>
         ) : null}
       </div>
-      <div className="grid gap-3 lg:grid-cols-4 lg:items-start">
+      <div className="grid gap-3 lg:grid-cols-[auto_minmax(0,26rem)_auto] lg:items-start lg:justify-center lg:gap-10">
         <div className="lg:self-center">
           <p className={editorSectionTitleClassName}>IV 0-31</p>
           <div className={editorSpreadRowClassName}>
@@ -182,7 +185,7 @@ export function StatsSection({
             ))}
           </div>
         </div>
-        <div className="min-w-0 lg:col-span-2 lg:self-center">
+        <div className="mx-auto w-full min-w-0 max-w-[28rem] lg:self-center">
           {previewEffectiveStats && resolved?.resolvedStats ? (
             <EffectiveStatsRadar
               effectiveStats={previewEffectiveStats}
@@ -277,6 +280,7 @@ export function StatsSection({
                 value={previewSummaryStats?.spe ?? resolved.resolvedStats.spe}
                 max={160}
               />
+              <StatScaleLegend className="pt-1" />
             </div>
           </div>
         ) : null}

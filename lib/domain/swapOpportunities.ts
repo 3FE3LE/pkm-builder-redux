@@ -15,8 +15,10 @@ import { getTypeEffectiveness } from "@/lib/domain/typeChart";
 import type { RemoteMove, RemotePokemon, ResolvedTeamMember } from "@/lib/teamAnalysis";
 import {
   getContextualSourceAreasForMilestone,
+  getEncounterMilestoneId,
   type EncounterSeason,
   type RunEncounterDefinition,
+  type RunProgression,
 } from "@/lib/runEncounters";
 
 import {
@@ -83,6 +85,7 @@ export function buildSwapOpportunities({
   team,
   nextEncounter,
   milestoneId,
+  progression,
   pokemonByName,
   moveIndex,
   reduxBySpecies: _reduxBySpecies,
@@ -94,6 +97,7 @@ export function buildSwapOpportunities({
   team: Array<ResolvedTeamMember & { locked?: boolean }>;
   nextEncounter: RunEncounterDefinition | null;
   milestoneId?: string;
+  progression?: RunProgression | null;
   pokemonByName: Record<string, RemotePokemon | null | undefined>;
   moveIndex: Record<string, RemoteMove | null | undefined>;
   reduxBySpecies?: Record<
@@ -112,11 +116,13 @@ export function buildSwapOpportunities({
   if (!nextEncounter || !activeTeam.length) {
     return [];
   }
-  const checkpointId = milestoneId ?? inferCheckpointIdFromOrder(nextEncounter.order);
+  const checkpointId =
+    milestoneId ??
+    (progression ? getEncounterMilestoneId(nextEncounter, progression) : inferCheckpointIdFromOrder(nextEncounter.order));
 
   const candidatePool = collectCandidateSources({
     docs,
-    areas: getContextualSourceAreasForMilestone(checkpointId, season),
+    areas: getContextualSourceAreasForMilestone(checkpointId, progression, season),
     existingSpecies: new Set(activeTeam.map((member) => normalizeWords(member.species))),
     pokemonByName,
   });
@@ -124,7 +130,7 @@ export function buildSwapOpportunities({
     return [];
   }
 
-  const projectedLevel = inferProjectedLevel(activeTeam, checkpointId);
+  const projectedLevel = inferProjectedLevel(activeTeam, checkpointId, progression?.milestoneLevels);
   const uncoveredTypes = buildCoverageSummary(activeTeam)
     .filter((entry) => entry.multiplier <= 1)
     .map((entry) => entry.defenseType);

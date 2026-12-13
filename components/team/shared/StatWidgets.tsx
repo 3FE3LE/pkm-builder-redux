@@ -166,24 +166,6 @@ export function StatBar({
           style={{ width: `${width}%` }}
         />
       </div>
-      <div className={statWidgetLegendClassName}>
-        <span className="inline-flex items-center gap-1">
-          <span className="h-2 w-px bg-warning-mark-strong" />
-          60 malo
-        </span>
-        <span className="inline-flex items-center gap-1">
-          <span
-            className={clsx("h-2 w-px", statWidgetRegularLegendMarkerClassName)}
-          />
-          80 regular
-        </span>
-        <span className="inline-flex items-center gap-1">
-          <span
-            className={clsx("h-2 w-px", statWidgetGoodLegendMarkerClassName)}
-          />
-          100 bueno
-        </span>
-      </div>
     </div>
   );
 
@@ -192,6 +174,26 @@ export function StatBar({
   }
 
   return <ViewTransition name={transitionName}>{content}</ViewTransition>;
+}
+
+/** Leyenda de las marcas de StatBar: se muestra una vez por grupo de barras. */
+export function StatScaleLegend({ className }: { className?: string }) {
+  return (
+    <div className={clsx(statWidgetLegendClassName, "mt-0 flex-wrap", className)}>
+      <span className="inline-flex items-center gap-1">
+        <span className="h-2 w-px bg-warning-mark-strong" />
+        60 malo
+      </span>
+      <span className="inline-flex items-center gap-1">
+        <span className={clsx("h-2 w-px", statWidgetRegularLegendMarkerClassName)} />
+        80 regular
+      </span>
+      <span className="inline-flex items-center gap-1">
+        <span className={clsx("h-2 w-px", statWidgetGoodLegendMarkerClassName)} />
+        100 bueno
+      </span>
+    </div>
+  );
 }
 
 export function MiniPill({

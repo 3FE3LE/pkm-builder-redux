@@ -1,0 +1,1910 @@
+{
+  "adaptability": {
+    "slug": "adaptability",
+    "name": "Adaptability",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's same-type attack bonus (STAB) is 2 instead of 1.5."
+  },
+  "aerilate": {
+    "slug": "aerilate",
+    "name": "Aerilate",
+    "generation": "Generation V",
+    "effect": "This Pokemon's Normal-type moves become Flying type and have 1.2× power."
+  },
+  "aftermath": {
+    "slug": "aftermath",
+    "name": "Aftermath",
+    "generation": "Generation Iii",
+    "effect": "If this Pokemon is KOed with a contact move, that move's user loses 1/4 its max HP."
+  },
+  "air-lock": {
+    "slug": "air-lock",
+    "name": "Air Lock",
+    "generation": "Generation Iii",
+    "effect": "While this Pokemon is active, the effects of weather conditions are disabled."
+  },
+  "analytic": {
+    "slug": "analytic",
+    "name": "Analytic",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon's attacks have 1.3× power if it is the last to move in a turn."
+  },
+  "anger-point": {
+    "slug": "anger-point",
+    "name": "Anger Point",
+    "generation": "Generation Iii",
+    "effect": "If this Pokemon (not its substitute) takes a critical hit, its Attack is raised 12 stages."
+  },
+  "anger-shell": {
+    "slug": "anger-shell",
+    "name": "Anger Shell",
+    "generation": "Generation Viii",
+    "effect": "At 1/2 or less of this Pokemon's max HP: +1 Atk, Sp. Atk, Spe, and -1 Def, Sp. Def."
+  },
+  "anticipation": {
+    "slug": "anticipation",
+    "name": "Anticipation",
+    "generation": "Generation Iii",
+    "effect": "On switch-in, this Pokemon shudders if any foe has a supereffective or OHKO move."
+  },
+  "arena-trap": {
+    "slug": "arena-trap",
+    "name": "Arena Trap",
+    "generation": "Generation Iii",
+    "effect": "Prevents opposing Pokemon from choosing to switch out unless they are airborne."
+  },
+  "armor-tail": {
+    "slug": "armor-tail",
+    "name": "Armor Tail",
+    "generation": "Generation Viii",
+    "effect": "This Pokemon and its allies are protected from opposing priority moves."
+  },
+  "aroma-veil": {
+    "slug": "aroma-veil",
+    "name": "Aroma Veil",
+    "generation": "Generation V",
+    "effect": "Protects user/allies from Attract, Disable, Encore, Heal Block, Taunt, and Torment."
+  },
+  "as-one-(glastrier)": {
+    "slug": "as-one-(glastrier)",
+    "name": "As One (Glastrier)",
+    "generation": "Generation Vii",
+    "effect": "Combination of the Unnerve and Chilling Neigh Abilities."
+  },
+  "as-one-(spectrier)": {
+    "slug": "as-one-(spectrier)",
+    "name": "As One (Spectrier)",
+    "generation": "Generation Vii",
+    "effect": "Combination of the Unnerve and Grim Neigh Abilities."
+  },
+  "aura-break": {
+    "slug": "aura-break",
+    "name": "Aura Break",
+    "generation": "Generation V",
+    "effect": "While this Pokemon is active, the Dark Aura and Fairy Aura power modifier is 0.75×."
+  },
+  "aura-guard": {
+    "slug": "aura-guard",
+    "name": "Aura Guard",
+    "generation": "Generation Ix",
+    "effect": "This Pokemon receives 1/2 damage from contact moves."
+  },
+  "bad-dreams": {
+    "slug": "bad-dreams",
+    "name": "Bad Dreams",
+    "generation": "Generation Iii",
+    "effect": "Causes sleeping foes to lose 1/8 of their max HP at the end of each turn."
+  },
+  "ball-fetch": {
+    "slug": "ball-fetch",
+    "name": "Ball Fetch",
+    "generation": "Generation Vii",
+    "effect": "No competitive use."
+  },
+  "battery": {
+    "slug": "battery",
+    "name": "Battery",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon's allies have the power of their special attacks multiplied by 1.3."
+  },
+  "battle-armor": {
+    "slug": "battle-armor",
+    "name": "Battle Armor",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon cannot be struck by a critical hit."
+  },
+  "battle-bond": {
+    "slug": "battle-bond",
+    "name": "Battle Bond",
+    "generation": "Generation Vi",
+    "effect": "After KOing a Pokemon: raises Attack, Sp. Atk, Speed by 1 stage. Once per battle."
+  },
+  "beads-of-ruin": {
+    "slug": "beads-of-ruin",
+    "name": "Beads of Ruin",
+    "generation": "Generation Viii",
+    "effect": "Active Pokemon without this Ability have their Special Defense multiplied by 0.75."
+  },
+  "beast-boost": {
+    "slug": "beast-boost",
+    "name": "Beast Boost",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon's highest stat is raised by 1 if it attacks and KOes another Pokemon."
+  },
+  "berserk": {
+    "slug": "berserk",
+    "name": "Berserk",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon's Sp. Atk is raised by 1 when it reaches 1/2 or less of its max HP."
+  },
+  "big-pecks": {
+    "slug": "big-pecks",
+    "name": "Big Pecks",
+    "generation": "Generation Iv",
+    "effect": "Prevents other Pokemon from lowering this Pokemon's Defense stat stage."
+  },
+  "blaze": {
+    "slug": "blaze",
+    "name": "Blaze",
+    "generation": "Generation Iii",
+    "effect": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5× with Fire attacks."
+  },
+  "bulletproof": {
+    "slug": "bulletproof",
+    "name": "Bulletproof",
+    "generation": "Generation V",
+    "effect": "This Pokemon is immune to bullet moves."
+  },
+  "cheek-pouch": {
+    "slug": "cheek-pouch",
+    "name": "Cheek Pouch",
+    "generation": "Generation V",
+    "effect": "If this Pokemon eats a Berry, it restores 1/3 of its max HP after the Berry's effect."
+  },
+  "chilling-neigh": {
+    "slug": "chilling-neigh",
+    "name": "Chilling Neigh",
+    "generation": "Generation Vii",
+    "effect": "This Pokemon's Attack is raised by 1 stage if it attacks and KOes another Pokemon."
+  },
+  "chlorophyll": {
+    "slug": "chlorophyll",
+    "name": "Chlorophyll",
+    "generation": "Generation Iii",
+    "effect": "If Sun is active, this Pokemon's Speed is doubled."
+  },
+  "clear-body": {
+    "slug": "clear-body",
+    "name": "Clear Body",
+    "generation": "Generation Iii",
+    "effect": "Prevents other Pokemon from lowering this Pokemon's stat stages."
+  },
+  "cloud-nine": {
+    "slug": "cloud-nine",
+    "name": "Cloud Nine",
+    "generation": "Generation Iii",
+    "effect": "While this Pokemon is active, the effects of weather conditions are disabled."
+  },
+  "color-change": {
+    "slug": "color-change",
+    "name": "Color Change",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's type changes to the type of a move it's hit by, unless it has the type."
+  },
+  "comatose": {
+    "slug": "comatose",
+    "name": "Comatose",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon cannot be statused, and is considered to be asleep."
+  },
+  "commander": {
+    "slug": "commander",
+    "name": "Commander",
+    "generation": "Generation Viii",
+    "effect": "If ally is Dondozo: this Pokemon cannot act or be hit, +2 to all Dondozo's stats."
+  },
+  "competitive": {
+    "slug": "competitive",
+    "name": "Competitive",
+    "generation": "Generation V",
+    "effect": "This Pokemon's Sp. Atk is raised by 2 for each of its stats that is lowered by a foe."
+  },
+  "compound-eyes": {
+    "slug": "compound-eyes",
+    "name": "Compound Eyes",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's moves have their accuracy multiplied by 1.3."
+  },
+  "contrary": {
+    "slug": "contrary",
+    "name": "Contrary",
+    "generation": "Generation Iv",
+    "effect": "If this Pokemon has a stat stage raised it is lowered instead, and vice versa."
+  },
+  "corrosion": {
+    "slug": "corrosion",
+    "name": "Corrosion",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon can poison or badly poison a Pokemon regardless of its typing."
+  },
+  "costar": {
+    "slug": "costar",
+    "name": "Costar",
+    "generation": "Generation Viii",
+    "effect": "On switch-in, this Pokemon copies all of its ally's stat stage changes."
+  },
+  "cotton-down": {
+    "slug": "cotton-down",
+    "name": "Cotton Down",
+    "generation": "Generation Vii",
+    "effect": "If this Pokemon is hit, it lowers the Speed of all other Pokemon on the field 1 stage."
+  },
+  "cud-chew": {
+    "slug": "cud-chew",
+    "name": "Cud Chew",
+    "generation": "Generation Viii",
+    "effect": "If this Pokemon eats a Berry, it will eat that Berry again at the end of the next turn."
+  },
+  "curious-medicine": {
+    "slug": "curious-medicine",
+    "name": "Curious Medicine",
+    "generation": "Generation Vii",
+    "effect": "On switch-in, this Pokemon's allies have their stat stages reset to 0."
+  },
+  "cursed-body": {
+    "slug": "cursed-body",
+    "name": "Cursed Body",
+    "generation": "Generation Iv",
+    "effect": "If this Pokemon is hit by an attack, there is a 30% chance that move gets disabled."
+  },
+  "cute-charm": {
+    "slug": "cute-charm",
+    "name": "Cute Charm",
+    "generation": "Generation Iii",
+    "effect": "30% chance of infatuating Pokemon of the opposite gender if they make contact."
+  },
+  "damp": {
+    "slug": "damp",
+    "name": "Damp",
+    "generation": "Generation Iii",
+    "effect": "Prevents Explosion/Mind Blown/Misty Explosion/Self-Destruct/Aftermath while active."
+  },
+  "dancer": {
+    "slug": "dancer",
+    "name": "Dancer",
+    "generation": "Generation Vi",
+    "effect": "After another Pokemon uses a dance move, this Pokemon uses the same move."
+  },
+  "dark-aura": {
+    "slug": "dark-aura",
+    "name": "Dark Aura",
+    "generation": "Generation V",
+    "effect": "While this Pokemon is active, a Dark move used by any Pokemon has 1.33× power."
+  },
+  "dauntless-shield": {
+    "slug": "dauntless-shield",
+    "name": "Dauntless Shield",
+    "generation": "Generation Vii",
+    "effect": "On switch-in, this Pokemon's Defense is raised by 1 stage. Once per battle."
+  },
+  "dazzling": {
+    "slug": "dazzling",
+    "name": "Dazzling",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon and its allies are protected from opposing priority moves."
+  },
+  "defeatist": {
+    "slug": "defeatist",
+    "name": "Defeatist",
+    "generation": "Generation Iv",
+    "effect": "While this Pokemon has 1/2 or less of its max HP, its Attack and Sp. Atk are halved."
+  },
+  "defiant": {
+    "slug": "defiant",
+    "name": "Defiant",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon's Attack is raised by 2 for each of its stats that is lowered by a foe."
+  },
+  "delta-stream": {
+    "slug": "delta-stream",
+    "name": "Delta Stream",
+    "generation": "Generation V",
+    "effect": "On switch-in, strong winds begin until this Ability is not active in battle."
+  },
+  "desolate-land": {
+    "slug": "desolate-land",
+    "name": "Desolate Land",
+    "generation": "Generation V",
+    "effect": "On switch-in, extremely harsh sunlight begins until this Ability is not active in battle."
+  },
+  "disguise": {
+    "slug": "disguise",
+    "name": "Disguise",
+    "generation": "Generation Vi",
+    "effect": "(Mimikyu only) The first hit it takes is blocked, and it takes 1/8 HP damage instead."
+  },
+  "download": {
+    "slug": "download",
+    "name": "Download",
+    "generation": "Generation Iii",
+    "effect": "On switch-in, Attack or Sp. Atk is raised 1 stage based on the foes' weaker Defense."
+  },
+  "dragonize": {
+    "slug": "dragonize",
+    "name": "Dragonize",
+    "generation": "Generation Ix",
+    "effect": "This Pokemon's Normal-type moves become Dragon type and have 1.2× power."
+  },
+  "dragons-maw": {
+    "slug": "dragons-maw",
+    "name": "Dragon's Maw",
+    "generation": "Generation Vii",
+    "effect": "This Pokemon's offensive stat is multiplied by 1.5 while using a Dragon-type attack."
+  },
+  "drizzle": {
+    "slug": "drizzle",
+    "name": "Drizzle",
+    "generation": "Generation Iii",
+    "effect": "On switch-in, this Pokemon summons Rain."
+  },
+  "drought": {
+    "slug": "drought",
+    "name": "Drought",
+    "generation": "Generation Iii",
+    "effect": "On switch-in, this Pokemon summons Sun."
+  },
+  "dry-skin": {
+    "slug": "dry-skin",
+    "name": "Dry Skin",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon is healed 1/4 by Water, 1/8 by Rain; is hurt 1.25× by Fire, 1/8 by Sun."
+  },
+  "early-bird": {
+    "slug": "early-bird",
+    "name": "Early Bird",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's sleep counter drops by 2 instead of 1."
+  },
+  "earth-eater": {
+    "slug": "earth-eater",
+    "name": "Earth Eater",
+    "generation": "Generation Viii",
+    "effect": "This Pokemon heals 1/4 of its max HP when hit by Ground moves; Ground immunity."
+  },
+  "eelevate": {
+    "slug": "eelevate",
+    "name": "Eelevate",
+    "generation": "Generation Ix",
+    "effect": "This Pokemon is immune to Ground; +1 to highest stat if it KOes another Pokemon."
+  },
+  "effect-spore": {
+    "slug": "effect-spore",
+    "name": "Effect Spore",
+    "generation": "Generation Iii",
+    "effect": "30% chance of poison/paralysis/sleep on others making contact with this Pokemon."
+  },
+  "electric-surge": {
+    "slug": "electric-surge",
+    "name": "Electric Surge",
+    "generation": "Generation Vi",
+    "effect": "On switch-in, this Pokemon summons Electric Terrain."
+  },
+  "electromorphosis": {
+    "slug": "electromorphosis",
+    "name": "Electromorphosis",
+    "generation": "Generation Viii",
+    "effect": "This Pokemon gains the Charge effect when it takes a hit from an attack."
+  },
+  "embody-aspect-(cornerstone)": {
+    "slug": "embody-aspect-(cornerstone)",
+    "name": "Embody Aspect (Cornerstone)",
+    "generation": "Generation Viii",
+    "effect": "Terastallized Cornerstone Mask Ogerpon: On switch-in, Defense is raised by 1 stage."
+  },
+  "embody-aspect-(hearthflame)": {
+    "slug": "embody-aspect-(hearthflame)",
+    "name": "Embody Aspect (Hearthflame)",
+    "generation": "Generation Viii",
+    "effect": "Terastallized Hearthflame Mask Ogerpon: On switch-in, Attack is raised by 1 stage."
+  },
+  "embody-aspect-(teal)": {
+    "slug": "embody-aspect-(teal)",
+    "name": "Embody Aspect (Teal)",
+    "generation": "Generation Viii",
+    "effect": "Terastallized Teal Mask Ogerpon: On switch-in, Speed is raised by 1 stage."
+  },
+  "embody-aspect-(wellspring)": {
+    "slug": "embody-aspect-(wellspring)",
+    "name": "Embody Aspect (Wellspring)",
+    "generation": "Generation Viii",
+    "effect": "Terastallized Wellspring Mask Ogerpon: On switch-in, Special Defense is raised by 1 stage."
+  },
+  "emergency-exit": {
+    "slug": "emergency-exit",
+    "name": "Emergency Exit",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon switches out when it reaches 1/2 or less of its maximum HP."
+  },
+  "fairy-aura": {
+    "slug": "fairy-aura",
+    "name": "Fairy Aura",
+    "generation": "Generation V",
+    "effect": "While this Pokemon is active, a Fairy move used by any Pokemon has 1.33× power."
+  },
+  "filter": {
+    "slug": "filter",
+    "name": "Filter",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon receives 3/4 damage from supereffective attacks."
+  },
+  "fire-mane": {
+    "slug": "fire-mane",
+    "name": "Fire Mane",
+    "generation": "Generation Ix",
+    "effect": "This Pokemon's offensive stat is multiplied by 1.5 while using a Fire-type attack."
+  },
+  "flame-body": {
+    "slug": "flame-body",
+    "name": "Flame Body",
+    "generation": "Generation Iii",
+    "effect": "30% chance a Pokemon making contact with this Pokemon will be burned."
+  },
+  "flare-boost": {
+    "slug": "flare-boost",
+    "name": "Flare Boost",
+    "generation": "Generation Iv",
+    "effect": "While this Pokemon is burned, its special attacks have 1.5× power."
+  },
+  "flash-fire": {
+    "slug": "flash-fire",
+    "name": "Flash Fire",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's Fire attacks do 1.5× damage if hit by one Fire move; Fire immunity."
+  },
+  "flower-gift": {
+    "slug": "flower-gift",
+    "name": "Flower Gift",
+    "generation": "Generation Iii",
+    "effect": "If user is Cherrim and Sun is active, it and allies' Attack and Sp. Def are 1.5×."
+  },
+  "flower-veil": {
+    "slug": "flower-veil",
+    "name": "Flower Veil",
+    "generation": "Generation V",
+    "effect": "This side's Grass types can't have stats lowered or status inflicted by other Pokemon."
+  },
+  "fluffy": {
+    "slug": "fluffy",
+    "name": "Fluffy",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon takes 1/2 damage from contact moves, 2× damage from Fire moves."
+  },
+  "forecast": {
+    "slug": "forecast",
+    "name": "Forecast",
+    "generation": "Generation Iii",
+    "effect": "Castform's type changes to the current weather condition's type, except Sandstorm."
+  },
+  "forewarn": {
+    "slug": "forewarn",
+    "name": "Forewarn",
+    "generation": "Generation Iii",
+    "effect": "On switch-in, this Pokemon is alerted to the foes' move with the highest power."
+  },
+  "friend-guard": {
+    "slug": "friend-guard",
+    "name": "Friend Guard",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon's allies receive 3/4 damage from other Pokemon's attacks."
+  },
+  "frisk": {
+    "slug": "frisk",
+    "name": "Frisk",
+    "generation": "Generation Iii",
+    "effect": "On switch-in, this Pokemon identifies the held items of all opposing Pokemon."
+  },
+  "full-metal-body": {
+    "slug": "full-metal-body",
+    "name": "Full Metal Body",
+    "generation": "Generation Vi",
+    "effect": "Prevents other Pokemon from lowering this Pokemon's stat stages."
+  },
+  "fur-coat": {
+    "slug": "fur-coat",
+    "name": "Fur Coat",
+    "generation": "Generation V",
+    "effect": "This Pokemon's Defense is doubled."
+  },
+  "gale-wings": {
+    "slug": "gale-wings",
+    "name": "Gale Wings",
+    "generation": "Generation V",
+    "effect": "If this Pokemon is at full HP, its Flying-type moves have their priority increased by 1."
+  },
+  "galvanize": {
+    "slug": "galvanize",
+    "name": "Galvanize",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon's Normal-type moves become Electric type and have 1.2× power."
+  },
+  "gluttony": {
+    "slug": "gluttony",
+    "name": "Gluttony",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon eats Berries at 1/2 max HP or less instead of their usual 1/4 max HP."
+  },
+  "good-as-gold": {
+    "slug": "good-as-gold",
+    "name": "Good as Gold",
+    "generation": "Generation Viii",
+    "effect": "This Pokemon is immune to Status moves."
+  },
+  "gooey": {
+    "slug": "gooey",
+    "name": "Gooey",
+    "generation": "Generation V",
+    "effect": "Pokemon making contact with this Pokemon have their Speed lowered by 1 stage."
+  },
+  "gorilla-tactics": {
+    "slug": "gorilla-tactics",
+    "name": "Gorilla Tactics",
+    "generation": "Generation Vii",
+    "effect": "This Pokemon's Attack is 1.5×, but it can only select the first move it executes."
+  },
+  "grass-pelt": {
+    "slug": "grass-pelt",
+    "name": "Grass Pelt",
+    "generation": "Generation V",
+    "effect": "If Grassy Terrain is active, this Pokemon's Defense is multiplied by 1.5."
+  },
+  "grassy-surge": {
+    "slug": "grassy-surge",
+    "name": "Grassy Surge",
+    "generation": "Generation Vi",
+    "effect": "On switch-in, this Pokemon summons Grassy Terrain."
+  },
+  "grim-neigh": {
+    "slug": "grim-neigh",
+    "name": "Grim Neigh",
+    "generation": "Generation Vii",
+    "effect": "This Pokemon's Sp. Atk is raised by 1 stage if it attacks and KOes another Pokemon."
+  },
+  "guard-dog": {
+    "slug": "guard-dog",
+    "name": "Guard Dog",
+    "generation": "Generation Viii",
+    "effect": "Immune to Intimidate. Intimidated: +1 Attack. Cannot be forced to switch out."
+  },
+  "gulp-missile": {
+    "slug": "gulp-missile",
+    "name": "Gulp Missile",
+    "generation": "Generation Vii",
+    "effect": "When hit after Surf/Dive, attacker takes 1/4 max HP and -1 Defense or paralysis."
+  },
+  "guts": {
+    "slug": "guts",
+    "name": "Guts",
+    "generation": "Generation Iii",
+    "effect": "If this Pokemon is statused, its Attack is 1.5×; ignores burn halving physical damage."
+  },
+  "hadron-engine": {
+    "slug": "hadron-engine",
+    "name": "Hadron Engine",
+    "generation": "Generation Viii",
+    "effect": "On switch-in, summons Electric Terrain. During Electric Terrain, Sp. Atk is 1.3333×."
+  },
+  "harvest": {
+    "slug": "harvest",
+    "name": "Harvest",
+    "generation": "Generation Iv",
+    "effect": "If last item used is a Berry, 50% chance to restore it each end of turn. 100% in Sun."
+  },
+  "healer": {
+    "slug": "healer",
+    "name": "Healer",
+    "generation": "Generation Iv",
+    "effect": "30% chance this Pokemon's ally has its status cured at the end of each turn."
+  },
+  "heatproof": {
+    "slug": "heatproof",
+    "name": "Heatproof",
+    "generation": "Generation Iii",
+    "effect": "Fire damage against this Pokemon is dealt with 1/2 offensive stat; 1/2 burn damage."
+  },
+  "heavy-metal": {
+    "slug": "heavy-metal",
+    "name": "Heavy Metal",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon's weight is doubled."
+  },
+  "honey-gather": {
+    "slug": "honey-gather",
+    "name": "Honey Gather",
+    "generation": "Generation Iii",
+    "effect": "No competitive use."
+  },
+  "hospitality": {
+    "slug": "hospitality",
+    "name": "Hospitality",
+    "generation": "Generation Viii",
+    "effect": "On switch-in, this Pokemon restores 1/4 of its ally's maximum HP, rounded down."
+  },
+  "huge-power": {
+    "slug": "huge-power",
+    "name": "Huge Power",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's Attack is doubled."
+  },
+  "hunger-switch": {
+    "slug": "hunger-switch",
+    "name": "Hunger Switch",
+    "generation": "Generation Vii",
+    "effect": "If Morpeko, it changes between Full Belly and Hangry Mode at the end of each turn."
+  },
+  "hustle": {
+    "slug": "hustle",
+    "name": "Hustle",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's Attack is 1.5× and accuracy of its physical attacks is 0.8×."
+  },
+  "hydration": {
+    "slug": "hydration",
+    "name": "Hydration",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon has its status cured at the end of each turn if Rain is active."
+  },
+  "hyper-cutter": {
+    "slug": "hyper-cutter",
+    "name": "Hyper Cutter",
+    "generation": "Generation Iii",
+    "effect": "Prevents other Pokemon from lowering this Pokemon's Attack stat stage."
+  },
+  "ice-body": {
+    "slug": "ice-body",
+    "name": "Ice Body",
+    "generation": "Generation Iii",
+    "effect": "If Snow is active, this Pokemon heals 1/16 of its max HP each turn."
+  },
+  "ice-face": {
+    "slug": "ice-face",
+    "name": "Ice Face",
+    "generation": "Generation Vii",
+    "effect": "If Eiscue, the first physical hit it takes deals 0 damage. Effect is restored in Snow."
+  },
+  "ice-scales": {
+    "slug": "ice-scales",
+    "name": "Ice Scales",
+    "generation": "Generation Vii",
+    "effect": "This Pokemon receives 1/2 damage from special attacks."
+  },
+  "illuminate": {
+    "slug": "illuminate",
+    "name": "Illuminate",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's accuracy can't be lowered by others; ignores their evasiveness stat."
+  },
+  "illusion": {
+    "slug": "illusion",
+    "name": "Illusion",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon appears as the last Pokemon in the party until it takes direct damage."
+  },
+  "immunity": {
+    "slug": "immunity",
+    "name": "Immunity",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon cannot be poisoned. Gaining this Ability while poisoned cures it."
+  },
+  "imposter": {
+    "slug": "imposter",
+    "name": "Imposter",
+    "generation": "Generation Iv",
+    "effect": "On switch-in, this Pokemon Transforms into the opposing Pokemon that is facing it."
+  },
+  "infiltrator": {
+    "slug": "infiltrator",
+    "name": "Infiltrator",
+    "generation": "Generation Iv",
+    "effect": "Moves ignore substitutes and foe's Reflect/Light Screen/Safeguard/Mist/Aurora Veil."
+  },
+  "innards-out": {
+    "slug": "innards-out",
+    "name": "Innards Out",
+    "generation": "Generation Vi",
+    "effect": "If this Pokemon is KOed with a move, that move's user loses an equal amount of HP."
+  },
+  "inner-focus": {
+    "slug": "inner-focus",
+    "name": "Inner Focus",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon cannot be made to flinch. Immune to Intimidate."
+  },
+  "insomnia": {
+    "slug": "insomnia",
+    "name": "Insomnia",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon cannot fall asleep. Gaining this Ability while asleep cures it."
+  },
+  "intimidate": {
+    "slug": "intimidate",
+    "name": "Intimidate",
+    "generation": "Generation Iii",
+    "effect": "On switch-in, this Pokemon lowers the Attack of opponents by 1 stage."
+  },
+  "intrepid-sword": {
+    "slug": "intrepid-sword",
+    "name": "Intrepid Sword",
+    "generation": "Generation Vii",
+    "effect": "On switch-in, this Pokemon's Attack is raised by 1 stage. Once per battle."
+  },
+  "iron-barbs": {
+    "slug": "iron-barbs",
+    "name": "Iron Barbs",
+    "generation": "Generation Iv",
+    "effect": "Pokemon making contact with this Pokemon lose 1/8 of their max HP."
+  },
+  "iron-fist": {
+    "slug": "iron-fist",
+    "name": "Iron Fist",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's punch-based attacks have 1.2× power. Sucker Punch is not boosted."
+  },
+  "justified": {
+    "slug": "justified",
+    "name": "Justified",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon's Attack is raised by 1 stage after it is damaged by a Dark-type move."
+  },
+  "keen-eye": {
+    "slug": "keen-eye",
+    "name": "Keen Eye",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's accuracy can't be lowered by others; ignores their evasiveness stat."
+  },
+  "klutz": {
+    "slug": "klutz",
+    "name": "Klutz",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's held item has no effect, except Macho Brace. Fling cannot be used."
+  },
+  "leaf-guard": {
+    "slug": "leaf-guard",
+    "name": "Leaf Guard",
+    "generation": "Generation Iii",
+    "effect": "If Sun is active, this Pokemon cannot be statused and Rest will fail for it."
+  },
+  "levitate": {
+    "slug": "levitate",
+    "name": "Levitate",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon is immune to Ground; Gravity/Ingrain/Smack Down/Iron Ball nullify it."
+  },
+  "libero": {
+    "slug": "libero",
+    "name": "Libero",
+    "generation": "Generation Vii",
+    "effect": "This Pokemon's type changes to the type of the move it is using. Once per switch-in."
+  },
+  "light-metal": {
+    "slug": "light-metal",
+    "name": "Light Metal",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon's weight is halved."
+  },
+  "lightning-rod": {
+    "slug": "lightning-rod",
+    "name": "Lightning Rod",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon draws Electric moves to itself to raise Sp. Atk by 1; Electric immunity."
+  },
+  "limber": {
+    "slug": "limber",
+    "name": "Limber",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon cannot be paralyzed. Gaining this Ability while paralyzed cures it."
+  },
+  "lingering-aroma": {
+    "slug": "lingering-aroma",
+    "name": "Lingering Aroma",
+    "generation": "Generation Viii",
+    "effect": "Making contact with this Pokemon has the attacker's Ability become Lingering Aroma."
+  },
+  "liquid-ooze": {
+    "slug": "liquid-ooze",
+    "name": "Liquid Ooze",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon damages those draining HP from it for as much as they would heal."
+  },
+  "liquid-voice": {
+    "slug": "liquid-voice",
+    "name": "Liquid Voice",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon's sound-based moves become Water type."
+  },
+  "long-reach": {
+    "slug": "long-reach",
+    "name": "Long Reach",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon's attacks do not make contact with the target."
+  },
+  "magic-bounce": {
+    "slug": "magic-bounce",
+    "name": "Magic Bounce",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon blocks certain Status moves and bounces them back to the user."
+  },
+  "magic-guard": {
+    "slug": "magic-guard",
+    "name": "Magic Guard",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon can only be damaged by direct attacks."
+  },
+  "magician": {
+    "slug": "magician",
+    "name": "Magician",
+    "generation": "Generation V",
+    "effect": "If this Pokemon has no item, it steals the item off a Pokemon it hits with an attack."
+  },
+  "magma-armor": {
+    "slug": "magma-armor",
+    "name": "Magma Armor",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon cannot be frozen. Gaining this Ability while frozen cures it."
+  },
+  "magnet-pull": {
+    "slug": "magnet-pull",
+    "name": "Magnet Pull",
+    "generation": "Generation Iii",
+    "effect": "Prevents opposing Steel-type Pokemon from choosing to switch out."
+  },
+  "marvel-scale": {
+    "slug": "marvel-scale",
+    "name": "Marvel Scale",
+    "generation": "Generation Iii",
+    "effect": "If this Pokemon has a non-volatile status condition, its Defense is multiplied by 1.5."
+  },
+  "mega-launcher": {
+    "slug": "mega-launcher",
+    "name": "Mega Launcher",
+    "generation": "Generation V",
+    "effect": "This Pokemon's pulse moves have 1.5× power. Heal Pulse heals 3/4 target's max HP."
+  },
+  "mega-sol": {
+    "slug": "mega-sol",
+    "name": "Mega Sol",
+    "generation": "Generation Ix",
+    "effect": "This Pokemon's moves are used as if the effects of Sun were active."
+  },
+  "merciless": {
+    "slug": "merciless",
+    "name": "Merciless",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon's attacks are critical hits if the target is poisoned."
+  },
+  "mimicry": {
+    "slug": "mimicry",
+    "name": "Mimicry",
+    "generation": "Generation Vii",
+    "effect": "This Pokemon's types change to match the Terrain. Type reverts when Terrain ends."
+  },
+  "minds-eye": {
+    "slug": "minds-eye",
+    "name": "Mind's Eye",
+    "generation": "Generation Viii",
+    "effect": "Fighting, Normal moves hit Ghost. Accuracy can't be lowered, ignores evasiveness."
+  },
+  "minus": {
+    "slug": "minus",
+    "name": "Minus",
+    "generation": "Generation Iii",
+    "effect": "If an active ally has this Ability or the Plus Ability, this Pokemon's Sp. Atk is 1.5×."
+  },
+  "mirror-armor": {
+    "slug": "mirror-armor",
+    "name": "Mirror Armor",
+    "generation": "Generation Vii",
+    "effect": "If this Pokemon's stat stages would be lowered, the attacker's are lowered instead."
+  },
+  "misty-surge": {
+    "slug": "misty-surge",
+    "name": "Misty Surge",
+    "generation": "Generation Vi",
+    "effect": "On switch-in, this Pokemon summons Misty Terrain."
+  },
+  "mold-breaker": {
+    "slug": "mold-breaker",
+    "name": "Mold Breaker",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's moves and their effects ignore the Abilities of other Pokemon."
+  },
+  "moody": {
+    "slug": "moody",
+    "name": "Moody",
+    "generation": "Generation Iv",
+    "effect": "Boosts a random stat (except accuracy/evasion) +2 and another stat -1 every turn."
+  },
+  "motor-drive": {
+    "slug": "motor-drive",
+    "name": "Motor Drive",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's Speed is raised 1 stage if hit by an Electric move; Electric immunity."
+  },
+  "moxie": {
+    "slug": "moxie",
+    "name": "Moxie",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon's Attack is raised by 1 stage if it attacks and KOes another Pokemon."
+  },
+  "multiscale": {
+    "slug": "multiscale",
+    "name": "Multiscale",
+    "generation": "Generation Iv",
+    "effect": "If this Pokemon is at full HP, damage taken from attacks is halved."
+  },
+  "multitype": {
+    "slug": "multitype",
+    "name": "Multitype",
+    "generation": "Generation Iii",
+    "effect": "If this Pokemon is an Arceus, its type changes to match its held Plate."
+  },
+  "mummy": {
+    "slug": "mummy",
+    "name": "Mummy",
+    "generation": "Generation Iv",
+    "effect": "Pokemon making contact with this Pokemon have their Ability changed to Mummy."
+  },
+  "mycelium-might": {
+    "slug": "mycelium-might",
+    "name": "Mycelium Might",
+    "generation": "Generation Viii",
+    "effect": "This Pokemon's Status moves go last in their priority bracket and ignore Abilities."
+  },
+  "natural-cure": {
+    "slug": "natural-cure",
+    "name": "Natural Cure",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon has its non-volatile status condition cured when it switches out."
+  },
+  "neuroforce": {
+    "slug": "neuroforce",
+    "name": "Neuroforce",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon's attacks that are super effective against the target do 1.25× damage."
+  },
+  "neutralizing-gas": {
+    "slug": "neutralizing-gas",
+    "name": "Neutralizing Gas",
+    "generation": "Generation Vii",
+    "effect": "While this Pokemon is active, Abilities have no effect."
+  },
+  "no-guard": {
+    "slug": "no-guard",
+    "name": "No Guard",
+    "generation": "Generation Iii",
+    "effect": "Every move used by or against this Pokemon will always hit."
+  },
+  "normalize": {
+    "slug": "normalize",
+    "name": "Normalize",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's moves are changed to be Normal type and have 1.2× power."
+  },
+  "oblivious": {
+    "slug": "oblivious",
+    "name": "Oblivious",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon cannot be infatuated or taunted. Immune to Intimidate."
+  },
+  "opportunist": {
+    "slug": "opportunist",
+    "name": "Opportunist",
+    "generation": "Generation Viii",
+    "effect": "When an opposing Pokemon has a stat stage raised, this Pokemon copies the effect."
+  },
+  "orichalcum-pulse": {
+    "slug": "orichalcum-pulse",
+    "name": "Orichalcum Pulse",
+    "generation": "Generation Viii",
+    "effect": "On switch-in, summons Sun. During Sun, Attack is 1.3333×."
+  },
+  "overcoat": {
+    "slug": "overcoat",
+    "name": "Overcoat",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon is immune to powder moves, Sandstorm damage, and Effect Spore."
+  },
+  "overgrow": {
+    "slug": "overgrow",
+    "name": "Overgrow",
+    "generation": "Generation Iii",
+    "effect": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5× with Grass attacks."
+  },
+  "own-tempo": {
+    "slug": "own-tempo",
+    "name": "Own Tempo",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon cannot be confused. Immune to Intimidate."
+  },
+  "parental-bond": {
+    "slug": "parental-bond",
+    "name": "Parental Bond",
+    "generation": "Generation V",
+    "effect": "This Pokemon's damaging moves hit twice. The second hit has its damage quartered."
+  },
+  "pastel-veil": {
+    "slug": "pastel-veil",
+    "name": "Pastel Veil",
+    "generation": "Generation Vii",
+    "effect": "This Pokemon and its allies cannot be poisoned. On switch-in, cures poisoned allies."
+  },
+  "perish-body": {
+    "slug": "perish-body",
+    "name": "Perish Body",
+    "generation": "Generation Vii",
+    "effect": "Making contact with this Pokemon starts the Perish Song effect for it and the attacker."
+  },
+  "pickpocket": {
+    "slug": "pickpocket",
+    "name": "Pickpocket",
+    "generation": "Generation Iv",
+    "effect": "If this Pokemon has no item and is hit by a contact move, it steals the attacker's item."
+  },
+  "pickup": {
+    "slug": "pickup",
+    "name": "Pickup",
+    "generation": "Generation Iii",
+    "effect": "If this Pokemon has no item, it finds one used by an adjacent Pokemon this turn."
+  },
+  "piercing-drill": {
+    "slug": "piercing-drill",
+    "name": "Piercing Drill",
+    "generation": "Generation Ix",
+    "effect": "This Pokemon's contact moves ignore a target's protection and deal 1/4 the usual damage."
+  },
+  "pixilate": {
+    "slug": "pixilate",
+    "name": "Pixilate",
+    "generation": "Generation V",
+    "effect": "This Pokemon's Normal-type moves become Fairy type and have 1.2× power."
+  },
+  "plus": {
+    "slug": "plus",
+    "name": "Plus",
+    "generation": "Generation Iii",
+    "effect": "If an active ally has this Ability or the Minus Ability, this Pokemon's Sp. Atk is 1.5×."
+  },
+  "poison-heal": {
+    "slug": "poison-heal",
+    "name": "Poison Heal",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon is healed by 1/8 of its max HP each turn when poisoned; no HP loss."
+  },
+  "poison-point": {
+    "slug": "poison-point",
+    "name": "Poison Point",
+    "generation": "Generation Iii",
+    "effect": "30% chance a Pokemon making contact with this Pokemon will be poisoned."
+  },
+  "poison-puppeteer": {
+    "slug": "poison-puppeteer",
+    "name": "Poison Puppeteer",
+    "generation": "Generation Viii",
+    "effect": "Pecharunt: If this Pokemon poisons a target, the target also becomes confused."
+  },
+  "poison-touch": {
+    "slug": "poison-touch",
+    "name": "Poison Touch",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon's contact moves have a 30% chance of poisoning."
+  },
+  "power-construct": {
+    "slug": "power-construct",
+    "name": "Power Construct",
+    "generation": "Generation Vi",
+    "effect": "If Zygarde 10%/50%, changes to Complete if at 1/2 max HP or less at end of turn."
+  },
+  "power-of-alchemy": {
+    "slug": "power-of-alchemy",
+    "name": "Power of Alchemy",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon copies the Ability of an ally that faints."
+  },
+  "power-spot": {
+    "slug": "power-spot",
+    "name": "Power Spot",
+    "generation": "Generation Vii",
+    "effect": "This Pokemon's allies have the power of their moves multiplied by 1.3."
+  },
+  "prankster": {
+    "slug": "prankster",
+    "name": "Prankster",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon's Status moves have priority raised by 1, but Dark types are immune."
+  },
+  "pressure": {
+    "slug": "pressure",
+    "name": "Pressure",
+    "generation": "Generation Iii",
+    "effect": "If this Pokemon is the target of a foe's move, that move loses one additional PP."
+  },
+  "primordial-sea": {
+    "slug": "primordial-sea",
+    "name": "Primordial Sea",
+    "generation": "Generation V",
+    "effect": "On switch-in, heavy rain begins until this Ability is not active in battle."
+  },
+  "prism-armor": {
+    "slug": "prism-armor",
+    "name": "Prism Armor",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon receives 3/4 damage from supereffective attacks."
+  },
+  "propeller-tail": {
+    "slug": "propeller-tail",
+    "name": "Propeller Tail",
+    "generation": "Generation Vii",
+    "effect": "This Pokemon's moves cannot be redirected to a different target by any effect."
+  },
+  "protean": {
+    "slug": "protean",
+    "name": "Protean",
+    "generation": "Generation V",
+    "effect": "This Pokemon's type changes to the type of the move it is using. Once per switch-in."
+  },
+  "protosynthesis": {
+    "slug": "protosynthesis",
+    "name": "Protosynthesis",
+    "generation": "Generation Viii",
+    "effect": "Sun active or Booster Energy used: highest stat is 1.3×, or 1.5× if Speed."
+  },
+  "psychic-surge": {
+    "slug": "psychic-surge",
+    "name": "Psychic Surge",
+    "generation": "Generation Vi",
+    "effect": "On switch-in, this Pokemon summons Psychic Terrain."
+  },
+  "punk-rock": {
+    "slug": "punk-rock",
+    "name": "Punk Rock",
+    "generation": "Generation Vii",
+    "effect": "This Pokemon receives 1/2 damage from sound moves. Its own have 1.3× power."
+  },
+  "pure-power": {
+    "slug": "pure-power",
+    "name": "Pure Power",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's Attack is doubled."
+  },
+  "purifying-salt": {
+    "slug": "purifying-salt",
+    "name": "Purifying Salt",
+    "generation": "Generation Viii",
+    "effect": "Ghost damage to this Pokemon dealt with a halved offensive stat; can't be statused."
+  },
+  "quark-drive": {
+    "slug": "quark-drive",
+    "name": "Quark Drive",
+    "generation": "Generation Viii",
+    "effect": "Electric Terrain active or Booster Energy used: highest stat is 1.3×, or 1.5× if Speed."
+  },
+  "queenly-majesty": {
+    "slug": "queenly-majesty",
+    "name": "Queenly Majesty",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon and its allies are protected from opposing priority moves."
+  },
+  "quick-draw": {
+    "slug": "quick-draw",
+    "name": "Quick Draw",
+    "generation": "Generation Vii",
+    "effect": "This Pokemon has a 30% chance to move first in its priority bracket with attacking moves."
+  },
+  "quick-feet": {
+    "slug": "quick-feet",
+    "name": "Quick Feet",
+    "generation": "Generation Iii",
+    "effect": "If this Pokemon is statused, its Speed is 1.5×; ignores Speed drop from paralysis."
+  },
+  "rain-dish": {
+    "slug": "rain-dish",
+    "name": "Rain Dish",
+    "generation": "Generation Iii",
+    "effect": "If Rain is active, this Pokemon heals 1/16 of its max HP each turn."
+  },
+  "rattled": {
+    "slug": "rattled",
+    "name": "Rattled",
+    "generation": "Generation Iv",
+    "effect": "Speed is raised 1 stage if hit by a Bug-, Dark-, or Ghost-type attack, or Intimidated."
+  },
+  "receiver": {
+    "slug": "receiver",
+    "name": "Receiver",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon copies the Ability of an ally that faints."
+  },
+  "reckless": {
+    "slug": "reckless",
+    "name": "Reckless",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's attacks with recoil or crash damage have 1.2× power; not Struggle."
+  },
+  "refrigerate": {
+    "slug": "refrigerate",
+    "name": "Refrigerate",
+    "generation": "Generation V",
+    "effect": "This Pokemon's Normal-type moves become Ice type and have 1.2× power."
+  },
+  "regenerator": {
+    "slug": "regenerator",
+    "name": "Regenerator",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon restores 1/3 of its maximum HP, rounded down, when it switches out."
+  },
+  "ripen": {
+    "slug": "ripen",
+    "name": "Ripen",
+    "generation": "Generation Vii",
+    "effect": "When this Pokemon eats certain Berries, the effects are doubled."
+  },
+  "rivalry": {
+    "slug": "rivalry",
+    "name": "Rivalry",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's attacks do 1.25× on same gender targets; 0.75× on opposite gender."
+  },
+  "rks-system": {
+    "slug": "rks-system",
+    "name": "RKS System",
+    "generation": "Generation Vi",
+    "effect": "If this Pokemon is a Silvally, its type changes to match its held Memory."
+  },
+  "rock-head": {
+    "slug": "rock-head",
+    "name": "Rock Head",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon does not take recoil damage besides Struggle/Life Orb/crash damage."
+  },
+  "rocky-payload": {
+    "slug": "rocky-payload",
+    "name": "Rocky Payload",
+    "generation": "Generation Viii",
+    "effect": "This Pokemon's offensive stat is multiplied by 1.5 while using a Rock-type attack."
+  },
+  "rough-skin": {
+    "slug": "rough-skin",
+    "name": "Rough Skin",
+    "generation": "Generation Iii",
+    "effect": "Pokemon making contact with this Pokemon lose 1/8 of their max HP."
+  },
+  "run-away": {
+    "slug": "run-away",
+    "name": "Run Away",
+    "generation": "Generation Iii",
+    "effect": "No competitive use."
+  },
+  "sand-force": {
+    "slug": "sand-force",
+    "name": "Sand Force",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon's Ground/Rock/Steel attacks do 1.3× in Sandstorm; immunity to it."
+  },
+  "sand-rush": {
+    "slug": "sand-rush",
+    "name": "Sand Rush",
+    "generation": "Generation Iv",
+    "effect": "If Sandstorm is active, this Pokemon's Speed is doubled; immunity to Sandstorm."
+  },
+  "sand-spit": {
+    "slug": "sand-spit",
+    "name": "Sand Spit",
+    "generation": "Generation Vii",
+    "effect": "When this Pokemon is hit by an attack, the effect of Sandstorm begins."
+  },
+  "sand-stream": {
+    "slug": "sand-stream",
+    "name": "Sand Stream",
+    "generation": "Generation Iii",
+    "effect": "On switch-in, this Pokemon summons Sandstorm."
+  },
+  "sand-veil": {
+    "slug": "sand-veil",
+    "name": "Sand Veil",
+    "generation": "Generation Iii",
+    "effect": "If Sandstorm is active, this Pokemon's evasiveness is 1.25×; immunity to Sandstorm."
+  },
+  "sap-sipper": {
+    "slug": "sap-sipper",
+    "name": "Sap Sipper",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon's Attack is raised 1 stage if hit by a Grass move; Grass immunity."
+  },
+  "schooling": {
+    "slug": "schooling",
+    "name": "Schooling",
+    "generation": "Generation Vi",
+    "effect": "If user is Wishiwashi, changes to School Form if it has > 1/4 max HP, else Solo Form."
+  },
+  "scrappy": {
+    "slug": "scrappy",
+    "name": "Scrappy",
+    "generation": "Generation Iii",
+    "effect": "Fighting, Normal moves hit Ghost. Immune to Intimidate."
+  },
+  "screen-cleaner": {
+    "slug": "screen-cleaner",
+    "name": "Screen Cleaner",
+    "generation": "Generation Vii",
+    "effect": "On switch-in, the effects of Aurora Veil, Light Screen, and Reflect end for both sides."
+  },
+  "seed-sower": {
+    "slug": "seed-sower",
+    "name": "Seed Sower",
+    "generation": "Generation Viii",
+    "effect": "When this Pokemon is hit by an attack, the effect of Grassy Terrain begins."
+  },
+  "serene-grace": {
+    "slug": "serene-grace",
+    "name": "Serene Grace",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's moves have their secondary effect chance doubled."
+  },
+  "shadow-shield": {
+    "slug": "shadow-shield",
+    "name": "Shadow Shield",
+    "generation": "Generation Vi",
+    "effect": "If this Pokemon is at full HP, damage taken from attacks is halved."
+  },
+  "shadow-tag": {
+    "slug": "shadow-tag",
+    "name": "Shadow Tag",
+    "generation": "Generation Iii",
+    "effect": "Prevents foes from choosing to switch unless they also have this Ability."
+  },
+  "sharpness": {
+    "slug": "sharpness",
+    "name": "Sharpness",
+    "generation": "Generation Viii",
+    "effect": "This Pokemon's slicing moves have their power multiplied by 1.5."
+  },
+  "shed-skin": {
+    "slug": "shed-skin",
+    "name": "Shed Skin",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon has a 33% chance to have its status cured at the end of each turn."
+  },
+  "sheer-force": {
+    "slug": "sheer-force",
+    "name": "Sheer Force",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon's attacks with secondary effects have 1.3× power; nullifies the effects."
+  },
+  "shell-armor": {
+    "slug": "shell-armor",
+    "name": "Shell Armor",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon cannot be struck by a critical hit."
+  },
+  "shield-dust": {
+    "slug": "shield-dust",
+    "name": "Shield Dust",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon is not affected by the secondary effect of another Pokemon's attack."
+  },
+  "shields-down": {
+    "slug": "shields-down",
+    "name": "Shields Down",
+    "generation": "Generation Vi",
+    "effect": "If Minior, switch-in/end of turn it changes to Core at 1/2 max HP or less, else Meteor."
+  },
+  "simple": {
+    "slug": "simple",
+    "name": "Simple",
+    "generation": "Generation Iii",
+    "effect": "When one of this Pokemon's stat stages is raised or lowered, the amount is doubled."
+  },
+  "skill-link": {
+    "slug": "skill-link",
+    "name": "Skill Link",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's multi-hit attacks always hit the maximum number of times."
+  },
+  "slow-start": {
+    "slug": "slow-start",
+    "name": "Slow Start",
+    "generation": "Generation Iii",
+    "effect": "On switch-in, this Pokemon's Attack and Speed are halved for 5 turns."
+  },
+  "slush-rush": {
+    "slug": "slush-rush",
+    "name": "Slush Rush",
+    "generation": "Generation Vi",
+    "effect": "If Snow is active, this Pokemon's Speed is doubled."
+  },
+  "sniper": {
+    "slug": "sniper",
+    "name": "Sniper",
+    "generation": "Generation Iii",
+    "effect": "If this Pokemon strikes with a critical hit, the damage is multiplied by 1.5."
+  },
+  "snow-cloak": {
+    "slug": "snow-cloak",
+    "name": "Snow Cloak",
+    "generation": "Generation Iii",
+    "effect": "If Snow is active, this Pokemon's evasiveness is 1.25×."
+  },
+  "snow-warning": {
+    "slug": "snow-warning",
+    "name": "Snow Warning",
+    "generation": "Generation Iii",
+    "effect": "On switch-in, this Pokemon summons Snow."
+  },
+  "solar-power": {
+    "slug": "solar-power",
+    "name": "Solar Power",
+    "generation": "Generation Iii",
+    "effect": "If Sun is active, this Pokemon's Sp. Atk is 1.5×; loses 1/8 max HP per turn."
+  },
+  "solid-rock": {
+    "slug": "solid-rock",
+    "name": "Solid Rock",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon receives 3/4 damage from supereffective attacks."
+  },
+  "soul-heart": {
+    "slug": "soul-heart",
+    "name": "Soul-Heart",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon's Special Attack is raised by 1 stage when another Pokemon faints."
+  },
+  "soundproof": {
+    "slug": "soundproof",
+    "name": "Soundproof",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon is immune to sound-based moves, unless it used the move."
+  },
+  "special-order": {
+    "slug": "special-order",
+    "name": "Special Order",
+    "generation": "Generation Ix",
+    "effect": "On switch-in, this Pokemon's Sp. Atk is raised by 1 stage."
+  },
+  "speed-boost": {
+    "slug": "speed-boost",
+    "name": "Speed Boost",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's Speed is raised 1 stage at the end of each full turn on the field."
+  },
+  "spicy-spray": {
+    "slug": "spicy-spray",
+    "name": "Spicy Spray",
+    "generation": "Generation Ix",
+    "effect": "If this Pokemon is hit by an attack, the attacker becomes burned."
+  },
+  "stakeout": {
+    "slug": "stakeout",
+    "name": "Stakeout",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon's offensive stat is doubled against a target that switched in this turn."
+  },
+  "stall": {
+    "slug": "stall",
+    "name": "Stall",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon moves last among Pokemon using the same or greater priority moves."
+  },
+  "stalwart": {
+    "slug": "stalwart",
+    "name": "Stalwart",
+    "generation": "Generation Vii",
+    "effect": "This Pokemon's moves cannot be redirected to a different target by any effect."
+  },
+  "stamina": {
+    "slug": "stamina",
+    "name": "Stamina",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon's Defense is raised by 1 stage after it is damaged by a move."
+  },
+  "stance-change": {
+    "slug": "stance-change",
+    "name": "Stance Change",
+    "generation": "Generation V",
+    "effect": "If Aegislash, changes Forme to Blade before attacks and Shield before King's Shield."
+  },
+  "static": {
+    "slug": "static",
+    "name": "Static",
+    "generation": "Generation Iii",
+    "effect": "30% chance a Pokemon making contact with this Pokemon will be paralyzed."
+  },
+  "steadfast": {
+    "slug": "steadfast",
+    "name": "Steadfast",
+    "generation": "Generation Iii",
+    "effect": "If this Pokemon flinches, its Speed is raised by 1 stage."
+  },
+  "steam-engine": {
+    "slug": "steam-engine",
+    "name": "Steam Engine",
+    "generation": "Generation Vii",
+    "effect": "This Pokemon's Speed is raised by 6 stages after it is damaged by Fire/Water moves."
+  },
+  "steelworker": {
+    "slug": "steelworker",
+    "name": "Steelworker",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon's offensive stat is multiplied by 1.5 while using a Steel-type attack."
+  },
+  "steely-spirit": {
+    "slug": "steely-spirit",
+    "name": "Steely Spirit",
+    "generation": "Generation Vii",
+    "effect": "This Pokemon and its allies' Steel-type moves have their power multiplied by 1.5."
+  },
+  "stench": {
+    "slug": "stench",
+    "name": "Stench",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's attacks without a chance to flinch gain a 10% chance to flinch."
+  },
+  "sticky-hold": {
+    "slug": "sticky-hold",
+    "name": "Sticky Hold",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon cannot lose its held item due to another Pokemon's Ability or attack."
+  },
+  "storm-drain": {
+    "slug": "storm-drain",
+    "name": "Storm Drain",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon draws Water moves to itself to raise Sp. Atk by 1; Water immunity."
+  },
+  "strong-jaw": {
+    "slug": "strong-jaw",
+    "name": "Strong Jaw",
+    "generation": "Generation V",
+    "effect": "This Pokemon's bite-based attacks have 1.5× power. Bug Bite is not boosted."
+  },
+  "sturdy": {
+    "slug": "sturdy",
+    "name": "Sturdy",
+    "generation": "Generation Iii",
+    "effect": "If this Pokemon is at full HP, it survives one hit with at least 1 HP. Immune to OHKO."
+  },
+  "suction-cups": {
+    "slug": "suction-cups",
+    "name": "Suction Cups",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon cannot be forced to switch out by another Pokemon's attack or item."
+  },
+  "super-luck": {
+    "slug": "super-luck",
+    "name": "Super Luck",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's critical hit ratio is raised by 1 stage."
+  },
+  "supersweet-syrup": {
+    "slug": "supersweet-syrup",
+    "name": "Supersweet Syrup",
+    "generation": "Generation Viii",
+    "effect": "On switch-in, this Pokemon lowers the evasiveness of opponents 1 stage. Once per battle."
+  },
+  "supreme-overlord": {
+    "slug": "supreme-overlord",
+    "name": "Supreme Overlord",
+    "generation": "Generation Viii",
+    "effect": "This Pokemon's moves have 10% more power for each fainted ally, up to 5 allies."
+  },
+  "surge-surfer": {
+    "slug": "surge-surfer",
+    "name": "Surge Surfer",
+    "generation": "Generation Vi",
+    "effect": "If Electric Terrain is active, this Pokemon's Speed is doubled."
+  },
+  "swarm": {
+    "slug": "swarm",
+    "name": "Swarm",
+    "generation": "Generation Iii",
+    "effect": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5× with Bug attacks."
+  },
+  "sweet-veil": {
+    "slug": "sweet-veil",
+    "name": "Sweet Veil",
+    "generation": "Generation V",
+    "effect": "This Pokemon and its allies cannot fall asleep; those already asleep do not wake up."
+  },
+  "swift-swim": {
+    "slug": "swift-swim",
+    "name": "Swift Swim",
+    "generation": "Generation Iii",
+    "effect": "If Rain is active, this Pokemon's Speed is doubled."
+  },
+  "sword-of-ruin": {
+    "slug": "sword-of-ruin",
+    "name": "Sword of Ruin",
+    "generation": "Generation Viii",
+    "effect": "Active Pokemon without this Ability have their Defense multiplied by 0.75."
+  },
+  "symbiosis": {
+    "slug": "symbiosis",
+    "name": "Symbiosis",
+    "generation": "Generation V",
+    "effect": "If an ally uses its item, this Pokemon gives its item to that ally immediately."
+  },
+  "synchronize": {
+    "slug": "synchronize",
+    "name": "Synchronize",
+    "generation": "Generation Iii",
+    "effect": "If another Pokemon burns/poisons/paralyzes this Pokemon, it also gets that status."
+  },
+  "tablets-of-ruin": {
+    "slug": "tablets-of-ruin",
+    "name": "Tablets of Ruin",
+    "generation": "Generation Viii",
+    "effect": "Active Pokemon without this Ability have their Attack multiplied by 0.75."
+  },
+  "tangled-feet": {
+    "slug": "tangled-feet",
+    "name": "Tangled Feet",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's evasiveness is doubled as long as it is confused."
+  },
+  "tangling-hair": {
+    "slug": "tangling-hair",
+    "name": "Tangling Hair",
+    "generation": "Generation Vi",
+    "effect": "Pokemon making contact with this Pokemon have their Speed lowered by 1 stage."
+  },
+  "technician": {
+    "slug": "technician",
+    "name": "Technician",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's moves of 60 power or less have 1.5× power, including Struggle."
+  },
+  "telepathy": {
+    "slug": "telepathy",
+    "name": "Telepathy",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon does not take damage from attacks made by its allies."
+  },
+  "tera-shell": {
+    "slug": "tera-shell",
+    "name": "Tera Shell",
+    "generation": "Generation Viii",
+    "effect": "Terapagos: If full HP, attacks taken have 0.5× effectiveness unless naturally immune."
+  },
+  "tera-shift": {
+    "slug": "tera-shift",
+    "name": "Tera Shift",
+    "generation": "Generation Viii",
+    "effect": "If this Pokemon is a Terapagos, it transforms into its Terastal Form on entry."
+  },
+  "teraform-zero": {
+    "slug": "teraform-zero",
+    "name": "Teraform Zero",
+    "generation": "Generation Viii",
+    "effect": "Terapagos: Terastallizing ends the effects of weather and terrain. Once per battle."
+  },
+  "teravolt": {
+    "slug": "teravolt",
+    "name": "Teravolt",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon's moves and their effects ignore the Abilities of other Pokemon."
+  },
+  "thermal-exchange": {
+    "slug": "thermal-exchange",
+    "name": "Thermal Exchange",
+    "generation": "Generation Viii",
+    "effect": "This Pokemon's Attack is raised by 1 when damaged by Fire moves; can't be burned."
+  },
+  "thick-fat": {
+    "slug": "thick-fat",
+    "name": "Thick Fat",
+    "generation": "Generation Iii",
+    "effect": "Fire-/Ice-type moves against this Pokemon deal damage with a halved offensive stat."
+  },
+  "tinted-lens": {
+    "slug": "tinted-lens",
+    "name": "Tinted Lens",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon's attacks that are not very effective on a target deal double damage."
+  },
+  "torrent": {
+    "slug": "torrent",
+    "name": "Torrent",
+    "generation": "Generation Iii",
+    "effect": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5× with Water attacks."
+  },
+  "tough-claws": {
+    "slug": "tough-claws",
+    "name": "Tough Claws",
+    "generation": "Generation V",
+    "effect": "This Pokemon's contact moves have their power multiplied by 1.3."
+  },
+  "toxic-boost": {
+    "slug": "toxic-boost",
+    "name": "Toxic Boost",
+    "generation": "Generation Iv",
+    "effect": "While this Pokemon is poisoned, its physical attacks have 1.5× power."
+  },
+  "toxic-chain": {
+    "slug": "toxic-chain",
+    "name": "Toxic Chain",
+    "generation": "Generation Viii",
+    "effect": "This Pokemon's attacks have a 30% chance of badly poisoning."
+  },
+  "toxic-debris": {
+    "slug": "toxic-debris",
+    "name": "Toxic Debris",
+    "generation": "Generation Viii",
+    "effect": "If this Pokemon is hit by a physical attack, Toxic Spikes are set on the opposing side."
+  },
+  "trace": {
+    "slug": "trace",
+    "name": "Trace",
+    "generation": "Generation Iii",
+    "effect": "On switch-in, or when it can, this Pokemon copies a random adjacent foe's Ability."
+  },
+  "transistor": {
+    "slug": "transistor",
+    "name": "Transistor",
+    "generation": "Generation Vii",
+    "effect": "This Pokemon's offensive stat is multiplied by 1.3 while using an Electric-type attack."
+  },
+  "triage": {
+    "slug": "triage",
+    "name": "Triage",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon's healing moves have their priority increased by 3."
+  },
+  "truant": {
+    "slug": "truant",
+    "name": "Truant",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon skips every other turn instead of using a move."
+  },
+  "turboblaze": {
+    "slug": "turboblaze",
+    "name": "Turboblaze",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon's moves and their effects ignore the Abilities of other Pokemon."
+  },
+  "unaware": {
+    "slug": "unaware",
+    "name": "Unaware",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon ignores other Pokemon's stat stages when taking or doing damage."
+  },
+  "unburden": {
+    "slug": "unburden",
+    "name": "Unburden",
+    "generation": "Generation Iii",
+    "effect": "Speed is doubled on held item loss; boost is lost if it switches, gets new item/Ability."
+  },
+  "unnerve": {
+    "slug": "unnerve",
+    "name": "Unnerve",
+    "generation": "Generation Iv",
+    "effect": "While this Pokemon is active, it prevents opposing Pokemon from using their Berries."
+  },
+  "unseen-fist": {
+    "slug": "unseen-fist",
+    "name": "Unseen Fist",
+    "generation": "Generation Vii",
+    "effect": "This Pokemon's contact moves ignore the target's protection, except Max Guard."
+  },
+  "vessel-of-ruin": {
+    "slug": "vessel-of-ruin",
+    "name": "Vessel of Ruin",
+    "generation": "Generation Viii",
+    "effect": "Active Pokemon without this Ability have their Special Attack multiplied by 0.75."
+  },
+  "victory-star": {
+    "slug": "victory-star",
+    "name": "Victory Star",
+    "generation": "Generation Iv",
+    "effect": "This Pokemon and its allies' moves have their accuracy multiplied by 1.1."
+  },
+  "vital-spirit": {
+    "slug": "vital-spirit",
+    "name": "Vital Spirit",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon cannot fall asleep. Gaining this Ability while asleep cures it."
+  },
+  "volt-absorb": {
+    "slug": "volt-absorb",
+    "name": "Volt Absorb",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon heals 1/4 of its max HP when hit by Electric moves; Electric immunity."
+  },
+  "wandering-spirit": {
+    "slug": "wandering-spirit",
+    "name": "Wandering Spirit",
+    "generation": "Generation Vii",
+    "effect": "Pokemon making contact with this Pokemon have their Ability swapped with this one."
+  },
+  "water-absorb": {
+    "slug": "water-absorb",
+    "name": "Water Absorb",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon heals 1/4 of its max HP when hit by Water moves; Water immunity."
+  },
+  "water-bubble": {
+    "slug": "water-bubble",
+    "name": "Water Bubble",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon's Water power is 2×; it can't be burned; Fire power against it is halved."
+  },
+  "water-compaction": {
+    "slug": "water-compaction",
+    "name": "Water Compaction",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon's Defense is raised 2 stages after it is damaged by a Water-type move."
+  },
+  "water-veil": {
+    "slug": "water-veil",
+    "name": "Water Veil",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon cannot be burned. Gaining this Ability while burned cures it."
+  },
+  "weak-armor": {
+    "slug": "weak-armor",
+    "name": "Weak Armor",
+    "generation": "Generation Iv",
+    "effect": "If a physical attack hits this Pokemon, Defense is lowered by 1, Speed is raised by 2."
+  },
+  "well-baked-body": {
+    "slug": "well-baked-body",
+    "name": "Well-Baked Body",
+    "generation": "Generation Viii",
+    "effect": "This Pokemon's Defense is raised 2 stages if hit by a Fire move; Fire immunity."
+  },
+  "white-smoke": {
+    "slug": "white-smoke",
+    "name": "White Smoke",
+    "generation": "Generation Iii",
+    "effect": "Prevents other Pokemon from lowering this Pokemon's stat stages."
+  },
+  "wimp-out": {
+    "slug": "wimp-out",
+    "name": "Wimp Out",
+    "generation": "Generation Vi",
+    "effect": "This Pokemon switches out when it reaches 1/2 or less of its maximum HP."
+  },
+  "wind-power": {
+    "slug": "wind-power",
+    "name": "Wind Power",
+    "generation": "Generation Viii",
+    "effect": "This Pokemon gains the Charge effect when hit by a wind move or Tailwind begins."
+  },
+  "wind-rider": {
+    "slug": "wind-rider",
+    "name": "Wind Rider",
+    "generation": "Generation Viii",
+    "effect": "Attack raised by 1 if hit by a wind move or Tailwind begins. Wind move immunity."
+  },
+  "wonder-guard": {
+    "slug": "wonder-guard",
+    "name": "Wonder Guard",
+    "generation": "Generation Iii",
+    "effect": "This Pokemon can only be damaged by supereffective moves and indirect damage."
+  },
+  "wonder-skin": {
+    "slug": "wonder-skin",
+    "name": "Wonder Skin",
+    "generation": "Generation Iv",
+    "effect": "Status moves with accuracy checks are 50% accurate when used on this Pokemon."
+  },
+  "zen-mode": {
+    "slug": "zen-mode",
+    "name": "Zen Mode",
+    "generation": "Generation Iv",
+    "effect": "If Darmanitan, at end of turn changes Mode to Standard if > 1/2 max HP, else Zen."
+  },
+  "zero-to-hero": {
+    "slug": "zero-to-hero",
+    "name": "Zero to Hero",
+    "generation": "Generation Viii",
+    "effect": "If this Pokemon is a Palafin in Zero Form, switching out has it change to Hero Form."
+  }
+}

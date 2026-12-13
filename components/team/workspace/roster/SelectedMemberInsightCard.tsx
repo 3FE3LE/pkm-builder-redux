@@ -8,7 +8,9 @@ import useSWR from "swr";
 import { TypeBadge } from "@/components/BuilderShared";
 import { RoleAxesCard } from "@/components/team/shared/RoleAxes";
 import { Button } from "@/components/ui/Button";
+import { readGameCookie } from "@/components/providers/GameSync";
 import { buildMemberLens } from "@/lib/domain/memberLens";
+import { gameQuerySuffix } from "@/lib/games";
 import type { MemberRoleRecommendation } from "@/lib/domain/roleAnalysis";
 import type { ResolvedTeamMember } from "@/lib/teamAnalysis";
 
@@ -51,7 +53,7 @@ export function SelectedMemberInsightCard({
 }) {
   const requestScope = useId();
   const species = member.species.trim();
-  const dexUrl = species ? `/api/dex?pokemon=${encodeURIComponent(species)}` : null;
+  const dexUrl = species ? `/api/dex?pokemon=${encodeURIComponent(species)}${gameQuerySuffix(readGameCookie())}` : null;
   const { data: dexDetails } = useSWR<DexPokemonDetail | null>(
     dexUrl ? [dexUrl, requestScope] : null,
     async ([url]) => {

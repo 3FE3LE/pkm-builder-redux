@@ -14,8 +14,10 @@ import { ROLE_LABELS } from "./roleLabels";
 import { extractEncounterSpecies, extractGiftSpecies, sanitizeSpeciesName } from "./sourceData";
 import {
   getContextualSourceAreasForMilestone,
+  getEncounterMilestoneId,
   type EncounterSeason,
   type RunEncounterDefinition,
+  type RunProgression,
 } from "../runEncounters";
 import {
   isRecommendationSpeciesAllowed,
@@ -84,6 +86,7 @@ export function buildCaptureRecommendations({
   team,
   nextEncounter,
   milestoneId,
+  progression,
   pokemonByName,
   moveIndex,
   reduxBySpecies = {},
@@ -96,6 +99,7 @@ export function buildCaptureRecommendations({
   team: Array<ResolvedTeamMember & { locked?: boolean }>;
   nextEncounter: RunEncounterDefinition | null;
   milestoneId?: string;
+  progression?: RunProgression | null;
   pokemonByName: Record<string, RemotePokemon | null | undefined>;
   moveIndex: Record<string, RemoteMove | null | undefined>;
   reduxBySpecies?: Record<
@@ -116,10 +120,12 @@ export function buildCaptureRecommendations({
     return [];
   }
 
-  const checkpointId = milestoneId ?? inferCheckpointIdFromOrder(nextEncounter.order);
+  const checkpointId =
+    milestoneId ??
+    (progression ? getEncounterMilestoneId(nextEncounter, progression) : inferCheckpointIdFromOrder(nextEncounter.order));
   const candidatePool = collectCandidateSources({
     docs,
-    areas: getContextualSourceAreasForMilestone(checkpointId, season),
+    areas: getContextualSourceAreasForMilestone(checkpointId, progression, season),
     existingSpecies: new Set(activeTeam.map((member) => normalizeWords(member.species))),
     pokemonByName,
   });
@@ -127,7 +133,7 @@ export function buildCaptureRecommendations({
     return [];
   }
 
-  const projectedLevel = inferProjectedLevel(activeTeam, checkpointId);
+  const projectedLevel = inferProjectedLevel(activeTeam, checkpointId, progression?.milestoneLevels);
   const uncoveredTypes = buildCoverageSummary(activeTeam)
     .filter((entry) => entry.multiplier <= 1)
     .map((entry) => entry.defenseType);

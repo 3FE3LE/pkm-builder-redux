@@ -1,5 +1,6 @@
 "use client";
 
+import clsx from "clsx";
 import Link from "next/link";
 import { ViewTransition } from "react";
 import { useMediaQuery } from "usehooks-ts";
@@ -7,7 +8,7 @@ import { useMediaQuery } from "usehooks-ts";
 import { PokemonSprite } from "@/components/builder-shared/PokemonSprite";
 import { TypeBadge } from "@/components/builder-shared/TypeBadge";
 import { DefenseSection } from "@/components/team/editor/DefenseSection";
-import { StatBar } from "@/components/team/shared/StatWidgets";
+import { StatBar, StatScaleLegend } from "@/components/team/shared/StatWidgets";
 import {
   Collapsible,
   CollapsibleContent,
@@ -25,6 +26,7 @@ import {
 } from "@/components/team/screens/dex/utils";
 import { getBaseSpeciesName } from "@/lib/forms";
 import { useSafeTransitionTypes } from "@/lib/viewTransitions";
+import { useActiveGameConfig } from "@/components/providers/ActiveGameContext";
 
 export function PokemonDexCardExpanded({
   pokemon,
@@ -45,6 +47,7 @@ export function PokemonDexCardExpanded({
   acquisitionGroups: Array<{ title: string; values: string[] }>;
   pokemonHrefBuilder?: (slug: string) => string;
 }) {
+  const gameConfig = useActiveGameConfig();
   const evolutionForwardTransition = useSafeTransitionTypes(["dex-forward"]);
   const isDesktopLayout = useMediaQuery("(min-width: 1024px)", {
     initializeWithValue: false,
@@ -78,7 +81,7 @@ export function PokemonDexCardExpanded({
     </InfoBlock>
   );
   const evolutionBlock = hasEvolutionChain ? (
-    <InfoBlock label="Evolucion">
+    <InfoBlock label="Evolución">
       <div className="pb-1">
         {evolutionChains.map((chain, chainIndex) => (
           <div key={`${pokemon.slug}-chain-${chainIndex}`}>
@@ -146,11 +149,12 @@ export function PokemonDexCardExpanded({
             transitionName={`dex-stat-${String(label).toLowerCase()}-${pokemon.slug}`}
           />
         ))}
+        <StatScaleLegend className="pt-1" />
       </div>
     </InfoBlock>
   ) : null;
   const acquisitionBlock = acquisitionGroups.length ? (
-    <InfoBlock label="Obtencion en Redux">
+    <InfoBlock label={`Obtención en ${gameConfig.shortName}`}>
       <div className="space-y-1.5">
         {acquisitionGroups.map((group) => (
           <AcquisitionList key={`${pokemon.slug}-${group.title}`} title={group.title} values={group.values} />
@@ -159,22 +163,29 @@ export function PokemonDexCardExpanded({
     </InfoBlock>
   ) : null;
   const typingBlock = pokemon.types.length ? (
-    <InfoBlock label="Typing">
+    <InfoBlock label="Tipos">
       <DefenseSection types={pokemon.types} />
     </InfoBlock>
   ) : null;
   const formsBlock = forms?.length ? (
     <InfoBlock label="Formas">
       <div className="space-y-1.5">
-        {forms.map((form) => (
-          <div key={form.slug} className="app-soft-panel radius-panel-sm flex items-start gap-2.5 px-2.5 py-2">
+        {forms.map((form) => {
+          // La forma actual no es enlace; las demás abren su ficha (formas alternativas de BB2).
+          const isCurrent = Boolean(form.current);
+          const cardClassName = clsx(
+            "app-soft-panel radius-panel-sm flex items-start gap-2.5 px-2.5 py-2 transition",
+            isCurrent ? "border-primary-line-emphasis bg-primary-fill" : "hover:border-primary-line-emphasis hover:bg-primary-fill",
+          );
+          const content = (
+            <>
             <div className="sprite-host-plain radius-panel-sm relative flex h-12 w-12 items-center justify-center overflow-hidden">
               <PokemonSprite species={form.name} spriteUrl={form.spriteUrl} animatedSpriteUrl={undefined} size="small" chrome="plain" />
             </div>
             <div className="min-w-0 flex-1">
               <div className="flex flex-wrap items-center gap-2">
                 <p className="display-face text-xs text-text">{form.name}</p>
-                {getBaseSpeciesName(form.name) === form.name ? <span className="app-soft-chip caption-dense px-2 py-0.5">Base</span> : null}
+                {(form.isBase ?? getBaseSpeciesName(form.name) === form.name) ? <span className="app-soft-chip caption-dense px-2 py-0.5">Base</span> : null}
               </div>
               <div className="mt-1 flex flex-wrap gap-1">
                 {form.types.map((type: string) => <TypeBadge key={`${form.slug}-${type}`} type={type} />)}
@@ -192,13 +203,28 @@ export function PokemonDexCardExpanded({
                 <StatChip label={`Spe ${form.stats?.spe ?? "-"}`} />
               </div>
             </div>
-          </div>
-        ))}
+            </>
+          );
+          return isCurrent ? (
+            <div key={form.slug} className={cardClassName} aria-current="page">
+              {content}
+            </div>
+          ) : (
+            <Link
+              key={form.slug}
+              href={(pokemonHrefBuilder ?? ((slug) => `/team/dex/pokemon/${slug}${dexQuery}`))(form.slug)}
+              transitionTypes={evolutionForwardTransition}
+              className={cardClassName}
+            >
+              {content}
+            </Link>
+          );
+        })}
       </div>
     </InfoBlock>
   ) : null;
   const learnsetBlock = pokemon.learnsets?.levelUp?.length || pokemon.learnsets?.machines?.length ? (
-    <InfoBlock label="Learnset">
+    <InfoBlock label="Movimientos">
       <Collapsible className="app-soft-panel radius-panel-sm px-2 py-1.5">
         <CollapsibleTrigger className="flex w-full cursor-pointer items-center justify-between gap-2 text-left">
           <div>

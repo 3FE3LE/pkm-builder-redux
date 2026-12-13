@@ -6,7 +6,8 @@ import { Copy, Download, Share2 } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { Input } from "@/components/ui/Input";
 import { buildPokemonShareUrl, exportPokemonToHash, importPokemonFromHash } from "@/lib/pokemonTransfer";
-import type { EditableMember } from "@/lib/builderStore";
+import { useBuilderStore, type EditableMember } from "@/lib/builderStore";
+import { GAMES } from "@/lib/games";
 
 export function TransferActions({
   member,
@@ -16,8 +17,9 @@ export function TransferActions({
   className?: string;
 }) {
   const [status, setStatus] = useState<string | null>(null);
-  const exportHash = useMemo(() => (member ? exportPokemonToHash(member) : ""), [member]);
-  const shareUrl = useMemo(() => (member ? buildPokemonShareUrl(member) : ""), [member]);
+  const game = useBuilderStore((state) => state.run.game);
+  const exportHash = useMemo(() => (member ? exportPokemonToHash(member, game) : ""), [member, game]);
+  const shareUrl = useMemo(() => (member ? buildPokemonShareUrl(member, game) : ""), [member, game]);
 
   async function copyText(value: string, successLabel: string, fallbackLabel: string) {
     if (!value) {
@@ -97,11 +99,19 @@ export function ImportPanel({
   const [importValue, setImportValue] = useState("");
   const [importOpen, setImportOpen] = useState(false);
   const [status, setStatus] = useState<string | null>(null);
+  const game = useBuilderStore((state) => state.run.game);
 
   function handleImport() {
     const result = importPokemonFromHash(importValue);
     if (!result.ok) {
       setStatus(result.error);
+      return;
+    }
+    if (result.game !== game) {
+      // Especies, stats y movimientos cambian entre juegos: no se mezclan runs.
+      setStatus(
+        `Este Pokémon es de ${GAMES[result.game].fullName}. Abre su link o cambia de juego para importarlo.`,
+      );
       return;
     }
 

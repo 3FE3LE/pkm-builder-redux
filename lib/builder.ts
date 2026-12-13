@@ -1,3 +1,4 @@
+import type { GameId } from "./games";
 import { type ParsedDocs } from "./docsSchema";
 import {
   findWorldGifts,
@@ -109,6 +110,24 @@ export const starters: Record<
     abilityNotes: ["Shell Armor facilita una línea consistente en la historia.", "Samurott agradece soporte de velocidad y cobertura especial."],
   },
 };
+
+/** Resumen del starter según el juego (los tipos/habilidades cambian entre ROMs). */
+export const starterHeadlines: Record<GameId, Record<StarterKey, string>> = {
+  redux: {
+    snivy: starters.snivy.headline,
+    tepig: starters.tepig.headline,
+    oshawott: starters.oshawott.headline,
+  },
+  bb2: {
+    snivy: "Serperior Grass con Contrary: Leaf Storm y boosts invertidos para hacer snowball.",
+    tepig: "Emboar Fire/Fighting con Reckless: wallbreaker físico, y con Emboarite tiene mega.",
+    oshawott: "Samurott Water con Shell Armor, o Hisui Water/Dark con Sharpness usando Dusk Stone en Dewott.",
+  },
+};
+
+export function getStarterHeadline(starter: StarterKey, game?: GameId | null) {
+  return starterHeadlines[game ?? "redux"]?.[starter] ?? starters[starter].headline;
+}
 
 export const milestones: Milestone[] = [
   {

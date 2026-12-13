@@ -1,4 +1,5 @@
 import type { StarterKey } from "@/lib/builder";
+import { resolveGameId, type GameId } from "@/lib/games";
 import {
   createEmptyRunState,
   type RunFlagState,
@@ -14,6 +15,7 @@ import {
 type LegacyBuilderState =
   | {
       run?: RunState;
+      parkedRuns?: Partial<Record<GameId, RunState>>;
       builderStarted?: boolean;
       starter?: StarterKey;
       milestoneId?: string;
@@ -24,7 +26,7 @@ type LegacyBuilderState =
     }
   | undefined;
 
-export function migrateBuilderState(persistedState: unknown) {
+function migrateSingleRun(persistedState: unknown) {
   const legacyState = persistedState as LegacyBuilderState;
 
   if (!legacyState) {
@@ -90,6 +92,7 @@ export function migrateBuilderState(persistedState: unknown) {
   return {
     hydrated: false,
     run: ensureRosterState({
+      game: "redux",
       started: legacyState.builderStarted ?? false,
       starter: legacyState.starter ?? "snivy",
       preferences: createEmptyRunState().preferences,
@@ -117,5 +120,37 @@ export function migrateBuilderState(persistedState: unknown) {
         flags: legacyState.hackEvents ?? {},
       },
     }),
+  };
+}
+
+export function migrateBuilderState(persistedState: unknown) {
+  const migrated = migrateSingleRun(persistedState) as ReturnType<typeof migrateSingleRun> & {
+    parkedRuns?: Partial<Record<GameId, RunState>>;
+  };
+  const run = {
+    ...migrated.run,
+    game: resolveGameId((migrated.run as Partial<RunState>).game),
+  } as RunState;
+
+  const legacyParked = (persistedState as LegacyBuilderState)?.parkedRuns ?? {};
+  const parkedRuns: Partial<Record<GameId, RunState>> = {};
+  for (const [key, parkedRun] of Object.entries(legacyParked)) {
+    if (!parkedRun) {
+      continue;
+    }
+    const game = resolveGameId(key);
+    if (game === run.game) {
+      continue;
+    }
+    parkedRuns[game] = {
+      ...(migrateSingleRun({ run: parkedRun }).run as RunState),
+      game,
+    };
+  }
+
+  return {
+    ...migrated,
+    run,
+    parkedRuns,
   };
 }

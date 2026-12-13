@@ -10,6 +10,7 @@ import { NuqsAdapter } from "nuqs/adapters/next/app";
 
 import { AppFooter } from "@/components/AppFooter";
 import { AppNav } from "@/components/AppNav";
+import { GameSync } from "@/components/providers/GameSync";
 import { PerfMonitor } from "@/components/providers/PerfMonitor";
 import { SwrProvider } from "@/components/providers/SwrProvider";
 import { BackToTopButton } from "@/components/ui/BackToTopButton";
@@ -20,8 +21,8 @@ import { cn } from "@/lib/utils";
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
   title: {
-    default: "Pokemon Blaze Black 2 Redux / Volt White 2 Redux Team Builder",
-    template: "%s | Redux Team Builder",
+    default: siteConfig.defaultTitle,
+    template: `%s | ${siteConfig.shortName}`,
   },
   description: siteConfig.description,
   keywords: [...siteConfig.keywords],
@@ -30,7 +31,7 @@ export const metadata: Metadata = {
     type: "website",
     url: absoluteUrl("/"),
     siteName: siteConfig.shortName,
-    title: "Pokemon Blaze Black 2 Redux / Volt White 2 Redux Team Builder",
+    title: siteConfig.defaultTitle,
     description: siteConfig.description,
     locale: "es_ES",
     images: [
@@ -38,13 +39,13 @@ export const metadata: Metadata = {
         url: absoluteUrl("/opengraph-image"),
         width: 1200,
         height: 630,
-        alt: "Pokemon Blaze Black 2 Redux / Volt White 2 Redux Team Builder",
+        alt: siteConfig.defaultTitle,
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pokemon Blaze Black 2 Redux / Volt White 2 Redux Team Builder",
+    title: siteConfig.defaultTitle,
     description: siteConfig.description,
     images: [absoluteUrl("/opengraph-image")],
   },
@@ -94,6 +95,7 @@ export default function RootLayout({
               <Suspense fallback={null}>
                 <PerfMonitor />
               </Suspense>
+              <GameSync />
               <AppNav />
               <div className="flex-1">{children}</div>
               <BackToTopButton />

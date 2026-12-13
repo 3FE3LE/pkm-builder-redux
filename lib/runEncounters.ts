@@ -38,6 +38,28 @@ export type RunEncounterDefinition = {
   mandatory: boolean;
   levelCap: number;
   documentation: EncounterDocumentation;
+  /** Checkpoint al que pertenece (BB2). Redux lo infiere desde `order`. */
+  milestoneId?: string;
+  location?: string | null;
+};
+
+export type RunProgressionMilestone = {
+  id: string;
+  label: string;
+  checkpoint: string;
+  boss?: string | null;
+  levelCap?: number | null;
+};
+
+/** Progresión de la run de un juego: combates clave, checkpoints y zonas por checkpoint. */
+export type RunProgression = {
+  game: string;
+  defaultMilestoneId: string;
+  milestones: RunProgressionMilestone[];
+  milestoneOrder: string[];
+  milestoneLevels: Record<string, number>;
+  areaChunks: Record<string, string[]>;
+  encounters: RunEncounterDefinition[];
 };
 
 export type EncounterSeason = "spring" | "summer" | "autumn" | "winter";
@@ -381,8 +403,21 @@ export const challengeRunEncounters: RunEncounterDefinition[] = [
   { id: "red-postgame", order: 42, label: "Red", category: "postgame", affiliation: "postgame", mode: "challenge", mandatory: false, levelCap: 100, documentation: "partial" },
 ];
 
-export function getRunEncounterCatalog(mode: RunMode = "challenge") {
-  return challengeRunEncounters.filter((encounter) => encounter.mode === mode);
+export function getRunEncounterCatalog(mode: RunMode = "challenge", progression?: RunProgression | null) {
+  return (progression?.encounters ?? challengeRunEncounters).filter((encounter) => encounter.mode === mode);
+}
+
+/** Checkpoint de un combate: el explícito (BB2) o el inferido por orden (Redux). */
+export function getEncounterMilestoneId(
+  encounter: Pick<RunEncounterDefinition, "order" | "milestoneId">,
+  progression?: RunProgression | null,
+) {
+  if (encounter.milestoneId) {
+    return encounter.milestoneId;
+  }
+  return progression && progression.game !== "redux"
+    ? progression.defaultMilestoneId
+    : mapEncounterOrderToMilestoneId(encounter.order);
 }
 
 export function getNextRelevantEncounter(
@@ -565,37 +600,81 @@ const CONTEXTUAL_MILESTONE_ORDER = [
 ] as const;
 
 export function getFurthestMilestoneId(...milestoneIds: Array<string | null | undefined>) {
+  return getFurthestMilestoneIdIn(REDUX_PROGRESSION, ...milestoneIds);
+}
+
+export function getFurthestMilestoneIdIn(
+  progression: RunProgression | null | undefined,
+  ...milestoneIds: Array<string | null | undefined>
+) {
+  const resolved = progression ?? REDUX_PROGRESSION;
+  const order = resolved.milestoneOrder;
   return milestoneIds
     .filter((value): value is string => Boolean(value))
     .reduce((furthest, current) => {
-      const currentIndex = CONTEXTUAL_MILESTONE_ORDER.indexOf(current as (typeof CONTEXTUAL_MILESTONE_ORDER)[number]);
-      const furthestIndex = CONTEXTUAL_MILESTONE_ORDER.indexOf(furthest as (typeof CONTEXTUAL_MILESTONE_ORDER)[number]);
-      return currentIndex > furthestIndex ? current : furthest;
-    }, "opening");
+      return order.indexOf(current) > order.indexOf(furthest) ? current : furthest;
+    }, order[0] ?? resolved.defaultMilestoneId);
 }
 
 export function getContextualSourceAreasForMilestone(
   milestoneId: string,
+  progression?: RunProgression | null,
   season?: EncounterSeason,
 ) {
-  const targetIndex = Math.max(
-    0,
-    CONTEXTUAL_MILESTONE_ORDER.indexOf(
-      getFurthestMilestoneId(milestoneId) as (typeof CONTEXTUAL_MILESTONE_ORDER)[number],
-    ),
-  );
+  const resolved = progression ?? REDUX_PROGRESSION;
+  const order = resolved.milestoneOrder;
+  const targetIndex = Math.max(0, order.indexOf(getFurthestMilestoneIdIn(resolved, milestoneId)));
 
   return Array.from(
     new Set(
-      CONTEXTUAL_MILESTONE_ORDER.slice(0, targetIndex + 1).flatMap(
-        (key) => (CONTEXTUAL_SOURCE_AREA_CHUNKS[key] ?? []).flatMap((area) => resolveSeasonalArea(area, season)),
-      ),
+      order
+        .slice(0, targetIndex + 1)
+        .flatMap((key) => (resolved.areaChunks[key] ?? []).flatMap((area) => resolveSeasonalArea(area, season))),
     ),
   );
 }
 
+/** Nivel proyectado para un checkpoint cuando el equipo aún no tiene niveles. */
+export function getMilestoneProjectedLevel(milestoneId: string, progression?: RunProgression | null) {
+  return (progression ?? REDUX_PROGRESSION).milestoneLevels[milestoneId];
+}
+
+const REDUX_MILESTONE_LABELS: Record<string, { label: string; checkpoint: string }> = {
+  opening: { label: "Inicio", checkpoint: "Antes de Cheren" },
+  floccesy: { label: "Floccesy", checkpoint: "Antes de Roxie" },
+  virbank: { label: "Virbank", checkpoint: "Antes de Burgh" },
+  castelia: { label: "Castelia", checkpoint: "Antes de Elesa" },
+  driftveil: { label: "Driftveil", checkpoint: "Antes de Clay" },
+  mistralton: { label: "Mistralton", checkpoint: "Antes de Skyla" },
+  undella: { label: "Undella", checkpoint: "Antes de Drayden" },
+  humilau: { label: "Humilau", checkpoint: "Antes de Marlon" },
+  league: { label: "Liga", checkpoint: "Antes de la Liga" },
+  postgame: { label: "Post-game", checkpoint: "Después del Campeón" },
+};
+
+export const REDUX_PROGRESSION: RunProgression = {
+  game: "redux",
+  defaultMilestoneId: "floccesy",
+  milestones: CONTEXTUAL_MILESTONE_ORDER.map((id) => ({ id, ...REDUX_MILESTONE_LABELS[id] })),
+  milestoneOrder: [...CONTEXTUAL_MILESTONE_ORDER],
+  milestoneLevels: {
+    opening: 11,
+    floccesy: 16,
+    virbank: 24,
+    castelia: 30,
+    driftveil: 42,
+    mistralton: 55,
+    undella: 64,
+    humilau: 70,
+    league: 78,
+    postgame: 90,
+  },
+  areaChunks: CONTEXTUAL_SOURCE_AREA_CHUNKS,
+  encounters: challengeRunEncounters,
+};
+
 export function getContextualSourceAreas(order: number, season?: EncounterSeason) {
-  return getContextualSourceAreasForMilestone(mapEncounterOrderToMilestoneId(order), season);
+  return getContextualSourceAreasForMilestone(mapEncounterOrderToMilestoneId(order), REDUX_PROGRESSION, season);
 }
 
 function resolveSeasonalArea(area: string, season?: EncounterSeason) {

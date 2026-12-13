@@ -180,8 +180,8 @@ describe("BuilderController", () => {
 
     const { result } = renderHook(() => useBuilderController(data));
 
-    expect(mockedUseBuilderDerivedData).toHaveBeenCalledWith(data, store, ui);
-    expect(mockedUseBuilderActions).toHaveBeenCalledWith(data, store, ui, derived);
+    expect(mockedUseBuilderDerivedData).toHaveBeenCalledWith({ ...data, game: undefined, progression: null }, store, ui);
+    expect(mockedUseBuilderActions).toHaveBeenCalledWith({ ...data, game: undefined, progression: null }, store, ui, derived);
 
     expect(result.current.session).toEqual({
       run: store.run,
@@ -210,7 +210,7 @@ describe("BuilderController", () => {
     });
 
     expect(result.current.catalogs.encounterCatalog).toEqual(["encounter-card"]);
-    expect(mockedGetRunEncounterCatalog).toHaveBeenCalledWith("challenge");
+    expect(mockedGetRunEncounterCatalog).toHaveBeenCalledWith("challenge", null);
 
     expect(result.current.onboarding).toEqual({
       selection: "Snivy",

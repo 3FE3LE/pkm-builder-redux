@@ -14,6 +14,7 @@ import {
 } from "@/components/BuilderProvider";
 import { OnboardingScreen } from "@/components/onboarding/OnboardingScreen";
 import { EditorPage } from "@/components/team/editor/Page";
+import { EvolutionModalHost } from "@/components/team/workspace/EvolutionModalHost";
 import { LoadingState } from "@/components/team/screens/LoadingState";
 import { RouteGuardScreen } from "@/components/team/screens/RouteGuardScreen";
 import { starters } from "@/lib/builder";
@@ -113,6 +114,7 @@ export function EditorPageRoute() {
   }
 
   return (
+    <>
     <EditorPage
       member={member}
       resolved={resolved}
@@ -183,5 +185,7 @@ export function EditorPageRoute() {
       onCloseEvolution={evolution.actions.close}
       onConfirmEvolution={evolution.actions.confirm}
     />
+    <EvolutionModalHost />
+    </>
   );
 }

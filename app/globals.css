@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+/* Sprites pixel art: sin suavizado al escalar. */
+@utility pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+}
+
 @custom-variant dark (&:is(.dark *));
 
 :root {

@@ -42,6 +42,7 @@ vi.mock("@/components/team/UI", () => ({
       {error ? <span>{error}</span> : null}
     </div>
   ),
+  StatScaleLegend: () => null,
   StatBar: ({ label, value }: { label: string; value: number }) => (
     <div>{`${label}:${value}`}</div>
   ),

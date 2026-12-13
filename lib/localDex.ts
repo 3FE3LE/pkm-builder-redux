@@ -2,9 +2,7 @@ import { existsSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import type { GiftPokemon, ItemLocation, ItemShop, TradePokemon, WildArea } from "@/lib/docsSchema";
 import { normalizeName } from "@/lib/domain/names";
-
-const DATA_DIR = path.join(process.cwd(), "data", "local-dex");
-const REFERENCE_DIR = path.join(process.cwd(), "data", "reference");
+import { DEFAULT_GAME_ID, getGameConfig, type GameId } from "@/lib/games";
 
 type PokemonIndex = Record<string, unknown>;
 type MoveIndex = Record<string, unknown>;
@@ -34,19 +32,57 @@ export type PokemonAbilitySlots = {
   hidden: string[];
 };
 
-let pokemonIndexCache: PokemonIndex | null = null;
-let canonicalPokemonIndexCache: PokemonIndex | null = null;
-let canonicalPokemonReferenceCache: Record<string, any> | null = null;
-let moveIndexCache: MoveIndex | null = null;
-let itemIndexCache: ItemIndex | null = null;
-let abilityIndexCache: AbilityIndex | null = null;
-let speciesListCache: SpeciesList | null = null;
-let dexListCache: DexList | null = null;
-let dexDocsCache: DexDocs | null = null;
-let reduxOverridesCache: Record<string, any> | null = null;
-let pokemonAbilitySlotsCache: Map<string, PokemonAbilitySlots> | null = null;
-let localDexDataVersionCache: string | null = null;
+type GameDexCache = {
+  pokemonIndex: PokemonIndex | null;
+  canonicalPokemonIndex: PokemonIndex | null;
+  canonicalPokemonReference: Record<string, any> | null;
+  pokemonOverrides: Record<string, any> | null;
+  moveIndex: MoveIndex | null;
+  itemIndex: ItemIndex | null;
+  abilityIndex: AbilityIndex | null;
+  speciesList: SpeciesList | null;
+  dexList: DexList | null;
+  dexDocs: DexDocs | null;
+  pokemonAbilitySlots: Map<string, PokemonAbilitySlots> | null;
+  /** Firma de los archivos de datos con la que se llenó esta caché. */
+  dataVersion: string | null;
+};
 
+const gameCaches = new Map<GameId, GameDexCache>();
+
+function createEmptyCache(dataVersion: string | null): GameDexCache {
+  return {
+    pokemonIndex: null,
+    canonicalPokemonIndex: null,
+    canonicalPokemonReference: null,
+    pokemonOverrides: null,
+    moveIndex: null,
+    itemIndex: null,
+    abilityIndex: null,
+    speciesList: null,
+    dexList: null,
+    dexDocs: null,
+    pokemonAbilitySlots: null,
+    dataVersion,
+  };
+}
+
+/** Caché del juego; se vacía sola si cambió algún archivo de datos (útil al regenerar en dev). */
+function getCache(game: GameId): GameDexCache {
+  let cache = gameCaches.get(game);
+  // En producción los datos no cambian: no hace falta revisar los archivos en cada llamada.
+  if (cache && process.env.NODE_ENV === "production") {
+    return cache;
+  }
+  const version = getLocalDexDataVersion(game);
+  if (!cache || cache.dataVersion !== version) {
+    cache = createEmptyCache(version);
+    gameCaches.set(game, cache);
+  }
+  return cache;
+}
+
+/** Tipos de Gen 5 antes de Fairy: solo aplican a juegos con tabla de tipos de Gen 5 (Redux). */
 const GEN5_PRE_FAIRY_TYPES: Record<string, string[]> = {
   cleffa: ["Normal"],
   clefairy: ["Normal"],
@@ -74,23 +110,34 @@ const GEN5_PRE_FAIRY_TYPES: Record<string, string[]> = {
   whimsicott: ["Grass"],
 };
 
-const LOCAL_DEX_VERSION_FILES = [
-  path.join(DATA_DIR, "pokemon-index.json"),
-  path.join(DATA_DIR, "species-list.json"),
-  path.join(DATA_DIR, "dex-list.json"),
-  path.join(DATA_DIR, "dex-docs.json"),
-  path.join(DATA_DIR, "move-index.json"),
-  path.join(DATA_DIR, "item-index.json"),
-  path.join(DATA_DIR, "ability-index.json"),
-  path.join(REFERENCE_DIR, "pokemon-canonical-gen5.json"),
-  path.join(REFERENCE_DIR, "pokemon-redux-overrides-gen5.json"),
-  path.join(REFERENCE_DIR, "pokemon-canonical-learnsets-gen5.json"),
-  path.join(REFERENCE_DIR, "moves-canonical.json"),
-  path.join(REFERENCE_DIR, "items-canonical.json"),
-  path.join(REFERENCE_DIR, "item-redux-overrides.json"),
-  path.join(REFERENCE_DIR, "abilities-canonical.json"),
-  path.join(REFERENCE_DIR, "ability-redux-overrides.json"),
+const LOCAL_DEX_FILES = [
+  "pokemon-index.json",
+  "species-list.json",
+  "dex-list.json",
+  "dex-docs.json",
+  "move-index.json",
+  "item-index.json",
+  "ability-index.json",
 ] as const;
+
+function getLocalDexVersionFiles(game: GameId) {
+  const files = getGameConfig(game).files;
+  const referenceFiles = [
+    files.pokemonCanonical,
+    files.pokemonOverrides,
+    files.pokemonLearnsets,
+    files.movesCanonical,
+    files.itemsCanonical,
+    files.itemOverrides,
+    files.romItems,
+    files.abilitiesCanonical,
+    files.abilityOverrides,
+  ].filter((file): file is string => Boolean(file));
+  return [
+    ...LOCAL_DEX_FILES.map((file) => path.join(process.cwd(), files.localDexDir, file)),
+    ...referenceFiles.map((file) => path.join(process.cwd(), files.referenceDir, file)),
+  ];
+}
 
 function getFileVersionPart(filePath: string) {
   if (!existsSync(filePath)) {
@@ -101,40 +148,16 @@ function getFileVersionPart(filePath: string) {
   return `${filePath}:${stats.mtimeMs}:${stats.size}`;
 }
 
-export function getLocalDexDataVersion() {
-  return LOCAL_DEX_VERSION_FILES.map(getFileVersionPart).join("|");
-}
-
-function resetLocalDexCaches() {
-  pokemonIndexCache = null;
-  canonicalPokemonIndexCache = null;
-  canonicalPokemonReferenceCache = null;
-  moveIndexCache = null;
-  itemIndexCache = null;
-  abilityIndexCache = null;
-  speciesListCache = null;
-  dexListCache = null;
-  dexDocsCache = null;
-  reduxOverridesCache = null;
-  pokemonAbilitySlotsCache = null;
-}
-
-function ensureLocalDexCachesFresh() {
-  const nextVersion = getLocalDexDataVersion();
-  if (localDexDataVersionCache === nextVersion) {
-    return;
-  }
-
-  localDexDataVersionCache = nextVersion;
-  resetLocalDexCaches();
+export function getLocalDexDataVersion(game: GameId = DEFAULT_GAME_ID) {
+  return getLocalDexVersionFiles(game).map(getFileVersionPart).join("|");
 }
 
 function sortSpeciesList(list: SpeciesList) {
   return [...list].sort((left, right) => left.dex - right.dex || left.name.localeCompare(right.name));
 }
 
-function readJson(fileName: string) {
-  const filePath = path.join(DATA_DIR, fileName);
+function readJson(game: GameId, fileName: string) {
+  const filePath = path.join(process.cwd(), getGameConfig(game).files.localDexDir, fileName);
   if (!existsSync(filePath)) {
     if (fileName === "species-list.json") {
       return [];
@@ -144,30 +167,33 @@ function readJson(fileName: string) {
   return JSON.parse(readFileSync(filePath, "utf8"));
 }
 
-function readReferenceJson(fileName: string) {
-  const filePath = path.join(REFERENCE_DIR, fileName);
+function readReferenceJson(game: GameId, fileName: string | null | undefined) {
+  if (!fileName) {
+    return null;
+  }
+  const filePath = path.join(process.cwd(), getGameConfig(game).files.referenceDir, fileName);
   if (!existsSync(filePath)) {
     return null;
   }
   return JSON.parse(readFileSync(filePath, "utf8"));
 }
 
-function getReduxOverrides() {
-  if (!reduxOverridesCache) {
-    reduxOverridesCache =
-      (readReferenceJson("pokemon-redux-overrides-gen5.json") as Record<string, any> | null) ?? {};
+function getPokemonOverrides(game: GameId) {
+  const cache = getCache(game);
+  if (!cache.pokemonOverrides) {
+    cache.pokemonOverrides =
+      (readReferenceJson(game, getGameConfig(game).files.pokemonOverrides) as Record<string, any> | null) ?? {};
   }
-
-  return reduxOverridesCache;
+  return cache.pokemonOverrides;
 }
 
-function getCanonicalPokemonReference() {
-  if (!canonicalPokemonReferenceCache) {
-    canonicalPokemonReferenceCache =
-      (readReferenceJson("pokemon-canonical-gen5.json") as Record<string, any> | null) ?? {};
+function getCanonicalPokemonReference(game: GameId) {
+  const cache = getCache(game);
+  if (!cache.canonicalPokemonReference) {
+    cache.canonicalPokemonReference =
+      (readReferenceJson(game, getGameConfig(game).files.pokemonCanonical) as Record<string, any> | null) ?? {};
   }
-
-  return canonicalPokemonReferenceCache;
+  return cache.canonicalPokemonReference;
 }
 
 function normalize(input: string) {
@@ -579,77 +605,89 @@ const BASE_FORM_SUFFIXES = [
   { name: /\s+ordinary$/i, slug: /-ordinary$/i },
 ] as const;
 
-export function getLocalPokemonIndex(): PokemonIndex {
-  ensureLocalDexCachesFresh();
-  if (!pokemonIndexCache) {
-    const localIndex = readJson("pokemon-index.json");
-    const canonical = getCanonicalPokemonReference();
-    const reduxOverrides = getReduxOverrides();
+export function getLocalPokemonIndex(game: GameId = DEFAULT_GAME_ID): PokemonIndex {
+  const cache = getCache(game);
+  const files = getGameConfig(game).files;
+  if (!cache.pokemonIndex) {
+    const localIndex = readJson(game, "pokemon-index.json");
+    const canonical = getCanonicalPokemonReference(game);
+    const reduxOverrides = getPokemonOverrides(game);
     const canonicalLearnsets =
-      (readReferenceJson("pokemon-canonical-learnsets-gen5.json") as Record<string, any> | null) ?? {};
-    const fallbackIndex = canonical ? buildPokemonIndex(canonical, reduxOverrides, canonicalLearnsets) : {};
+      (readReferenceJson(game, files.pokemonLearnsets) as Record<string, any> | null) ?? {};
+    const fallbackIndex = canonical ? buildPokemonIndex(canonical, reduxOverrides, canonicalLearnsets, getGameConfig(game).useSyntheticGen5Forms) : {};
 
-    pokemonIndexCache = Object.keys(localIndex).length
+    cache.pokemonIndex = Object.keys(localIndex).length
       ? mergePokemonIndexes(fallbackIndex, localIndex as Record<string, any>)
       : fallbackIndex;
   }
-  return pokemonIndexCache ?? {};
+  return cache.pokemonIndex ?? {};
 }
 
-export function getCanonicalPokemonIndex(): PokemonIndex {
-  ensureLocalDexCachesFresh();
-  if (!canonicalPokemonIndexCache) {
-    const canonical = getCanonicalPokemonReference();
+export function getCanonicalPokemonIndex(game: GameId = DEFAULT_GAME_ID): PokemonIndex {
+  const cache = getCache(game);
+  const files = getGameConfig(game).files;
+  if (!cache.canonicalPokemonIndex) {
+    const canonical = getCanonicalPokemonReference(game);
     const canonicalLearnsets =
-      (readReferenceJson("pokemon-canonical-learnsets-gen5.json") as Record<string, any> | null) ?? {};
-    canonicalPokemonIndexCache = canonical ? buildPokemonIndex(canonical, null, canonicalLearnsets) : {};
+      (readReferenceJson(game, files.pokemonLearnsets) as Record<string, any> | null) ?? {};
+    cache.canonicalPokemonIndex = canonical ? buildPokemonIndex(canonical, null, canonicalLearnsets, getGameConfig(game).useSyntheticGen5Forms) : {};
   }
-  return canonicalPokemonIndexCache ?? {};
+  return cache.canonicalPokemonIndex ?? {};
 }
 
-export function getHistoricalCanonicalTypes(canonicalPokemon: {
-  name?: string;
-  slug?: string;
-  types?: string[];
-} | null | undefined) {
-  const normalizedName = normalize(canonicalPokemon?.name ?? "");
-  const normalizedSlug = normalize(canonicalPokemon?.slug ?? "");
-  const legacyTypes =
-    GEN5_PRE_FAIRY_TYPES[normalizedSlug] ??
-    GEN5_PRE_FAIRY_TYPES[normalizedName];
-
-  if (legacyTypes) {
-    return legacyTypes;
+export function getHistoricalCanonicalTypes(
+  canonicalPokemon: {
+    name?: string;
+    slug?: string;
+    types?: string[];
+  } | null | undefined,
+  game: GameId = DEFAULT_GAME_ID,
+) {
+  if (game === "redux") {
+    const legacyTypes =
+      GEN5_PRE_FAIRY_TYPES[normalize(canonicalPokemon?.slug ?? "")] ??
+      GEN5_PRE_FAIRY_TYPES[normalize(canonicalPokemon?.name ?? "")];
+    if (legacyTypes) {
+      return legacyTypes;
+    }
   }
 
   return canonicalPokemon?.types ?? [];
 }
 
-export function getLocalMoveIndex(): MoveIndex {
-  ensureLocalDexCachesFresh();
-  if (!moveIndexCache) {
-    const localIndex = readJson("move-index.json");
-    const canonicalIndex = (readReferenceJson("moves-canonical.json") as MoveIndex | null) ?? {};
-    moveIndexCache = Object.keys(localIndex).length
+export function getLocalMoveIndex(game: GameId = DEFAULT_GAME_ID): MoveIndex {
+  const cache = getCache(game);
+  const files = getGameConfig(game).files;
+  if (!cache.moveIndex) {
+    const localIndex = readJson(game, "move-index.json");
+    const canonicalIndex = (readReferenceJson(game, files.movesCanonical) as MoveIndex | null) ?? {};
+    cache.moveIndex = Object.keys(localIndex).length
       ? {
           ...canonicalIndex,
           ...localIndex,
         }
       : canonicalIndex;
   }
-  return moveIndexCache ?? {};
+  return cache.moveIndex ?? {};
 }
 
-export function getLocalItemIndex(): ItemIndex {
-  ensureLocalDexCachesFresh();
-  if (!itemIndexCache) {
-    const localIndex = readJson("item-index.json");
+export function getLocalItemIndex(game: GameId = DEFAULT_GAME_ID): ItemIndex {
+  const cache = getCache(game);
+  const files = getGameConfig(game).files;
+  if (!cache.itemIndex) {
+    const localIndex = readJson(game, "item-index.json");
     if (Object.keys(localIndex).length) {
-      itemIndexCache = localIndex;
+      cache.itemIndex = localIndex;
     } else {
-      const canonical = (readReferenceJson("items-canonical.json") as Record<string, any> | null) ?? {};
-      const overrides = (readReferenceJson("item-redux-overrides.json") as Record<string, any> | null) ?? {};
-      itemIndexCache = Object.fromEntries(
+      const canonical = (readReferenceJson(game, files.itemsCanonical) as Record<string, any> | null) ?? {};
+      const romItems = files.romItems
+        ? ((readReferenceJson(game, files.romItems) as Record<string, any> | null) ?? {})
+        : {};
+      const overrides = {
+        ...romItems,
+        ...((readReferenceJson(game, files.itemOverrides) as Record<string, any> | null) ?? {}),
+      };
+      cache.itemIndex = Object.fromEntries(
         Object.entries(canonical).map(([key, entry]) => [
           key,
           {
@@ -660,25 +698,26 @@ export function getLocalItemIndex(): ItemIndex {
       );
 
       for (const [key, entry] of Object.entries(overrides)) {
-        if (!(key in itemIndexCache)) {
-          itemIndexCache[key] = entry;
+        if (!(key in cache.itemIndex)) {
+          cache.itemIndex[key] = entry;
         }
       }
     }
   }
-  return itemIndexCache ?? {};
+  return cache.itemIndex ?? {};
 }
 
-export function getLocalAbilityIndex(): AbilityIndex {
-  ensureLocalDexCachesFresh();
-  if (!abilityIndexCache) {
-    const localIndex = readJson("ability-index.json");
+export function getLocalAbilityIndex(game: GameId = DEFAULT_GAME_ID): AbilityIndex {
+  const cache = getCache(game);
+  const files = getGameConfig(game).files;
+  if (!cache.abilityIndex) {
+    const localIndex = readJson(game, "ability-index.json");
     if (Object.keys(localIndex).length) {
-      abilityIndexCache = localIndex;
+      cache.abilityIndex = localIndex;
     } else {
-      const canonical = (readReferenceJson("abilities-canonical.json") as Record<string, any> | null) ?? {};
-      const overrides = (readReferenceJson("ability-redux-overrides.json") as Record<string, any> | null) ?? {};
-      abilityIndexCache = Object.fromEntries(
+      const canonical = (readReferenceJson(game, files.abilitiesCanonical) as Record<string, any> | null) ?? {};
+      const overrides = (readReferenceJson(game, files.abilityOverrides) as Record<string, any> | null) ?? {};
+      cache.abilityIndex = Object.fromEntries(
         Object.entries(canonical).map(([key, entry]) => [
           key,
           {
@@ -689,19 +728,20 @@ export function getLocalAbilityIndex(): AbilityIndex {
       );
 
       for (const [key, entry] of Object.entries(overrides)) {
-        if (!(key in abilityIndexCache)) {
-          abilityIndexCache[key] = entry;
+        if (!(key in cache.abilityIndex)) {
+          cache.abilityIndex[key] = entry;
         }
       }
     }
   }
-  return abilityIndexCache ?? {};
+  return cache.abilityIndex ?? {};
 }
 
-export function getLocalSpeciesList(): SpeciesList {
-  ensureLocalDexCachesFresh();
-  if (!speciesListCache) {
-    const localList = readJson("species-list.json");
+export function getLocalSpeciesList(game: GameId = DEFAULT_GAME_ID): SpeciesList {
+  const cache = getCache(game);
+  const files = getGameConfig(game).files;
+  if (!cache.speciesList) {
+    const localList = readJson(game, "species-list.json");
     const hasCompleteShape =
       Array.isArray(localList) &&
       localList.every(
@@ -714,11 +754,11 @@ export function getLocalSpeciesList(): SpeciesList {
       );
 
     if (hasCompleteShape && localList.length) {
-      speciesListCache = sortSpeciesList(localList);
+      cache.speciesList = sortSpeciesList(localList);
     } else {
-      const localPokemonIndex = readJson("pokemon-index.json") as Record<string, any>;
+      const localPokemonIndex = readJson(game, "pokemon-index.json") as Record<string, any>;
       if (Object.keys(localPokemonIndex).length) {
-        speciesListCache = sortSpeciesList(
+        cache.speciesList = sortSpeciesList(
           Array.from(
             new Map(
               Object.values(localPokemonIndex).map((entry: any) => {
@@ -739,8 +779,8 @@ export function getLocalSpeciesList(): SpeciesList {
           ),
         );
       } else {
-        const canonical = getCanonicalPokemonReference();
-        speciesListCache = canonical
+        const canonical = getCanonicalPokemonReference(game);
+        cache.speciesList = canonical
           ? sortSpeciesList(
               Array.from(
                 new Map(
@@ -754,7 +794,7 @@ export function getLocalSpeciesList(): SpeciesList {
                         name,
                         slug,
                         dex: entry.dex ?? entry.id ?? 0,
-                        types: reduxOverridesTypes(entry, canonical),
+                        types: overrideTypes(game, entry, canonical),
                       },
                     ] as const;
                   }),
@@ -765,14 +805,14 @@ export function getLocalSpeciesList(): SpeciesList {
       }
     }
   }
-  return speciesListCache ?? [];
+  return cache.speciesList ?? [];
 }
 
-export function getLocalDexDocs(): DexDocs {
-  ensureLocalDexCachesFresh();
-  if (!dexDocsCache) {
-    const localDocs = readJson("dex-docs.json") as Partial<DexDocs>;
-    dexDocsCache = {
+export function getLocalDexDocs(game: GameId = DEFAULT_GAME_ID): DexDocs {
+  const cache = getCache(game);
+  if (!cache.dexDocs) {
+    const localDocs = readJson(game, "dex-docs.json") as Partial<DexDocs>;
+    cache.dexDocs = {
       wildAreas: Array.isArray(localDocs?.wildAreas) ? localDocs.wildAreas : [],
       gifts: Array.isArray(localDocs?.gifts) ? localDocs.gifts : [],
       trades: Array.isArray(localDocs?.trades) ? localDocs.trades : [],
@@ -785,15 +825,16 @@ export function getLocalDexDocs(): DexDocs {
     };
   }
 
-  return dexDocsCache;
+  return cache.dexDocs;
 }
 
-export function getLocalDexList(): DexList {
-  ensureLocalDexCachesFresh();
-  if (!dexListCache) {
-    const localDexList = readJson("dex-list.json");
+export function getLocalDexList(game: GameId = DEFAULT_GAME_ID): DexList {
+  const cache = getCache(game);
+  if (!cache.dexList) {
+    const localDexList = readJson(game, "dex-list.json");
     if (
       Array.isArray(localDexList) &&
+      localDexList.length &&
       localDexList.every(
         (entry) =>
           entry &&
@@ -803,15 +844,16 @@ export function getLocalDexList(): DexList {
           typeof entry.dex === "number",
       )
     ) {
-      dexListCache = localDexList as DexList;
-      return dexListCache;
+      cache.dexList = localDexList as DexList;
+      return cache.dexList;
     }
 
-    const speciesList = getLocalSpeciesList();
-    const localPokemonIndex = getLocalPokemonIndex() as Record<string, any>;
-    const canonical = getCanonicalPokemonReference();
+    const speciesList = getLocalSpeciesList(game);
+    const localPokemonIndex = getLocalPokemonIndex(game) as Record<string, any>;
+    const canonical = getCanonicalPokemonReference(game);
+    const overrides = getPokemonOverrides(game);
 
-    dexListCache = speciesList.map((species) => {
+    cache.dexList = speciesList.map((species) => {
       const localPokemon =
         localPokemonIndex[normalize(species.slug)] ??
         localPokemonIndex[normalize(species.name)] ??
@@ -839,7 +881,7 @@ export function getLocalDexList(): DexList {
         abilities: currentAbilities,
         hasTypeChanges: !sameStringList(
           currentTypes,
-          getHistoricalCanonicalTypes(canonicalPokemon),
+          getHistoricalCanonicalTypes(canonicalPokemon, game),
         ),
         hasStatChanges: !sameStats(
           currentStats,
@@ -853,23 +895,27 @@ export function getLocalDexList(): DexList {
     });
   }
 
-  return dexListCache;
+  return cache.dexList;
 }
 
-export function getPokemonAbilitySlots(speciesOrSlug: string): PokemonAbilitySlots {
-  ensureLocalDexCachesFresh();
+export function getPokemonAbilitySlots(
+  speciesOrSlug: string,
+  game: GameId = DEFAULT_GAME_ID,
+): PokemonAbilitySlots {
+  const cache = getCache(game);
   const normalizedKey = normalize(speciesOrSlug);
-  if (!pokemonAbilitySlotsCache) {
-    pokemonAbilitySlotsCache = new Map();
+  if (!cache.pokemonAbilitySlots) {
+    cache.pokemonAbilitySlots = new Map();
   }
-  const cached = pokemonAbilitySlotsCache.get(normalizedKey);
+  const slotsCache = cache.pokemonAbilitySlots;
+  const cached = slotsCache.get(normalizedKey);
   if (cached) {
     return cached;
   }
 
-  const localPokemonIndex = getLocalPokemonIndex() as Record<string, any>;
-  const canonical = getCanonicalPokemonReference();
-  const overrides = getReduxOverrides();
+  const localPokemonIndex = getLocalPokemonIndex(game) as Record<string, any>;
+  const canonical = getCanonicalPokemonReference(game);
+  const overrides = getPokemonOverrides(game);
 
   const localPokemon =
     localPokemonIndex[normalizedKey] ??
@@ -911,11 +957,11 @@ export function getPokemonAbilitySlots(speciesOrSlug: string): PokemonAbilitySlo
           regular: availableAbilities,
           hidden: [],
         };
-    pokemonAbilitySlotsCache.set(normalizedKey, fallbackSlots);
+    slotsCache.set(normalizedKey, fallbackSlots);
     return fallbackSlots;
   }
 
-  pokemonAbilitySlotsCache.set(normalizedKey, slots);
+  slotsCache.set(normalizedKey, slots);
   return slots;
 }
 
@@ -942,8 +988,8 @@ function sameStats(
   return JSON.stringify(left ?? null) === JSON.stringify(right ?? null);
 }
 
-function reduxOverridesTypes(entry: any, canonical: Record<string, any> | null) {
-  const overrides = getReduxOverrides();
+function overrideTypes(game: GameId, entry: any, canonical: Record<string, any> | null) {
+  const overrides = getPokemonOverrides(game);
   const key = normalize(entry.slug ?? entry.name);
   return overrides[key]?.complete?.types ?? canonical?.[String(entry.dex).padStart(3, "0")]?.types ?? entry.types ?? [];
 }
@@ -952,11 +998,15 @@ function buildPokemonIndex(
   canonical: Record<string, any>,
   reduxOverrides: Record<string, any> | null,
   canonicalLearnsets: Record<string, any>,
+  useSyntheticForms = true,
 ) {
   const index: Record<string, any> = {};
 
   for (const entry of Object.values(canonical)) {
     const key = normalize(entry.slug ?? entry.name);
+    if (reduxOverrides?.[key]?.hidden) {
+      continue;
+    }
     const hydrated = {
       ...entry,
       types: reduxOverrides?.[key]?.complete?.types ?? entry.types,
@@ -976,12 +1026,25 @@ function buildPokemonIndex(
             reduxLearnsets.levelUp?.length > 0
               ? reduxLearnsets.levelUp
               : canonicalEntryLearnsets.levelUp ?? [],
-          machines: mergeMachines(
-            canonicalEntryLearnsets.machines ?? [],
-            reduxLearnsets.machines ?? [],
-          ),
+          machines: reduxLearnsets.replaceMachines
+            ? reduxLearnsets.machines ?? []
+            : mergeMachines(
+                canonicalEntryLearnsets.machines ?? [],
+                reduxLearnsets.machines ?? [],
+              ),
+          ...(reduxLearnsets.eggMoves ? { eggMoves: reduxLearnsets.eggMoves } : {}),
         };
       })(),
+      ...(reduxOverrides?.[key]?.evolutionDetails
+        ? {
+            nextEvolutions: reduxOverrides[key].nextEvolutions ?? [],
+            evolutionDetails: reduxOverrides[key].evolutionDetails,
+          }
+        : {}),
+      ...(reduxOverrides?.[key]?.tag ? { tag: reduxOverrides[key].tag } : {}),
+      // La ROM manda sobre qué objeto/movimiento activa la forma (megas, Gigamax).
+      ...(reduxOverrides?.[key]?.requiredItem ? { requiredItem: reduxOverrides[key].requiredItem } : {}),
+      ...(reduxOverrides?.[key]?.requiredMove ? { requiredMove: reduxOverrides[key].requiredMove } : {}),
     };
 
     index[key] = hydrated;
@@ -997,7 +1060,24 @@ function buildPokemonIndex(
     }
   }
 
-  hydrateSyntheticForms(index);
+  // Formas que solo existen en la ROM (p. ej. megas nuevas): `entry` trae el registro completo.
+  for (const [key, override] of Object.entries(reduxOverrides ?? {})) {
+    if (key.startsWith("_") || index[key] || !override?.entry || override.hidden) {
+      continue;
+    }
+    index[key] = {
+      nextEvolutions: override.nextEvolutions ?? [],
+      evolutionDetails: override.evolutionDetails ?? [],
+      ...override.entry,
+      ...(override.tag ? { tag: override.tag } : {}),
+      slug: override.entry.slug ?? key,
+      learnsets: override.learnsets ?? canonicalLearnsets[key] ?? { levelUp: [], machines: [] },
+    };
+  }
+
+  if (useSyntheticForms) {
+    hydrateSyntheticForms(index);
+  }
 
   return index;
 }

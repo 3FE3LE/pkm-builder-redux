@@ -12,6 +12,7 @@ import type { DexDetailPageData } from "@/lib/dexDetailPageData";
 import { normalizeName } from "@/lib/domain/names";
 import { buildIvCalcHref } from "@/lib/ivCalc";
 import { markNavigationStart } from "@/lib/perf";
+import { ActiveGameProvider } from "@/components/providers/ActiveGameContext";
 import { useSafeTransitionTypes } from "@/lib/viewTransitions";
 
 export function DexPokemonDetailScreen({ detail }: { detail: DexDetailPageData }) {
@@ -41,6 +42,7 @@ export function DexPokemonDetailScreen({ detail }: { detail: DexDetailPageData }
   const dexDockMobileActionClassName = `${dexDockButtonClassName} h-11 w-11`;
 
   return (
+    <ActiveGameProvider game={detail.game}>
     <main className="relative overflow-visible px-4 pb-5 pt-2 sm:px-6 sm:pt-3 lg:px-8">
       {detail.previousSpecies ? (
         <Link
@@ -141,5 +143,6 @@ export function DexPokemonDetailScreen({ detail }: { detail: DexDetailPageData }
         />
       </section>
     </main>
+    </ActiveGameProvider>
   );
 }

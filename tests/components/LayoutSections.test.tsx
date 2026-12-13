@@ -210,7 +210,7 @@ describe("Team Sections", () => {
       />,
     );
 
-    expect(screen.getByText("Day Time")).toBeTruthy();
+    expect(screen.getByText("De día")).toBeTruthy();
     expect(screen.getByText("13:45")).toBeTruthy();
     expect(screen.getByText(/Season$/)).toBeTruthy();
 
@@ -222,7 +222,7 @@ describe("Team Sections", () => {
       />,
     );
 
-    expect(screen.getByText("Night Time")).toBeTruthy();
+    expect(screen.getByText("De noche")).toBeTruthy();
     expect(screen.getByText("SYNC...")).toBeTruthy();
     expect(screen.getByText(/Season$/)).toBeTruthy();
   });

@@ -1,0 +1,1101 @@
+[
+  {
+    "area": "Castelia's secret Game Corner prize, 2,000 Coins.",
+    "items": [
+      "TM109 Endure"
+    ]
+  },
+  {
+    "area": "Valerie, after her battle outside Elesa's Gym.",
+    "items": [
+      "TM96 Misty Terrain",
+      "Mawilite"
+    ]
+  },
+  {
+    "area": "Chuck, after his Gym battle in Cianwood City.",
+    "items": [
+      "TM97 Focus Punch"
+    ]
+  },
+  {
+    "area": "Goldenrod Dept. Store 5F, $10,000.",
+    "items": [
+      "TM98 Water Pulse",
+      "TM100 Giga Drain",
+      "TM102 Shock Wave",
+      "TM105 Skill Swap",
+      "TM108 Brine",
+      "TM113 Recycle",
+      "TM115 Stealth Rock",
+      "TM116 Captivate"
+    ]
+  },
+  {
+    "area": "Route 32, the north end.",
+    "items": [
+      "TM99 Bullet Seed"
+    ]
+  },
+  {
+    "area": "Jasmine, after her Gym battle in Olivine City.",
+    "items": [
+      "TM101 Iron Tail"
+    ]
+  },
+  {
+    "area": "Lake of Rage.",
+    "items": [
+      "TM103 Secret Power"
+    ]
+  },
+  {
+    "area": "Route 28, the celebrity's house, for keeping her secret.",
+    "items": [
+      "TM104 Steel Wing"
+    ]
+  },
+  {
+    "area": "Team Flare's hideout B3F, under Mahogany Town.",
+    "items": [
+      "TM106 Snatch"
+    ]
+  },
+  {
+    "area": "Falkner, after his Gym battle in Violet City.",
+    "items": [
+      "TM107 Roost"
+    ]
+  },
+  {
+    "area": "Clair, after her Gym battle in Blackthorn City.",
+    "items": [
+      "TM110 Dragon Pulse"
+    ]
+  },
+  {
+    "area": "Route 39; or Goldenrod Dept. Store's Daily Drawing, first prize on Thursdays.",
+    "items": [
+      "TM111 Drain Punch"
+    ]
+  },
+  {
+    "area": "Goldenrod Dept. Store's Daily Drawing, first prize on Saturdays.",
+    "items": [
+      "TM112 Silver Wind"
+    ]
+  },
+  {
+    "area": "Ice Path B2F.",
+    "items": [
+      "TM114 Avalanche"
+    ]
+  },
+  {
+    "area": "Victory Road 3F (Johto).",
+    "items": [
+      "TM117 Dark Pulse"
+    ]
+  },
+  {
+    "area": "Goldenrod Underground, the warehouse.",
+    "items": [
+      "TM118 Sleep Talk"
+    ]
+  },
+  {
+    "area": "Goldenrod Dept. Store 5F, $10,000; or Moomoo Farm, the farmer's wife.",
+    "items": [
+      "TM119 Natural Gift"
+    ]
+  },
+  {
+    "area": "Bianca, after her catching lesson on Route 19.",
+    "items": [
+      "DexNav"
+    ]
+  },
+  {
+    "area": "The doorman of Castelia's secret Game Corner (across the alley from Café Sonata), on your first visit.",
+    "items": [
+      "Coin Case"
+    ]
+  },
+  {
+    "area": "Roxie, at the Virbank docks after her Gym.",
+    "items": [
+      "HM01 Cut"
+    ]
+  },
+  {
+    "area": "Hugh, after the Team Plasma battle in the Castelia Sewers.",
+    "items": [
+      "HM04 Strength"
+    ]
+  },
+  {
+    "area": "Colress, after his battle on Route 4.",
+    "items": [
+      "Key Stone"
+    ]
+  },
+  {
+    "area": "Bianca gives HM02 on Route 5. With it in the Bag, fly from the Town Map.",
+    "items": [
+      "Town Map + HM02"
+    ]
+  },
+  {
+    "area": "Cheren, after the Plasma Frigate.",
+    "items": [
+      "HM03 Surf"
+    ]
+  },
+  {
+    "area": "N, after Team Flare's field test in the Goldenrod Underground.",
+    "items": [
+      "HM07 Rock Climb"
+    ]
+  },
+  {
+    "area": "The Kimono Girls in Ecruteak's Dance Theater: talk to Zuki with Ho-Oh following you and beat all five in a row.",
+    "items": [
+      "Clear Bell + Silver Wing"
+    ]
+  },
+  {
+    "area": "Professor Oak, at the Aspertia lookout. Show it to the Liberty Pier sailor to sail to Flower Paradise.",
+    "items": [
+      "Oak's Letter"
+    ]
+  },
+  {
+    "area": "N, at the hero's homecoming in Nuvema Town. Show it to the Liberty Pier sailor to sail to Faraway Island.",
+    "items": [
+      "Old Sea Map"
+    ]
+  },
+  {
+    "area": "Driftveil City's market, a former Team Skull Grunt, $1,000.",
+    "items": [
+      "Fighting Memory",
+      "Flying Memory",
+      "Poison Memory",
+      "Ground Memory",
+      "Rock Memory",
+      "Bug Memory",
+      "Ghost Memory",
+      "Steel Memory",
+      "Fire Memory",
+      "Water Memory",
+      "Grass Memory",
+      "Electric Memory",
+      "Psychic Memory",
+      "Ice Memory",
+      "Dragon Memory",
+      "Dark Memory",
+      "Fairy Memory"
+    ]
+  },
+  {
+    "area": "Undella Bay, by Surf.",
+    "items": [
+      "Splash Plate",
+      "Draco Plate",
+      "Swampertite"
+    ]
+  },
+  {
+    "area": "Giant Chasm, after Ghetsis's battle.",
+    "items": [
+      "DNA Splicers"
+    ]
+  },
+  {
+    "area": "Dragonspiral Tower, an upper floor, with the Adamant and Lustrous Orbs.",
+    "items": [
+      "Griseous Orb"
+    ]
+  },
+  {
+    "area": "Dragonspiral Tower 3F, on Regidrago's floor.",
+    "items": [
+      "Adamant Crystal",
+      "Lustrous Globe"
+    ]
+  },
+  {
+    "area": "The Embedded Tower, behind Rayquaza.",
+    "items": [
+      "Red Orb",
+      "Blue Orb"
+    ]
+  },
+  {
+    "area": "Flower Paradise, where Shaymin rested, once it's caught; or Striaton City and Goldenrod's flower shop, with Shaymin in your party.",
+    "items": [
+      "Gracidea"
+    ]
+  },
+  {
+    "area": "Abundant Shrine, the old man, with Landorus in your party.",
+    "items": [
+      "Reveal Glass"
+    ]
+  },
+  {
+    "area": "P2 Laboratory, with Genesect in your party.",
+    "items": [
+      "Douse Drive",
+      "Shock Drive",
+      "Burn Drive",
+      "Chill Drive"
+    ]
+  },
+  {
+    "area": "Pledge Grove, beside Zacian.",
+    "items": [
+      "Rusted Sword"
+    ]
+  },
+  {
+    "area": "Guidance Chamber, beside Zamazenta.",
+    "items": [
+      "Rusted Shield"
+    ]
+  },
+  {
+    "area": "Village Bridge, beside Calyrex.",
+    "items": [
+      "Reins of Unity"
+    ]
+  },
+  {
+    "area": "Relic Passage, beside Hoopa.",
+    "items": [
+      "Prison Bottle"
+    ]
+  },
+  {
+    "area": "Lillie, in Juniper's lab, with Necrozma following you.",
+    "items": [
+      "N-Solarizer",
+      "N-Lunarizer"
+    ]
+  },
+  {
+    "area": "Victory Road, where Ogerpon stood, once it's caught.",
+    "items": [
+      "Teal Mask"
+    ]
+  },
+  {
+    "area": "Ilex Forest, where Munkidori stood, once it is caught or gone.",
+    "items": [
+      "Wellspring Mask"
+    ]
+  },
+  {
+    "area": "National Park, where Fezandipiti stood, once it is caught or gone.",
+    "items": [
+      "Hearthflame Mask"
+    ]
+  },
+  {
+    "area": "Dark Cave (Blackthorn side), where Okidogi stood, once it is caught or gone.",
+    "items": [
+      "Cornerstone Mask"
+    ]
+  },
+  {
+    "area": "Abyssal Ruins 1F (HM06 Dive, from Hugh in Undella Town after the Champion).",
+    "items": [
+      "Flame Plate",
+      "Zap Plate",
+      "Meadow Plate",
+      "Icicle Plate",
+      "Fist Plate",
+      "Toxic Plate",
+      "Earth Plate",
+      "Sky Plate",
+      "Mind Plate",
+      "Insect Plate",
+      "Stone Plate",
+      "Spooky Plate",
+      "Dread Plate",
+      "Iron Plate"
+    ]
+  },
+  {
+    "area": "Sinjoh Ruins, near the Mystri Stage.",
+    "items": [
+      "Pixie Plate"
+    ]
+  },
+  {
+    "area": "Burgh, after his Gym battle.",
+    "items": [
+      "Scizorite"
+    ]
+  },
+  {
+    "area": "BP exchange, 64 BP (World Tournament lobby or Battle Subway).",
+    "items": [
+      "Gengarite",
+      "Lucarionite",
+      "Garchompite"
+    ]
+  },
+  {
+    "area": "Find the Musical Theater boy's lost Buneary in Lostlorn Forest.",
+    "items": [
+      "Lopunnite"
+    ]
+  },
+  {
+    "area": "Castelia's park.",
+    "items": [
+      "Pidgeotite"
+    ]
+  },
+  {
+    "area": "Relic Castle.",
+    "items": [
+      "Sablenite"
+    ]
+  },
+  {
+    "area": "Desert Resort.",
+    "items": [
+      "Houndoominite"
+    ]
+  },
+  {
+    "area": "Wattson, after his battle in the Small Court's stands.",
+    "items": [
+      "Manectite"
+    ]
+  },
+  {
+    "area": "Lostlorn Forest.",
+    "items": [
+      "Pinsirite"
+    ]
+  },
+  {
+    "area": "Route 5: a passing Butterfree drops it.",
+    "items": [
+      "Butterfreeite G"
+    ]
+  },
+  {
+    "area": "Pokéfan Pippa, in Game Freak's office in Castelia.",
+    "items": [
+      "Pikachunite G"
+    ]
+  },
+  {
+    "area": "A Rich Boy in Café Sonata, $25,000.",
+    "items": [
+      "Meowthite G"
+    ]
+  },
+  {
+    "area": "Castelia's secret Game Corner prize, 10,000 Coins.",
+    "items": [
+      "Clefablite"
+    ]
+  },
+  {
+    "area": "Route 16.",
+    "items": [
+      "Scolipite"
+    ]
+  },
+  {
+    "area": "Route 4.",
+    "items": [
+      "Pyroarite"
+    ]
+  },
+  {
+    "area": "Hidden in a trash can in Nimbasa's amusement park.",
+    "items": [
+      "Garbodorite G"
+    ]
+  },
+  {
+    "area": "Elesa, after her Gym battle.",
+    "items": [
+      "Eelektrossite"
+    ]
+  },
+  {
+    "area": "Route 6.",
+    "items": [
+      "Kangaskhanite"
+    ]
+  },
+  {
+    "area": "A Pokémon Breeder in Driftveil's market, while an Espurr or Meowstic follows you.",
+    "items": [
+      "Meowsticite"
+    ]
+  },
+  {
+    "area": "Driftveil City's market, the Kalos Veteran, $50,000.",
+    "items": [
+      "Delphoxite",
+      "Greninjite",
+      "Chesnaughtite"
+    ]
+  },
+  {
+    "area": "Driftveil Drawbridge.",
+    "items": [
+      "Skarmorite"
+    ]
+  },
+  {
+    "area": "Clay, after his Gym battle.",
+    "items": [
+      "Excadrite"
+    ]
+  },
+  {
+    "area": "Celestial Tower roof.",
+    "items": [
+      "Chandelurite"
+    ]
+  },
+  {
+    "area": "Mistralton City.",
+    "items": [
+      "Venusaurite",
+      "Staraptite"
+    ]
+  },
+  {
+    "area": "Mistralton Cave, lower floor.",
+    "items": [
+      "Steelixite"
+    ]
+  },
+  {
+    "area": "Chargestone Cave.",
+    "items": [
+      "Ampharosite"
+    ]
+  },
+  {
+    "area": "Celestial Tower 3F.",
+    "items": [
+      "Galladite"
+    ]
+  },
+  {
+    "area": "World Tournament grounds.",
+    "items": [
+      "Medichamite",
+      "Slowbronite"
+    ]
+  },
+  {
+    "area": "Route 20, by Surf.",
+    "items": [
+      "Blastoisinite"
+    ]
+  },
+  {
+    "area": "Route 6, by Surf.",
+    "items": [
+      "Victreebelite",
+      "Sceptilite"
+    ]
+  },
+  {
+    "area": "Route 7.",
+    "items": [
+      "Absolite"
+    ]
+  },
+  {
+    "area": "Relic Passage.",
+    "items": [
+      "Aggronite"
+    ]
+  },
+  {
+    "area": "Relic Castle depths (from Relic Passage).",
+    "items": [
+      "Sandacondite G"
+    ]
+  },
+  {
+    "area": "Chargestone Cave B2F.",
+    "items": [
+      "Glimmoranite"
+    ]
+  },
+  {
+    "area": "Skyla, after her Gym battle.",
+    "items": [
+      "Altarianite"
+    ]
+  },
+  {
+    "area": "Gentleman Stonewall on Village Bridge, after you break his 999-win streak.",
+    "items": [
+      "Barbaracite"
+    ]
+  },
+  {
+    "area": "Strange House, Psychic Lynette's room.",
+    "items": [
+      "Banettite"
+    ]
+  },
+  {
+    "area": "Shopping Mall Nine, $50,000.",
+    "items": [
+      "Abomasite",
+      "Glalitite",
+      "Froslassite",
+      "Dragalgite",
+      "Golisopite",
+      "Scovillainite",
+      "Tatsugirinite",
+      "Raichunite X",
+      "Raichunite Y",
+      "Audinite"
+    ]
+  },
+  {
+    "area": "Sonia, in Shopping Mall Nine, $50,000.",
+    "items": [
+      "Kinglerite G",
+      "Drednawite G",
+      "Laprasite G",
+      "Orbeetlite G",
+      "Hatterenite G",
+      "Rillaboomite G",
+      "Cinderacite G",
+      "Inteleonite G",
+      "Duraludonite G",
+      "Venusaurite G",
+      "Gengarite G",
+      "Eeveeite G",
+      "Melmetalite G",
+      "Centiskorchite G",
+      "Grimmsnarlite G",
+      "Copperajite G",
+      "Toxtricite G",
+      "Urshifite G",
+      "Alcremite G"
+    ]
+  },
+  {
+    "area": "Reversal Mountain.",
+    "items": [
+      "Cameruptite"
+    ]
+  },
+  {
+    "area": "Route 13.",
+    "items": [
+      "Charizardite X",
+      "Charizardite Y"
+    ]
+  },
+  {
+    "area": "Strange House, the Psychic's side room.",
+    "items": [
+      "Alakazite"
+    ]
+  },
+  {
+    "area": "Diantha, after her battle in Shopping Mall Nine.",
+    "items": [
+      "Gardevoirite"
+    ]
+  },
+  {
+    "area": "Lacunosa Town.",
+    "items": [
+      "Golurkite"
+    ]
+  },
+  {
+    "area": "Route 14.",
+    "items": [
+      "Hawluchanite"
+    ]
+  },
+  {
+    "area": "Undella Town.",
+    "items": [
+      "Coalossalite G"
+    ]
+  },
+  {
+    "area": "Route 10.",
+    "items": [
+      "Blazikenite",
+      "Falinksite"
+    ]
+  },
+  {
+    "area": "Misty, after her battle on Undella Town's beach.",
+    "items": [
+      "Gyaradosite"
+    ]
+  },
+  {
+    "area": "Route 12.",
+    "items": [
+      "Beedrillite"
+    ]
+  },
+  {
+    "area": "Reversal Mountain: beat the Snorlax that Ethan wakes (Lv 50).",
+    "items": [
+      "Snorlaxite G"
+    ]
+  },
+  {
+    "area": "Drayden, after his Gym battle.",
+    "items": [
+      "Drampanite"
+    ]
+  },
+  {
+    "area": "Route 21, by Surf.",
+    "items": [
+      "Sharpedonite"
+    ]
+  },
+  {
+    "area": "Route 22.",
+    "items": [
+      "Emboarite",
+      "Meganiumite"
+    ]
+  },
+  {
+    "area": "Humilau City.",
+    "items": [
+      "Feraligite"
+    ]
+  },
+  {
+    "area": "Nessa, after her battle in Humilau City.",
+    "items": [
+      "Blastoisinite G"
+    ]
+  },
+  {
+    "area": "Marlon, after his Gym battle.",
+    "items": [
+      "Starminite"
+    ]
+  },
+  {
+    "area": "Colress, after his battle on the Plasma Frigate.",
+    "items": [
+      "Metagrossite"
+    ]
+  },
+  {
+    "area": "The Shadow Triad, after Ghetsis's battle in Giant Chasm.",
+    "items": [
+      "Malamarite"
+    ]
+  },
+  {
+    "area": "Veteran Murphy, after his battle in Lostlorn Forest (Surf and Waterfall).",
+    "items": [
+      "Heracronite"
+    ]
+  },
+  {
+    "area": "Victory Road.",
+    "items": [
+      "Chimechite",
+      "Salamencite",
+      "Lucarionite Z",
+      "Absolite Z"
+    ]
+  },
+  {
+    "area": "Route 23.",
+    "items": [
+      "Corviknightite G"
+    ]
+  },
+  {
+    "area": "Hugh, after your battle in Victory Road.",
+    "items": [
+      "Scraftinite"
+    ]
+  },
+  {
+    "area": "Victory Road's ruins.",
+    "items": [
+      "Machampite G"
+    ]
+  },
+  {
+    "area": "Leon, after his battle in Opelucid City, once it thaws.",
+    "items": [
+      "Charizardite G"
+    ]
+  },
+  {
+    "area": "Route 11, by Waterfall.",
+    "items": [
+      "Dragoninite"
+    ]
+  },
+  {
+    "area": "Nacrene City's museum.",
+    "items": [
+      "Aerodactylite"
+    ]
+  },
+  {
+    "area": "Brycen, after his battle in the old Icirrus Gym.",
+    "items": [
+      "Crabominite"
+    ]
+  },
+  {
+    "area": "Mt. Silver 1F, behind a shiny Tyranitar.",
+    "items": [
+      "Tyranitarite"
+    ]
+  },
+  {
+    "area": "Mt. Silver.",
+    "items": [
+      "Baxcalibrite"
+    ]
+  },
+  {
+    "area": "Cynthia, after your first battle at her villa in Undella Town.",
+    "items": [
+      "Garchompite Z"
+    ]
+  },
+  {
+    "area": "AZ in Ecruteak City, after his battle (with Ho-Oh following you).",
+    "items": [
+      "Floettite"
+    ]
+  },
+  {
+    "area": "Wellspring Cave, lower floor.",
+    "items": [
+      "Mewtwonite X",
+      "Mewtwonite Y"
+    ]
+  },
+  {
+    "area": "Steven, in Nacrene's museum, while Latias follows you.",
+    "items": [
+      "Latiasite"
+    ]
+  },
+  {
+    "area": "Steven, in Nacrene's museum, while Latios follows you.",
+    "items": [
+      "Latiosite"
+    ]
+  },
+  {
+    "area": "Reversal Mountain, beside Heatran.",
+    "items": [
+      "Heatranite"
+    ]
+  },
+  {
+    "area": "Dragon's Den, beside Zygarde.",
+    "items": [
+      "Zygardite"
+    ]
+  },
+  {
+    "area": "Victory Road, beside Diancie.",
+    "items": [
+      "Diancite"
+    ]
+  },
+  {
+    "area": "Pinwheel Forest, beside Zeraora.",
+    "items": [
+      "Zeraorite"
+    ]
+  },
+  {
+    "area": "Strange House, the Lunar Wing's room.",
+    "items": [
+      "Darkranite"
+    ]
+  },
+  {
+    "area": "Plasma Frigate, beside Magearna.",
+    "items": [
+      "Magearnite"
+    ]
+  },
+  {
+    "area": "Mt. Silver 1F's side chamber, where Terapagos slept, once it's caught.",
+    "items": [
+      "Terapagosite"
+    ]
+  },
+  {
+    "area": "Lillie, in Juniper's lab, with Dusk Mane or Dawn Wings Necrozma following you.",
+    "items": [
+      "Ultranecrozium Z"
+    ]
+  },
+  {
+    "area": "Dawn, at Pokéstar Studios, after you beat her (with the Belle Costume).",
+    "items": [
+      "Rock Star Costume"
+    ]
+  },
+  {
+    "area": "Dawn, at Pokéstar Studios, after you beat her (with the Rock Star Costume).",
+    "items": [
+      "Belle Costume"
+    ]
+  },
+  {
+    "area": "May, outside Nimbasa's Musical Theater on your first visit.",
+    "items": [
+      "Pop Star Costume"
+    ]
+  },
+  {
+    "area": "Clemont, in Route 6's Season Research Lab, after you beat him.",
+    "items": [
+      "Ph.D. Costume"
+    ]
+  },
+  {
+    "area": "Korrina, on Mistralton City's runway, after you beat her.",
+    "items": [
+      "Libre Costume"
+    ]
+  },
+  {
+    "area": "BP exchange, 3 BP (World Tournament lobby or Battle Subway); or Driftveil's market or Goldenrod Dept. Store 5F, $3,000.",
+    "items": [
+      "Fire Stone",
+      "Water Stone",
+      "Thunderstone",
+      "Leaf Stone"
+    ]
+  },
+  {
+    "area": "Nimbasa City's amusement park, an item ball in the hedges south of the Gym. More: Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $3,000.",
+    "items": [
+      "Dusk Stone"
+    ]
+  },
+  {
+    "area": "BP exchange, 8 BP (World Tournament lobby or Battle Subway); or Driftveil's market or Goldenrod Dept. Store 5F, $2,000.",
+    "items": [
+      "Razor Claw",
+      "Razor Fang"
+    ]
+  },
+  {
+    "area": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $3,000.",
+    "items": [
+      "Moon Stone",
+      "Sun Stone",
+      "Shiny Stone",
+      "Dawn Stone",
+      "Ice Stone",
+      "Oval Stone",
+      "Metal Alloy",
+      "Auspicious Armor",
+      "Malicious Armor",
+      "Black Augurite",
+      "Peat Block",
+      "Gimmighoul Coin",
+      "Galarica Cuff",
+      "Galarica Wreath",
+      "Linking Cord"
+    ]
+  },
+  {
+    "area": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $2,000.",
+    "items": [
+      "King's Rock",
+      "Metal Coat",
+      "Dragon Scale",
+      "Up-Grade",
+      "Dubious Disc",
+      "Protector",
+      "Electirizer",
+      "Magmarizer",
+      "Reaper Cloth",
+      "Prism Scale",
+      "DeepSeaTooth",
+      "DeepSeaScale",
+      "Sachet",
+      "Whipped Dream"
+    ]
+  },
+  {
+    "area": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $2,200.",
+    "items": [
+      "Tart Apple",
+      "Sweet Apple",
+      "Syrupy Apple"
+    ]
+  },
+  {
+    "area": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $1,600.",
+    "items": [
+      "Cracked Pot",
+      "Unremarkable Cup"
+    ]
+  },
+  {
+    "area": "Driftveil's market, the independent clerk, or Goldenrod Dept. Store 5F, $500.",
+    "items": [
+      "Strawberry Sweet"
+    ]
+  },
+  {
+    "area": "BP exchange, 16 BP (World Tournament lobby or Battle Subway).",
+    "items": [
+      "Power Weight",
+      "Power Bracer",
+      "Power Belt",
+      "Power Lens",
+      "Power Band",
+      "Power Anklet"
+    ]
+  },
+  {
+    "area": "The flying shadows on Driftveil Drawbridge (and Marvelous Bridge, after the Champion).",
+    "items": [
+      "Health Wing",
+      "Muscle Wing",
+      "Resist Wing",
+      "Genius Wing",
+      "Clever Wing",
+      "Swift Wing"
+    ]
+  },
+  {
+    "area": "From the reminder girl, World Tournament grounds, $20,000.",
+    "items": [
+      "Lonely Mint",
+      "Adamant Mint",
+      "Naughty Mint",
+      "Brave Mint",
+      "Bold Mint",
+      "Impish Mint",
+      "Lax Mint",
+      "Relaxed Mint",
+      "Modest Mint",
+      "Mild Mint",
+      "Rash Mint",
+      "Quiet Mint",
+      "Calm Mint",
+      "Gentle Mint",
+      "Careful Mint",
+      "Sassy Mint",
+      "Timid Mint",
+      "Hasty Mint",
+      "Jolly Mint",
+      "Naive Mint",
+      "Serious Mint"
+    ]
+  },
+  {
+    "area": "From the reminder girl, World Tournament grounds, $50,000.",
+    "items": [
+      "Bottle Cap"
+    ]
+  },
+  {
+    "area": "From the reminder girl, World Tournament grounds, $300,000.",
+    "items": [
+      "Gold Bottle Cap"
+    ]
+  },
+  {
+    "area": "From the reminder girl, World Tournament grounds, $30,000.",
+    "items": [
+      "Ability Capsule"
+    ]
+  },
+  {
+    "area": "From the reminder girl, World Tournament grounds, $100,000.",
+    "items": [
+      "Ability Patch"
+    ]
+  },
+  {
+    "area": "The Veteran, World Tournament grounds, or Goldenrod Dept. Store 3F, $1,000 each.",
+    "items": [
+      "Lum Berry",
+      "Sitrus Berry"
+    ]
+  },
+  {
+    "area": "The Wii in your room in Aspertia City: its cheat menu, once.",
+    "items": [
+      "Inf. Rare Candy"
+    ]
+  },
+  {
+    "area": "The Wii in your room in Aspertia City: its cheat menu, any time (a full stack of 999).",
+    "items": [
+      "Master Ball ×999"
+    ]
+  },
+  {
+    "area": "The Wii's cheat menu, any time: 999 Bottle Caps and 999 Gold Bottle Caps.",
+    "items": [
+      "Bottle Caps ×999"
+    ]
+  },
+  {
+    "area": "The Wii's cheat menu, any time: 999 of each of the 21 Nature Mints.",
+    "items": [
+      "Mints ×999"
+    ]
+  },
+  {
+    "area": "The Wii's cheat menu, any time: 999 Ability Capsules and 999 Ability Patches.",
+    "items": [
+      "Ability Capsules ×999"
+    ]
+  },
+  {
+    "area": "The Wii's cheat menu, any time: 999 of each vitamin (HP Up, Protein, Iron, Calcium, Zinc, Carbos) and 999 Fresh Start Mochi.",
+    "items": [
+      "EV Items ×999"
+    ]
+  },
+  {
+    "area": "The Wii's cheat menu, any time: fills your Battle Points to 9,999.",
+    "items": [
+      "Max BP"
+    ]
+  },
+  {
+    "area": "The Wii's cheat menu, any time: 999 each of Red, Blue, Yellow and Green Shards, for the Move Tutors.",
+    "items": [
+      "Shards ×999"
+    ]
+  }
+]

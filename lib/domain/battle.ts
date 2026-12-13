@@ -132,7 +132,50 @@ export function calculateEffectiveStats(
   };
 }
 
+/**
+ * Objetos que solo funcionan con ciertas especies (incluye sus formas, p. ej. Pikachu-Cosplay).
+ * Clave: objeto normalizado; valor: especies base normalizadas y los stats que multiplica.
+ */
+const SPECIES_ITEM_MODIFIERS: Record<
+  string,
+  { species: string[]; stats: { stat: FullStatKey; multiplier: number; label: string }[] }
+> = {
+  lightball: {
+    species: ["pikachu"],
+    stats: [
+      { stat: "atk", multiplier: 2, label: "Atk x2" },
+      { stat: "spa", multiplier: 2, label: "SpA x2" },
+    ],
+  },
+  thickclub: {
+    species: ["cubone", "marowak"],
+    stats: [{ stat: "atk", multiplier: 2, label: "Atk x2" }],
+  },
+  deepseatooth: {
+    species: ["clamperl"],
+    stats: [{ stat: "spa", multiplier: 2, label: "SpA x2" }],
+  },
+  deepseascale: {
+    species: ["clamperl"],
+    stats: [{ stat: "spd", multiplier: 2, label: "SpD x2" }],
+  },
+  metalpowder: {
+    species: ["ditto"],
+    stats: [{ stat: "def", multiplier: 2, label: "Def x2" }],
+  },
+  quickpowder: {
+    species: ["ditto"],
+    stats: [{ stat: "spe", multiplier: 2, label: "Spe x2" }],
+  },
+};
+
+function getSpeciesBaseKey(species: string) {
+  // "Pikachu-Cosplay" -> "pikachu", "Marowak-Alola" -> "marowak"
+  return compactCompare(species.split("-")[0] ?? "");
+}
+
 export function getStatModifiers({
+  species,
   itemName,
   itemEffect,
   abilityName,
@@ -141,6 +184,7 @@ export function getStatModifiers({
   weather = "clear",
   resolvedTypes = [],
 }: {
+  species?: string;
   itemName?: string;
   itemEffect?: string;
   abilityName?: string;
@@ -159,6 +203,13 @@ export function getStatModifiers({
   if (normalizedItem === "eviolite" && canEvolve) {
     modifiers.push({ source: itemName!, stat: "def", multiplier: 1.5, label: "Def +50%" });
     modifiers.push({ source: itemName!, stat: "spd", multiplier: 1.5, label: "SpD +50%" });
+  }
+  const speciesItem = SPECIES_ITEM_MODIFIERS[normalizedItem];
+  const handledBySpeciesItem = Boolean(speciesItem);
+  if (speciesItem && species && speciesItem.species.includes(getSpeciesBaseKey(species))) {
+    for (const entry of speciesItem.stats) {
+      modifiers.push({ source: itemName!, ...entry });
+    }
   }
   if (normalizedItem === "choicescarf") {
     modifiers.push({ source: itemName!, stat: "spe", multiplier: 1.5, label: "Spe +50%" });
@@ -188,7 +239,7 @@ export function getStatModifiers({
     modifiers.push({ source: "Sandstorm", stat: "spd", multiplier: 1.5, label: "SpD +50% rock" });
   }
 
-  if (/raises (attack|defense|special attack|special defense|speed)/i.test(effectTextItem)) {
+  if (!handledBySpeciesItem && /raises (attack|defense|special attack|special defense|speed)/i.test(effectTextItem)) {
     const match = effectTextItem.match(/raises (attack|defense|special attack|special defense|speed)/i);
     const statMap: Record<string, FullStatKey> = {
       attack: "atk",

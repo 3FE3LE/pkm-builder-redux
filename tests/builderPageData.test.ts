@@ -16,6 +16,7 @@ vi.mock("@/lib/docs", () => ({
 
 vi.mock("@/lib/worldData", () => ({
   getWorldData: vi.fn(() => worldDataFixture),
+  getRunProgression: vi.fn(() => null),
 }));
 
 vi.mock("@/lib/localDex", () => ({

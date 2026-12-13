@@ -1,0 +1,482 @@
+{
+  "venusaurite-g": {
+    "slug": "venusaurite-g",
+    "name": "Venusaurite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Venusaur, cambia a Gigantamax Venusaur en combate.",
+    "megaStone": {
+      "Venusaur": "Venusaur-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "charizardite-g": {
+    "slug": "charizardite-g",
+    "name": "Charizardite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Charizard, cambia a Gigantamax Charizard en combate.",
+    "megaStone": {
+      "Charizard": "Charizard-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "blastoisinite-g": {
+    "slug": "blastoisinite-g",
+    "name": "Blastoisinite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Blastoise, cambia a Gigantamax Blastoise en combate.",
+    "megaStone": {
+      "Blastoise": "Blastoise-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "butterfreeite-g": {
+    "slug": "butterfreeite-g",
+    "name": "Butterfreeite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Butterfree, cambia a Gigantamax Butterfree en combate.",
+    "megaStone": {
+      "Butterfree": "Butterfree-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "pikachunite-g": {
+    "slug": "pikachunite-g",
+    "name": "Pikachunite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Pikachu, cambia a Gigantamax Pikachu en combate.",
+    "megaStone": {
+      "Pikachu": "Pikachu-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "meowthite-g": {
+    "slug": "meowthite-g",
+    "name": "Meowthite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Meowth, cambia a Gigantamax Meowth en combate.",
+    "megaStone": {
+      "Meowth": "Meowth-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "machampite-g": {
+    "slug": "machampite-g",
+    "name": "Machampite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Machamp, cambia a Gigantamax Machamp en combate.",
+    "megaStone": {
+      "Machamp": "Machamp-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "gengarite-g": {
+    "slug": "gengarite-g",
+    "name": "Gengarite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Gengar, cambia a Gigantamax Gengar en combate.",
+    "megaStone": {
+      "Gengar": "Gengar-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "kinglerite-g": {
+    "slug": "kinglerite-g",
+    "name": "Kinglerite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Kingler, cambia a Gigantamax Kingler en combate.",
+    "megaStone": {
+      "Kingler": "Kingler-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "laprasite-g": {
+    "slug": "laprasite-g",
+    "name": "Laprasite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Lapras, cambia a Gigantamax Lapras en combate.",
+    "megaStone": {
+      "Lapras": "Lapras-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "eeveeite-g": {
+    "slug": "eeveeite-g",
+    "name": "Eeveeite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Eevee, cambia a Gigantamax Eevee en combate.",
+    "megaStone": {
+      "Eevee": "Eevee-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "snorlaxite-g": {
+    "slug": "snorlaxite-g",
+    "name": "Snorlaxite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Snorlax, cambia a Gigantamax Snorlax en combate.",
+    "megaStone": {
+      "Snorlax": "Snorlax-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "garbodorite-g": {
+    "slug": "garbodorite-g",
+    "name": "Garbodorite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Garbodor, cambia a Gigantamax Garbodor en combate.",
+    "megaStone": {
+      "Garbodor": "Garbodor-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "ultranecrozium-z": {
+    "slug": "ultranecrozium-z",
+    "name": "Ultranecrozium Z",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Necrozma, cambia a Ultra Necrozma en combate.",
+    "megaStone": {
+      "Necrozma": "Necrozma-Ultra"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "melmetalite-g": {
+    "slug": "melmetalite-g",
+    "name": "Melmetalite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Melmetal, cambia a Gigantamax Melmetal en combate.",
+    "megaStone": {
+      "Melmetal": "Melmetal-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "rillaboomite-g": {
+    "slug": "rillaboomite-g",
+    "name": "Rillaboomite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Rillaboom, cambia a Gigantamax Rillaboom en combate.",
+    "megaStone": {
+      "Rillaboom": "Rillaboom-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "cinderacite-g": {
+    "slug": "cinderacite-g",
+    "name": "Cinderacite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Cinderace, cambia a Gigantamax Cinderace en combate.",
+    "megaStone": {
+      "Cinderace": "Cinderace-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "inteleonite-g": {
+    "slug": "inteleonite-g",
+    "name": "Inteleonite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Inteleon, cambia a Gigantamax Inteleon en combate.",
+    "megaStone": {
+      "Inteleon": "Inteleon-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "corviknightite-g": {
+    "slug": "corviknightite-g",
+    "name": "Corviknightite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Corviknight, cambia a Gigantamax Corviknight en combate.",
+    "megaStone": {
+      "Corviknight": "Corviknight-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "orbeetlite-g": {
+    "slug": "orbeetlite-g",
+    "name": "Orbeetlite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Orbeetle, cambia a Gigantamax Orbeetle en combate.",
+    "megaStone": {
+      "Orbeetle": "Orbeetle-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "drednawite-g": {
+    "slug": "drednawite-g",
+    "name": "Drednawite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Drednaw, cambia a Gigantamax Drednaw en combate.",
+    "megaStone": {
+      "Drednaw": "Drednaw-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "coalossalite-g": {
+    "slug": "coalossalite-g",
+    "name": "Coalossalite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Coalossal, cambia a Gigantamax Coalossal en combate.",
+    "megaStone": {
+      "Coalossal": "Coalossal-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "sandacondite-g": {
+    "slug": "sandacondite-g",
+    "name": "Sandacondite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Sandaconda, cambia a Gigantamax Sandaconda en combate.",
+    "megaStone": {
+      "Sandaconda": "Sandaconda-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "toxtricite-g": {
+    "slug": "toxtricite-g",
+    "name": "Toxtricite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Toxtricity, cambia a Gigantamax Amped Toxtricity en combate.",
+    "megaStone": {
+      "Toxtricity": "Toxtricity-Gmax-Amped"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "centiskorchite-g": {
+    "slug": "centiskorchite-g",
+    "name": "Centiskorchite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Centiskorch, cambia a Gigantamax Centiskorch en combate.",
+    "megaStone": {
+      "Centiskorch": "Centiskorch-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "hatterenite-g": {
+    "slug": "hatterenite-g",
+    "name": "Hatterenite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Hatterene, cambia a Gigantamax Hatterene en combate.",
+    "megaStone": {
+      "Hatterene": "Hatterene-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "grimmsnarlite-g": {
+    "slug": "grimmsnarlite-g",
+    "name": "Grimmsnarlite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Grimmsnarl, cambia a Gigantamax Grimmsnarl en combate.",
+    "megaStone": {
+      "Grimmsnarl": "Grimmsnarl-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "alcremite-g": {
+    "slug": "alcremite-g",
+    "name": "Alcremite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Alcremie, cambia a Gigantamax Alcremie en combate.",
+    "megaStone": {
+      "Alcremie": "Alcremie-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "copperajite-g": {
+    "slug": "copperajite-g",
+    "name": "Copperajite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Copperajah, cambia a Gigantamax Copperajah en combate.",
+    "megaStone": {
+      "Copperajah": "Copperajah-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "duraludonite-g": {
+    "slug": "duraludonite-g",
+    "name": "Duraludonite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Duraludon, cambia a Gigantamax Duraludon en combate.",
+    "megaStone": {
+      "Duraludon": "Duraludon-Gmax"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "urshifite-g": {
+    "slug": "urshifite-g",
+    "name": "Urshifite G",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Urshifu, cambia a Gigantamax Rapid Strike Urshifu en combate.",
+    "megaStone": {
+      "Urshifu": "Urshifu-Gmax-Rapid-Strike"
+    },
+    "sprite": null,
+    "romOnly": true
+  },
+  "terapagosite": {
+    "slug": "terapagosite",
+    "name": "Terapagosite",
+    "category": "Mega Stones",
+    "cost": null,
+    "flingPower": null,
+    "flingEffect": null,
+    "consumable": false,
+    "effect": "Si lo lleva Terapagos, cambia a Stellar Form Terapagos en combate.",
+    "megaStone": {
+      "Terapagos": "Terapagos-Stellar"
+    },
+    "sprite": null,
+    "romOnly": true
+  }
+}

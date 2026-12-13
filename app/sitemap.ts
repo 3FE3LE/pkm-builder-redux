@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 
+import { GAME_LANDING_LIST } from "@/lib/gameLanding";
 import { getLocalSpeciesList } from "@/lib/localDex";
 import { absoluteUrl } from "@/lib/site";
 
@@ -13,24 +14,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   return [
-    {
-      url: absoluteUrl("/"),
+    { url: absoluteUrl("/"), lastModified: now, changeFrequency: "daily", priority: 1 },
+    ...GAME_LANDING_LIST.map((landing) => ({
+      url: absoluteUrl(landing.path),
       lastModified: now,
-      changeFrequency: "daily",
-      priority: 1,
-    },
-    {
-      url: absoluteUrl("/team/dex"),
-      lastModified: now,
-      changeFrequency: "weekly",
+      changeFrequency: "weekly" as const,
       priority: 0.9,
-    },
-    {
-      url: absoluteUrl("/team"),
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.6,
-    },
+    })),
+    { url: absoluteUrl("/team/dex"), lastModified: now, changeFrequency: "weekly", priority: 0.9 },
+    { url: absoluteUrl("/team"), lastModified: now, changeFrequency: "weekly", priority: 0.6 },
     ...speciesEntries,
   ];
 }

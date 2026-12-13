@@ -1,9 +1,11 @@
 import type { StatSpread } from "@/lib/teamAnalysis";
 import type { PokemonGender, StarterKey, SuggestionInput } from "@/lib/builder";
 import type { BattleWeather } from "@/lib/domain/battle";
+import type { GameId } from "@/lib/games";
 import type {
   BuilderTheme,
   EvolutionConstraintKey,
+  LevelCapPreference,
   RecommendationFilterKey,
   RecommendationPlaystyle,
   RunState,
@@ -22,6 +24,9 @@ export type EditableMember = SuggestionInput & {
 export type BuilderStore = {
   hydrated: boolean;
   run: RunState;
+  /** Runs de otros juegos guardadas mientras se usa otro juego. */
+  parkedRuns: Partial<Record<GameId, RunState>>;
+  switchGame: (game: GameId) => void;
   setHydrated: (hydrated: boolean) => void;
   setBuilderStarted: (builderStarted: boolean) => void;
   setStarter: (starter: StarterKey) => void;
@@ -47,6 +52,7 @@ export type BuilderStore = {
   togglePreferredRole: (role: RoleKey) => void;
   setBattleWeather: (weather: BattleWeather) => void;
   setTheme: (theme: BuilderTheme) => void;
+  setLevelCapPreference: (patch: Partial<LevelCapPreference>) => void;
   toggleEncounterCompleted: (encounterId: string) => void;
   setHackEvent: (key: string, value: boolean) => void;
   resetHackEvents: () => void;

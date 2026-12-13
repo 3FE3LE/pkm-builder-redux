@@ -3,6 +3,7 @@ import { Suspense } from "react";
 
 import { BuilderOnboarding } from "@/components/onboarding/OnboardingApp";
 import { getBuilderPageData } from "@/lib/builderPageData";
+import { getRequestGame } from "@/lib/serverGame";
 import { absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -17,8 +18,8 @@ export const metadata: Metadata = {
   },
 };
 
-export default function OnboardingPage() {
-  const data = getBuilderPageData();
+export default async function OnboardingPage() {
+  const data = getBuilderPageData(await getRequestGame());
 
   return (
     <Suspense fallback={null}>

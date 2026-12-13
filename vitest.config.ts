@@ -8,6 +8,9 @@ export default defineConfig({
   test: {
     environment: "jsdom",
     setupFiles: ["./tests/setup.ts"],
+    // Los tests de componentes en jsdom hacen su primer render en frío (~2 s) y,
+    // con todos los workers en paralelo, superaban el límite por defecto de 5 s.
+    testTimeout: 15_000,
     include: ["tests/**/*.test.ts", "tests/**/*.test.tsx"],
     coverage: {
       provider: "v8",

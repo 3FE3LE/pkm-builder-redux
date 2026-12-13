@@ -31,6 +31,8 @@ export type WorldMethod = {
 
 export type WorldArea = {
   area: string;
+  /** Fase de la historia (BB2: "pre" | "post" | "johto"). */
+  phase?: string | null;
   methods: WorldMethod[];
 };
 
@@ -64,3 +66,47 @@ export function findWorldItems(items: WorldItemLocation[], areaName: string) {
   const wanted = normalizeWorldName(areaName);
   return items.find((item) => normalizeWorldName(item.area) === wanted);
 }
+
+export type GameLevelCap = {
+  order: number;
+  stage: string | null;
+  badges: number | null;
+  levelCap: number | null;
+  until: string | null;
+  nextBoss: string | null;
+};
+
+export type GameTrainerPokemon = {
+  species: string;
+  level: number | null;
+  item: string | null;
+  nature: string | null;
+  ability: string | null;
+  moves: string[];
+};
+
+export type GameTrainerTeam = {
+  pick: number;
+  mode: "normal" | "challenge" | null;
+  label: string | null;
+  playerStarter?: string | null;
+  party: GameTrainerPokemon[];
+};
+
+export type GameTrainer = {
+  location: string | null;
+  phase: string | null;
+  trainerClass: string | null;
+  name: string | null;
+  cap: string | null;
+  byStarter: boolean;
+  teams: GameTrainerTeam[];
+};
+
+export type GameMachine = {
+  machine: string;
+  move: string | null;
+  where: string | null;
+  stage: string | null;
+  group: string | null;
+};

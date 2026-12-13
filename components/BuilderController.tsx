@@ -29,9 +29,13 @@ export function useBuilderController({
   pokemonIndex,
   abilityCatalog,
   itemCatalog,
+  game,
+  progression = null,
   reduxBySpecies,
 }: BuilderDataProps) {
   const data = {
+    game,
+    progression,
     docs,
     speciesOptions,
     speciesCatalog,
@@ -101,6 +105,7 @@ export function useBuilderController({
   );
   const catalogs = useMemo(
     () => ({
+      game: game ?? null,
       docs,
       speciesOptions,
       speciesCatalog,
@@ -109,8 +114,9 @@ export function useBuilderController({
       pokemonIndex,
       abilityCatalog,
       itemCatalog,
+      encounterCatalog: getRunEncounterCatalog(store.run.progress.mode, progression),
+      progression,
       reduxBySpecies,
-      encounterCatalog: getRunEncounterCatalog(store.run.progress.mode),
     }),
     [
       docs,
@@ -121,6 +127,8 @@ export function useBuilderController({
       pokemonIndex,
       abilityCatalog,
       itemCatalog,
+      progression,
+      game,
       reduxBySpecies,
       store.run.progress.mode,
     ],

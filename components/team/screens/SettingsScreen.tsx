@@ -3,8 +3,10 @@
 import { redirect, useRouter } from "next/navigation";
 
 import { LoadingState } from "@/components/team/screens/LoadingState";
+import { LevelCapSettings } from "@/components/team/settings/LevelCapSettings";
 import { TeamScreenHeader, TeamScreenShell } from "@/components/team/screens/ScreenShell";
 import { PreferencesSection } from "@/components/team/settings/PreferencesSection";
+import { GamePicker } from "@/components/team/shared/GamePicker";
 import { useTeamRoster, useTeamSession } from "@/components/BuilderProvider";
 
 export function SettingsScreen() {
@@ -22,11 +24,19 @@ export function SettingsScreen() {
 
   return (
     <TeamScreenShell width="narrow">
-      <TeamScreenHeader title="Settings">
+      <TeamScreenHeader title="Ajustes">
         <p className="max-w-2xl text-sm text-muted">
-          Ajusta tema, clima base y reglas que afectan recomendaciones y evolución.
+          Ajusta juego, tema, clima base y reglas que afectan recomendaciones y evolución.
         </p>
       </TeamScreenHeader>
+      <div className="mb-4 px-1 py-1">
+        <p className="display-face text-sm text-accent">Juego</p>
+        <p className="mt-1 text-sm text-muted">
+          Cada juego tiene su propia run. Al cambiar, tu run actual queda guardada y puedes volver a ella.
+        </p>
+        <GamePicker className="mt-3" showParkedHint />
+      </div>
+      <LevelCapSettings />
       <PreferencesSection
         evolutionConstraints={session.evolutionConstraints}
         recommendationFilters={session.recommendationFilters}

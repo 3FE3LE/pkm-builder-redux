@@ -1,6 +1,6 @@
 "use client";
 
-import { ViewTransition, useRef, useState } from "react";
+import { ViewTransition, useCallback, useRef, useState } from "react";
 import Link from "next/link";
 import clsx from 'clsx';
 import {
@@ -14,6 +14,7 @@ import {
 
 import { PokemonSprite, TypeBadge } from '@/components/BuilderShared';
 import { MiniPill, SpreadInput } from '@/components/team/UI';
+import { LevelCapNotice } from '@/components/team/shared/LevelCapNotice';
 import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 import { getDexTransitionName } from "@/components/team/screens/dex/utils";
@@ -45,25 +46,72 @@ function LevelControls({
   updateEditorMember: Update;
   onRequestEvolution: () => void;
 }) {
+  // Mientras se arrastra, el slider usa un valor local: guardar el nivel en el store
+  // recalcula todo el builder (stats, cobertura, recomendaciones) en cada paso.
+  // Se guarda al soltar o tras una pausa corta.
+  const [draftLevel, setDraftLevel] = useState<number | null>(null);
+  const displayedLevel = draftLevel ?? currentLevel;
+  const commitTimerRef = useRef<number | null>(null);
+  const draftLevelRef = useRef<number | null>(null);
+  const clearCommitTimer = useCallback(() => {
+    if (commitTimerRef.current !== null) {
+      window.clearTimeout(commitTimerRef.current);
+      commitTimerRef.current = null;
+    }
+  }, []);
+
+  const commitLevel = useCallback(() => {
+    clearCommitTimer();
+    const level = draftLevelRef.current;
+    if (level === null) {
+      return;
+    }
+    draftLevelRef.current = null;
+    setDraftLevel(null);
+    if (level !== currentLevel) {
+      updateEditorMember((current) => ({ ...current, level }));
+    }
+  }, [clearCommitTimer, currentLevel, updateEditorMember]);
+
+  const handleDrag = useCallback(
+    (level: number) => {
+      draftLevelRef.current = level;
+      setDraftLevel(level);
+      clearCommitTimer();
+      commitTimerRef.current = window.setTimeout(commitLevel, 250);
+    },
+    [clearCommitTimer, commitLevel],
+  );
+
+  // Ref callback con cleanup (React 19): limpia el timer si el slider se desmonta.
+  const sliderRef = useCallback(
+    (node: HTMLInputElement | null) => {
+      if (!node) {
+        return;
+      }
+      return clearCommitTimer;
+    },
+    [clearCommitTimer],
+  );
+
   return (
     <>
       <div className="micro-copy flex items-center justify-between gap-3 text-muted">
         <span className="display-face text-xs text-muted">Nivel</span>
-        <span className="display-face text-sm text-accent">Lv {currentLevel}</span>
+        <span className="display-face text-sm text-accent">Lv {displayedLevel}</span>
       </div>
       <div className="mt-2 flex items-center gap-2">
         <div className="min-w-0 flex-1">
           <input
+            ref={sliderRef}
             type="range"
             min={1}
             max={100}
-            value={currentLevel}
-            onChange={(event) =>
-              updateEditorMember((current) => ({
-                ...current,
-                level: Number(event.target.value),
-              }))
-            }
+            value={displayedLevel}
+            onChange={(event) => handleDrag(Number(event.target.value))}
+            onPointerUp={commitLevel}
+            onKeyUp={commitLevel}
+            onBlur={commitLevel}
             className="h-2.5 w-full cursor-pointer accent-accent"
           />
           <div className="micro-label mt-1 flex items-center justify-between text-muted">
@@ -74,7 +122,7 @@ function LevelControls({
         </div>
         <SpreadInput
           label="LV"
-          value={currentLevel}
+          value={displayedLevel}
           max={100}
           hideLabel
           onChange={(next) =>
@@ -107,6 +155,7 @@ function LevelControls({
           <CircleArrowUp className="h-4 w-4" />
         </Button>
       </div>
+      <LevelCapNotice level={displayedLevel} />
       {!hasEvolution && evolutionBlockReason ? (
         <p className="mt-2 text-xs text-muted">{evolutionBlockReason}</p>
       ) : null}

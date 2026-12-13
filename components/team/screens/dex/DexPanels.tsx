@@ -20,9 +20,10 @@ import {
   dexStatChipClassName,
 } from "@/components/team/screens/dex/DexShared";
 import { DexMoveEntryCard, InfoBlock } from "@/components/team/screens/dex/DexInfoBlocks";
-import { DEX_MODE_LABELS, DEX_MODE_SHORT_LABELS, DEX_POKEMON_MODES } from "@/components/team/screens/dex/utils";
+import { DEX_MODE_LABELS, DEX_MODE_SHORT_LABELS, getDexModesForMaxDex, type DexPokemonMode } from "@/components/team/screens/dex/utils";
 import { TYPE_ORDER } from "@/lib/domain/typeChart";
 import { normalizeName } from "@/lib/domain/names";
+import { useActiveGameConfig } from "@/components/providers/ActiveGameContext";
 
 export function DexPokemonPanel({ model }: { model: any }) {
   const [filtersOpen, setFiltersOpen] = useState(false);
@@ -66,7 +67,7 @@ export function DexPokemonPanel({ model }: { model: any }) {
                 <div className="grid gap-2 pt-2">
                   <div className="flex items-center gap-1.5">
                     <span className={dexFilterLabelClassName}>Dex:</span>
-                    <DexModeSegmentedControl value={model.resolvedPokemonMode} onChange={model.setPokemonMode} />
+                    <DexModeSegmentedControl value={model.resolvedPokemonMode} modes={getDexModesForMaxDex(model.maxDex ?? 649)} onChange={model.setPokemonMode} />
                   </div>
                   <div className="flex flex-wrap items-center gap-1.5">
                     <span className={dexFilterLabelClassName}>Cambios:</span>
@@ -87,7 +88,7 @@ export function DexPokemonPanel({ model }: { model: any }) {
         <div className="hidden sm:flex sm:flex-wrap sm:items-center sm:gap-x-6 sm:gap-y-3">
           <div className="flex items-center gap-2">
             <span className={dexFilterLabelClassName}>Dex:</span>
-            <DexModeSegmentedControl value={model.resolvedPokemonMode} onChange={model.setPokemonMode} />
+            <DexModeSegmentedControl value={model.resolvedPokemonMode} modes={getDexModesForMaxDex(model.maxDex ?? 649)} onChange={model.setPokemonMode} />
           </div>
           <div className="flex items-center gap-2">
             <span className={dexFilterLabelClassName}>Tipo 1:</span>
@@ -144,14 +145,17 @@ export function DexPokemonPanel({ model }: { model: any }) {
 
 function DexModeSegmentedControl({
   value,
+  modes,
   onChange,
 }: {
-  value: (typeof DEX_POKEMON_MODES)[number];
-  onChange: (mode: (typeof DEX_POKEMON_MODES)[number]) => void;
+  value: DexPokemonMode;
+  /** Solo las generaciones que existen en la dex del juego activo. */
+  modes: DexPokemonMode[];
+  onChange: (mode: DexPokemonMode) => void;
 }) {
   return (
-    <div className="app-control-surface radius-control-lg grid w-full max-w-72 grid-cols-6 p-1 sm:w-auto">
-      {DEX_POKEMON_MODES.map((mode) => {
+    <div className={clsx("app-control-surface radius-control-lg grid w-full auto-cols-fr grid-flow-col p-1 sm:w-auto", modes.length > 6 ? "max-w-md" : "max-w-72")}>
+      {modes.map((mode) => {
         const active = value === mode;
         return (
           <button
@@ -175,6 +179,7 @@ function DexModeSegmentedControl({
 }
 
 export function DexSecondaryPanels({ model }: { model: any }) {
+  const gameConfig = useActiveGameConfig();
   if (model.tab === "moves") {
     if (!model.movesPayload) return <DexCollectionLoadingSkeleton />;
     return <DexIncrementalGrid key={`moves:${model.query}`} items={model.filteredMoves} emptyLabel="No encontré movimientos con ese filtro." loadingLabel="Cargando mas movimientos..." gridClassName="grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4" renderItem={(move: any) => (
@@ -257,7 +262,7 @@ export function DexSecondaryPanels({ model }: { model: any }) {
           <InfoBlock label="Efecto">
             <p className="text-sm leading-6 text-muted">{item.effect || "Sin efecto registrado."}</p>
           </InfoBlock>
-          <InfoBlock label="Obtencion en BW2 Redux">
+          <InfoBlock label={`Obtención en ${gameConfig.fullName}`}>
             {locations.length || shopLocations.length ? (
               <div className="flex flex-col gap-3">
                 {locations.length ? (

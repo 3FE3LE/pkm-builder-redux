@@ -10,8 +10,10 @@ import {
   getLocalPokemonIndex,
   getLocalSpeciesList,
 } from "@/lib/localDex";
+import { DEFAULT_GAME_ID, type GameId } from "@/lib/games";
+import { packPokemonIndex } from "@/lib/learnsetPack";
 import type { RemoteMove, RemotePokemon } from "@/lib/teamAnalysis";
-import { getWorldData } from "@/lib/worldData";
+import { getRunProgression, getWorldData } from "@/lib/worldData";
 
 function stripPokemonDexNotes(entry: RemotePokemon): RemotePokemon {
   return entry;
@@ -44,41 +46,73 @@ function logDexServerPerf(
   });
 }
 
-let builderPageDataCache: { version: string; data: ReturnType<typeof buildBuilderPageData> } | null = null;
-let dexPageDataCache: { version: string; data: ReturnType<typeof buildDexPageData> } | null = null;
+const packedIndexCache = new WeakMap<object, ReturnType<typeof packPokemonIndex<Record<string, RemotePokemon>>>>();
 
-function buildBuilderPageData() {
-  const docs = parseDocumentation() as ReturnType<typeof parseDocumentation> & {
+/**
+ * Índice del builder sin learnsets + learnsets empaquetados (ver lib/learnsetPack).
+ * Se calcula una vez por índice cargado, no por request.
+ */
+function getPackedPokemonIndex(game: GameId) {
+  const source = getLocalPokemonIndex(game) as Record<string, RemotePokemon>;
+  let packed = packedIndexCache.get(source);
+  if (!packed) {
+    const stripped = Object.fromEntries(
+      Object.entries(source).map(([key, entry]) => [key, stripPokemonDexNotes(entry)]),
+    ) as Record<string, RemotePokemon>;
+    packed = packPokemonIndex(stripped);
+    packedIndexCache.set(source, packed);
+  }
+  return { pokemonIndex: packed.pokemonIndex as Record<string, RemotePokemon>, learnsetPack: packed.learnsetPack };
+}
+
+type VersionedCache<T> = Map<GameId, { version: string; data: T }>;
+
+/** Cachea por juego y se recalcula si cambian los archivos de datos (p. ej. al regenerarlos en dev). */
+function readVersioned<T>(store: VersionedCache<T>, game: GameId, build: () => T): T {
+  const version = getLocalDexDataVersion(game);
+  const cached = store.get(game);
+  if (cached && cached.version === version) {
+    return cached.data;
+  }
+  const data = build();
+  store.set(game, { version, data });
+  return data;
+}
+
+const builderPageDataCache: VersionedCache<ReturnType<typeof buildBuilderPageData>> = new Map();
+const dexPageDataCache: VersionedCache<ReturnType<typeof buildDexPageData>> = new Map();
+
+function buildBuilderPageData(game: GameId) {
+  const docs = parseDocumentation(game) as ReturnType<typeof parseDocumentation> & {
     worldData: ReturnType<typeof getWorldData>;
   };
-  docs.worldData = getWorldData();
+  docs.worldData = getWorldData(game);
 
-  const speciesCatalog = getLocalSpeciesList();
-  const moveIndex = getLocalMoveIndex() as Record<string, RemoteMove>;
+  const speciesCatalog = getLocalSpeciesList(game);
+  const moveIndex = getLocalMoveIndex(game) as Record<string, RemoteMove>;
+  // El cliente del builder no usa los learnsets canónicos (usa los del índice del juego):
+  // se omiten para no duplicar varios MB en el HTML.
   const canonicalPokemonIndex = Object.fromEntries(
-    Object.entries(getCanonicalPokemonIndex() as Record<string, RemotePokemon>).map(([key, entry]) => [
-      key,
-      stripPokemonDexNotes(entry),
-    ]),
+    Object.entries(getCanonicalPokemonIndex(game) as Record<string, RemotePokemon>).map(([key, entry]) => {
+      const { learnsets: _learnsets, ...rest } = stripPokemonDexNotes(entry) as RemotePokemon & {
+        learnsets?: unknown;
+      };
+      return [key, rest];
+    }),
   ) as Record<string, RemotePokemon>;
-  const pokemonIndex = Object.fromEntries(
-    Object.entries(getLocalPokemonIndex() as Record<string, RemotePokemon>).map(([key, entry]) => [
-      key,
-      stripPokemonDexNotes(entry),
-    ]),
-  ) as Record<string, RemotePokemon>;
+  const { pokemonIndex, learnsetPack } = getPackedPokemonIndex(game);
   const speciesOptions = speciesCatalog.map((entry) => entry.name);
   const abilityCatalog = Object.values(
-    getLocalAbilityIndex() as Record<string, { name: string; effect?: string }>,
+    getLocalAbilityIndex(game) as Record<string, { name: string; effect?: string }>,
   ).sort((left, right) => left.name.localeCompare(right.name));
   const itemCatalog = Object.values(
-    getLocalItemIndex() as Record<
+    getLocalItemIndex(game) as Record<
       string,
       { name: string; category?: string; effect?: string; sprite?: string | null }
     >,
   ).sort((left, right) => left.name.localeCompare(right.name));
   const reduxBySpecies = Object.fromEntries(
-    getLocalDexList().flatMap((entry) => {
+    getLocalDexList(game).flatMap((entry) => {
       const value = {
         hasTypeChanges: entry.hasTypeChanges,
         hasAbilityChanges: entry.hasAbilityChanges,
@@ -100,6 +134,9 @@ function buildBuilderPageData() {
   >;
 
   return {
+    game,
+    learnsetPack,
+    progression: getRunProgression(game),
     docs,
     speciesOptions,
     speciesCatalog,
@@ -112,20 +149,12 @@ function buildBuilderPageData() {
   };
 }
 
-export function getBuilderPageData() {
-  const version = getLocalDexDataVersion();
-  if (!builderPageDataCache || builderPageDataCache.version !== version) {
-    builderPageDataCache = {
-      version,
-      data: buildBuilderPageData(),
-    };
-  }
-
-  return builderPageDataCache.data;
+export function getBuilderPageData(game: GameId = DEFAULT_GAME_ID) {
+  return readVersioned(builderPageDataCache, game, () => buildBuilderPageData(game));
 }
 
-function buildDexPageData() {
-  const dexDocs = getLocalDexDocs();
+function buildDexPageData(game: GameId) {
+  const dexDocs = getLocalDexDocs(game);
   const docs = {
     moveReplacements: [],
     moveTypeChanges: [],
@@ -141,32 +170,32 @@ function buildDexPageData() {
     pokemonProfiles: [],
     evolutionChanges: [],
   };
-  const speciesCatalog = getLocalSpeciesList();
-  const moveIndex = getLocalMoveIndex() as Record<string, RemoteMove>;
+  const speciesCatalog = getLocalSpeciesList(game);
+  const moveIndex = getLocalMoveIndex(game) as Record<string, RemoteMove>;
   const canonicalPokemonIndex = Object.fromEntries(
-    Object.entries(getCanonicalPokemonIndex() as Record<string, RemotePokemon>).map(([key, entry]) => [
+    Object.entries(getCanonicalPokemonIndex(game) as Record<string, RemotePokemon>).map(([key, entry]) => [
       key,
       stripPokemonDexNotes(entry),
     ]),
   ) as Record<string, RemotePokemon>;
   const pokemonIndex = Object.fromEntries(
-    Object.entries(getLocalPokemonIndex() as Record<string, RemotePokemon>).map(([key, entry]) => [
+    Object.entries(getLocalPokemonIndex(game) as Record<string, RemotePokemon>).map(([key, entry]) => [
       key,
       stripPokemonDexNotes(entry),
     ]),
   ) as Record<string, RemotePokemon>;
   const speciesOptions = speciesCatalog.map((entry) => entry.name);
   const abilityCatalog = Object.values(
-    getLocalAbilityIndex() as Record<string, { name: string; effect?: string }>,
+    getLocalAbilityIndex(game) as Record<string, { name: string; effect?: string }>,
   ).sort((left, right) => left.name.localeCompare(right.name));
   const itemCatalog = Object.values(
-    getLocalItemIndex() as Record<
+    getLocalItemIndex(game) as Record<
       string,
       { name: string; category?: string; effect?: string; sprite?: string | null }
     >,
   ).sort((left, right) => left.name.localeCompare(right.name));
   const reduxBySpecies = Object.fromEntries(
-    getLocalDexList().flatMap((entry) => {
+    getLocalDexList(game).flatMap((entry) => {
       const value = {
         hasTypeChanges: entry.hasTypeChanges,
         hasAbilityChanges: entry.hasAbilityChanges,
@@ -188,6 +217,7 @@ function buildDexPageData() {
   >;
 
   return {
+    game,
     docs,
     speciesOptions,
     speciesCatalog,
@@ -200,19 +230,11 @@ function buildDexPageData() {
   };
 }
 
-export function getDexPageData() {
-  const version = getLocalDexDataVersion();
-  if (!dexPageDataCache || dexPageDataCache.version !== version) {
-    dexPageDataCache = {
-      version,
-      data: buildDexPageData(),
-    };
-  }
-
-  return dexPageDataCache.data;
+export function getDexPageData(game: GameId = DEFAULT_GAME_ID) {
+  return readVersioned(dexPageDataCache, game, () => buildDexPageData(game));
 }
 
-export function getDexListPageData(perfDebug = false) {
+export function getDexListPageData(perfDebug = false, game: GameId = DEFAULT_GAME_ID) {
   const timings: Record<string, number> = {};
   const mark = (name: string) => {
     if (!perfDebug) {
@@ -226,7 +248,7 @@ export function getDexListPageData(perfDebug = false) {
   };
 
   const stopDexDocs = mark("getLocalDexDocs");
-  const dexDocs = getLocalDexDocs();
+  const dexDocs = getLocalDexDocs(game);
   stopDexDocs();
   const docs = {
     moveReplacements: [],
@@ -244,10 +266,11 @@ export function getDexListPageData(perfDebug = false) {
     evolutionChanges: [],
   };
   const stopDexList = mark("getLocalDexList");
-  const pokemonList = getLocalDexList();
+  const pokemonList = getLocalDexList(game);
   stopDexList();
 
   const payload = {
+    game,
     docs,
     pokemonList,
   };

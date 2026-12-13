@@ -17,10 +17,28 @@ import type {
   WildMethod,
 } from "@/lib/docsSchema";
 
-const DOCS_DIR = path.join(process.cwd(), "Documentation");
+import { DEFAULT_GAME_ID, getGameConfig, type GameId } from "@/lib/games";
 
-function readDoc(fileName: string) {
-  return readFileSync(path.join(DOCS_DIR, fileName), "utf8").replace(/\r/g, "");
+function createEmptyParsedDocs(): ParsedDocs {
+  return {
+    moveReplacements: [],
+    moveTypeChanges: [],
+    moveTypeOverrides: [],
+    moveDetails: [],
+    typeChanges: [],
+    itemLocations: [],
+    itemHighlights: [],
+    gifts: [],
+    trades: [],
+    wildAreas: [],
+    pokemonProfiles: [],
+    evolutionChanges: [],
+  };
+}
+
+function createDocReader(docsDir: string) {
+  return (fileName: string) =>
+    readFileSync(path.join(process.cwd(), docsDir, fileName), "utf8").replace(/\r/g, "");
 }
 
 function cleanLine(line: string) {
@@ -517,7 +535,12 @@ function summarizeEvolutionMethod(summary: string) {
   return summary.replace(/^Now evolves into .+? /i, "").replace(/\.$/, "").trim();
 }
 
-export function parseDocumentation(): ParsedDocs {
+export function parseDocumentation(game: GameId = DEFAULT_GAME_ID): ParsedDocs {
+  const docsDir = getGameConfig(game).files.docsDir;
+  if (!docsDir) {
+    return createEmptyParsedDocs();
+  }
+  const readDoc = createDocReader(docsDir);
   const moveChanges = parseMoveChanges(readDoc("Move Changes.txt"));
   const typeChanges = parseTypeChanges(readDoc("Type Changes.txt"));
   const itemChanges = parseItemChanges(readDoc("Item Changes.txt"));
@@ -544,7 +567,12 @@ export function parseDocumentation(): ParsedDocs {
   };
 }
 
-export function parseDexDocumentation(): ParsedDocs {
+export function parseDexDocumentation(game: GameId = DEFAULT_GAME_ID): ParsedDocs {
+  const docsDir = getGameConfig(game).files.docsDir;
+  if (!docsDir) {
+    return createEmptyParsedDocs();
+  }
+  const readDoc = createDocReader(docsDir);
   const itemChanges = parseItemChanges(readDoc("Item Changes.txt"));
   const gifts = parseGiftPokemon(readDoc("Gift Pokemon.txt"));
   const trades = parseTradePokemon(readDoc("Trade Changes.txt"));

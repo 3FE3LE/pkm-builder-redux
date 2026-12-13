@@ -17,6 +17,7 @@ export const useBuilderStore = create<BuilderStore>()(
     (set) => ({
       hydrated: false,
       run: createEmptyRunState(),
+      parkedRuns: {},
       ...createBuilderActions(set),
     }),
     {
@@ -25,6 +26,7 @@ export const useBuilderStore = create<BuilderStore>()(
       storage: createJSONStorage(() => localStorage),
       partialize: (state) => ({
         run: state.run,
+        parkedRuns: state.parkedRuns,
       }),
       migrate: migrateBuilderState,
       onRehydrateStorage: () => (state) => {

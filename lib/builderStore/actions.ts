@@ -6,7 +6,7 @@ import type { BuilderSet } from "@/lib/builderStore/actions/shared";
 
 export function createBuilderActions(
   set: BuilderSet,
-): Omit<BuilderStore, "hydrated" | "run"> {
+): Omit<BuilderStore, "hydrated" | "run" | "parkedRuns"> {
   return {
     ...createCoreActions(set),
     ...createRosterActions(set),

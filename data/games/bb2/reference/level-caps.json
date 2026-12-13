@@ -1,0 +1,82 @@
+[
+  {
+    "order": 0,
+    "stage": "Start",
+    "badges": 0,
+    "levelCap": 15,
+    "until": "until you beat Cheren",
+    "nextBoss": "Cheren"
+  },
+  {
+    "order": 1,
+    "stage": "1 badge",
+    "badges": 1,
+    "levelCap": 21,
+    "until": "until you beat Roxie",
+    "nextBoss": "Roxie"
+  },
+  {
+    "order": 2,
+    "stage": "2 badges",
+    "badges": 2,
+    "levelCap": 28,
+    "until": "until you beat Burgh",
+    "nextBoss": "Burgh"
+  },
+  {
+    "order": 3,
+    "stage": "3 badges",
+    "badges": 3,
+    "levelCap": 34,
+    "until": "until you beat Elesa",
+    "nextBoss": "Elesa"
+  },
+  {
+    "order": 4,
+    "stage": "4 badges",
+    "badges": 4,
+    "levelCap": 38,
+    "until": "until you beat Clay",
+    "nextBoss": "Clay"
+  },
+  {
+    "order": 5,
+    "stage": "5 badges",
+    "badges": 5,
+    "levelCap": 45,
+    "until": "until you beat Skyla",
+    "nextBoss": "Skyla"
+  },
+  {
+    "order": 6,
+    "stage": "6 badges",
+    "badges": 6,
+    "levelCap": 53,
+    "until": "until you beat Drayden",
+    "nextBoss": "Drayden"
+  },
+  {
+    "order": 7,
+    "stage": "7 badges",
+    "badges": 7,
+    "levelCap": 58,
+    "until": "until you beat Marlon",
+    "nextBoss": "Marlon"
+  },
+  {
+    "order": 8,
+    "stage": "8 badges",
+    "badges": 8,
+    "levelCap": 74,
+    "until": "until you beat Iris",
+    "nextBoss": "Iris"
+  },
+  {
+    "order": 9,
+    "stage": "After the Champion",
+    "badges": null,
+    "levelCap": null,
+    "until": null,
+    "nextBoss": null
+  }
+]

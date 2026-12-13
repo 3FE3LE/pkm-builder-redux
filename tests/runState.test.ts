@@ -13,6 +13,7 @@ describe("runState", () => {
     const state = createEmptyRunState();
 
     expect(state).toEqual({
+      game: "redux",
       started: false,
       starter: "snivy",
       preferences: {

@@ -9,6 +9,10 @@ export const DEX_POKEMON_MODES = [
   "gen3",
   "gen4",
   "gen5",
+  "gen6",
+  "gen7",
+  "gen8",
+  "gen9",
 ] as const;
 
 export type DexTab = (typeof DEX_TABS)[number];
@@ -21,7 +25,34 @@ export const DEX_MODE_LABELS: Record<DexPokemonMode, string> = {
   gen3: "Gen 3",
   gen4: "Gen 4",
   gen5: "Gen 5",
+  gen6: "Gen 6",
+  gen7: "Gen 7",
+  gen8: "Gen 8",
+  gen9: "Gen 9",
 };
+
+const GENERATION_DEX_RANGES: Record<Exclude<DexPokemonMode, "national">, [number, number]> = {
+  gen1: [1, 151],
+  gen2: [152, 251],
+  gen3: [252, 386],
+  gen4: [387, 493],
+  gen5: [494, 649],
+  gen6: [650, 721],
+  gen7: [722, 809],
+  gen8: [810, 905],
+  gen9: [906, 1025],
+};
+
+/** Filtros de generación disponibles según el último número de la dex del juego. */
+export function getDexModesForMaxDex(maxDex: number) {
+  return DEX_POKEMON_MODES.filter(
+    (mode) => mode === "national" || GENERATION_DEX_RANGES[mode][0] <= maxDex,
+  );
+}
+
+export function isDexPokemonMode(value: string): value is DexPokemonMode {
+  return (DEX_POKEMON_MODES as readonly string[]).includes(value);
+}
 
 export const DEX_MODE_SHORT_LABELS: Record<DexPokemonMode, string> = {
   national: "★",
@@ -30,6 +61,10 @@ export const DEX_MODE_SHORT_LABELS: Record<DexPokemonMode, string> = {
   gen3: "III",
   gen4: "IV",
   gen5: "V",
+  gen6: "VI",
+  gen7: "VII",
+  gen8: "VIII",
+  gen9: "IX",
 };
 
 export const RESULT_LIMIT = 80;
@@ -45,19 +80,8 @@ export function matchesDexMode(dex: number, mode: DexPokemonMode) {
   if (mode === "national") {
     return true;
   }
-  if (mode === "gen1") {
-    return dex >= 1 && dex <= 151;
-  }
-  if (mode === "gen2") {
-    return dex >= 152 && dex <= 251;
-  }
-  if (mode === "gen3") {
-    return dex >= 252 && dex <= 386;
-  }
-  if (mode === "gen4") {
-    return dex >= 387 && dex <= 493;
-  }
-  return dex >= 494 && dex <= 649;
+  const [min, max] = GENERATION_DEX_RANGES[mode];
+  return dex >= min && dex <= max;
 }
 
 export function matchesTypeSlotFilters(

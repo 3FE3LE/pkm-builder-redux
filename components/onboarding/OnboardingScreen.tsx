@@ -8,7 +8,9 @@ import { PokemonSprite, TypeBadge } from "@/components/BuilderShared";
 import { useTeamCatalogs, useTeamOnboarding } from "@/components/BuilderProvider";
 import { buildSpriteUrls } from "@/lib/domain/names";
 import { resolvePokemonProfile } from "@/lib/teamAnalysis";
-import { starters, type StarterKey } from "@/lib/builder";
+import { getStarterHeadline, starters, type StarterKey } from "@/lib/builder";
+import { GamePicker } from "@/components/team/shared/GamePicker";
+import { getGameConfig } from "@/lib/games";
 
 const STARTER_DEX: Record<StarterKey, number> = {
   snivy: 495,
@@ -22,8 +24,20 @@ const STARTER_BASE_TYPES: Record<StarterKey, string[]> = {
   oshawott: ["Water"],
 };
 
+function resolveStarterTypes(
+  docs: ReturnType<typeof useTeamCatalogs>["docs"],
+  pokemonIndex: ReturnType<typeof useTeamCatalogs>["pokemonIndex"],
+  species: string,
+) {
+  const fromDocs = resolvePokemonProfile(docs, species)?.resolvedTypes ?? [];
+  if (fromDocs.length) {
+    return fromDocs;
+  }
+  return pokemonIndex?.[species.toLowerCase()]?.types ?? [];
+}
+
 function OnboardingStarterCard({ starterKey }: { starterKey: StarterKey }) {
-  const { docs } = useTeamCatalogs();
+  const { docs, pokemonIndex, game } = useTeamCatalogs();
   const onboarding = useTeamOnboarding();
   const starterData = starters[starterKey];
   const starterSprites = buildSpriteUrls(
@@ -40,8 +54,7 @@ function OnboardingStarterCard({ starterKey }: { starterKey: StarterKey }) {
       : starterKey === "tepig"
         ? "starter-glow-tepig"
         : "starter-glow-oshawott";
-  const resolvedCurrentTypes =
-    resolvePokemonProfile(docs, starterData.species)?.resolvedTypes ?? [];
+  const resolvedCurrentTypes = resolveStarterTypes(docs, pokemonIndex, starterData.species);
   const currentTypes =
     resolvedCurrentTypes.length > 0
       ? resolvedCurrentTypes
@@ -123,12 +136,9 @@ function OnboardingStarterCard({ starterKey }: { starterKey: StarterKey }) {
             <TypeBadge key={`${starterKey}-${type}`} type={type} />
           ))}
         </div>
-        <p className="mt-2 hidden text-sm text-muted sm:block">{starterData.headline}</p>
-        <div className="mt-4 hidden items-center justify-between gap-3 sm:flex">
-          <span className="text-sm text-muted">
-            {starterData.rolePlan.slice(0, 2).join(" · ")}
-          </span>
-          <span className="display-face text-sm text-accent">choose</span>
+        <p className="mt-2 hidden text-sm text-muted sm:block">{getStarterHeadline(starterKey, game)}</p>
+        <div className="mt-4 hidden items-center justify-end gap-3 sm:flex">
+          <span className="display-face text-sm text-accent">Elegir</span>
         </div>
       </div>
     </motion.button>
@@ -136,7 +146,7 @@ function OnboardingStarterCard({ starterKey }: { starterKey: StarterKey }) {
 }
 
 export function OnboardingScreen() {
-  const { docs } = useTeamCatalogs();
+  const { docs, pokemonIndex, game } = useTeamCatalogs();
   const onboarding = useTeamOnboarding();
 
   return (
@@ -154,6 +164,11 @@ export function OnboardingScreen() {
           <p className="mt-4 max-w-3xl text-base text-muted sm:text-lg">
             La elección define el primer slot del equipo y el enfoque de sugerencias del checkpoint. Después entras directo al builder para completar el resto del roster.
           </p>
+
+          <div className="mt-5">
+            <p className="micro-label text-text-faint">Juego · {getGameConfig(game).fullName}</p>
+            <GamePicker className="mt-2" showParkedHint />
+          </div>
 
           <div className="mt-6 grid grid-cols-3 gap-2 sm:mt-8 sm:gap-4">
             {(Object.keys(starters) as StarterKey[]).map((starterKey) => (
@@ -179,18 +194,11 @@ export function OnboardingScreen() {
                 STARTER_DEX[onboarding.modalStarter],
               ).animatedSpriteUrl
             }
-            currentTypes={
-              resolvePokemonProfile(docs, starters[onboarding.modalStarter].species)
-                ?.resolvedTypes ?? []
-            }
+            currentTypes={resolveStarterTypes(docs, pokemonIndex, starters[onboarding.modalStarter].species)}
             finalTypes={(() => {
               const finalSpecies = starters[onboarding.modalStarter].stageSpecies.at(-1);
-              const finalTypes = finalSpecies
-                ? (resolvePokemonProfile(docs, finalSpecies)?.resolvedTypes ?? [])
-                : [];
-              const currentTypes =
-                resolvePokemonProfile(docs, starters[onboarding.modalStarter].species)
-                  ?.resolvedTypes ?? [];
+              const finalTypes = finalSpecies ? resolveStarterTypes(docs, pokemonIndex, finalSpecies) : [];
+              const currentTypes = resolveStarterTypes(docs, pokemonIndex, starters[onboarding.modalStarter].species);
               return finalTypes.join("|") === currentTypes.join("|") ? [] : finalTypes;
             })()}
             nickname={onboarding.nickname}

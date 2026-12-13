@@ -83,7 +83,7 @@ export function AppNav() {
             height={32}
             loading="eager"
             className="h-8 w-8 object-contain pixelated transition duration-200 group-hover:scale-[1.06]"
-            unoptimized={false}
+            unoptimized
           />
         </Link>
         <nav className={appNavDockClassName}>
@@ -99,7 +99,7 @@ export function AppNav() {
               height={28}
               loading="eager"
               className="h-7 w-7 object-contain pixelated"
-              unoptimized={false}
+              unoptimized
             />
           </Link>
           <Link

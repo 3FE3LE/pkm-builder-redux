@@ -9,6 +9,8 @@ import { DexPokemonPanel, DexResultSummary, DexSecondaryPanels } from "@/compone
 import { getSearchPlaceholder } from "@/components/team/screens/dex/utils";
 import { useDexScreenModel } from "@/components/team/screens/dex/useDexScreenModel";
 import type { getDexListPageData } from "@/lib/builderPageData";
+import { ActiveGameProvider } from "@/components/providers/ActiveGameContext";
+import { getGameConfig } from "@/lib/games";
 
 export function DexScreenView({
   data,
@@ -29,8 +31,9 @@ export function DexScreenView({
   const model = useDexScreenModel(data);
 
   return (
+    <ActiveGameProvider game={data.game}>
     <TeamScreenShell overflow="visible" density="compact">
-        <TeamScreenHeader title="Redux Dex" className="mb-2 sm:mb-4" titleClassName="text-xl sm:text-[2rem]" />
+        <TeamScreenHeader title={getGameConfig(data.game).dexLabel} className="mb-2 sm:mb-4" titleClassName="text-xl sm:text-[2rem]" />
         <Tabs value={model.tab} onValueChange={(value) => model.setTab(value as any)} className="screen-tab-stack">
           <div className="mb-3 sm:mb-6">
             <div className="relative">
@@ -78,5 +81,6 @@ export function DexScreenView({
           </TabsContent>
         </Tabs>
     </TeamScreenShell>
+    </ActiveGameProvider>
   );
 }

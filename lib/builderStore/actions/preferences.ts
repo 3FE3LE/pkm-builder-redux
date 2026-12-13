@@ -1,4 +1,4 @@
-import { createEmptyRunState } from "@/lib/runState";
+import { createEmptyRunState, DEFAULT_LEVEL_CAP_PREFERENCE } from "@/lib/runState";
 import type { BuilderStore } from "@/lib/builderStore/types";
 import { applyTheme } from "@/lib/theme/applyTheme";
 import type { TypeName } from "@/lib/domain/effects/types";
@@ -16,6 +16,7 @@ type PreferencesActions = Pick<
   | "togglePreferredRole"
   | "setBattleWeather"
   | "setTheme"
+  | "setLevelCapPreference"
   | "toggleEncounterCompleted"
   | "setHackEvent"
   | "resetHackEvents"
@@ -49,6 +50,21 @@ export function createPreferencesActions(set: BuilderSet): PreferencesActions {
               ...createEmptyRunState().preferences.recommendationFilters,
               ...state.run.preferences?.recommendationFilters,
               [key]: value,
+            },
+          },
+        },
+      })),
+    setLevelCapPreference: (patch) =>
+      set((state) => ({
+        run: {
+          ...state.run,
+          preferences: {
+            ...createEmptyRunState().preferences,
+            ...state.run.preferences,
+            levelCap: {
+              ...DEFAULT_LEVEL_CAP_PREFERENCE,
+              ...state.run.preferences?.levelCap,
+              ...patch,
             },
           },
         },

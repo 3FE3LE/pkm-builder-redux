@@ -1,3 +1,6 @@
+import type { GameId } from "@/lib/games";
+import type { LearnsetPack } from "@/lib/learnsetPack";
+import type { RunProgression } from "@/lib/runEncounters";
 "use client";
 
 import type { ParsedDocs } from "@/lib/docsSchema";
@@ -5,6 +8,9 @@ import type { RemoteMove, RemotePokemon } from "@/lib/teamAnalysis";
 import type { EditableMember } from "@/lib/builderStore";
 
 export type BuilderDataProps = {
+  game?: GameId;
+  /** Progresión de la run del juego; null/undefined = la de Redux. */
+  progression?: RunProgression | null;
   docs: ParsedDocs;
   speciesOptions: string[];
   speciesCatalog: {
@@ -16,6 +22,8 @@ export type BuilderDataProps = {
   moveIndex: Record<string, RemoteMove>;
   canonicalPokemonIndex: Record<string, RemotePokemon>;
   pokemonIndex: Record<string, RemotePokemon>;
+  /** Learnsets empaquetados aparte del índice (ver lib/learnsetPack); el provider los reintegra. */
+  learnsetPack?: LearnsetPack | null;
   abilityCatalog: { name: string; effect?: string }[];
   itemCatalog: {
     name: string;

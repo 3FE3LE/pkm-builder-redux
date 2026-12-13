@@ -1,0 +1,975 @@
+[
+  {
+    "name": "Cobalion",
+    "location": "Route 13",
+    "level": "50",
+    "notes": [
+      "Requiere: 6 badges"
+    ]
+  },
+  {
+    "name": "Virizion",
+    "location": "Route 11",
+    "level": "50",
+    "notes": [
+      "Requiere: 6 badges"
+    ]
+  },
+  {
+    "name": "Terrakion",
+    "location": "Route 22",
+    "level": "60",
+    "notes": [
+      "Requiere: 8 badges",
+      "Once Colress meets you on the route."
+    ]
+  },
+  {
+    "name": "Victini",
+    "location": "Liberty Garden",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Keldeo",
+    "location": "Pledge Grove",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion",
+      "After catching Cobalion, Terrakion and Virizion."
+    ]
+  },
+  {
+    "name": "Cresselia",
+    "location": "Marvelous Bridge",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion",
+      "Hold up the Lunar Wing from the Strange House."
+    ]
+  },
+  {
+    "name": "Azelf",
+    "location": "Route 23",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion",
+      "After the Cave of Being scene."
+    ]
+  },
+  {
+    "name": "Mesprit",
+    "location": "Celestial Tower",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion",
+      "After the Cave of Being scene."
+    ]
+  },
+  {
+    "name": "Uxie",
+    "location": "Nacrene City",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion",
+      "After the Cave of Being scene."
+    ]
+  },
+  {
+    "name": "Zekrom",
+    "location": "Dragonspiral Tower",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion",
+      "After beating N in N's Castle."
+    ]
+  },
+  {
+    "name": "Reshiram",
+    "location": "Dragonspiral Tower",
+    "level": "100",
+    "notes": [
+      "Requiere: Champion",
+      "With the Light Stone from the hero of two years ago, after Zekrom."
+    ]
+  },
+  {
+    "name": "Kyurem",
+    "location": "Giant Chasm",
+    "level": "85",
+    "notes": [
+      "Requiere: Champion",
+      "After Zekrom."
+    ]
+  },
+  {
+    "name": "Latios",
+    "location": "Dreamyard",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Latias",
+    "location": "Dreamyard",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion",
+      "After catching Latios, come back with it leading your party."
+    ]
+  },
+  {
+    "name": "Heatran",
+    "location": "Reversal Mountain",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion",
+      "Find the Magma Stone on Route 18, then set it down in the deepest room."
+    ]
+  },
+  {
+    "name": "Regirock",
+    "location": "Underground Ruins",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion",
+      "Step on the switch 6 down, 9 right of the great door's panel."
+    ]
+  },
+  {
+    "name": "Registeel",
+    "location": "Underground Ruins",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion",
+      "After catching Regirock, pick the Iron Chamber at the great door."
+    ]
+  },
+  {
+    "name": "Regice",
+    "location": "Underground Ruins",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion",
+      "After catching Regirock, pick the Iceberg Chamber at the great door."
+    ]
+  },
+  {
+    "name": "Regigigas",
+    "location": "Twist Mountain",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion",
+      "Talk to the statue with Regirock, Regice and Registeel in your party."
+    ]
+  },
+  {
+    "name": "Tornadus",
+    "location": "Twist Mountain",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Thundurus",
+    "location": "Route 8",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Landorus",
+    "location": "Abundant Shrine",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion",
+      "Inspect the shrine with Tornadus and Thundurus in your party."
+    ]
+  },
+  {
+    "name": "Darkrai",
+    "location": "Strange House",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion",
+      "Enter the Lunar Wing's room after catching Cresselia."
+    ]
+  },
+  {
+    "name": "Zapdos",
+    "location": "Chargestone Cave",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Articuno",
+    "location": "Giant Chasm",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Moltres",
+    "location": "Reversal Mountain",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Zarude",
+    "location": "Pinwheel Forest",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion",
+      "After Cheren's Pinwheel Forest event."
+    ]
+  },
+  {
+    "name": "Celebi",
+    "location": "Pinwheel Forest",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Ogerpon",
+    "location": "Victory Road",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Mewtwo",
+    "location": "Wellspring Cave, lower floor",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Jirachi",
+    "location": "Celestial Tower roof",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion",
+      "While Mesprit isn't there."
+    ]
+  },
+  {
+    "name": "Manaphy",
+    "location": "Humilau City",
+    "level": "",
+    "notes": [
+      "Requiere: Champion",
+      "Ranger Kate gives you its Egg. Breed it with Ditto at the Day Care for Phione."
+    ]
+  },
+  {
+    "name": "Meloetta",
+    "location": "Nacrene City",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion",
+      "While Uxie isn't there."
+    ]
+  },
+  {
+    "name": "Tapu Bulu",
+    "location": "Abundant Shrine",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion",
+      "Once Landorus has been caught or defeated here."
+    ]
+  },
+  {
+    "name": "Tapu Fini",
+    "location": "Abyssal Ruins 3F",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Tapu Lele",
+    "location": "Lostlorn Forest",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Tapu Koko",
+    "location": "Relic Castle",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Regieleki",
+    "location": "Chargestone Cave B2F",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Glastrier",
+    "location": "Twist Mountain, lowest floor",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Spectrier",
+    "location": "Celestial Tower 1F",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Calyrex",
+    "location": "Village Bridge",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion",
+      "The Reins of Unity are in the item ball beside it."
+    ]
+  },
+  {
+    "name": "Marshadow",
+    "location": "Village Bridge",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Wo-Chien",
+    "location": "Moor of Icirrus",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Ting-Lu",
+    "location": "Desert Resort",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Chi-Yu",
+    "location": "Lentimas Town",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Chien-Pao",
+    "location": "Mt. Silver",
+    "level": "95",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Terapagos",
+    "location": "Mt. Silver 1F",
+    "level": "95",
+    "notes": [
+      "Requiere: Champion",
+      "After catching Koraidon and Miraidon."
+    ]
+  },
+  {
+    "name": "Zamazenta",
+    "location": "Guidance Chamber",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion",
+      "The Rusted Shield is in the item ball beside it."
+    ]
+  },
+  {
+    "name": "Zacian",
+    "location": "Pledge Grove",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion",
+      "Once you have caught Keldeo here. The Rusted Sword is in the item ball beside it."
+    ]
+  },
+  {
+    "name": "Enamorus",
+    "location": "Route 14",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion",
+      "Once you have caught Landorus at Abundant Shrine."
+    ]
+  },
+  {
+    "name": "Kyogre",
+    "location": "Abyssal Ruins, deepest chamber",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Genesect",
+    "location": "P2 Laboratory",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Shaymin",
+    "location": "Flower Paradise",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion",
+      "Sail from Liberty Pier with Oak's Letter. Caught, it gives a Gracidea."
+    ]
+  },
+  {
+    "name": "Mew",
+    "location": "Faraway Island",
+    "level": "100",
+    "notes": [
+      "Requiere: Champion",
+      "Sail from Liberty Pier with N's Old Sea Map. In the tall grass of the forest's clearing."
+    ]
+  },
+  {
+    "name": "Lunala",
+    "location": "Giant Chasm",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion",
+      "Lillie's story, if Nebby became Solgaleo."
+    ]
+  },
+  {
+    "name": "Solgaleo",
+    "location": "Giant Chasm",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion",
+      "Lillie's story, if Nebby became Lunala."
+    ]
+  },
+  {
+    "name": "Nihilego",
+    "location": "Ultra Deep Sea",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion",
+      "Warp Ride, grade 4 wormhole."
+    ]
+  },
+  {
+    "name": "Kartana",
+    "location": "Ultra Deep Sea",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion",
+      "Warp Ride, grade 4 wormhole."
+    ]
+  },
+  {
+    "name": "Celesteela",
+    "location": "Ultra Deep Sea",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion",
+      "Warp Ride, grade 4 wormhole."
+    ]
+  },
+  {
+    "name": "Pheromosa",
+    "location": "Ultra Deep Sea",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion",
+      "Warp Ride, grade 4 wormhole."
+    ]
+  },
+  {
+    "name": "Buzzwole",
+    "location": "Ultra Deep Sea",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion",
+      "Warp Ride, grade 4 wormhole."
+    ]
+  },
+  {
+    "name": "Xurkitree",
+    "location": "Ultra Deep Sea",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion",
+      "Warp Ride, grade 4 wormhole."
+    ]
+  },
+  {
+    "name": "Guzzlord",
+    "location": "Ultra Deep Sea",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion",
+      "Warp Ride, grade 4 wormhole."
+    ]
+  },
+  {
+    "name": "Stakataka",
+    "location": "Ultra Deep Sea",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion",
+      "Warp Ride, grade 4 wormhole."
+    ]
+  },
+  {
+    "name": "Blacephalon",
+    "location": "Ultra Deep Sea",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion",
+      "Warp Ride, grade 4 wormhole."
+    ]
+  },
+  {
+    "name": "Necrozma",
+    "location": "Ultra Deep Sea",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion",
+      "Warp Ride, grade 4 wormhole."
+    ]
+  },
+  {
+    "name": "Palkia",
+    "location": "Seaside Cave B1F",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion",
+      "Team Galactic's story, after Colress's battle in their hideout."
+    ]
+  },
+  {
+    "name": "Dialga",
+    "location": "Reversal Mountain",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion",
+      "Team Galactic's story, after Palkia."
+    ]
+  },
+  {
+    "name": "Giratina",
+    "location": "Distortion World (the rift in Anville Town)",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion",
+      "Team Galactic's story, after Dialga. In its Origin Forme."
+    ]
+  },
+  {
+    "name": "Kubfu",
+    "location": "Floccesy Town, Alder's house",
+    "level": "10",
+    "notes": [
+      "Requiere: Champion",
+      "A gift from Alder after his post-game battle."
+    ]
+  },
+  {
+    "name": "Cosmog",
+    "location": "Juniper's lab, Nuvema Town",
+    "level": "5",
+    "notes": [
+      "Requiere: Champion",
+      "A gift from Lillie once her story is over. With Necrozma following you, she also gives the N-Solarizer and N-Lunarizer."
+    ]
+  },
+  {
+    "name": "Poipole",
+    "location": "Giant Chasm",
+    "level": "40",
+    "notes": [
+      "Requiere: Champion",
+      "A gift from Soliera once you have caught five Ultra Beasts."
+    ]
+  },
+  {
+    "name": "Regidrago",
+    "location": "Dragonspiral Tower 3F",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Raikou",
+    "location": "Violet City",
+    "level": "85",
+    "notes": [
+      "Requiere: Champion",
+      "After the beasts flee the Burned Tower."
+    ]
+  },
+  {
+    "name": "Entei",
+    "location": "Route 32",
+    "level": "85",
+    "notes": [
+      "Requiere: Champion",
+      "After the beasts flee the Burned Tower."
+    ]
+  },
+  {
+    "name": "Suicune",
+    "location": "Route 45",
+    "level": "85",
+    "notes": [
+      "Requiere: Champion",
+      "After the Cianwood and Route 42 sightings."
+    ]
+  },
+  {
+    "name": "Ho-Oh",
+    "location": "Bell Tower",
+    "level": "100",
+    "notes": [
+      "Requiere: Champion",
+      "After the hero and N leave the roof."
+    ]
+  },
+  {
+    "name": "Lugia",
+    "location": "Whirl Islands",
+    "level": "100",
+    "notes": [
+      "Requiere: Champion",
+      "Show the monk on B2F the Silver Wing (the Kimono Girls' test), then go down to the deepest chamber."
+    ]
+  },
+  {
+    "name": "Xerneas",
+    "location": "Ilex Forest",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion",
+      "After Team Flare takes the Radio Tower."
+    ]
+  },
+  {
+    "name": "Yveltal",
+    "location": "Lake of Rage",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion",
+      "After Team Flare is beaten at the Radio Tower."
+    ]
+  },
+  {
+    "name": "Volcanion",
+    "location": "Burned Tower B1F",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion",
+      "After Team Flare is beaten at the Radio Tower."
+    ]
+  },
+  {
+    "name": "Moltres-Galar",
+    "location": "Mt. Mortar",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Zapdos-Galar",
+    "location": "Victory Road (Johto) 3F",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Articuno-Galar",
+    "location": "Ice Path B3F",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Okidogi",
+    "location": "Dark Cave (Blackthorn side)",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Munkidori",
+    "location": "Ilex Forest",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Fezandipiti",
+    "location": "National Park",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Pecharunt",
+    "location": "Slowpoke Well B2F",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Iron Crown",
+    "location": "Goldenrod City",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion",
+      "After Professor Sada's scene in Ilex Forest."
+    ]
+  },
+  {
+    "name": "Walking Wake",
+    "location": "Lake of Rage",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion",
+      "After Professor Sada's scene in Ilex Forest."
+    ]
+  },
+  {
+    "name": "Iron Boulder",
+    "location": "Blackthorn City",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion",
+      "After Professor Sada's scene in Ilex Forest."
+    ]
+  },
+  {
+    "name": "Gouging Fire",
+    "location": "Route 39",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion",
+      "After Professor Sada's scene in Ilex Forest."
+    ]
+  },
+  {
+    "name": "Raging Bolt",
+    "location": "Cianwood City",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion",
+      "After Professor Sada's scene in Ilex Forest."
+    ]
+  },
+  {
+    "name": "Iron Leaves",
+    "location": "Route 27",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion",
+      "After Professor Sada's scene in Ilex Forest."
+    ]
+  },
+  {
+    "name": "Miraidon",
+    "location": "Tohjo Falls",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion",
+      "After Professor Sada's scene in Ilex Forest."
+    ]
+  },
+  {
+    "name": "Koraidon",
+    "location": "Victory Road 2F",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion",
+      "After Professor Sada's scene in Ilex Forest."
+    ]
+  },
+  {
+    "name": "Zygarde-50%",
+    "location": "Dragon's Den",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion",
+      "It has Power Construct."
+    ]
+  },
+  {
+    "name": "Zygarde-10%",
+    "location": "Route 42, on the ledge above the pond",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion",
+      "It has Power Construct."
+    ]
+  },
+  {
+    "name": "Rayquaza",
+    "location": "Embedded Tower (Route 47)",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Deoxys",
+    "location": "Route 47",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion",
+      "Change its Forme at the Nacrene Museum's meteorite, with Deoxys in your party."
+    ]
+  },
+  {
+    "name": "Floette-Eternal",
+    "location": "Ecruteak City",
+    "level": "90",
+    "notes": [
+      "Requiere: Champion",
+      "Once Team Rocket has left the Bell Tower, beat AZ with Ho-Oh following you. He gives it to you with Floettite."
+    ]
+  },
+  {
+    "name": "Arceus",
+    "location": "Sinjoh Ruins",
+    "level": "100",
+    "notes": [
+      "Requiere: Champion",
+      "With Giratina in your party, beat Cynthia (Lv 94-96) in the cabin. After her tour, light its three patterns with Dialga, Palkia and Giratina."
+    ]
+  },
+  {
+    "name": "Magearna",
+    "location": "Plasma Frigate",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Groudon",
+    "location": "Clay Tunnel",
+    "level": "80",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Zeraora",
+    "location": "Pinwheel Forest",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Hoopa",
+    "location": "Relic Passage",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Diancie",
+    "location": "Victory Road",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Eternatus",
+    "location": "Route 10",
+    "level": "75",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Zorua-Hisui (Shiny)",
+    "location": "Driftveil City",
+    "level": "34",
+    "notes": [
+      "Take N's Zorua (or Zoroark) to Anthea in Rood's house, then talk to the disguised Ace Trainer with Zorua following you."
+    ]
+  },
+  {
+    "name": "Tyranitar (Shiny)",
+    "location": "Mt. Silver 1F",
+    "level": "95",
+    "notes": [
+      "Requiere: Champion"
+    ]
+  },
+  {
+    "name": "Musharna (Shiny)",
+    "location": "Dreamyard",
+    "level": "75",
+    "notes": [
+      "Fridays, after you free it from Team Skull."
+    ]
+  },
+  {
+    "name": "Pikachu-Cosplay",
+    "location": "Pokéstar Studios",
+    "level": "25",
+    "notes": [
+      "A gift from Stu Deeoh after your first film."
+    ]
+  },
+  {
+    "name": "Pikachu-Original",
+    "location": "World Tournament lobby",
+    "level": "50",
+    "notes": [
+      "Requiere: Champion",
+      "A gift from the Poké Fan for each region whose heroes you beat in the Heroes Tournament: its own cap (Johto the Partner Cap, Galar the World Cap)."
+    ]
+  }
+]

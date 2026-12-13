@@ -559,3 +559,47 @@ describe("builderStore updateMember", () => {
     expect(useBuilderStore.getState().restoreMemberFromPc(bench.id)).toBe(false);
   });
 });
+
+describe("builderStore multi-game", () => {
+  beforeEach(() => {
+    const run = createEmptyRunState();
+    run.started = true;
+    useBuilderStore.setState({ hydrated: true, run, parkedRuns: {} });
+  });
+
+  it("parks the current run when switching games and restores it on the way back", () => {
+    const reduxRun = useBuilderStore.getState().run;
+
+    useBuilderStore.getState().switchGame("bb2");
+    const afterSwitch = useBuilderStore.getState();
+    expect(afterSwitch.run.game).toBe("bb2");
+    expect(afterSwitch.run.started).toBe(false);
+    expect(afterSwitch.parkedRuns.redux).toBe(reduxRun);
+
+    useBuilderStore.getState().switchGame("redux");
+    const restored = useBuilderStore.getState();
+    expect(restored.run).toBe(reduxRun);
+    expect(restored.parkedRuns.redux).toBeUndefined();
+    expect(restored.parkedRuns.bb2?.game).toBe("bb2");
+  });
+
+  it("keeps the game when beginning or resetting a run", () => {
+    useBuilderStore.getState().switchGame("bb2");
+    useBuilderStore.getState().beginRun("tepig", "Tepig");
+    expect(useBuilderStore.getState().run.game).toBe("bb2");
+    useBuilderStore.getState().resetRun();
+    expect(useBuilderStore.getState().run.game).toBe("bb2");
+  });
+
+  it("migrates runs without a game to redux and keeps valid parked runs", () => {
+    const migrate = (useBuilderStore.persist as any).getOptions().migrate as (state: unknown) => any;
+    const { game: _game, ...legacyRun } = createEmptyRunState();
+    const parked = createEmptyRunState("bb2");
+
+    const migrated = migrate({ run: legacyRun, parkedRuns: { bb2: parked, bogus: parked } });
+
+    expect(migrated.run.game).toBe("redux");
+    expect(migrated.parkedRuns.bb2.game).toBe("bb2");
+    expect(Object.keys(migrated.parkedRuns)).toEqual(["bb2"]);
+  });
+});

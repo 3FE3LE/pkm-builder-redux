@@ -7,7 +7,9 @@ import {
   useBuilderController,
   type BuilderController,
 } from "@/components/BuilderController";
+import { ActiveGameProvider } from "@/components/providers/ActiveGameContext";
 import type { BuilderDataProps } from "@/hooks/types";
+import { unpackPokemonIndex } from "@/lib/learnsetPack";
 import { getRunEncounterCatalog } from "@/lib/runEncounters";
 import { resolveAppliedTheme } from "@/lib/theme/applyTheme";
 
@@ -24,16 +26,32 @@ const EvolutionContext = createContext<BuilderContextValue["evolution"] | null>(
 
 export function BuilderProvider({
   children,
-  ...data
+  pokemonIndex: packedPokemonIndex,
+  learnsetPack,
+  ...rest
 }: BuilderDataProps & { children: ReactNode }) {
+  // Se reconstruye una sola vez por payload: los learnsets llegan aparte y compactos.
+  const pokemonIndex = useMemo(
+    () => unpackPokemonIndex(packedPokemonIndex, learnsetPack),
+    [packedPokemonIndex, learnsetPack],
+  );
+  const data: BuilderDataProps = { ...rest, pokemonIndex };
   const pathname = usePathname() ?? "";
   const isDexRoute = pathname.startsWith("/team/dex");
 
   if (isDexRoute) {
-    return <CatalogsOnlyProvider data={data}>{children}</CatalogsOnlyProvider>;
+    return (
+      <ActiveGameProvider game={data.game}>
+        <CatalogsOnlyProvider data={data}>{children}</CatalogsOnlyProvider>
+      </ActiveGameProvider>
+    );
   }
 
-  return <FullBuilderProvider data={data}>{children}</FullBuilderProvider>;
+  return (
+    <ActiveGameProvider game={data.game}>
+      <FullBuilderProvider data={data}>{children}</FullBuilderProvider>
+    </ActiveGameProvider>
+  );
 }
 
 export function CatalogsOnlyProvider({
@@ -46,7 +64,9 @@ export function CatalogsOnlyProvider({
   const catalogs = useMemo(
     () => ({
       ...data,
-      encounterCatalog: getRunEncounterCatalog("challenge"),
+      game: data.game ?? null,
+      progression: data.progression ?? null,
+      encounterCatalog: getRunEncounterCatalog("challenge", data.progression),
     }),
     [data],
   );
