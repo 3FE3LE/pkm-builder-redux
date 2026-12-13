@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Suspense } from "react";
 
 import "./globals.css";
@@ -55,8 +55,14 @@ export const metadata: Metadata = {
       { url: "/brand/snivy.png", sizes: "192x192", type: "image/png" },
       { url: "/brand/snivy.png", sizes: "512x512", type: "image/png" },
     ],
-    apple: [{ url: "/brand/snivy.png", sizes: "180x180", type: "image/png" }],
+    // iOS no lee el manifest: necesita su propio ícono y los metadatos de appleWebApp.
+    apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
     shortcut: ["/brand/snivy.png"],
+  },
+  appleWebApp: {
+    capable: true,
+    title: "PKM Builder",
+    statusBarStyle: "black-translucent",
   },
   robots: {
     index: true,
@@ -70,6 +76,11 @@ export const metadata: Metadata = {
     },
   },
   category: "gaming",
+};
+
+/** Color de la barra de la ventana instalada: el fondo oscuro de la interfaz. */
+export const viewport: Viewport = {
+  themeColor: "#060f13",
 };
 
 export default function RootLayout({
