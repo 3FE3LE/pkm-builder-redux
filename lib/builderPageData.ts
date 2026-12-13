@@ -1,9 +1,8 @@
-import { cache } from "react";
-
 import { parseDocumentation } from "@/lib/docs";
 import {
   getCanonicalPokemonIndex,
   getLocalAbilityIndex,
+  getLocalDexDataVersion,
   getLocalDexDocs,
   getLocalDexList,
   getLocalItemIndex,
@@ -18,6 +17,16 @@ import { getRunProgression, getWorldData } from "@/lib/worldData";
 
 function stripPokemonDexNotes(entry: RemotePokemon): RemotePokemon {
   return entry;
+}
+
+function normalizeSpeciesKey(input: string) {
+  return input
+    .trim()
+    .toLowerCase()
+    .replace(/♀/g, "-f")
+    .replace(/♂/g, "-m")
+    .replace(/['’.:]/g, "")
+    .replace(/\s+/g, "-");
 }
 
 function estimateJsonBytes(value: unknown) {
@@ -56,7 +65,24 @@ function getPackedPokemonIndex(game: GameId) {
   return { pokemonIndex: packed.pokemonIndex as Record<string, RemotePokemon>, learnsetPack: packed.learnsetPack };
 }
 
-export const getBuilderPageData = cache(function getBuilderPageData(game: GameId = DEFAULT_GAME_ID) {
+type VersionedCache<T> = Map<GameId, { version: string; data: T }>;
+
+/** Cachea por juego y se recalcula si cambian los archivos de datos (p. ej. al regenerarlos en dev). */
+function readVersioned<T>(store: VersionedCache<T>, game: GameId, build: () => T): T {
+  const version = getLocalDexDataVersion(game);
+  const cached = store.get(game);
+  if (cached && cached.version === version) {
+    return cached.data;
+  }
+  const data = build();
+  store.set(game, { version, data });
+  return data;
+}
+
+const builderPageDataCache: VersionedCache<ReturnType<typeof buildBuilderPageData>> = new Map();
+const dexPageDataCache: VersionedCache<ReturnType<typeof buildDexPageData>> = new Map();
+
+function buildBuilderPageData(game: GameId) {
   const docs = parseDocumentation(game) as ReturnType<typeof parseDocumentation> & {
     worldData: ReturnType<typeof getWorldData>;
   };
@@ -85,6 +111,27 @@ export const getBuilderPageData = cache(function getBuilderPageData(game: GameId
       { name: string; category?: string; effect?: string; sprite?: string | null }
     >,
   ).sort((left, right) => left.name.localeCompare(right.name));
+  const reduxBySpecies = Object.fromEntries(
+    getLocalDexList(game).flatMap((entry) => {
+      const value = {
+        hasTypeChanges: entry.hasTypeChanges,
+        hasAbilityChanges: entry.hasAbilityChanges,
+        hasStatChanges: entry.hasStatChanges,
+      };
+
+      return [
+        [normalizeSpeciesKey(entry.name), value],
+        [normalizeSpeciesKey(entry.slug), value],
+      ];
+    }),
+  ) as Record<
+    string,
+    {
+      hasTypeChanges: boolean;
+      hasAbilityChanges: boolean;
+      hasStatChanges: boolean;
+    }
+  >;
 
   return {
     game,
@@ -98,10 +145,15 @@ export const getBuilderPageData = cache(function getBuilderPageData(game: GameId
     pokemonIndex,
     abilityCatalog,
     itemCatalog,
+    reduxBySpecies,
   };
-});
+}
 
-export const getDexPageData = cache(function getDexPageData(game: GameId = DEFAULT_GAME_ID) {
+export function getBuilderPageData(game: GameId = DEFAULT_GAME_ID) {
+  return readVersioned(builderPageDataCache, game, () => buildBuilderPageData(game));
+}
+
+function buildDexPageData(game: GameId) {
   const dexDocs = getLocalDexDocs(game);
   const docs = {
     moveReplacements: [],
@@ -110,6 +162,7 @@ export const getDexPageData = cache(function getDexPageData(game: GameId = DEFAU
     moveDetails: [],
     typeChanges: [],
     itemLocations: dexDocs.itemLocations,
+    itemShops: dexDocs.itemShops ?? [],
     itemHighlights: [],
     gifts: dexDocs.gifts,
     trades: dexDocs.trades,
@@ -141,6 +194,27 @@ export const getDexPageData = cache(function getDexPageData(game: GameId = DEFAU
       { name: string; category?: string; effect?: string; sprite?: string | null }
     >,
   ).sort((left, right) => left.name.localeCompare(right.name));
+  const reduxBySpecies = Object.fromEntries(
+    getLocalDexList(game).flatMap((entry) => {
+      const value = {
+        hasTypeChanges: entry.hasTypeChanges,
+        hasAbilityChanges: entry.hasAbilityChanges,
+        hasStatChanges: entry.hasStatChanges,
+      };
+
+      return [
+        [normalizeSpeciesKey(entry.name), value],
+        [normalizeSpeciesKey(entry.slug), value],
+      ];
+    }),
+  ) as Record<
+    string,
+    {
+      hasTypeChanges: boolean;
+      hasAbilityChanges: boolean;
+      hasStatChanges: boolean;
+    }
+  >;
 
   return {
     game,
@@ -152,10 +226,15 @@ export const getDexPageData = cache(function getDexPageData(game: GameId = DEFAU
     pokemonIndex,
     abilityCatalog,
     itemCatalog,
+    reduxBySpecies,
   };
-});
+}
 
-export const getDexListPageData = cache(function getDexListPageData(perfDebug = false, game: GameId = DEFAULT_GAME_ID) {
+export function getDexPageData(game: GameId = DEFAULT_GAME_ID) {
+  return readVersioned(dexPageDataCache, game, () => buildDexPageData(game));
+}
+
+export function getDexListPageData(perfDebug = false, game: GameId = DEFAULT_GAME_ID) {
   const timings: Record<string, number> = {};
   const mark = (name: string) => {
     if (!perfDebug) {
@@ -178,6 +257,7 @@ export const getDexListPageData = cache(function getDexListPageData(perfDebug = 
     moveDetails: [],
     typeChanges: [],
     itemLocations: dexDocs.itemLocations,
+    itemShops: dexDocs.itemShops ?? [],
     itemHighlights: [],
     gifts: dexDocs.gifts,
     trades: dexDocs.trades,
@@ -206,4 +286,4 @@ export const getDexListPageData = cache(function getDexListPageData(perfDebug = 
   }
 
   return payload;
-});
+}

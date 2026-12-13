@@ -46,7 +46,7 @@ export function HomeLanding() {
       <section className="relative mx-auto max-w-7xl px-4 py-5 sm:px-6 lg:px-10 lg:py-8">
         <article className="relative overflow-hidden rounded-[1.4rem] px-5 py-6 sm:px-7 sm:py-8">
           <div className="top-accent-rule absolute inset-x-0 top-0 h-px" />
-          <div className="flex flex-wrap items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-accent">
+          <div className="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.18em] text-accent">
             {GAME_LANDING_LIST.map((landing, index) => (
               <span
                 key={landing.game}

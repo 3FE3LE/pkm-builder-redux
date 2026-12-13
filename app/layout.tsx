@@ -27,12 +27,9 @@ export const metadata: Metadata = {
   description: siteConfig.description,
   keywords: [...siteConfig.keywords],
   applicationName: siteConfig.shortName,
-  alternates: {
-    canonical: absoluteUrl("/home"),
-  },
   openGraph: {
     type: "website",
-    url: absoluteUrl("/home"),
+    url: absoluteUrl("/"),
     siteName: siteConfig.shortName,
     title: siteConfig.defaultTitle,
     description: siteConfig.description,
@@ -72,6 +69,7 @@ export const metadata: Metadata = {
       "max-video-preview": -1,
     },
   },
+  category: "gaming",
 };
 
 export default function RootLayout({
@@ -82,6 +80,7 @@ export default function RootLayout({
   return (
     <html
       lang="es"
+      suppressHydrationWarning
       className={cn(
         "font-sans",
         GeistSans.variable,

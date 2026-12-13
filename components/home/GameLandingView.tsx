@@ -27,7 +27,7 @@ export function GameLandingView({ landing }: { landing: GameLanding }) {
           <article className="relative overflow-hidden rounded-[1.4rem] px-5 py-6 sm:px-7 sm:py-8">
             <div className="absolute inset-x-0 top-0 h-px" style={{ background: landing.accent }} />
             <nav aria-label="Breadcrumb" className="text-xs text-muted">
-              <ActionLinkText href="/home">Inicio</ActionLinkText>
+              <ActionLinkText href="/">Inicio</ActionLinkText>
               <span className="mx-2">/</span>
               <span className="text-text-soft">{landing.seoName}</span>
             </nav>

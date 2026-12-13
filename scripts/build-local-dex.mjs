@@ -4,6 +4,8 @@ import path from "node:path";
 const ROOT = process.cwd();
 const DOC_PATH = path.join(ROOT, "Documentation", "Pokemon Changes.txt");
 const OUTPUT_DIR = path.join(ROOT, "data", "local-dex");
+const CANONICAL_POKEMON_PATH = path.join(ROOT, "data", "reference", "pokemon-canonical-gen5.json");
+const REDUX_OVERRIDES_PATH = path.join(ROOT, "data", "reference", "pokemon-redux-overrides-gen5.json");
 let moveCatalogPromise = null;
 const MOVE_ALIASES = {
   "acid-armour": "acid-armor",
@@ -68,7 +70,7 @@ function pickEnglishFlavorText(speciesPayload) {
 function parsePokemonChanges(text) {
   const blocks = text
     .replace(/\r/g, "")
-    .split(/(?=^===================\n\d{3} - .+\n===================$)/m)
+    .split(/(?=^=+\s*\n\d{3} - .+\n=+\s*$)/m)
     .map((block) => block.trim())
     .filter((block) => /^\d{3} - /m.test(block));
 
@@ -203,8 +205,15 @@ function findEvolutionDetails(chain, currentName) {
   return [];
 }
 
-async function buildPokemonEntry(entry) {
-  const payload = await fetchJson(`https://pokeapi.co/api/v2/pokemon/${entry.dex}`);
+function buildCanonicalDexBySlug(canonical) {
+  return Object.fromEntries(
+    Object.values(canonical).map((entry) => [normalize(entry.slug ?? entry.name), entry.dex ?? entry.id ?? null]),
+  );
+}
+
+async function buildPokemonEntry(entry, canonicalDexBySlug) {
+  const resolvedDex = canonicalDexBySlug[entry.slug] ?? entry.dex;
+  const payload = await fetchJson(`https://pokeapi.co/api/v2/pokemon/${resolvedDex}`);
   const speciesPayload = await fetchJson(payload.species.url);
   const evolutionPayload = speciesPayload.evolution_chain?.url
     ? await fetchJson(speciesPayload.evolution_chain.url)
@@ -244,6 +253,20 @@ async function buildPokemonEntry(entry) {
   ];
 }
 
+function applyReduxCoreOverrides(entry, reduxOverrides) {
+  const override = reduxOverrides?.[entry.slug]?.complete;
+  if (!override) {
+    return entry;
+  }
+
+  return {
+    ...entry,
+    types: override.types ?? entry.types,
+    stats: override.stats ?? entry.stats,
+    abilities: override.abilities ?? entry.abilities,
+  };
+}
+
 async function buildMoveEntry(moveName) {
   let slug = normalizeMoveSlug(moveName);
   let payload;
@@ -278,6 +301,7 @@ async function buildMoveEntry(moveName) {
       accuracy: payload.accuracy ?? null,
       damageClass: payload.damage_class.name,
       pp: payload.pp ?? null,
+      priority: payload.priority ?? null,
       description: effect.replace(/\$effect_chance/g, String(payload.effect_chance ?? "")),
     },
   ];
@@ -296,6 +320,9 @@ async function mapWithConcurrency(items, limit, mapper) {
 
 async function main() {
   const source = await readFile(DOC_PATH, "utf8");
+  const canonical = JSON.parse(await readFile(CANONICAL_POKEMON_PATH, "utf8"));
+  const reduxOverrides = JSON.parse(await readFile(REDUX_OVERRIDES_PATH, "utf8"));
+  const canonicalDexBySlug = buildCanonicalDexBySlug(canonical);
   const pokemonEntries = parsePokemonChanges(source);
   const uniqueMoves = Array.from(
     new Set(
@@ -309,7 +336,9 @@ async function main() {
   console.log(`Generating local dex for ${pokemonEntries.length} Pokemon and ${uniqueMoves.length} moves...`);
 
   const pokemonIndex = Object.fromEntries(
-    await mapWithConcurrency(pokemonEntries, 8, (entry) => buildPokemonEntry(entry))
+    (
+      await mapWithConcurrency(pokemonEntries, 8, (entry) => buildPokemonEntry(entry, canonicalDexBySlug))
+    ).map(([slug, builtEntry]) => [slug, applyReduxCoreOverrides(builtEntry, reduxOverrides)])
   );
   const moveIndex = Object.fromEntries(
     await mapWithConcurrency(uniqueMoves, 12, (move) => buildMoveEntry(move))

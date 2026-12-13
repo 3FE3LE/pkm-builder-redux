@@ -8,6 +8,7 @@ import {
   PathPanel,
   RecommendationsPanel,
 } from "@/components/team/checkpoints";
+import { buildIvCalcHref } from "@/lib/ivCalc";
 import type { ResolvedTeamMember } from "@/lib/teamAnalysis";
 import type { RunEncounterDefinition } from "@/lib/runEncounters";
 import type { StarterKey } from "@/lib/builder";
@@ -19,7 +20,7 @@ type SwapOpportunity = ReturnType<
   typeof import("@/lib/domain/swapOpportunities").buildSwapOpportunities
 >[number];
 type CaptureRecommendation = ReturnType<
-  typeof import("@/lib/domain/contextualRecommendations").buildCaptureRecommendations
+  typeof import("@/lib/domain/scoring/enrichRecommendations").enrichCaptureRecommendations
 >[number];
 type MoveRecommendation = ReturnType<
   typeof import("@/lib/domain/moveRecommendations").getMoveRecommendations
@@ -119,6 +120,7 @@ export function CopilotSection({
             speciesCatalog={speciesCatalog}
             showCaptures={false}
             onSendToIvCalc={onSendCaptureToIvCalc}
+            ivCalcHrefBuilder={buildIvCalcHref}
           />
         </div>
         <aside className="hidden xl:block">

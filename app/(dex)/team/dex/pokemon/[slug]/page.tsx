@@ -5,7 +5,7 @@ import { DexPokemonDetailScreen } from "@/components/team/screens/DexPokemonDeta
 import { getDexPokemonDetailPageData, getDexSpeciesRouteEntry } from "@/lib/dexDetailPageData";
 import { getGameConfig } from "@/lib/games";
 import { getRequestGame } from "@/lib/serverGame";
-import { absoluteUrl } from "@/lib/site";
+import { absoluteUrl, siteConfig } from "@/lib/site";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -27,12 +27,31 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
+  const description = `Stats, tipos, habilidades, evoluciones y learnset de ${species.name} en ${getGameConfig(game).fullName}.`;
+
   return {
     title: `${species.name} | ${dexLabel}`,
-    description: `Ficha dedicada de ${species.name} en la ${dexLabel} del builder.`,
+    description,
     alternates: {
       canonical: absoluteUrl(`/team/dex/pokemon/${species.slug}`),
     },
+    openGraph: {
+      url: absoluteUrl(`/team/dex/pokemon/${species.slug}`),
+      title: `${species.name} | ${dexLabel}`,
+      description,
+    },
+    twitter: {
+      title: `${species.name} | ${dexLabel}`,
+      description,
+    },
+    keywords: [
+      ...siteConfig.keywords,
+      species.name,
+      `${species.name} blaze black 2 redux`,
+      `${species.name} volt white 2 redux`,
+      `${species.name} redux dex`,
+      `${species.name} boundless black 2`,
+    ],
   };
 }
 

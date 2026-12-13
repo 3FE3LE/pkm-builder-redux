@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import type { ReactNode } from "react";
 import { describe, expect, it, vi } from "vitest";
@@ -44,6 +44,29 @@ vi.mock("@/components/BuilderShared", () => ({
 
 import { RecommendationsPanel } from "@/components/team/checkpoints/RecommendationsPanel";
 
+function fakeScore(finalScore: number) {
+  const dim = { raw: finalScore, weighted: finalScore * 0.2, signals: [] };
+  return {
+    finalScore,
+    rank: 1,
+    breakdown: {
+      teamImpact: dim,
+      contextAdvantage: dim,
+      stabilityFloor: dim,
+      powerCeiling: dim,
+      preferenceAffinity: dim,
+      reduxValue: dim,
+    },
+    topSignals: [],
+    synergyTags: [],
+    verdict: finalScore >= 70 ? "strong" : finalScore >= 50 ? "solid" : "situational",
+  };
+}
+
+function fakeProfile(floor: number, ceiling: number) {
+  return { floorScore: floor, ceilingScore: ceiling, volatility: ceiling - floor };
+}
+
 describe("RecommendationsPanel", () => {
   it("renders capture recommendations and sends a species to IV calc", async () => {
     const user = userEvent.setup();
@@ -67,7 +90,14 @@ describe("RecommendationsPanel", () => {
             candidateMember: {
               resolvedStats: { bst: 365 },
               resolvedTypes: ["Electric"],
+              moves: [
+                { name: "Thunder Wave", type: "Electric", damageClass: "status" },
+                { name: "Thunderbolt", type: "Electric", damageClass: "special", power: 90, hasStab: true },
+              ],
             },
+            score: fakeScore(62),
+            profile: fakeProfile(5.5, 7.0),
+            redux: { score: 3, labels: ["Typing Redux"] },
           } as never,
           {
             id: "cap-2",
@@ -83,7 +113,11 @@ describe("RecommendationsPanel", () => {
             candidateMember: {
               resolvedStats: { bst: 330 },
               resolvedTypes: ["Dark"],
+              moves: [],
             },
+            score: fakeScore(48),
+            profile: fakeProfile(4.0, 5.5),
+            redux: { score: 0, labels: [] },
           } as never,
         ]}
         swapOpportunities={[]}
@@ -100,14 +134,27 @@ describe("RecommendationsPanel", () => {
     expect(screen.getByText("Capturas nuevas")).toBeTruthy();
     expect(screen.getByText("Mareep")).toBeTruthy();
     expect(screen.getByText("Gift · Virbank")).toBeTruthy();
-    expect(screen.getByText("risk -1.8")).toBeTruthy();
-    expect(screen.getByText("score +4.4")).toBeTruthy();
-    expect(screen.getByText("bst 365")).toBeTruthy();
+    expect(screen.queryByText("Captura sugerida")).toBeNull();
+    const mareepCard = screen.getByText("Mareep").closest("article");
+    expect(mareepCard).toBeTruthy();
+    const mareepScope = within(mareepCard as HTMLElement);
+    expect(mareepScope.getAllByLabelText("Score").length).toBeGreaterThan(0);
+    expect(mareepScope.getAllByText("Veredicto").length).toBeGreaterThan(0);
+    expect(mareepScope.getAllByText("62").length).toBeGreaterThan(0);
+    expect(mareepScope.getAllByLabelText("Rol").length).toBeGreaterThan(0);
+    expect(mareepScope.getByText("bulkyPivot")).toBeTruthy();
+    expect(mareepScope.getAllByLabelText("Redux").length).toBeGreaterThan(0);
+    expect(mareepScope.getByText("Sí")).toBeTruthy();
     expect(screen.getByText("Electric")).toBeTruthy();
     expect(screen.getByText("Dark")).toBeTruthy();
     expect(screen.getByText("sprite-Mareep-https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/179.png")).toBeTruthy();
 
-    await user.click(screen.getByRole("button", { name: "Mandar Mareep al IV Calc" }));
+    await user.click(mareepCard as HTMLElement);
+    expect(screen.getByText("Motivos de la recomendación")).toBeTruthy();
+    expect(screen.getAllByText("Consistencia").length).toBeGreaterThan(0);
+    expect(screen.getAllByText("Potencial").length).toBeGreaterThan(0);
+    expect(screen.getByText("Valor Redux")).toBeTruthy();
+    await user.click(screen.getByRole("button", { name: "Mandar al IV Calc" }));
     expect(onSendToIvCalc).toHaveBeenCalledWith("Mareep");
   });
 
@@ -219,7 +266,11 @@ describe("RecommendationsPanel", () => {
             candidateMember: {
               resolvedStats: { bst: 308 },
               resolvedTypes: ["Grass"],
+              moves: [],
             },
+            score: fakeScore(40),
+            profile: fakeProfile(4, 5),
+            redux: { score: 0, labels: [] },
           } as never,
         ]}
         swapOpportunities={[

@@ -1,17 +1,16 @@
 "use client";
 
-import { useDeferredValue, useLayoutEffect, useMemo } from "react";
+import { startTransition, useLayoutEffect, useMemo, useOptimistic } from "react";
 import { parseAsString, parseAsStringEnum, useQueryState } from "nuqs";
 import useSWR from "swr";
 
 import { useBuilderStore } from "@/lib/builderStore";
 import { gameQuerySuffix } from "@/lib/games";
 import { readGameCookie } from "@/components/providers/GameSync";
+import { useDexRunMarkers } from "@/components/team/screens/dex/useDexRunMarkers";
 import { buildSpriteUrls, normalizeName } from "@/lib/domain/names";
 import {
-  extractEncounterSpecies,
-  extractGiftSpecies,
-  parseItemLocationDetail,
+  buildAcquisitionIndex,
 } from "@/lib/domain/sourceData";
 import { getBaseSpeciesName } from "@/lib/forms";
 import type { getDexListPageData } from "@/lib/builderPageData";
@@ -43,6 +42,7 @@ export type DexMovesPayload = {
     power?: number | null;
     accuracy?: number | null;
     pp?: number | null;
+    priority?: number | null;
     description?: string;
   }>;
   ownersByMove: Record<string, { levelUp: string[]; machines: string[] }>;
@@ -59,6 +59,10 @@ export type DexItemsPayload = {
     category?: string;
     effect?: string;
     sprite?: string | null;
+    sources?: {
+      locations?: Array<{ area: string; detail: string }>;
+      shops?: Array<{ area: string; detail: string }>;
+    };
   }>;
 };
 
@@ -73,6 +77,7 @@ export function useDexScreenModel(
       hasTypeChanges?: boolean;
       hasStatChanges?: boolean;
       hasAbilityChanges?: boolean;
+      isLegendaryOrUnique?: boolean;
     }>;
   },
 ) {
@@ -86,13 +91,44 @@ export function useDexScreenModel(
   const [allTypesNewToTeamOnly, setAllTypesNewToTeamOnly] = useQueryState("allTypesNewToTeam", parseAsStringEnum(["0", "1"]).withDefault("0"));
   const [primaryTypeFilter, setPrimaryTypeFilter] = useQueryState("type1", parseAsString.withDefault(""));
   const [secondaryTypeFilter, setSecondaryTypeFilter] = useQueryState("type2", parseAsString.withDefault(""));
-
   const resolvedPokemonMode = DEX_POKEMON_MODES.includes(pokemonMode as DexPokemonMode)
     ? (pokemonMode as DexPokemonMode)
     : "national";
-  const deferredQuery = useDeferredValue(query);
+  const queryDrivenPokemonFilters = useMemo(
+    () => ({
+      pokemonMode: resolvedPokemonMode,
+      typeChangesOnly: typeChangesOnly === "1" ? "1" : "0",
+      statChangesOnly: statChangesOnly === "1" ? "1" : "0",
+      abilityChangesOnly: abilityChangesOnly === "1" ? "1" : "0",
+      addsNewTeamTypeOnly: addsNewTeamTypeOnly === "1" ? "1" : "0",
+      allTypesNewToTeamOnly: allTypesNewToTeamOnly === "1" ? "1" : "0",
+      primaryTypeFilter,
+      secondaryTypeFilter,
+    }),
+    [
+      resolvedPokemonMode,
+      typeChangesOnly,
+      statChangesOnly,
+      abilityChangesOnly,
+      addsNewTeamTypeOnly,
+      allTypesNewToTeamOnly,
+      primaryTypeFilter,
+      secondaryTypeFilter,
+    ],
+  );
+  const [pokemonFilterState, setPokemonFilterState] = useOptimistic(
+    queryDrivenPokemonFilters,
+    (
+      current,
+      patch: Partial<typeof queryDrivenPokemonFilters>,
+    ) => ({
+      ...current,
+      ...patch,
+    }),
+  );
   const currentTeam = useBuilderStore((state) => state.run.roster.currentTeam);
   const gameQuery = gameQuerySuffix(readGameCookie());
+  const { capturedSpecies, suggestedSpecies } = useDexRunMarkers();
   const { data: movesPayload } = useSWR<DexMovesPayload>(tab === "moves" ? `/api/dex?movesList=1${gameQuery}` : null, fetcher);
   const { data: abilitiesPayload } = useSWR<DexAbilitiesPayload>(tab === "abilities" ? `/api/dex?abilitiesList=1${gameQuery}` : null, fetcher);
   const { data: itemsPayload } = useSWR<DexItemsPayload>(tab === "items" ? `/api/dex?itemsList=1${gameQuery}` : null, fetcher);
@@ -122,6 +158,7 @@ export function useDexScreenModel(
         hasTypeChanges: pokemon.hasTypeChanges ?? false,
         hasStatChanges: pokemon.hasStatChanges ?? false,
         hasAbilityChanges: pokemon.hasAbilityChanges ?? false,
+        isLegendaryOrUnique: pokemon.isLegendaryOrUnique ?? false,
       });
     });
     return [...deduped.values()];
@@ -165,31 +202,7 @@ export function useDexScreenModel(
     if (tab !== "pokemon") {
       return { wildBySpecies: new Map(), giftsBySpecies: new Map(), tradesBySpecies: new Map() };
     }
-    const wildBySpecies = new Map<string, { area: string; method: string }[]>();
-    const giftsBySpecies = new Map<string, { location: string; level: string }[]>();
-    const tradesBySpecies = new Map<string, { location: string; requested: string }[]>();
-    data.docs.wildAreas.forEach((area) => {
-      area.methods.forEach((method) => {
-        method.encounters.forEach((entry) => {
-          extractEncounterSpecies(entry.species, pokemonNames).forEach((species) => {
-            const key = normalizeName(species);
-            wildBySpecies.set(key, [...(wildBySpecies.get(key) ?? []), { area: area.area, method: method.method }]);
-          });
-        });
-      });
-    });
-    data.docs.gifts.forEach((gift) => {
-      extractGiftSpecies(gift.name, gift.notes ?? [], pokemonNames).forEach((species) => {
-        const key = normalizeName(species);
-        giftsBySpecies.set(key, [...(giftsBySpecies.get(key) ?? []), { location: gift.location, level: gift.level }]);
-      });
-    });
-    data.docs.trades.forEach((trade) => {
-      const key = normalizeName(trade.received);
-      if (!key) return;
-      tradesBySpecies.set(key, [...(tradesBySpecies.get(key) ?? []), { location: trade.location, requested: trade.requested }]);
-    });
-    return { wildBySpecies, giftsBySpecies, tradesBySpecies };
+    return buildAcquisitionIndex(data.docs.wildAreas, data.docs.gifts, data.docs.trades, pokemonNames);
   }, [data.docs.gifts, data.docs.trades, data.docs.wildAreas, pokemonNames, tab]);
 
   const pokemonSearchIndex = useMemo(() => {
@@ -198,9 +211,9 @@ export function useDexScreenModel(
       pokemonEntries.map((pokemon) => {
         const key = normalizeName(pokemon.name);
         const acquisitionTerms = [
-          ...(acquisitionBySpecies.wildBySpecies.get(key) ?? []).map((entry: { area: string; method: string }) => `${entry.area} ${entry.method}`),
-          ...(acquisitionBySpecies.giftsBySpecies.get(key) ?? []).map((entry: { location: string }) => entry.location),
-          ...(acquisitionBySpecies.tradesBySpecies.get(key) ?? []).flatMap((entry: { location: string; requested: string }) => [entry.location, entry.requested]),
+          ...(acquisitionBySpecies.wildBySpecies.get(key) ?? []).flatMap((entry: any) => [entry.area, entry.method, entry.rate ?? ""]),
+          ...(acquisitionBySpecies.giftsBySpecies.get(key) ?? []).map((entry: any) => entry.location),
+          ...(acquisitionBySpecies.tradesBySpecies.get(key) ?? []).flatMap((entry: any) => [entry.location, entry.requested]),
         ];
         return [key, normalizeName([pokemon.name, ...pokemon.types, ...pokemon.abilities, ...acquisitionTerms].join(" "))] as const;
       }),
@@ -210,61 +223,92 @@ export function useDexScreenModel(
   const ownersByMove = useMemo(() => (tab !== "moves" ? new Map() : new Map(Object.entries(movesPayload?.ownersByMove ?? {}))), [movesPayload, tab]);
   const ownersByAbility = useMemo(() => (tab !== "abilities" ? new Map() : new Map(Object.entries(abilitiesPayload?.ownersByAbility ?? {}))), [abilitiesPayload, tab]);
 
-  const locationsByItem = useMemo(() => {
-    if (tab !== "items") return new Map<string, { area: string; detail: string }[]>();
-    const next = new Map<string, { area: string; detail: string }[]>();
-    data.docs.itemLocations.forEach((location) => {
-      location.items.forEach((detail) => {
-        const parsed = parseItemLocationDetail(detail);
-        itemEntries.forEach((item) => {
-          const itemKey = normalizeName(item.name);
-          if (!itemKey || itemKey !== normalizeName(parsed.replacement ?? "")) return;
-          next.set(itemKey, [...(next.get(itemKey) ?? []), { area: location.area, detail: parsed.display }]);
-        });
-      });
-    });
-    return next;
-  }, [data.docs.itemLocations, itemEntries, tab]);
-
-  const normalizedQuery = normalizeName(deferredQuery);
-  const normalizedPrimaryTypeFilter = normalizeName(primaryTypeFilter);
-  const normalizedSecondaryTypeFilter = normalizeName(secondaryTypeFilter);
+  const normalizedQuery = normalizeName(query);
+  const normalizedPrimaryTypeFilter = normalizeName(pokemonFilterState.primaryTypeFilter);
+  const normalizedSecondaryTypeFilter = normalizeName(pokemonFilterState.secondaryTypeFilter);
   const activePokemonFilterCount =
-    (typeChangesOnly === "1" ? 1 : 0) +
-    (statChangesOnly === "1" ? 1 : 0) +
-    (abilityChangesOnly === "1" ? 1 : 0) +
-    (addsNewTeamTypeOnly === "1" ? 1 : 0) +
-    (allTypesNewToTeamOnly === "1" ? 1 : 0) +
-    (primaryTypeFilter ? 1 : 0) +
-    (secondaryTypeFilter ? 1 : 0);
+    (pokemonFilterState.typeChangesOnly === "1" ? 1 : 0) +
+    (pokemonFilterState.statChangesOnly === "1" ? 1 : 0) +
+    (pokemonFilterState.abilityChangesOnly === "1" ? 1 : 0) +
+    (pokemonFilterState.addsNewTeamTypeOnly === "1" ? 1 : 0) +
+    (pokemonFilterState.allTypesNewToTeamOnly === "1" ? 1 : 0) +
+    (pokemonFilterState.primaryTypeFilter ? 1 : 0) +
+    (pokemonFilterState.secondaryTypeFilter ? 1 : 0);
 
   const filteredPokemon = useMemo(() => {
     if (tab !== "pokemon") return [];
     return pokemonEntries.filter((pokemon) => {
-      if (!matchesDexMode(pokemon.dex, resolvedPokemonMode)) return false;
-      if (typeChangesOnly === "1" && !pokemon.hasTypeChanges) return false;
-      if (statChangesOnly === "1" && !pokemon.hasStatChanges) return false;
-      if (abilityChangesOnly === "1" && !pokemon.hasAbilityChanges) return false;
+      const hasTeamBuilderFilter =
+        pokemonFilterState.typeChangesOnly === "1" ||
+        pokemonFilterState.statChangesOnly === "1" ||
+        pokemonFilterState.abilityChangesOnly === "1" ||
+        pokemonFilterState.addsNewTeamTypeOnly === "1" ||
+        pokemonFilterState.allTypesNewToTeamOnly === "1";
+      if (hasTeamBuilderFilter && pokemon.isLegendaryOrUnique) return false;
+      if (!matchesDexMode(pokemon.dex, pokemonFilterState.pokemonMode)) return false;
+      if (pokemonFilterState.typeChangesOnly === "1" && !pokemon.hasTypeChanges) return false;
+      if (pokemonFilterState.statChangesOnly === "1" && !pokemon.hasStatChanges) return false;
+      if (pokemonFilterState.abilityChangesOnly === "1" && !pokemon.hasAbilityChanges) return false;
       if (!matchesTypeSlotFilters(pokemon.types, normalizedPrimaryTypeFilter, normalizedSecondaryTypeFilter)) return false;
-      if (addsNewTeamTypeOnly === "1" && !pokemon.types.some((type: string) => !currentTeamTypes.has(normalizeName(type)))) return false;
-      if (allTypesNewToTeamOnly === "1" && !pokemon.types.every((type: string) => !currentTeamTypes.has(normalizeName(type)))) return false;
+      if (pokemonFilterState.addsNewTeamTypeOnly === "1" && !pokemon.types.some((type: string) => !currentTeamTypes.has(normalizeName(type)))) return false;
+      if (pokemonFilterState.allTypesNewToTeamOnly === "1" && !pokemon.types.every((type: string) => !currentTeamTypes.has(normalizeName(type)))) return false;
       if (!normalizedQuery) return true;
       return (pokemonSearchIndex.get(normalizeName(pokemon.name)) ?? "").includes(normalizedQuery);
     });
-  }, [abilityChangesOnly, addsNewTeamTypeOnly, allTypesNewToTeamOnly, currentTeamTypes, normalizedPrimaryTypeFilter, normalizedQuery, normalizedSecondaryTypeFilter, pokemonEntries, pokemonSearchIndex, resolvedPokemonMode, statChangesOnly, tab, typeChangesOnly]);
+  }, [currentTeamTypes, normalizedPrimaryTypeFilter, normalizedQuery, normalizedSecondaryTypeFilter, pokemonEntries, pokemonFilterState, pokemonSearchIndex, tab]);
 
   const dexQuery = useMemo(() => buildDexStateQuery({
     tab,
     query,
-    pokemonMode: resolvedPokemonMode,
-    typeChangesOnly: typeChangesOnly === "1",
-    statChangesOnly: statChangesOnly === "1",
-    abilityChangesOnly: abilityChangesOnly === "1",
-    addsNewTeamTypeOnly: addsNewTeamTypeOnly === "1",
-    allTypesNewToTeamOnly: allTypesNewToTeamOnly === "1",
-    primaryTypeFilter,
-    secondaryTypeFilter,
-  }), [abilityChangesOnly, addsNewTeamTypeOnly, allTypesNewToTeamOnly, primaryTypeFilter, query, resolvedPokemonMode, secondaryTypeFilter, statChangesOnly, tab, typeChangesOnly]);
+    pokemonMode: pokemonFilterState.pokemonMode,
+    typeChangesOnly: pokemonFilterState.typeChangesOnly === "1",
+    statChangesOnly: pokemonFilterState.statChangesOnly === "1",
+    abilityChangesOnly: pokemonFilterState.abilityChangesOnly === "1",
+    addsNewTeamTypeOnly: pokemonFilterState.addsNewTeamTypeOnly === "1",
+    allTypesNewToTeamOnly: pokemonFilterState.allTypesNewToTeamOnly === "1",
+    primaryTypeFilter: pokemonFilterState.primaryTypeFilter,
+    secondaryTypeFilter: pokemonFilterState.secondaryTypeFilter,
+  }), [pokemonFilterState, query, tab]);
+
+  function updatePokemonMode(next: DexPokemonMode) {
+    startTransition(() => setPokemonFilterState({ pokemonMode: next }));
+    void setPokemonMode(next);
+  }
+
+  function updateTypeChangesOnly(next: "0" | "1") {
+    startTransition(() => setPokemonFilterState({ typeChangesOnly: next }));
+    void setTypeChangesOnly(next);
+  }
+
+  function updateStatChangesOnly(next: "0" | "1") {
+    startTransition(() => setPokemonFilterState({ statChangesOnly: next }));
+    void setStatChangesOnly(next);
+  }
+
+  function updateAbilityChangesOnly(next: "0" | "1") {
+    startTransition(() => setPokemonFilterState({ abilityChangesOnly: next }));
+    void setAbilityChangesOnly(next);
+  }
+
+  function updateAddsNewTeamTypeOnly(next: "0" | "1") {
+    startTransition(() => setPokemonFilterState({ addsNewTeamTypeOnly: next }));
+    void setAddsNewTeamTypeOnly(next);
+  }
+
+  function updateAllTypesNewToTeamOnly(next: "0" | "1") {
+    startTransition(() => setPokemonFilterState({ allTypesNewToTeamOnly: next }));
+    void setAllTypesNewToTeamOnly(next);
+  }
+
+  function updatePrimaryTypeFilter(next: string) {
+    startTransition(() => setPokemonFilterState({ primaryTypeFilter: next }));
+    void setPrimaryTypeFilter(next);
+  }
+
+  function updateSecondaryTypeFilter(next: string) {
+    startTransition(() => setPokemonFilterState({ secondaryTypeFilter: next }));
+    void setSecondaryTypeFilter(next);
+  }
 
   const filteredMoves = useMemo(() => (tab !== "moves" ? [] : moveEntries.filter((move) => !normalizedQuery || normalizeName(move.name).includes(normalizedQuery) || normalizeName(move.description ?? "").includes(normalizedQuery))), [moveEntries, normalizedQuery, tab]);
   const filteredAbilities = useMemo(() => (tab !== "abilities" ? [] : abilityEntries.filter((ability) => !normalizedQuery || normalizeName(ability.name).includes(normalizedQuery) || normalizeName(ability.effect ?? "").includes(normalizedQuery))), [abilityEntries, normalizedQuery, tab]);
@@ -293,22 +337,22 @@ export function useDexScreenModel(
     setTab,
     query,
     setQuery,
-    resolvedPokemonMode,
-    setPokemonMode,
-    typeChangesOnly,
-    setTypeChangesOnly,
-    statChangesOnly,
-    setStatChangesOnly,
-    abilityChangesOnly,
-    setAbilityChangesOnly,
-    addsNewTeamTypeOnly,
-    setAddsNewTeamTypeOnly,
-    allTypesNewToTeamOnly,
-    setAllTypesNewToTeamOnly,
-    primaryTypeFilter,
-    setPrimaryTypeFilter,
-    secondaryTypeFilter,
-    setSecondaryTypeFilter,
+    resolvedPokemonMode: pokemonFilterState.pokemonMode,
+    setPokemonMode: updatePokemonMode,
+    typeChangesOnly: pokemonFilterState.typeChangesOnly,
+    setTypeChangesOnly: updateTypeChangesOnly,
+    statChangesOnly: pokemonFilterState.statChangesOnly,
+    setStatChangesOnly: updateStatChangesOnly,
+    abilityChangesOnly: pokemonFilterState.abilityChangesOnly,
+    setAbilityChangesOnly: updateAbilityChangesOnly,
+    addsNewTeamTypeOnly: pokemonFilterState.addsNewTeamTypeOnly,
+    setAddsNewTeamTypeOnly: updateAddsNewTeamTypeOnly,
+    allTypesNewToTeamOnly: pokemonFilterState.allTypesNewToTeamOnly,
+    setAllTypesNewToTeamOnly: updateAllTypesNewToTeamOnly,
+    primaryTypeFilter: pokemonFilterState.primaryTypeFilter,
+    setPrimaryTypeFilter: updatePrimaryTypeFilter,
+    secondaryTypeFilter: pokemonFilterState.secondaryTypeFilter,
+    setSecondaryTypeFilter: updateSecondaryTypeFilter,
     activePokemonFilterCount,
     dexBySpecies,
     acquisitionBySpecies,
@@ -316,12 +360,13 @@ export function useDexScreenModel(
     moveDetailsByName,
     ownersByMove,
     ownersByAbility,
-    locationsByItem,
     filteredPokemon,
     filteredMoves,
     filteredAbilities,
     filteredItems,
     dexQuery,
+    capturedSpecies,
+    suggestedSpecies,
     movesPayload,
     abilitiesPayload,
     itemsPayload,

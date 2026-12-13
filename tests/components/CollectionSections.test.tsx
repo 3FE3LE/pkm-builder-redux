@@ -20,6 +20,17 @@ vi.mock("motion/react", () => ({
 }));
 
 vi.mock("@/components/BuilderShared", () => ({
+  SpeciesCombobox: ({
+    value,
+    onChange,
+  }: {
+    value: string;
+    onChange: (value: string) => void;
+  }) => (
+    <button type="button" aria-label="species-combobox" onClick={() => onChange(value || "Zorua")}>
+      {value || "Species"}
+    </button>
+  ),
   FilterCombobox: ({
     value,
     placeholder,
@@ -52,6 +63,7 @@ vi.mock("@/components/ui/Input", () => ({
 }));
 
 vi.mock("@/lib/domain/names", () => ({
+  normalizeName: (value: string) => value.trim().toLowerCase().replace(/\s+/g, "-"),
   buildSpriteUrls: (species: string, dex?: number, options?: { shiny?: boolean }) => ({
     spriteUrl: `${species}-${dex ?? "na"}-${options?.shiny ? "shiny" : "normal"}.png`,
     animatedSpriteUrl: `${species}-${dex ?? "na"}-${options?.shiny ? "shiny" : "normal"}.gif`,
@@ -96,6 +108,8 @@ describe("CollectionSections", () => {
           { id: "a", name: "Alpha", memberIds: ["1"] },
           { id: "b", name: "", memberIds: [] },
         ]}
+        members={[createMember()]}
+        speciesCatalog={[{ name: "Riolu", dex: 447 }]}
         activeCompositionId="a"
         onCreateComposition={onCreateComposition}
         onSelectComposition={onSelectComposition}
@@ -210,19 +224,21 @@ describe("CollectionSections", () => {
     expect(screen.getByText("Rio")).toBeTruthy();
     expect(screen.queryByText("Aura")).toBeNull();
 
-    const search = screen.getByPlaceholderText(/busca por nickname, especie o numero dex/i);
-    await user.type(search, "447");
-    expect(screen.getByText(/#447 riolu/i)).toBeTruthy();
-    expect(screen.queryByText(/#448 lucario/i)).toBeNull();
+    const speciesSelector = screen.getByRole("button", { name: "species-combobox" });
+    const search = screen.getByPlaceholderText(/busca en tu libreria por nickname o especie/i);
 
-    await user.clear(search);
+    expect(
+      speciesSelector.compareDocumentPosition(search) & Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+
     await user.type(search, "rio");
+    expect(screen.getByText("Rio")).toBeTruthy();
+    expect(screen.queryByText("Aura")).toBeNull();
+
     await user.click(screen.getByText("Rio").closest("button")!);
     expect(onPickLibraryMember).toHaveBeenCalledWith("1");
 
-    await user.clear(search);
-    await user.type(search, "570");
-    await user.click(screen.getByRole("button", { name: /#570 zorua/i }));
+    await user.click(screen.getByRole("button", { name: "species-combobox" }));
     expect(onCreateFromDex).toHaveBeenCalledWith("Zorua");
 
     await user.clear(search);
@@ -265,7 +281,7 @@ describe("CollectionSections", () => {
       />,
     );
     expect(
-      (screen.getByPlaceholderText(/busca por nickname/i) as HTMLInputElement).value,
+      (screen.getByPlaceholderText(/busca en tu libreria por nickname o especie/i) as HTMLInputElement).value,
     ).toBe("");
   });
 });

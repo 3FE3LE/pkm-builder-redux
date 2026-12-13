@@ -212,6 +212,7 @@ describe("Team Sections", () => {
 
     expect(screen.getByText("De día")).toBeTruthy();
     expect(screen.getByText("13:45")).toBeTruthy();
+    expect(screen.getByText(/Season$/)).toBeTruthy();
 
     rerender(
       <BuilderHeader
@@ -223,6 +224,7 @@ describe("Team Sections", () => {
 
     expect(screen.getByText("De noche")).toBeTruthy();
     expect(screen.getByText("SYNC...")).toBeTruthy();
+    expect(screen.getByText(/Season$/)).toBeTruthy();
   });
 
   it("composes the analysis section panels and forwards iv calc action", async () => {
@@ -327,6 +329,8 @@ describe("Team Sections", () => {
     const user = userEvent.setup();
     const onToggleEvolutionConstraint = vi.fn();
     const onToggleRecommendationFilter = vi.fn();
+    const onToggleFavoriteType = vi.fn();
+    const onTogglePreferredRole = vi.fn();
     const onSetBattleWeather = vi.fn();
     const onResetRun = vi.fn();
 
@@ -339,18 +343,28 @@ describe("Team Sections", () => {
           excludeUniquePokemon: true,
           excludeOtherStarters: false,
           excludeExactTypeDuplicates: true,
+          preferReduxUpgrades: false,
+        }}
+        userPreferences={{
+          playstyle: "balanced",
+          favoriteTypes: [],
+          avoidedTypes: [],
+          preferredRoles: [],
         }}
         battleWeather="sun"
         theme="dark"
         onToggleEvolutionConstraint={onToggleEvolutionConstraint}
         onToggleRecommendationFilter={onToggleRecommendationFilter}
+        onSetRecommendationPlaystyle={vi.fn()}
+        onToggleFavoriteType={onToggleFavoriteType}
+        onToggleAvoidedType={vi.fn()}
+        onTogglePreferredRole={onTogglePreferredRole}
         onSetBattleWeather={onSetBattleWeather}
         onSetTheme={vi.fn()}
         onResetRun={onResetRun}
       />,
     );
 
-    expect(screen.getByText("Preferencias")).toBeTruthy();
     expect(screen.getByText("Tema de la interfaz")).toBeTruthy();
     expect(screen.getByText("Clima de combate")).toBeTruthy();
     expect(screen.getByText("Filtros de recomendaciones")).toBeTruthy();
@@ -359,6 +373,12 @@ describe("Team Sections", () => {
 
     await user.click(screen.getByRole("button", { name: /Neutral/i }));
     expect(onSetBattleWeather).toHaveBeenCalledWith("clear");
+
+    await user.click(screen.getAllByRole("checkbox", { name: "Fire" })[0] as HTMLElement);
+    expect(onToggleFavoriteType).toHaveBeenCalledWith("Fire");
+
+    await user.click(screen.getByRole("checkbox", { name: "support" }));
+    expect(onTogglePreferredRole).toHaveBeenCalledWith("support");
 
     await user.click(screen.getByRole("button", { name: "Excluir legendarios" }));
     expect(onToggleRecommendationFilter).toHaveBeenCalledWith("excludeLegendaries", false);
@@ -484,6 +504,14 @@ describe("Team Sections", () => {
           { source: "Tutor", move: "Vacuum Wave", type: "Fighting", reasons: [] },
         ] as any}
         starterSpeciesLine={["Riolu", "Lucario"]}
+        speciesCatalog={[
+          { name: "Riolu", slug: "riolu" },
+          { name: "Lucario", slug: "lucario" },
+        ] as any}
+        pokemonIndex={{
+          riolu: { nextEvolutions: ["Lucario"] },
+          lucario: { nextEvolutions: [] },
+        } as any}
         editorOpen={false}
         onSelectMember={onSelectMember}
         onToggleMemberLock={onToggleMemberLock}
@@ -535,13 +563,17 @@ describe("Team Sections", () => {
     expect(onAssignToCompare).toHaveBeenCalledWith("member-1");
 
     await user.click(screen.getAllByRole("button", { name: "Resetear slot seleccionado" })[0] as HTMLElement);
+    await user.click(screen.getByRole("button", { name: "Marcar todo" }));
+    await user.click(screen.getByRole("button", { name: "Desmarcar todos" }));
+    await user.click(screen.getByRole("button", { name: "Marcar todo" }));
     expect(screen.getByText("Reset del slot")).toBeTruthy();
     await user.click(screen.getByLabelText("Nickname"));
     await user.click(screen.getByRole("button", { name: "Aplicar reset" }));
-    expect(mocked.createEditable).toHaveBeenCalledWith("Lucario");
+    expect(mocked.createEditable).toHaveBeenCalledWith("Riolu");
     expect(onResetMember).toHaveBeenCalledWith(
       "member-1",
       expect.objectContaining({
+        species: "Riolu",
         nickname: "Aura",
         level: 5,
         gender: "unknown",
@@ -606,6 +638,8 @@ describe("Team Sections", () => {
         activeRoleRecommendation={undefined}
         moveRecommendations={[] as any}
         starterSpeciesLine={[]}
+        speciesCatalog={[]}
+        pokemonIndex={{}}
         editorOpen
         onSelectMember={vi.fn()}
         onToggleMemberLock={vi.fn()}
@@ -663,6 +697,8 @@ describe("Team Sections", () => {
         activeRoleRecommendation={undefined}
         moveRecommendations={[] as any}
         starterSpeciesLine={[]}
+        speciesCatalog={[]}
+        pokemonIndex={{}}
         editorOpen={false}
         onSelectMember={vi.fn()}
         onToggleMemberLock={vi.fn()}
@@ -679,6 +715,17 @@ describe("Team Sections", () => {
     expect(screen.getByText("Roster del equipo")).toBeTruthy();
 
     await user.click(screen.getAllByRole("button", { name: "Resetear slot seleccionado" })[0] as HTMLElement);
+    await user.click(screen.getByRole("button", { name: "Marcar todo" }));
+    await user.click(screen.getByRole("button", { name: "Desmarcar todos" }));
+    await user.click(screen.getByLabelText("Nivel"));
+    await user.click(screen.getByLabelText("Genero"));
+    await user.click(screen.getByLabelText("Naturaleza"));
+    await user.click(screen.getByLabelText("Habilidad"));
+    await user.click(screen.getByLabelText("Objeto"));
+    await user.click(screen.getByLabelText("Moveset"));
+    await user.click(screen.getByLabelText("IVs"));
+    await user.click(screen.getByLabelText("EVs"));
+    await user.click(screen.getByRole("button", { name: "Marcar todo" }));
     await user.click(screen.getByLabelText("Nivel"));
     await user.click(screen.getByLabelText("Genero"));
     await user.click(screen.getByLabelText("Naturaleza"));
@@ -747,6 +794,8 @@ describe("Team Sections", () => {
         activeRoleRecommendation={undefined}
         moveRecommendations={[] as any}
         starterSpeciesLine={[]}
+        speciesCatalog={[]}
+        pokemonIndex={{}}
         editorOpen={false}
         onSelectMember={vi.fn()}
         onToggleMemberLock={vi.fn()}
@@ -820,6 +869,8 @@ describe("Team Sections", () => {
         activeRoleRecommendation={undefined}
         moveRecommendations={[] as any}
         starterSpeciesLine={[]}
+        speciesCatalog={[]}
+        pokemonIndex={{}}
         editorOpen={false}
         onSelectMember={vi.fn()}
         onToggleMemberLock={vi.fn()}
@@ -894,6 +945,8 @@ describe("Team Sections", () => {
         activeRoleRecommendation={undefined}
         moveRecommendations={[] as any}
         starterSpeciesLine={[]}
+        speciesCatalog={[]}
+        pokemonIndex={{}}
         editorOpen={false}
         onSelectMember={vi.fn()}
         onToggleMemberLock={vi.fn()}
@@ -948,6 +1001,8 @@ describe("Team Sections", () => {
         activeRoleRecommendation={undefined}
         moveRecommendations={[] as any}
         starterSpeciesLine={[]}
+        speciesCatalog={[]}
+        pokemonIndex={{}}
         editorOpen={false}
         onSelectMember={vi.fn()}
         onToggleMemberLock={vi.fn()}

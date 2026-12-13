@@ -1,10 +1,11 @@
-import { render, screen, waitFor } from "@testing-library/react";
+import { render, screen } from "@testing-library/react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 const mocked = vi.hoisted(() => ({
   hydrated: true,
   builderStarted: false,
   routerReplace: vi.fn(),
+  redirect: vi.fn(),
   builderProviderProps: null as Record<string, unknown> | null,
 }));
 
@@ -12,6 +13,7 @@ vi.mock("next/navigation", () => ({
   useRouter: () => ({
     replace: mocked.routerReplace,
   }),
+  redirect: mocked.redirect,
 }));
 
 vi.mock("@/components/BuilderProvider", () => ({
@@ -47,18 +49,19 @@ describe("BuilderOnboarding", () => {
     mocked.builderStarted = false;
     mocked.builderProviderProps = null;
     mocked.routerReplace.mockReset();
+    mocked.redirect.mockReset();
   });
 
   it("shows loading while hydration is pending", () => {
     mocked.hydrated = false;
 
-    render(<BuilderOnboarding docs={{} as never} speciesOptions={[]} speciesCatalog={[]} moveIndex={{}} abilityCatalog={[]} itemCatalog={[]} pokemonIndex={{}} />);
+    render(<BuilderOnboarding docs={{} as never} speciesOptions={[]} speciesCatalog={[]} moveIndex={{}} abilityCatalog={[]} itemCatalog={[]} pokemonIndex={{}} canonicalPokemonIndex={{}} />);
 
     expect(screen.getByText("loading-screen")).toBeTruthy();
   });
 
   it("shows onboarding when the builder has not started", () => {
-    render(<BuilderOnboarding docs={{} as never} speciesOptions={[]} speciesCatalog={[]} moveIndex={{}} abilityCatalog={[]} itemCatalog={[]} pokemonIndex={{}} />);
+    render(<BuilderOnboarding docs={{} as never} speciesOptions={[]} speciesCatalog={[]} moveIndex={{}} abilityCatalog={[]} itemCatalog={[]} pokemonIndex={{}} canonicalPokemonIndex={{}} />);
 
     expect(screen.getByText("onboarding-screen")).toBeTruthy();
     expect(mocked.builderProviderProps).toMatchObject({
@@ -69,18 +72,16 @@ describe("BuilderOnboarding", () => {
       abilityCatalog: [],
       itemCatalog: [],
       pokemonIndex: {},
+      canonicalPokemonIndex: {},
     });
   });
 
-  it("navigates to team when the builder already started", async () => {
+  it("shows loading when the builder already started and waits for the route transition", () => {
     mocked.builderStarted = true;
 
-    render(<BuilderOnboarding docs={{} as never} speciesOptions={[]} speciesCatalog={[]} moveIndex={{}} abilityCatalog={[]} itemCatalog={[]} pokemonIndex={{}} />);
+    render(<BuilderOnboarding docs={{} as never} speciesOptions={[]} speciesCatalog={[]} moveIndex={{}} abilityCatalog={[]} itemCatalog={[]} pokemonIndex={{}} canonicalPokemonIndex={{}} />);
 
     expect(screen.getByText("loading-screen")).toBeTruthy();
-
-    await waitFor(() => {
-      expect(mocked.routerReplace).toHaveBeenCalledWith("/team");
-    });
+    expect(mocked.redirect).not.toHaveBeenCalled();
   });
 });

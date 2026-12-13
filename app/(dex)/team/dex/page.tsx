@@ -24,6 +24,11 @@ export async function generateMetadata(): Promise<Metadata> {
     alternates: {
       canonical: absoluteUrl("/team/dex"),
     },
+    openGraph: {
+      url: absoluteUrl("/team/dex"),
+      title: game.dexLabel,
+      description: `Pokedex de ${game.fullName} con fichas de Pokemon, habilidades, movimientos y objetos.`,
+    },
   };
 }
 

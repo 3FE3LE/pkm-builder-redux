@@ -1,5 +1,6 @@
 "use client";
 
+import clsx from "clsx";
 import { X } from "lucide-react";
 import { useId } from "react";
 import useSWR from "swr";
@@ -12,6 +13,19 @@ import { buildMemberLens } from "@/lib/domain/memberLens";
 import { gameQuerySuffix } from "@/lib/games";
 import type { MemberRoleRecommendation } from "@/lib/domain/roleAnalysis";
 import type { ResolvedTeamMember } from "@/lib/teamAnalysis";
+
+const selectedInsightSurfaceClassName =
+  "app-floating-panel max-h-[min(32rem,calc(100vh-8rem))] overflow-y-auto overscroll-contain rounded-2xl p-4";
+const selectedInsightStickyHeaderSurfaceClassName = "bg-(--floating-panel-bg)";
+const selectedInsightStickyHeaderClassName =
+  "sticky top-0 z-10 -mx-4 flex items-start justify-between gap-3 border-b border-line/60 px-4 pb-3 pt-1 backdrop-blur-md";
+const selectedInsightCloseButtonClassName =
+  "app-icon-button inline-flex items-center justify-center h-8 w-8 text-muted";
+const selectedInsightCardClassName = "app-soft-panel rounded-xl px-3 py-2";
+const selectedInsightCardMutedClassName = "app-soft-panel rounded-xl px-3 py-3 text-sm text-muted";
+const selectedInsightCardSoftClassName = "app-soft-panel rounded-xl px-3 py-3";
+const selectedInsightEyebrowClassName = "display-face micro-label text-accent";
+const selectedInsightTagClassName = "app-soft-chip rounded-md px-3 py-1 text-xs text-muted";
 
 type MoveRecommendation = ReturnType<
   typeof import("@/lib/domain/moveRecommendations").getMoveRecommendations
@@ -65,8 +79,8 @@ export function SelectedMemberInsightCard({
   const normalizedDexDetails = dexDetails ?? null;
 
   return (
-    <div className="max-h-[min(32rem,calc(100vh-8rem))] overflow-y-auto overscroll-contain rounded-[1rem] border border-line-strong bg-[linear-gradient(180deg,rgba(12,32,40,0.96),rgba(8,21,25,0.96))] p-4 shadow-[0_22px_50px_rgba(0,0,0,0.34)] backdrop-blur-md">
-      <div className="sticky top-0 z-10 -mx-4 flex items-start justify-between gap-3 border-b border-line/60 bg-[linear-gradient(180deg,rgba(12,32,40,0.98),rgba(8,21,25,0.94))] px-4 pb-3 pt-1 backdrop-blur-md">
+    <div className={selectedInsightSurfaceClassName}>
+      <div className={clsx(selectedInsightStickyHeaderClassName, selectedInsightStickyHeaderSurfaceClassName)}>
         <div>
           <p className="display-face text-sm text-accent">Info del slot</p>
           <p className="mt-1 text-sm text-muted">
@@ -79,7 +93,7 @@ export function SelectedMemberInsightCard({
           size="icon-sm"
           onClick={onClose}
           aria-label="Cerrar info del slot"
-          className="h-8 w-8 rounded-[0.8rem] border border-line bg-surface-4 text-muted hover:bg-surface-6"
+          className={selectedInsightCloseButtonClassName}
         >
           <X className="h-4 w-4" />
         </Button>
@@ -100,7 +114,7 @@ export function SelectedMemberInsightCard({
             {normalizedDexDetails?.weight ? <StarterLensCard label="Peso" value={`${normalizedDexDetails.weight.toFixed(1)} kg`} /> : null}
           </div>
           {normalizedDexDetails?.flavorText ? (
-            <p className="mt-3 rounded-[0.7rem] border border-line bg-surface-3 px-3 py-3 text-sm text-muted">
+            <p className={clsx("mt-3", selectedInsightCardMutedClassName)}>
               {normalizedDexDetails.flavorText}
             </p>
           ) : null}
@@ -115,7 +129,7 @@ export function SelectedMemberInsightCard({
             {starterLens.tags.map((tag) => (
               <span
                 key={tag}
-                className="rounded-[6px] border border-line bg-surface-3 px-3 py-1 text-xs text-muted"
+                className={selectedInsightTagClassName}
               >
                 {tag}
               </span>
@@ -143,11 +157,11 @@ export function SelectedMemberInsightCard({
             moveRecommendations.slice(0, 4).map((entry) => (
               <div
                 key={`${entry.source}-${entry.move}`}
-                className="rounded-[0.7rem] border border-line bg-surface-3/60 px-3 py-3"
+                className={selectedInsightCardSoftClassName}
               >
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="display-face text-[10px] text-accent">{entry.source}</span>
-                  <span className="pixel-face text-[12px] text-text">{entry.move}</span>
+                  <span className={selectedInsightEyebrowClassName}>{entry.source}</span>
+                  <span className="pixel-face text-xs text-text">{entry.move}</span>
                   {entry.type ? <TypeBadge key={`${entry.move}-${entry.type}`} type={entry.type} /> : null}
                 </div>
                 {entry.reasons.length ? (
@@ -172,8 +186,8 @@ function StarterLensCard({
   value: string;
 }) {
   return (
-    <div className="rounded-[0.7rem] border border-line bg-surface-3 px-3 py-2">
-      <p className="display-face text-[10px] text-accent">{label}</p>
+    <div className={selectedInsightCardClassName}>
+      <p className={selectedInsightEyebrowClassName}>{label}</p>
       <p className="mt-1 text-sm text-muted">{value}</p>
     </div>
   );

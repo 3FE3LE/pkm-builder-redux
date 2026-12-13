@@ -5,7 +5,14 @@ import { AnimatePresence, motion } from "motion/react";
 import { Button } from "@/components/ui/Button";
 import type { EditableMember } from "@/lib/builderStore";
 
+const slotModalSurfaceClassName = "panel-strong panel-frame w-full p-5";
+const slotModalBulkActionClassName =
+  "display-face micro-copy text-accent transition hover:text-text";
+const slotModalCheckboxRowClassName =
+  "surface-card flex items-center gap-3 px-3 py-2 text-sm";
+
 export type ResetFields = {
+  evolutionLine: boolean;
   nickname: boolean;
   level: boolean;
   gender: boolean;
@@ -18,6 +25,7 @@ export type ResetFields = {
 };
 
 const RESET_LABELS = {
+  evolutionLine: "Linea evolutiva",
   nickname: "Nickname",
   level: "Nivel",
   gender: "Genero",
@@ -37,6 +45,7 @@ export function SlotModals({
   onCloseReset,
   onCloseDelete,
   onToggleResetField,
+  onToggleAllResetFields,
   onApplyReset,
   onConfirmDelete,
   onConfirmRelease,
@@ -48,10 +57,14 @@ export function SlotModals({
   onCloseReset: () => void;
   onCloseDelete: () => void;
   onToggleResetField: (field: keyof ResetFields, checked: boolean) => void;
+  onToggleAllResetFields: (checked: boolean) => void;
   onApplyReset: () => void;
   onConfirmDelete: () => void;
   onConfirmRelease: () => void;
 }) {
+  const checkedCount = Object.values(resetFields).filter(Boolean).length;
+  const shouldMarkAll = checkedCount < Object.keys(resetFields).length;
+
   return (
     <>
       <AnimatePresence>
@@ -60,23 +73,32 @@ export function SlotModals({
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="modal-scrim z-[120]"
+            className="modal-scrim z-120"
           >
             <motion.div
               initial={{ opacity: 0, y: 16, scale: 0.98 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 8, scale: 0.98 }}
-              className="panel-strong panel-frame w-full max-w-lg p-5"
+              className={`${slotModalSurfaceClassName} max-w-lg`}
             >
               <p className="display-face text-sm text-accent">Reset del slot</p>
               <p className="mt-2 text-sm text-muted">
                 Elige exactamente qué quieres restablecer. Todas las opciones vienen marcadas por defecto.
               </p>
+              <div className="mt-4 flex justify-end">
+                <button
+                  type="button"
+                  onClick={() => onToggleAllResetFields(shouldMarkAll)}
+                  className={slotModalBulkActionClassName}
+                >
+                  {shouldMarkAll ? "Marcar todo" : "Desmarcar todos"}
+                </button>
+              </div>
               <div className="mt-4 grid gap-2 sm:grid-cols-2">
                 {Object.entries(resetFields).map(([key, checked]) => (
                   <label
                     key={key}
-                    className="flex items-center gap-3 rounded-[0.75rem] border border-line bg-surface-3 px-3 py-2 text-sm"
+                    className={slotModalCheckboxRowClassName}
                   >
                     <input
                       type="checkbox"
@@ -108,13 +130,13 @@ export function SlotModals({
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="modal-scrim z-[120]"
+            className="modal-scrim z-120"
           >
             <motion.div
               initial={{ opacity: 0, y: 16, scale: 0.98 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 8, scale: 0.98 }}
-              className="panel-strong panel-frame w-full max-w-md p-5"
+              className={`${slotModalSurfaceClassName} max-w-md`}
             >
               <p className="display-face text-sm text-danger">Mandar a caja</p>
               <p className="mt-2 text-sm text-muted">

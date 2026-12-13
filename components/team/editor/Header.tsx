@@ -1,8 +1,10 @@
 "use client";
 
 import { ViewTransition, useCallback, useRef, useState } from "react";
+import Link from "next/link";
 import clsx from 'clsx';
 import {
+  Check,
   CircleArrowUp,
   Mars,
   PencilLine,
@@ -15,8 +17,11 @@ import { MiniPill, SpreadInput } from '@/components/team/UI';
 import { LevelCapNotice } from '@/components/team/shared/LevelCapNotice';
 import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
+import { getDexTransitionName } from "@/components/team/screens/dex/utils";
+import { markNavigationStart } from "@/lib/perf";
 import { supportsPokemonGender } from '@/lib/teamAnalysis';
 import { getTeamEditorTransitionName } from "@/lib/teamEditorViewTransition";
+import { useSafeTransitionTypes } from "@/lib/viewTransitions";
 
 import type { ResolvedTeamMember } from "@/lib/teamAnalysis";
 import type { EditableMember } from "@/lib/builderStore";
@@ -33,7 +38,6 @@ function LevelControls({
   evolutionBlockReason,
   updateEditorMember,
   onRequestEvolution,
-  transitionMemberId,
 }: {
   currentLevel: number;
   getIssue: IssueGetter;
@@ -41,7 +45,6 @@ function LevelControls({
   evolutionBlockReason?: string;
   updateEditorMember: Update;
   onRequestEvolution: () => void;
-  transitionMemberId?: string;
 }) {
   // Mientras se arrastra, el slider usa un valor local: guardar el nivel en el store
   // recalcula todo el builder (stats, cobertura, recomendaciones) en cada paso.
@@ -145,7 +148,7 @@ function LevelControls({
           className={clsx(
             "h-8 w-8",
             hasEvolution
-              ? "border-primary-line-strong bg-primary-fill-strong text-primary-soft hover:bg-primary-fill-hover"
+              ? "primary-badge-strong hover:bg-primary-fill-hover"
               : "opacity-45",
           )}
         >
@@ -173,6 +176,8 @@ export function Header({
   updateEditorMember,
   onRequestEvolution,
   transitionMemberId,
+  dexDetailHref,
+  dexSpeciesSlug,
 }: {
   member: EditableMember;
   resolved?: ResolvedTeamMember;
@@ -186,37 +191,64 @@ export function Header({
   updateEditorMember: Update;
   onRequestEvolution: () => void;
   transitionMemberId?: string;
+  dexDetailHref?: string;
+  dexSpeciesSlug?: string;
 }) {
   const [nicknameEditable, setNicknameEditable] = useState(false);
+  const nicknameInputRef = useRef<HTMLInputElement>(null);
+  const dexForwardTransition = useSafeTransitionTypes(["dex-forward"]);
   const supportsGender =
     resolved?.supportsGender ?? supportsPokemonGender(currentSpecies);
   const nicknamePlaceholder = currentSpecies || "Pokemon pendiente";
   const nicknameDisplayValue = member.nickname || nicknamePlaceholder;
+  const spriteNode = transitionMemberId ? (
+    <ViewTransition name={getTeamEditorTransitionName("sprite", transitionMemberId)}>
+      <PokemonSprite
+        species={resolved?.species ?? currentSpecies ?? "Pokemon"}
+        spriteUrl={resolved?.spriteUrl}
+        animatedSpriteUrl={resolved?.animatedSpriteUrl}
+        size="large"
+        chrome="plain"
+        eager
+      />
+    </ViewTransition>
+  ) : (
+    <PokemonSprite
+      species={resolved?.species ?? currentSpecies ?? "Pokemon"}
+      spriteUrl={resolved?.spriteUrl}
+      animatedSpriteUrl={resolved?.animatedSpriteUrl}
+      size="large"
+      chrome="plain"
+      eager
+    />
+  );
+  const dexSpriteNode = dexSpeciesSlug ? (
+    <ViewTransition name={getDexTransitionName("sprite", dexSpeciesSlug)} share="dex-sprite-share">
+      {spriteNode}
+    </ViewTransition>
+  ) : (
+    spriteNode
+  );
 
   return (
     <div className="px-4 py-4 sm:px-5 sm:py-5">
       <div className="flex items-start gap-3 sm:gap-4">
         <div className="flex shrink-0 flex-col items-center gap-2.5">
-          {transitionMemberId ? (
-            <ViewTransition name={getTeamEditorTransitionName("sprite", transitionMemberId)}>
-              <PokemonSprite
-                species={resolved?.species ?? currentSpecies ?? "Pokemon"}
-                spriteUrl={resolved?.spriteUrl}
-                animatedSpriteUrl={resolved?.animatedSpriteUrl}
-                size="large"
-                chrome="plain"
-                eager
-              />
-            </ViewTransition>
+          {dexDetailHref ? (
+            <Link
+              href={dexDetailHref}
+              prefetch
+              transitionTypes={dexForwardTransition}
+              aria-label="Abrir ficha en la dex"
+              title="Abrir ficha en la dex"
+              className="radius-control-lg inline-flex transition-transform hover:scale-[1.02] active:scale-[0.99]"
+              onPointerDown={() => markNavigationStart("editor-to-dex-detail", dexDetailHref)}
+              onClick={() => markNavigationStart("editor-to-dex-detail", dexDetailHref)}
+            >
+              {dexSpriteNode}
+            </Link>
           ) : (
-            <PokemonSprite
-              species={resolved?.species ?? currentSpecies ?? "Pokemon"}
-              spriteUrl={resolved?.spriteUrl}
-              animatedSpriteUrl={resolved?.animatedSpriteUrl}
-              size="large"
-              chrome="plain"
-              eager
-            />
+            dexSpriteNode
           )}
           <div className="flex items-center gap-2">
             <button
@@ -232,7 +264,7 @@ export function Header({
               className={clsx(
                 "inline-flex h-9 w-9 items-center justify-center rounded-full border transition",
                 currentShiny
-                  ? "border-warning-line bg-[rgba(255,215,102,0.14)] text-warning-strong"
+                  ? "warning-badge-soft"
                   : "border-line bg-surface-4 text-muted hover:bg-surface-6",
               )}
             >
@@ -286,49 +318,58 @@ export function Header({
           <div className="relative max-w-md">
             {transitionMemberId && !nicknameEditable ? (
               <ViewTransition name={getTeamEditorTransitionName("title", transitionMemberId)}>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setNicknameEditable(true);
+                    requestAnimationFrame(() => nicknameInputRef.current?.focus());
+                  }}
+                  className="display-face flex h-12 w-full cursor-text items-center gap-2 px-0 text-xl text-text"
+                >
+                  <span className="truncate">{nicknameDisplayValue}</span>
+                  <PencilLine className="h-3.5 w-3.5 shrink-0 text-muted" />
+                </button>
+              </ViewTransition>
+            ) : nicknameEditable ? (
+              <div className="flex items-center gap-1.5">
                 <Input
-                  value={nicknameDisplayValue}
-                  readOnly
-                  tabIndex={-1}
+                  ref={nicknameInputRef}
+                  value={member.nickname}
+                  onChange={(event) =>
+                    updateEditorMember((current) => ({
+                      ...current,
+                      nickname: event.target.value,
+                    }))
+                  }
+                  onKeyDown={(event) => {
+                    if (event.key === "Enter") setNicknameEditable(false);
+                  }}
                   placeholder={nicknamePlaceholder}
                   maxLength={24}
-                  className="display-face h-12 cursor-default border-transparent bg-transparent px-0 pr-11 text-xl text-text shadow-none focus-visible:border-transparent focus-visible:bg-transparent focus-visible:ring-0"
+                  className="display-face h-12 flex-1 text-xl"
                 />
-              </ViewTransition>
+                <button
+                  type="button"
+                  onClick={() => setNicknameEditable(false)}
+                  aria-label="Confirmar nickname"
+                  className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-3xl border border-primary-line-strong bg-primary-fill text-primary-soft transition hover:bg-primary-fill-hover"
+                >
+                  <Check className="h-4 w-4" />
+                </button>
+              </div>
             ) : (
-              <Input
-                value={nicknameEditable ? member.nickname : nicknameDisplayValue}
-                readOnly={!nicknameEditable}
-                tabIndex={nicknameEditable ? 0 : -1}
-                onChange={(event) =>
-                  updateEditorMember((current) => ({
-                    ...current,
-                    nickname: event.target.value,
-                  }))
-                }
-                placeholder={nicknamePlaceholder}
-                maxLength={24}
-                className={clsx(
-                  "display-face h-12 pr-11 text-xl",
-                  nicknameEditable
-                    ? "border-line bg-surface-4"
-                    : "cursor-default border-transparent bg-transparent px-0 text-text shadow-none focus-visible:border-transparent focus-visible:bg-transparent focus-visible:ring-0",
-                )}
-              />
+              <button
+                type="button"
+                onClick={() => {
+                  setNicknameEditable(true);
+                  requestAnimationFrame(() => nicknameInputRef.current?.focus());
+                }}
+                className="display-face flex h-12 w-full cursor-text items-center gap-2 px-0 text-xl text-text"
+              >
+                <span className="truncate">{nicknameDisplayValue}</span>
+                <PencilLine className="h-3.5 w-3.5 shrink-0 text-muted" />
+              </button>
             )}
-            <button
-              type="button"
-              onClick={() => setNicknameEditable((current) => !current)}
-              aria-label={nicknameEditable ? "Bloquear nickname" : "Editar nickname"}
-              className={clsx(
-                "absolute right-2 top-1/2 inline-flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-[0.55rem] border transition",
-                nicknameEditable
-                  ? "border-primary-line-strong bg-primary-fill text-primary-soft"
-                  : "border-line bg-surface-4 text-muted hover:bg-surface-6",
-              )}
-            >
-              <PencilLine className="h-4 w-4" />
-            </button>
           </div>
           <p className="mt-2 text-sm text-muted">
             {resolved?.species || currentSpecies || "Pokemon pendiente"}

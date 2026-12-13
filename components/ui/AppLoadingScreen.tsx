@@ -20,7 +20,7 @@ export function AppLoadingScreen({
       transition={{ duration: 0.38, ease: "easeOut" }}
       className={clsx(
         "relative overflow-hidden px-4 py-6 sm:px-6 lg:px-10",
-        fullscreen && "min-h-[100svh]",
+        fullscreen && "min-h-svh",
       )}
     >
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,208,94,0.08),transparent_34%),radial-gradient(circle_at_70%_20%,rgba(94,240,203,0.08),transparent_28%)]" />
@@ -31,7 +31,7 @@ export function AppLoadingScreen({
         transition={{ duration: 0.48, ease: "easeOut", delay: 0.06 }}
         className={clsx(
           "relative mx-auto flex max-w-7xl items-center justify-center",
-          fullscreen ? "min-h-[calc(100svh-3rem)]" : "min-h-[16rem]",
+          fullscreen ? "min-h-[calc(100svh-3rem)]" : "min-h-64",
         )}
       >
         <div className="flex flex-col items-center gap-5 text-center">
@@ -48,12 +48,12 @@ export function AppLoadingScreen({
                 width={84}
                 height={84}
                 loading="eager"
-                className="h-[4.75rem] w-[4.75rem] object-contain pixelated drop-shadow-[0_14px_28px_rgba(0,0,0,0.28)]"
+                className="sprite-drop-shadow h-19 w-19 object-contain pixelated"
               />
             </motion.div>
           </div>
           <div className="space-y-2">
-            <p className="display-face text-sm text-[hsl(39_100%_78%)]">
+            <p className="display-face text-sm text-warning-foreground">
               {label}
             </p>
             <p className="max-w-md text-sm text-muted">{detail}</p>

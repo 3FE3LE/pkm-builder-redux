@@ -11,7 +11,16 @@ import {
   MoveSlotSurface,
 } from "@/components/team/UI";
 import { TypeBadge } from "@/components/BuilderShared";
+import { dexStatChipClassName } from "@/components/team/screens/dex/DexShared";
 import type { ResolvedTeamMember } from "@/lib/teamAnalysis";
+
+const moveActionButtonClassName =
+  "inline-flex h-9 w-9 items-center justify-center rounded-full border transition";
+const movePrimaryActionButtonClassName =
+  "inline-flex h-9 w-9 touch-manipulation items-center justify-center rounded-3xl border border-primary-line bg-primary-fill text-primary-soft transition hover:bg-primary-fill-hover";
+const moveDangerActionButtonClassName =
+  "inline-flex h-9 w-9 touch-manipulation items-center justify-center rounded-3xl border border-danger-line-soft bg-danger-fill text-danger transition hover:bg-danger-fill-hover";
+const movePriorityPillClassName = "app-warning-chip app-chip-xs";
 
 export function MovesSection({
   currentMoves,
@@ -72,7 +81,7 @@ export function MovesSection({
             resetDragState();
           }}
           className={clsx(
-            "inline-flex h-9 w-9 items-center justify-center rounded-[999px] border transition",
+            moveActionButtonClassName,
             isTrashOver
               ? "border-danger-line-strong bg-danger-fill-hover text-danger"
               : "border-danger-line-faint bg-danger-fill text-danger",
@@ -140,7 +149,7 @@ export function MovesSection({
                   onSelectMoveIndex(null);
                   onOpenMoveModal(null);
                 }}
-                className="flex h-[42px] touch-manipulation items-center rounded-[0.625rem] border border-dashed border-line-soft bg-surface-1 px-3 text-sm text-muted transition hover:border-primary-line-emphasis hover:bg-primary-fill"
+                className="flex h-10.5 touch-manipulation items-center radius-control-md border border-dashed border-line-soft bg-surface-1 px-3 text-sm text-muted transition hover:border-primary-line-emphasis hover:bg-primary-fill"
               >
                 empty move slot
               </button>
@@ -149,11 +158,11 @@ export function MovesSection({
       </div>
 
       {selectedMove && selectedMoveIndex !== null ? (
-        <div className="mt-3 rounded-[0.75rem] border border-surface-5 bg-surface-3 p-3 sm:p-4">
+        <div className="mt-3 rounded-xl border border-surface-5 bg-surface-3 p-3 sm:p-4">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
             <div className="min-w-0 flex-1">
               <div className="flex flex-wrap items-center gap-2">
-                <p className="pixel-face min-w-0 text-[12px] leading-none tracking-[0.12em] font-normal sm:text-[13px] md:text-[14px] lg:text-[16px]">
+                <p className="pixel-face min-w-0 text-xs leading-none tracking-ui-wide font-normal sm:text-xs md:text-sm lg:text-base">
                   {selectedMove.name}
                 </p>
                 {selectedMove.type ? <TypeBadge type={selectedMove.type} /> : null}
@@ -169,17 +178,17 @@ export function MovesSection({
               </div>
               <div className="mt-2 flex flex-wrap gap-2 text-xs text-muted">
                 {selectedMove.accuracy ? (
-                  <span className="rounded-[0.45rem] border border-line px-2 py-1">
+                  <span className={dexStatChipClassName}>
                     Acc {selectedMove.accuracy}%
                   </span>
                 ) : null}
                 {selectedMove.pp ? (
-                  <span className="rounded-[0.45rem] border border-line px-2 py-1">
+                  <span className={dexStatChipClassName}>
                     PP {selectedMove.pp}
                   </span>
                 ) : null}
                 {selectedMove.hasStab ? (
-                  <span className="rounded-[0.45rem] border border-warning-line px-2 py-1 text-warning-strong">
+                  <span className={movePriorityPillClassName}>
                     STAB
                   </span>
                 ) : null}
@@ -195,7 +204,7 @@ export function MovesSection({
                 type="button"
                 aria-label="Replace move"
                 onClick={() => onOpenMoveModal(selectedMoveIndex)}
-                className="inline-flex h-9 w-9 touch-manipulation items-center justify-center rounded-[0.55rem] border border-primary-line bg-primary-fill text-primary-soft transition hover:bg-primary-fill-hover"
+                className={movePrimaryActionButtonClassName}
               >
                 <RefreshCcw className="h-3.5 w-3.5" />
               </button>
@@ -206,7 +215,7 @@ export function MovesSection({
                   onRemoveMoveAt(selectedMoveIndex);
                   onSelectMoveIndex(null);
                 }}
-                className="inline-flex h-9 w-9 touch-manipulation items-center justify-center rounded-[0.55rem] border border-danger-line-soft bg-danger-fill text-danger transition hover:bg-danger-fill-hover"
+                className={moveDangerActionButtonClassName}
               >
                 <Trash2 className="h-3.5 w-3.5" />
               </button>

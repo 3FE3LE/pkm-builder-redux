@@ -17,6 +17,113 @@ function normalize(value) {
     .replace(/^-+|-+$/g, "");
 }
 
+const LEGENDARY_OR_UNIQUE_SPECIES = new Set(
+  [
+    "Articuno",
+    "Zapdos",
+    "Moltres",
+    "Mewtwo",
+    "Raikou",
+    "Entei",
+    "Suicune",
+    "Lugia",
+    "Ho-Oh",
+    "Regirock",
+    "Regice",
+    "Registeel",
+    "Latias",
+    "Latios",
+    "Kyogre",
+    "Groudon",
+    "Rayquaza",
+    "Uxie",
+    "Mesprit",
+    "Azelf",
+    "Dialga",
+    "Palkia",
+    "Heatran",
+    "Regigigas",
+    "Giratina",
+    "Cresselia",
+    "Cobalion",
+    "Terrakion",
+    "Virizion",
+    "Tornadus",
+    "Thundurus",
+    "Reshiram",
+    "Zekrom",
+    "Landorus",
+    "Kyurem",
+    "Mew",
+    "Celebi",
+    "Jirachi",
+    "Deoxys",
+    "Phione",
+    "Manaphy",
+    "Darkrai",
+    "Shaymin",
+    "Arceus",
+    "Victini",
+    "Keldeo",
+    "Meloetta",
+    "Genesect",
+  ].map(normalize),
+);
+
+const GEN5_PRE_FAIRY_TYPES = {
+  cleffa: ["Normal"],
+  clefairy: ["Normal"],
+  clefable: ["Normal"],
+  igglybuff: ["Normal"],
+  jigglypuff: ["Normal"],
+  wigglytuff: ["Normal"],
+  togepi: ["Normal"],
+  togetic: ["Normal", "Flying"],
+  togekiss: ["Normal", "Flying"],
+  azurill: ["Normal"],
+  marill: ["Water"],
+  azumarill: ["Water"],
+  "mime-jr": ["Psychic"],
+  "mime-jr.": ["Psychic"],
+  "mr-mime": ["Psychic"],
+  "mr-mime.": ["Psychic"],
+  snubbull: ["Normal"],
+  granbull: ["Normal"],
+  ralts: ["Psychic"],
+  kirlia: ["Psychic"],
+  gardevoir: ["Psychic"],
+  mawile: ["Steel"],
+  cottonee: ["Grass"],
+  whimsicott: ["Grass"],
+};
+
+function getHistoricalCanonicalTypes(entry) {
+  const normalizedSlug = normalize(entry?.slug ?? "");
+  const normalizedName = normalize(entry?.name ?? "");
+  return GEN5_PRE_FAIRY_TYPES[normalizedSlug] ?? GEN5_PRE_FAIRY_TYPES[normalizedName] ?? entry?.types ?? [];
+}
+
+function resolveSpeciesEntry(index, species) {
+  const normalizedSlug = normalize(species.slug ?? "");
+  const normalizedName = normalize(species.name ?? "");
+  const candidates = [
+    normalizedSlug,
+    normalizedName,
+    `${normalizedSlug}-standard`,
+    `${normalizedName}-standard`,
+    `${normalizedSlug}-incarnate`,
+    `${normalizedName}-incarnate`,
+  ];
+
+  for (const key of candidates) {
+    if (key && index[key]) {
+      return index[key];
+    }
+  }
+
+  return null;
+}
+
 function mergeMachines(canonical = [], redux = []) {
   return Array.from(
     new Map(
@@ -33,7 +140,7 @@ async function readJson(baseDir, fileName) {
   return JSON.parse(raw);
 }
 
-function buildCanonicalPokemonIndex(canonical, reduxOverrides, canonicalLearnsets) {
+function buildPokemonIndex(canonical, reduxOverrides, canonicalLearnsets, { applyOverrides }) {
   const index = {};
 
   for (const entry of Object.values(canonical)) {
@@ -49,9 +156,9 @@ function buildCanonicalPokemonIndex(canonical, reduxOverrides, canonicalLearnset
 
     index[key] = {
       ...entry,
-      types: reduxOverrides?.[key]?.complete?.types ?? entry.types,
-      stats: reduxOverrides?.[key]?.complete?.stats ?? entry.stats,
-      abilities: reduxOverrides?.[key]?.complete?.abilities ?? entry.abilities,
+      types: applyOverrides ? reduxOverrides?.[key]?.complete?.types ?? entry.types : entry.types,
+      stats: applyOverrides ? reduxOverrides?.[key]?.complete?.stats ?? entry.stats : entry.stats,
+      abilities: applyOverrides ? reduxOverrides?.[key]?.complete?.abilities ?? entry.abilities : entry.abilities,
       learnsets: {
         levelUp:
           reduxLearnsets.levelUp?.length > 0
@@ -69,28 +176,29 @@ function buildCanonicalPokemonIndex(canonical, reduxOverrides, canonicalLearnset
 }
 
 async function main() {
-  const pokemonIndex = await readJson(LOCAL_DEX_DIR, "pokemon-index.json");
   const speciesList = await readJson(LOCAL_DEX_DIR, "species-list.json");
   const canonicalPokemon = await readJson(REFERENCE_DIR, "pokemon-canonical-gen5.json");
   const reduxOverrides = await readJson(REFERENCE_DIR, "pokemon-redux-overrides-gen5.json");
   const canonicalLearnsets = await readJson(REFERENCE_DIR, "pokemon-canonical-learnsets-gen5.json");
-  const canonicalPokemonIndex = buildCanonicalPokemonIndex(
+  const currentPokemonIndex = buildPokemonIndex(
     canonicalPokemon,
     reduxOverrides,
     canonicalLearnsets,
+    { applyOverrides: true },
+  );
+  const canonicalPokemonIndex = buildPokemonIndex(
+    canonicalPokemon,
+    reduxOverrides,
+    canonicalLearnsets,
+    { applyOverrides: false },
   );
 
   const dexList = speciesList
     .map((species) => {
-      const localEntry =
-        pokemonIndex[species.slug] ??
-        pokemonIndex[normalize(species.name)];
-      const canonicalEntry =
-        canonicalPokemonIndex[species.slug] ??
-        canonicalPokemonIndex[normalize(species.name)];
-      const resolvedEntry = localEntry ?? canonicalEntry ?? null;
-      const types = resolvedEntry?.types ?? species.types ?? [];
-      const abilities = resolvedEntry?.abilities ?? [];
+      const canonicalEntry = resolveSpeciesEntry(canonicalPokemonIndex, species);
+      const currentEntry = resolveSpeciesEntry(currentPokemonIndex, species) ?? canonicalEntry ?? null;
+      const types = currentEntry?.types ?? species.types ?? [];
+      const abilities = currentEntry?.abilities ?? [];
 
       return {
         dex: species.dex,
@@ -98,11 +206,12 @@ async function main() {
         slug: species.slug,
         types,
         abilities,
+        isLegendaryOrUnique: LEGENDARY_OR_UNIQUE_SPECIES.has(species.slug) || LEGENDARY_OR_UNIQUE_SPECIES.has(normalize(species.name)),
         hasTypeChanges:
           JSON.stringify(types.map(normalize)) !==
-          JSON.stringify((canonicalEntry?.types ?? []).map(normalize)),
+          JSON.stringify(getHistoricalCanonicalTypes(canonicalEntry).map(normalize)),
         hasStatChanges:
-          JSON.stringify(resolvedEntry?.stats ?? null) !== JSON.stringify(canonicalEntry?.stats ?? null),
+          JSON.stringify(currentEntry?.stats ?? null) !== JSON.stringify(canonicalEntry?.stats ?? null),
         hasAbilityChanges:
           JSON.stringify(abilities.map(normalize)) !==
           JSON.stringify((canonicalEntry?.abilities ?? []).map(normalize)),

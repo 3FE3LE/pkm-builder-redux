@@ -13,6 +13,8 @@ import { buildCheckpointRiskSnapshot } from "@/lib/domain/checkpointScoring";
 import { buildCaptureRecommendations } from "@/lib/domain/contextualRecommendations";
 import { getMoveRecommendations } from "@/lib/domain/moveRecommendations";
 import { buildSwapOpportunities } from "@/lib/domain/swapOpportunities";
+import { enrichCaptureRecommendations } from "@/lib/domain/scoring/enrichRecommendations";
+import { getSeasonFromMonth } from "@/lib/domain/scoring/season";
 import { buildEvolutionEligibility } from "@/lib/domain/evolutionEligibility";
 import {
   getFurthestMilestoneIdIn,
@@ -59,6 +61,7 @@ export function useBuilderDerivedData(
     () => getRunEncounterCatalog(store.run.progress.mode, progression),
     [progression, store.run.progress.mode],
   );
+  const currentSeason = getSeasonFromMonth(new Date().getMonth());
   const nextEncounter = useMemo(
     () => getNextRelevantEncounter(encounterCatalog, store.completedEncounterIds),
     [encounterCatalog, store.completedEncounterIds],
@@ -178,7 +181,7 @@ export function useBuilderDerivedData(
       return [];
     }
 
-    const contextualAreas = getContextualSourceAreasForMilestone(contextualMilestoneId, progression);
+    const contextualAreas = getContextualSourceAreasForMilestone(contextualMilestoneId, progression, currentSeason);
     return buildAreaSources(
       docs,
       contextualAreas,
@@ -197,6 +200,7 @@ export function useBuilderDerivedData(
     );
   }, [
     contextualMilestoneId,
+    currentSeason,
     docs,
     needsCopilotAnalysis,
     pokemonIndex,
@@ -251,12 +255,16 @@ export function useBuilderDerivedData(
             progression,
             pokemonByName: pokemonIndex,
             moveIndex,
+            reduxBySpecies: data.reduxBySpecies,
             starter: store.starter,
             filters: store.recommendationFilters,
+            season: currentSeason,
           })
         : [],
     [
       docs,
+      data.reduxBySpecies,
+      currentSeason,
       moveIndex,
       needsCopilotAnalysis,
       progression,
@@ -281,10 +289,12 @@ export function useBuilderDerivedData(
             moveIndex,
             starter: store.starter,
             filters: store.recommendationFilters,
+            season: currentSeason,
           })
         : [],
     [
       docs,
+      currentSeason,
       moveIndex,
       needsCaptureRecommendations,
       progression,
@@ -295,6 +305,32 @@ export function useBuilderDerivedData(
       store.recommendationFilters,
       store.starter,
     ],
+  );
+
+  const enrichedCaptureRecommendations = useMemo(
+    () => {
+      return enrichCaptureRecommendations({
+        recommendations: captureRecommendations,
+        team: resolvedTeam,
+        nextEncounter,
+        milestoneId: contextualMilestoneId,
+        pokemonByName: pokemonIndex,
+        starter: store.starter,
+        filters: {
+          preferReduxUpgrades: store.recommendationFilters.preferReduxUpgrades,
+          excludeOtherStarters: store.recommendationFilters.excludeOtherStarters,
+          excludeExactTypeDuplicates: store.recommendationFilters.excludeExactTypeDuplicates,
+          excludeLegendaries: store.recommendationFilters.excludeLegendaries,
+          excludePseudoLegendaries: store.recommendationFilters.excludePseudoLegendaries,
+          playstyle: store.userPreferences.playstyle,
+          favoriteTypes: store.userPreferences.favoriteTypes,
+          avoidedTypes: store.userPreferences.avoidedTypes,
+          preferredRoles: store.userPreferences.preferredRoles,
+          preferredTypes: store.userPreferences.favoriteTypes,
+        },
+      });
+    },
+    [captureRecommendations, contextualMilestoneId, nextEncounter, pokemonIndex, resolvedTeam, store.recommendationFilters, store.userPreferences],
   );
 
   return {
@@ -318,6 +354,6 @@ export function useBuilderDerivedData(
     activeMember,
     moveRecommendations,
     swapOpportunities,
-    captureRecommendations,
+    captureRecommendations: enrichedCaptureRecommendations,
   };
 }

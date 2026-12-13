@@ -1,31 +1,35 @@
 "use client";
 
-import { ViewTransition, useMemo, useState } from "react";
+import { ViewTransition } from "react";
 import Link from "next/link";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight, GitCompareArrows, RotateCcw } from "lucide-react";
 import { motion } from "motion/react";
 
 import { DefenseSection } from "@/components/team/editor/DefenseSection";
 import { Header } from "@/components/team/editor/Header";
+import { LevelUpMoveModal } from "@/components/team/editor/LevelUpMoveModal";
 import { MovePickerModal } from "@/components/team/editor/MovePickerModal";
 import { MovesSection } from "@/components/team/editor/MovesSection";
 import { ProfileSection } from "@/components/team/editor/ProfileSection";
 import { StatsSection } from "@/components/team/editor/StatsSection";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { Button } from "@/components/ui/Button";
 import { ActionDock } from "@/components/team/workspace/roster/ActionDock";
 import { SelectedMemberInsightCard } from "@/components/team/workspace/roster/SelectedMemberInsightCard";
 import { SlotModals, type ResetFields } from "@/components/team/workspace/roster/SlotModals";
-import { editableMemberSchema } from "@/lib/builderForm";
+import { EvolutionModal } from "@/components/team/workspace/EvolutionModal";
 import type { EditableMember } from "@/lib/builderStore";
-import { createEditable } from "@/lib/builderStore";
 import type { BattleWeather } from "@/lib/domain/battle";
-import type { EvolutionEligibility } from "@/lib/domain/evolutionEligibility";
-import { getAvailableFormsForSpecies, getBaseSpeciesName, reconcileHeldItemForm } from "@/lib/forms";
-import { buildMemberLens } from "@/lib/domain/memberLens";
+import {
+  type EvolutionConstraintPreferences,
+  type EvolutionEligibility,
+  type EvolutionTimeContext,
+} from "@/lib/domain/evolutionEligibility";
 import type { MemberRoleRecommendation } from "@/lib/domain/roleAnalysis";
 import { getTeamEditorTransitionName } from "@/lib/teamEditorViewTransition";
 import type { ResolvedTeamMember } from "@/lib/teamAnalysis";
 import { useSafeTransitionTypes } from "@/lib/viewTransitions";
+import { useEditorMemberState } from "@/components/team/editor/useEditorMemberState";
 
 import type {
   AbilityCatalogEntry,
@@ -40,10 +44,11 @@ type EditorPageProps = {
   roleRecommendation?: MemberRoleRecommendation;
   moveRecommendations: MoveRecommendation[];
   starterSpeciesLine: string[];
-  pokemonIndex?: Record<string, unknown> | null;
   speciesCatalog: SpeciesCatalogEntry[];
   abilityCatalog: AbilityCatalogEntry[];
   itemCatalog: ItemCatalogEntry[];
+  pokemonIndex: Record<string, { name?: string; nextEvolutions?: string[] }>;
+  resolvedTeam: ResolvedTeamMember[];
   onChange: (next: EditableMember) => void;
   onImportToPc: (member: EditableMember) => boolean;
   onOpenMoveModal: (slotIndex: number | null) => void;
@@ -68,11 +73,30 @@ type EditorPageProps = {
   onCloseMovePicker: () => void;
   onPickMove: (moveName: string) => void;
   getMoveSurfaceStyle: (type?: string | null) => React.CSSProperties | undefined;
+  dexDetailHref?: string;
+  dexSpeciesSlug?: string;
+  evolutionState: {
+    currentSpecies: string;
+    currentSpriteUrl?: string;
+    currentAnimatedSpriteUrl?: string;
+    nextOptions: {
+      species: string;
+      spriteUrl?: string;
+      animatedSpriteUrl?: string;
+      eligible?: boolean;
+      reasons?: string[];
+    }[];
+    selectedNext: string | null;
+  } | null;
+  localTime: EvolutionTimeContext;
+  evolutionConstraints: EvolutionConstraintPreferences;
+  onAutoRequestEvolution: (projectedResolved: ResolvedTeamMember) => void;
+  onSelectEvolution: (species: string) => void;
+  onCloseEvolution: () => void;
+  onConfirmEvolution: (species: string) => void;
 };
 
-type MoveRecommendation = ReturnType<
-  typeof import("@/lib/domain/moveRecommendations").getMoveRecommendations
->[number];
+type MoveRecommendation = ReturnType<typeof import("@/lib/domain/moveRecommendations").getMoveRecommendations>[number];
 
 export function EditorPage({
   member,
@@ -81,10 +105,11 @@ export function EditorPage({
   roleRecommendation,
   moveRecommendations,
   starterSpeciesLine,
-  pokemonIndex,
   speciesCatalog,
   abilityCatalog,
   itemCatalog,
+  pokemonIndex,
+  resolvedTeam,
   onChange,
   onImportToPc,
   onOpenMoveModal,
@@ -109,80 +134,58 @@ export function EditorPage({
   onCloseMovePicker,
   onPickMove,
   getMoveSurfaceStyle,
+  dexDetailHref,
+  dexSpeciesSlug,
+  evolutionState,
+  localTime,
+  evolutionConstraints,
+  onAutoRequestEvolution,
+  onSelectEvolution,
+  onCloseEvolution,
+  onConfirmEvolution,
 }: EditorPageProps) {
-  const [editorTab, setEditorTab] = useState<"stats" | "moves" | "typing">("stats");
-  const [detailsOpen, setDetailsOpen] = useState(false);
-  const [resetOpen, setResetOpen] = useState(false);
-  const [resetFields, setResetFields] = useState<ResetFields>({
-    nickname: true,
-    level: true,
-    gender: true,
-    nature: true,
-    ability: true,
-    item: true,
-    moves: true,
-    ivs: true,
-    evs: true,
-  });
-
-  const currentLevel = Number(member.level ?? 1);
-  const currentSpecies = String(member.species ?? "");
-  const currentBaseSpecies = getBaseSpeciesName(currentSpecies, pokemonIndex);
-  const formOptions = getAvailableFormsForSpecies(currentSpecies, pokemonIndex);
-  const nicknameValue = String(member.nickname ?? "").trim();
-  const parsedValues = editableMemberSchema.safeParse(member);
-  const issues = parsedValues.success ? [] : parsedValues.error.issues;
-  const getIssue = (path: string) =>
-    issues.find((issue) => issue.path.join(".") === path)?.message;
-  const canRequestEvolution = editorEvolutionEligibility.some((entry) => entry.eligible);
-  const evolutionBlockReason =
-    !canRequestEvolution && editorEvolutionEligibility.length
-      ? editorEvolutionEligibility
-          .flatMap((entry) => entry.reasons.slice(0, 2))
-          .filter(Boolean)
-          .slice(0, 2)
-          .join(" · ")
-      : undefined;
-  const currentNature = String(member.nature ?? "Serious");
-  const currentAbility = String(member.ability ?? "");
-  const currentItem = String(member.item ?? "");
   const backTransition = useSafeTransitionTypes(["editor-back"]);
-  const starterLens = useMemo(
-    () =>
-      resolved && starterSpeciesLine.includes(resolved.species)
-        ? buildMemberLens(resolved)
-        : null,
-    [resolved, starterSpeciesLine],
-  );
-
-  function updateEditorMember(
-    updater: (current: EditableMember) => EditableMember,
-  ) {
-    const next = reconcileHeldItemForm(member, updater(member), pokemonIndex);
-    const parsed = editableMemberSchema.safeParse(next);
-    onChange(parsed.success ? parsed.data : next);
-  }
-
-  function resetSelectedMember() {
-    const defaults = createEditable(member.species);
-    defaults.id = member.id;
-    defaults.locked = member.locked;
-    defaults.nickname = member.species;
-
-    onChange({
-      ...member,
-      nickname: resetFields.nickname ? defaults.nickname : member.nickname,
-      level: resetFields.level ? defaults.level : member.level,
-      gender: resetFields.gender ? defaults.gender : member.gender,
-      nature: resetFields.nature ? defaults.nature : member.nature,
-      ability: resetFields.ability ? defaults.ability : member.ability,
-      item: resetFields.item ? defaults.item : member.item,
-      moves: resetFields.moves ? defaults.moves : member.moves,
-      ivs: resetFields.ivs ? defaults.ivs : member.ivs,
-      evs: resetFields.evs ? defaults.evs : member.evs,
-    });
-    setResetOpen(false);
-  }
+  const {
+    canRequestEvolution,
+    currentAbility,
+    currentItem,
+    currentLevel,
+    currentNature,
+    currentSpecies,
+    detailsOpen,
+    editorTab,
+    evolutionBlockReason,
+    formOptions,
+    getIssue,
+    handleCloseLevelUpModal,
+    handleLearnLevelUpMove,
+    handleReplaceLevelUpMove,
+    handleSkipLevelUpMove,
+    levelUpQueue,
+    resetFields,
+    resetOpen,
+    resetSelectedMember,
+    setDetailsOpen,
+    setEditorTab,
+    setResetFields,
+    setResetOpen,
+    starterLens,
+    updateEditorMember,
+  } = useEditorMemberState({
+    member,
+    resolved,
+    starterSpeciesLine,
+    speciesCatalog,
+    pokemonIndex,
+    resolvedTeam,
+    editorEvolutionEligibility,
+    evolutionState,
+    localTime,
+    evolutionConstraints,
+    onChange,
+    onRequestEvolution,
+    onAutoRequestEvolution,
+  });
 
   return (
     <main className="relative overflow-visible px-4 py-5 sm:px-6 lg:px-8">
@@ -191,7 +194,7 @@ export function EditorPage({
           href={previousMemberHref}
           transitionTypes={backTransition}
           aria-label={previousMemberLabel ?? "Pokemon anterior"}
-          className="fixed left-1.5 top-1/2 z-30 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-line-soft bg-surface-2/88 md:inline-flex text-text shadow-[0_18px_42px_hsl(0_0%_0%_/_0.24)] backdrop-blur-[16px] transition-colors hover:border-warning-line hover:bg-surface-3 sm:left-2"
+          className="app-icon-button app-floating-icon-button hidden items-center justify-center md:inline-flex fixed left-1.5 top-1/2 z-30 h-11 w-11 -translate-y-1/2 hover:border-warning-line hover:bg-surface-3 sm:left-2"
           style={{ left: "max(0.375rem, env(safe-area-inset-left))" }}
         >
           <ChevronLeft className="h-4 w-4" />
@@ -202,7 +205,7 @@ export function EditorPage({
           href={nextMemberHref}
           transitionTypes={backTransition}
           aria-label={nextMemberLabel ?? "Pokemon siguiente"}
-          className="fixed right-1.5 top-1/2 z-30 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-line-soft bg-surface-2/88 md:inline-flex text-text shadow-[0_18px_42px_hsl(0_0%_0%_/_0.24)] backdrop-blur-[16px] transition-colors hover:border-warning-line hover:bg-surface-3 sm:right-2"
+          className="app-icon-button app-floating-icon-button hidden items-center justify-center md:inline-flex fixed right-1.5 top-1/2 z-30 h-11 w-11 -translate-y-1/2 hover:border-warning-line hover:bg-surface-3 sm:right-2"
           style={{ right: "max(0.375rem, env(safe-area-inset-right))" }}
         >
           <ChevronRight className="h-4 w-4" />
@@ -236,15 +239,37 @@ export function EditorPage({
             ) : null}
           </div>
         ) : null}
-        <div className="mb-4">
+        <div className="mb-4 flex items-center justify-between gap-3">
           <Link
             href="/team"
             transitionTypes={backTransition}
-            className="hidden items-center gap-2 rounded-full border border-line-soft bg-surface-2/80 px-3 py-2 text-sm text-text transition-colors hover:border-warning-line hover:bg-surface-3 md:inline-flex"
+            className="app-icon-button app-floating-icon-button hidden items-center justify-center gap-2 px-3 py-2 text-sm hover:border-warning-line hover:bg-surface-3 lg:inline-flex"
           >
             <ChevronLeft className="h-4 w-4" />
             Volver al team
           </Link>
+          <div className="hidden items-center gap-2 lg:flex">
+            <Button
+              type="button"
+              variant="ghost"
+              size="icon-sm"
+              onClick={() => setResetOpen(true)}
+              aria-label="Resetear slot seleccionado"
+              className="size-9 radius-control-lg border border-danger-line-soft bg-surface-4 text-danger hover:bg-danger-fill"
+            >
+              <RotateCcw className="h-4 w-4" />
+            </Button>
+            <Button
+              type="button"
+              variant="ghost"
+              size="icon-sm"
+              onClick={onAssignToCompare}
+              aria-label="Comparar slot seleccionado"
+              className="size-9 radius-control-lg border border-line bg-surface-4 text-muted hover:bg-surface-8"
+            >
+              <GitCompareArrows className="h-4 w-4" />
+            </Button>
+          </div>
         </div>
 
         <ViewTransition name={getTeamEditorTransitionName("card", member.id)}>
@@ -262,18 +287,17 @@ export function EditorPage({
               updateEditorMember={updateEditorMember}
               onRequestEvolution={onRequestEvolution}
               transitionMemberId={member.id}
+              dexDetailHref={dexDetailHref}
+              dexSpeciesSlug={dexSpeciesSlug}
             />
 
             <div className="space-y-4 px-4 pb-8 sm:space-y-5 sm:px-5 sm:pb-10">
               <ProfileSection
                 member={member}
                 resolved={resolved}
-                speciesCatalog={speciesCatalog}
                 abilityCatalog={abilityCatalog}
                 itemCatalog={itemCatalog}
-                nicknameValue={nicknameValue}
                 currentSpecies={currentSpecies}
-                currentBaseSpecies={currentBaseSpecies}
                 formOptions={formOptions}
                 currentNature={currentNature}
                 currentAbility={currentAbility}
@@ -285,7 +309,7 @@ export function EditorPage({
               <Tabs
                 value={editorTab}
                 onValueChange={(value) => setEditorTab(value as "stats" | "moves" | "typing")}
-                className="gap-0"
+                className="screen-tab-stack"
               >
                 <TabsList className="tab-strip scrollbar-thin">
                   <TabsTrigger value="stats" className="tab-trigger-soft">Stats</TabsTrigger>
@@ -345,6 +369,17 @@ export function EditorPage({
                   getMoveSurfaceStyle={getMoveSurfaceStyle}
                 />
               ) : null}
+              <LevelUpMoveModal
+                open={levelUpQueue.length > 0}
+                member={resolved}
+                currentMoves={member.moves}
+                weather={weather}
+                queuedMoves={levelUpQueue}
+                onClose={handleCloseLevelUpModal}
+                onLearn={handleLearnLevelUpMove}
+                onSkip={handleSkipLevelUpMove}
+                onReplace={handleReplaceLevelUpMove}
+              />
             </div>
           </section>
         </ViewTransition>
@@ -396,10 +431,30 @@ export function EditorPage({
               [field]: checked,
             }))
           }
+          onToggleAllResetFields={(checked) =>
+            setResetFields((current) =>
+              Object.fromEntries(
+                Object.keys(current).map((key) => [key, checked]),
+              ) as ResetFields,
+            )
+          }
           onApplyReset={resetSelectedMember}
           onConfirmDelete={() => {}}
           onConfirmRelease={() => {}}
         />
+        {evolutionState ? (
+          <EvolutionModal
+            open
+            currentSpecies={evolutionState.currentSpecies}
+            currentSpriteUrl={evolutionState.currentSpriteUrl}
+            currentAnimatedSpriteUrl={evolutionState.currentAnimatedSpriteUrl}
+            nextOptions={evolutionState.nextOptions}
+            selectedNext={evolutionState.selectedNext}
+            onSelectNext={onSelectEvolution}
+            onClose={onCloseEvolution}
+            onComplete={onConfirmEvolution}
+          />
+        ) : null}
       </section>
     </main>
   );

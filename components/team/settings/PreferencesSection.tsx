@@ -17,47 +17,73 @@ import {
 } from "@/components/ui/segmented-control";
 import { Switch } from "@/components/ui/Switch";
 import type { BattleWeather } from "@/lib/domain/battle";
-import { resolveAppliedTheme } from "@/lib/theme/applyTheme";
+import type { TypeName } from "@/lib/domain/effects/types";
+import type { RoleKey } from "@/lib/domain/profiles/types";
+import { ROLE_LABELS } from "@/lib/domain/roleLabels";
+import { TYPE_ORDER } from "@/lib/domain/typeChart";
 import type {
   BuilderTheme,
   EvolutionConstraintKey,
   EvolutionConstraintState,
   RecommendationFilterKey,
   RecommendationFilterState,
+  RecommendationPlaystyle,
+  RecommendationUserPreferences,
 } from "@/lib/runState";
+
+const preferenceWeatherButtonClassName =
+  "inline-flex items-center gap-2 rounded-xl border px-2.5 py-2 text-left transition";
+const preferenceWeatherLabelClassName = "display-face micro-copy text-inherit";
+const preferenceSectionClassName = "panel panel-frame px-4 py-4 sm:px-5";
+const preferenceSectionTitleClassName = "display-face text-sm text-accent";
+const preferenceSectionDescriptionClassName = "mt-2 text-sm text-muted";
+const preferenceSwitchRowClassName = "app-soft-panel flex items-start justify-between gap-4 rounded-xl px-3 py-3";
+const preferenceSwitchLabelClassName = "display-face micro-copy text-text";
+const preferenceChipClassName = "rounded-full border px-3 py-1.5 text-xs transition";
+const preferenceCheckboxGridClassName = "mt-3 grid gap-2";
+const preferenceCheckboxRowClassName =
+  "app-soft-panel flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm text-text transition hover:border-line";
+const preferenceCheckboxInputClassName =
+  "h-4 w-4 rounded border-line bg-surface-2 accent-[var(--accent)]";
 
 export function PreferencesSection({
   evolutionConstraints,
   recommendationFilters,
+  userPreferences,
   battleWeather,
   theme,
   onToggleEvolutionConstraint,
   onToggleRecommendationFilter,
+  onSetRecommendationPlaystyle,
+  onToggleFavoriteType,
+  onToggleAvoidedType,
+  onTogglePreferredRole,
   onSetBattleWeather,
   onSetTheme,
   onResetRun,
 }: {
   evolutionConstraints: EvolutionConstraintState;
   recommendationFilters: RecommendationFilterState;
+  userPreferences: RecommendationUserPreferences;
   battleWeather: BattleWeather;
   theme: BuilderTheme;
   onToggleEvolutionConstraint: (key: EvolutionConstraintKey, value: boolean) => void;
   onToggleRecommendationFilter: (key: RecommendationFilterKey, value: boolean) => void;
+  onSetRecommendationPlaystyle: (playstyle: RecommendationPlaystyle) => void;
+  onToggleFavoriteType: (type: TypeName) => void;
+  onToggleAvoidedType: (type: TypeName) => void;
+  onTogglePreferredRole: (role: RoleKey) => void;
   onSetBattleWeather: (weather: BattleWeather) => void;
   onSetTheme: (theme: BuilderTheme) => void;
   onResetRun: () => void;
 }) {
   const autoThemeActive = theme === "auto";
-  const currentAppliedTheme = resolveAppliedTheme(theme);
 
   return (
-    <section className="space-y-2">
-      <div className="px-1 py-1">
-        <p className="display-face text-sm text-accent">Preferencias</p>
-      </div>
-      <div className="space-y-5 px-1 py-1">
+    <section className="space-y-4">
+      <div className={preferenceSectionClassName}>
         <div>
-          <p className="display-face text-sm text-accent">Tema de la interfaz</p>
+          <p className={preferenceSectionTitleClassName}>Tema de la interfaz</p>
           <div className="mt-3 flex flex-wrap items-center gap-3">
             <SegmentedControl className="w-fit">
               {THEME_OPTIONS.map((option) => {
@@ -80,29 +106,70 @@ export function PreferencesSection({
                 );
               })}
             </SegmentedControl>
-
-            <span
-              className={clsx(
-                "rounded-full border px-2.5 py-1 text-[11px] uppercase tracking-[0.14em] transition",
-                autoThemeActive
-                  ? "border-primary-line bg-primary-fill text-primary-soft"
-                  : "border-line-soft bg-surface-3 text-text-faint",
-              )}
-            >
-              {autoThemeActive
-                ? `Ahora ${currentAppliedTheme === "light" ? "claro" : "oscuro"}`
-                : "Manual"}
-            </span>
           </div>
-          <p className="mt-2 text-sm text-muted">
+          <p className={preferenceSectionDescriptionClassName}>
             {autoThemeActive
               ? "Autodetect usa la hora local del navegador para alternar entre claro y oscuro."
               : "Elige un tema fijo o deja que la app siga la hora local."}
           </p>
         </div>
+      </div>
 
+      <div className={preferenceSectionClassName}>
         <div>
-          <p className="display-face text-sm text-accent">Clima de combate</p>
+          <p className={preferenceSectionTitleClassName}>Perfil de recomendaciones</p>
+          <p className={preferenceSectionDescriptionClassName}>
+            Define estilo de juego, tipos y roles para mover el scoring hacia tus preferencias.
+          </p>
+
+          <div className="mt-3">
+            <SegmentedControl className="max-w-full w-fit flex-nowrap overflow-x-auto">
+              {PLAYSTYLE_OPTIONS.map((option) => (
+                <SegmentedControlItem
+                  key={option.key}
+                  active={userPreferences.playstyle === option.key}
+                  onClick={() => onSetRecommendationPlaystyle(option.key)}
+                  className="px-3"
+                >
+                  {option.label}
+                </SegmentedControlItem>
+              ))}
+            </SegmentedControl>
+          </div>
+
+          <PreferenceCheckboxGroup
+            title="Tipos favoritos"
+            description="Suben afinidad y prioridad."
+            options={TYPE_ORDER}
+            selected={userPreferences.favoriteTypes}
+            onToggle={(value) => onToggleFavoriteType(value as TypeName)}
+            columnsClassName="grid-cols-3 lg:grid-cols-4"
+          />
+
+          <PreferenceCheckboxGroup
+            title="Tipos evitados"
+            description="Aplican castigo al score si aparecen."
+            options={TYPE_ORDER}
+            selected={userPreferences.avoidedTypes}
+            onToggle={(value) => onToggleAvoidedType(value as TypeName)}
+            columnsClassName="grid-cols-3 lg:grid-cols-4"
+          />
+
+          <PreferenceCheckboxGroup
+            title="Roles preferidos"
+            description="Favorecen perfiles alineados con tu plan."
+            options={ROLE_OPTIONS}
+            selected={userPreferences.preferredRoles}
+            onToggle={(value) => onTogglePreferredRole(value as RoleKey)}
+            getLabel={(value) => ROLE_LABELS[value as RoleKey]}
+            columnsClassName="grid-cols-2 lg:grid-cols-4"
+          />
+        </div>
+      </div>
+
+      <div className={preferenceSectionClassName}>
+        <div>
+          <p className={preferenceSectionTitleClassName}>Clima de combate</p>
           <div className="mt-3 flex flex-wrap items-center gap-2">
             {BATTLE_WEATHER_OPTIONS.map((option) => {
               const Icon = option.icon;
@@ -115,25 +182,27 @@ export function PreferencesSection({
                   title={`${option.label}: ${option.description}`}
                   onClick={() => onSetBattleWeather(option.key)}
                   className={clsx(
-                    "inline-flex items-center gap-2 rounded-[0.75rem] border px-2.5 py-2 text-left transition",
+                    preferenceWeatherButtonClassName,
                     active
-                      ? "border-primary-line bg-primary-fill text-text"
+                      ? "primary-badge text-text"
                       : "border-line-soft bg-surface-2 text-muted hover:border-line hover:bg-surface-3 hover:text-text",
                   )}
                 >
                   <Icon className={clsx("h-4 w-4", active ? "text-primary-soft" : "text-accent")} />
-                  <span className="display-face text-[11px] text-inherit">{option.label}</span>
+                  <span className={preferenceWeatherLabelClassName}>{option.label}</span>
                 </button>
               );
             })}
           </div>
-          <p className="mt-2 text-sm text-muted">
+          <p className={preferenceSectionDescriptionClassName}>
             Ajusta el contexto de clima para recomendaciones y comparativas.
           </p>
         </div>
+      </div>
 
+      <div className={preferenceSectionClassName}>
         <div>
-          <p className="display-face text-sm text-accent">Filtros de recomendaciones</p>
+          <p className={preferenceSectionTitleClassName}>Filtros de recomendaciones</p>
           <div className="mt-3 space-y-2">
             {RECOMMENDATION_FILTER_OPTIONS.map((option) => (
               <PreferenceSwitchRow
@@ -146,9 +215,11 @@ export function PreferencesSection({
             ))}
           </div>
         </div>
+      </div>
 
+      <div className={preferenceSectionClassName}>
         <div>
-          <p className="display-face text-sm text-accent">Reglas de evolucion</p>
+          <p className={preferenceSectionTitleClassName}>Reglas de evolucion</p>
           <div className="mt-3 space-y-2">
             {EVOLUTION_CONSTRAINT_OPTIONS.map((option) => (
               <PreferenceSwitchRow
@@ -161,13 +232,15 @@ export function PreferencesSection({
             ))}
           </div>
         </div>
+      </div>
 
-        <div className="pt-1">
-          <p className="display-face text-sm text-accent">Datos persistidos</p>
+      <div className={preferenceSectionClassName}>
+        <div>
+          <p className={preferenceSectionTitleClassName}>Datos persistidos</p>
           <button
             type="button"
             onClick={onResetRun}
-            className="danger-outline mt-3 rounded-[0.75rem] border px-4 py-2 text-sm text-danger"
+            className="danger-outline mt-3 rounded-xl border px-4 py-2 text-sm text-danger"
           >
             Limpiar datos persistidos
           </button>
@@ -198,6 +271,18 @@ const THEME_OPTIONS: {
     icon: LaptopMinimal,
   },
 ];
+
+const PLAYSTYLE_OPTIONS: {
+  key: RecommendationPlaystyle;
+  label: string;
+}[] = [
+  { key: "balanced", label: "Balance" },
+  { key: "aggressive", label: "Ofensivo" },
+  { key: "defensive", label: "Defensivo" },
+  { key: "technical", label: "Técnico" },
+];
+
+const ROLE_OPTIONS = Object.keys(ROLE_LABELS) as RoleKey[];
 
 const EVOLUTION_CONSTRAINT_OPTIONS: {
   key: EvolutionConstraintKey;
@@ -239,6 +324,11 @@ const RECOMMENDATION_FILTER_OPTIONS: {
     label: "Excluir typing exacto duplicado",
     description: "Evita recomendar Pokemon con exactamente la misma combinacion de tipos que otro miembro del equipo.",
   },
+  {
+    key: "preferReduxUpgrades",
+    label: "Priorizar upgrades Redux",
+    description: "Empuja un poco arriba a especies con cambios de tipo, habilidades o stats propios del hack.",
+  },
 ];
 
 const BATTLE_WEATHER_OPTIONS: {
@@ -266,12 +356,103 @@ function PreferenceSwitchRow({
   onCheckedChange: (checked: boolean) => void;
 }) {
   return (
-    <div className="flex items-start justify-between gap-4 rounded-[0.8rem] px-1 py-2">
+    <div className={preferenceSwitchRowClassName}>
       <div className="min-w-0">
-        <p className="display-face text-xs tracking-[0.14em] text-text">{label}</p>
+        <p className={preferenceSwitchLabelClassName}>{label}</p>
         <p className="mt-1 text-sm text-muted">{description}</p>
       </div>
       <Switch checked={checked} onCheckedChange={onCheckedChange} aria-label={label} />
+    </div>
+  );
+}
+
+function PreferenceChipGroup({
+  title,
+  description,
+  options,
+  selected,
+  onToggle,
+  tone,
+  getLabel,
+}: {
+  title: string;
+  description: string;
+  options: readonly string[];
+  selected: readonly string[];
+  onToggle: (value: string) => void;
+  tone: "favorite" | "avoided" | "role";
+  getLabel?: (value: string) => string;
+}) {
+  return (
+    <div className="mt-4">
+      <p className={preferenceSectionTitleClassName}>{title}</p>
+      <p className="mt-1 text-xs text-muted">{description}</p>
+      <div className="mt-3 flex flex-wrap gap-2">
+        {options.map((value) => {
+          const active = selected.includes(value);
+          return (
+            <button
+              key={value}
+              type="button"
+              onClick={() => onToggle(value)}
+              className={clsx(
+                preferenceChipClassName,
+                active
+                  ? tone === "favorite"
+                    ? "border-primary-line-emphasis bg-primary-fill text-text"
+                    : tone === "avoided"
+                      ? "border-danger/50 bg-danger/12 text-danger"
+                      : "border-accent/40 bg-accent/12 text-accent-soft"
+                  : "border-line-soft bg-surface-2 text-muted hover:border-line hover:text-text",
+              )}
+            >
+              {getLabel?.(value) ?? value}
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+function PreferenceCheckboxGroup({
+  title,
+  description,
+  options,
+  selected,
+  onToggle,
+  columnsClassName,
+  getLabel,
+}: {
+  title: string;
+  description: string;
+  options: readonly string[];
+  selected: readonly string[];
+  onToggle: (value: string) => void;
+  columnsClassName: string;
+  getLabel?: (value: string) => string;
+}) {
+  return (
+    <div className="mt-4">
+      <p className={preferenceSectionTitleClassName}>{title}</p>
+      <p className="mt-1 text-xs text-muted">{description}</p>
+      <div className={clsx(preferenceCheckboxGridClassName, columnsClassName)}>
+        {options.map((value) => {
+          const checked = selected.includes(value);
+          return (
+            <label key={value} className={preferenceCheckboxRowClassName}>
+              <input
+                type="checkbox"
+                checked={checked}
+                onChange={() => onToggle(value)}
+                className={preferenceCheckboxInputClassName}
+                aria-label={value}
+              />
+              <span className="display-face micro-copy text-text">{getLabel?.(value) ?? value}</span>
+            </label>
+          );
+        })}
+      </div>
     </div>
   );
 }

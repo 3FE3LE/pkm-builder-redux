@@ -2,6 +2,8 @@
 
 import type { StarterKey, SuggestionInput } from "@/lib/builder";
 import type { BattleWeather } from "@/lib/domain/battle";
+import type { TypeName } from "@/lib/domain/effects/types";
+import type { RoleKey } from "@/lib/domain/profiles/types";
 import type { StatSpread } from "@/lib/teamAnalysis";
 import type { RunMode } from "@/lib/runEncounters";
 import { createId } from "@/lib/createId";
@@ -29,12 +31,21 @@ export type RecommendationFilterKey =
   | "excludePseudoLegendaries"
   | "excludeUniquePokemon"
   | "excludeOtherStarters"
-  | "excludeExactTypeDuplicates";
+  | "excludeExactTypeDuplicates"
+  | "preferReduxUpgrades";
 export type RecommendationFilterState = Record<RecommendationFilterKey, boolean>;
 export type BuilderTheme = "dark" | "light" | "auto";
 /** Aviso de level cap (solo en juegos que documentan caps por medalla). */
 export type LevelCapPreference = { enabled: boolean; badges: number };
 export const DEFAULT_LEVEL_CAP_PREFERENCE: LevelCapPreference = { enabled: false, badges: 0 };
+export type RecommendationPlaystyle = "balanced" | "aggressive" | "defensive" | "technical";
+
+export type RecommendationUserPreferences = {
+  playstyle: RecommendationPlaystyle;
+  favoriteTypes: TypeName[];
+  avoidedTypes: TypeName[];
+  preferredRoles: RoleKey[];
+};
 
 export type ClaimedSourceBuckets = {
   encounters: string[];
@@ -71,6 +82,7 @@ export type RunState = {
   preferences: {
     evolutionConstraints: EvolutionConstraintState;
     recommendationFilters: RecommendationFilterState;
+    userPreferences: RecommendationUserPreferences;
     battleWeather: BattleWeather;
     theme: BuilderTheme;
     /** Opcional: las runs guardadas antes de esta preferencia no la traen. */
@@ -101,6 +113,13 @@ export function createEmptyRunState(game: GameId = DEFAULT_GAME_ID): RunState {
         excludeUniquePokemon: false,
         excludeOtherStarters: false,
         excludeExactTypeDuplicates: false,
+        preferReduxUpgrades: false,
+      },
+      userPreferences: {
+        playstyle: "balanced",
+        favoriteTypes: [],
+        avoidedTypes: [],
+        preferredRoles: [],
       },
       battleWeather: "clear",
       theme: "dark",
@@ -154,6 +173,13 @@ export function createStartedRunState(
         excludeUniquePokemon: false,
         excludeOtherStarters: false,
         excludeExactTypeDuplicates: false,
+        preferReduxUpgrades: false,
+      },
+      userPreferences: {
+        playstyle: "balanced",
+        favoriteTypes: [],
+        avoidedTypes: [],
+        preferredRoles: [],
       },
       battleWeather: "clear",
       theme: "dark",

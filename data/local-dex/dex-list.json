@@ -8,9 +8,11 @@
       "Poison"
     ],
     "abilities": [
+      "Solar Power",
       "Overgrow",
       "Chlorophyll"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -24,9 +26,11 @@
       "Poison"
     ],
     "abilities": [
+      "Solar Power",
       "Overgrow",
       "Chlorophyll"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -40,9 +44,11 @@
       "Poison"
     ],
     "abilities": [
+      "Solar Power",
       "Overgrow",
       "Chlorophyll"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -55,9 +61,11 @@
       "Fire"
     ],
     "abilities": [
+      "Defiant",
       "Blaze",
       "Solar Power"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -67,12 +75,15 @@
     "name": "Charmeleon",
     "slug": "charmeleon",
     "types": [
-      "Fire"
+      "Fire",
+      "Dragon"
     ],
     "abilities": [
+      "Defiant",
       "Blaze",
       "Solar Power"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -83,12 +94,14 @@
     "slug": "charizard",
     "types": [
       "Fire",
-      "Flying"
+      "Dragon"
     ],
     "abilities": [
+      "Defiant",
       "Blaze",
       "Solar Power"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -101,9 +114,11 @@
       "Water"
     ],
     "abilities": [
+      "Shell Armor",
       "Torrent",
       "Rain Dish"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -116,9 +131,11 @@
       "Water"
     ],
     "abilities": [
+      "Shell Armor",
       "Torrent",
       "Rain Dish"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -131,9 +148,11 @@
       "Water"
     ],
     "abilities": [
+      "Shell Armor",
       "Torrent",
       "Rain Dish"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -147,8 +166,10 @@
     ],
     "abilities": [
       "Shield Dust",
+      "Run Away",
       "Run Away"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -161,8 +182,11 @@
       "Bug"
     ],
     "abilities": [
+      "Shed Skin",
+      "Battle Armor",
       "Shed Skin"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -177,8 +201,10 @@
     ],
     "abilities": [
       "Compound Eyes",
+      "Tinted Lens",
       "Tinted Lens"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -193,8 +219,10 @@
     ],
     "abilities": [
       "Shield Dust",
+      "Run Away",
       "Run Away"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -208,8 +236,11 @@
       "Poison"
     ],
     "abilities": [
+      "Shed Skin",
+      "Battle Armor",
       "Shed Skin"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -223,9 +254,11 @@
       "Poison"
     ],
     "abilities": [
-      "Swarm",
-      "Sniper"
+      "Adaptability",
+      "Sniper",
+      "Swarm"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -239,10 +272,11 @@
       "Flying"
     ],
     "abilities": [
-      "Keen Eye",
+      "Big Pecks",
       "Tangled Feet",
-      "Big Pecks"
+      "Keen Eye"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -256,10 +290,11 @@
       "Flying"
     ],
     "abilities": [
-      "Keen Eye",
+      "Big Pecks",
       "Tangled Feet",
-      "Big Pecks"
+      "Keen Eye"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -273,13 +308,14 @@
       "Flying"
     ],
     "abilities": [
-      "Keen Eye",
+      "No Guard",
       "Tangled Feet",
-      "Big Pecks"
+      "Keen Eye"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
-    "hasStatChanges": false,
-    "hasAbilityChanges": false
+    "hasStatChanges": true,
+    "hasAbilityChanges": true
   },
   {
     "dex": 19,
@@ -289,10 +325,11 @@
       "Normal"
     ],
     "abilities": [
-      "Run Away",
+      "Hustle",
       "Guts",
-      "Hustle"
+      "Run Away"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -305,10 +342,11 @@
       "Normal"
     ],
     "abilities": [
-      "Run Away",
+      "Hustle",
       "Guts",
-      "Hustle"
+      "Run Away"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -318,13 +356,14 @@
     "name": "Spearow",
     "slug": "spearow",
     "types": [
-      "Normal",
       "Flying"
     ],
     "abilities": [
-      "Keen Eye",
+      "Intimidate",
+      "Sniper",
       "Sniper"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -334,13 +373,14 @@
     "name": "Fearow",
     "slug": "fearow",
     "types": [
-      "Normal",
       "Flying"
     ],
     "abilities": [
-      "Keen Eye",
+      "Intimidate",
+      "Sniper",
       "Sniper"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -357,6 +397,7 @@
       "Shed Skin",
       "Unnerve"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -373,6 +414,7 @@
       "Shed Skin",
       "Unnerve"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -386,8 +428,10 @@
     ],
     "abilities": [
       "Static",
+      "Lightning Rod",
       "Lightning Rod"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -401,8 +445,10 @@
     ],
     "abilities": [
       "Static",
+      "Lightning Rod",
       "Lightning Rod"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -415,9 +461,11 @@
       "Ground"
     ],
     "abilities": [
-      "Sand Veil",
+      "Rough Skin",
+      "Sand Rush",
       "Sand Rush"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -430,9 +478,11 @@
       "Ground"
     ],
     "abilities": [
-      "Sand Veil",
+      "Rough Skin",
+      "Sand Rush",
       "Sand Rush"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -445,10 +495,11 @@
       "Poison"
     ],
     "abilities": [
+      "Hustle",
       "Poison Point",
-      "Rivalry",
-      "Hustle"
+      "Rivalry"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -461,10 +512,11 @@
       "Poison"
     ],
     "abilities": [
+      "Hustle",
       "Poison Point",
-      "Rivalry",
-      "Hustle"
+      "Rivalry"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -478,10 +530,11 @@
       "Ground"
     ],
     "abilities": [
+      "Sheer Force",
       "Poison Point",
-      "Rivalry",
-      "Sheer Force"
+      "Rivalry"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -494,10 +547,11 @@
       "Poison"
     ],
     "abilities": [
+      "Hustle",
       "Poison Point",
-      "Rivalry",
-      "Hustle"
+      "Rivalry"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -510,10 +564,11 @@
       "Poison"
     ],
     "abilities": [
+      "Hustle",
       "Poison Point",
-      "Rivalry",
-      "Hustle"
+      "Rivalry"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -527,10 +582,11 @@
       "Ground"
     ],
     "abilities": [
+      "Sheer Force",
       "Poison Point",
-      "Rivalry",
-      "Sheer Force"
+      "Rivalry"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -547,7 +603,8 @@
       "Magic Guard",
       "Friend Guard"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": false
   },
@@ -559,11 +616,12 @@
       "Fairy"
     ],
     "abilities": [
-      "Cute Charm",
+      "Unaware",
       "Magic Guard",
       "Unaware"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
   },
@@ -575,9 +633,11 @@
       "Fire"
     ],
     "abilities": [
+      "Drought",
       "Flash Fire",
       "Drought"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -587,12 +647,15 @@
     "name": "Ninetales",
     "slug": "ninetales",
     "types": [
-      "Fire"
+      "Fire",
+      "Fairy"
     ],
     "abilities": [
+      "Drought",
       "Flash Fire",
       "Drought"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -607,10 +670,11 @@
     ],
     "abilities": [
       "Cute Charm",
-      "Competitive",
+      "Friend Guard",
       "Friend Guard"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
   },
@@ -623,11 +687,12 @@
       "Fairy"
     ],
     "abilities": [
-      "Cute Charm",
-      "Competitive",
+      "Huge Power",
+      "Friend Guard",
       "Frisk"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
   },
@@ -641,8 +706,10 @@
     ],
     "abilities": [
       "Inner Focus",
+      "Infiltrator",
       "Infiltrator"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -657,8 +724,10 @@
     ],
     "abilities": [
       "Inner Focus",
+      "Infiltrator",
       "Infiltrator"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -673,8 +742,10 @@
     ],
     "abilities": [
       "Chlorophyll",
+      "Run Away",
       "Run Away"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -689,8 +760,10 @@
     ],
     "abilities": [
       "Chlorophyll",
+      "Stench",
       "Stench"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -704,9 +777,11 @@
       "Poison"
     ],
     "abilities": [
-      "Chlorophyll",
+      "Thick Fat",
+      "Effect Spore",
       "Effect Spore"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -724,6 +799,7 @@
       "Dry Skin",
       "Damp"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -741,6 +817,7 @@
       "Dry Skin",
       "Damp"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -758,6 +835,7 @@
       "Tinted Lens",
       "Run Away"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -771,10 +849,11 @@
       "Poison"
     ],
     "abilities": [
-      "Shield Dust",
+      "Wonder Skin",
       "Tinted Lens",
-      "Wonder Skin"
+      "Shield Dust"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -787,10 +866,11 @@
       "Ground"
     ],
     "abilities": [
-      "Sand Veil",
+      "Sand Force",
       "Arena Trap",
       "Sand Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -803,10 +883,11 @@
       "Ground"
     ],
     "abilities": [
-      "Sand Veil",
+      "Sand Force",
       "Arena Trap",
       "Sand Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -819,10 +900,11 @@
       "Normal"
     ],
     "abilities": [
-      "Pickup",
+      "Unnerve",
       "Technician",
-      "Unnerve"
+      "Pick Up"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -835,10 +917,11 @@
       "Normal"
     ],
     "abilities": [
-      "Limber",
+      "Unnerve",
       "Technician",
-      "Unnerve"
+      "Pick Up"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -851,10 +934,11 @@
       "Water"
     ],
     "abilities": [
-      "Damp",
       "Cloud Nine",
-      "Swift Swim"
+      "Swift Swim",
+      "Damp"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -864,13 +948,15 @@
     "name": "Golduck",
     "slug": "golduck",
     "types": [
-      "Water"
+      "Water",
+      "Psychic"
     ],
     "abilities": [
-      "Damp",
       "Cloud Nine",
-      "Swift Swim"
+      "Swift Swim",
+      "Damp"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -883,10 +969,11 @@
       "Fighting"
     ],
     "abilities": [
-      "Vital Spirit",
+      "Defiant",
       "Anger Point",
-      "Defiant"
+      "Vital Spirit"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -899,10 +986,11 @@
       "Fighting"
     ],
     "abilities": [
-      "Vital Spirit",
+      "Defiant",
       "Anger Point",
-      "Defiant"
+      "Vital Spirit"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -919,6 +1007,7 @@
       "Flash Fire",
       "Justified"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -935,6 +1024,7 @@
       "Flash Fire",
       "Justified"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -948,9 +1038,10 @@
     ],
     "abilities": [
       "Water Absorb",
-      "Damp",
-      "Swift Swim"
+      "Swift Swim",
+      "Damp"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -964,9 +1055,10 @@
     ],
     "abilities": [
       "Water Absorb",
-      "Damp",
-      "Swift Swim"
+      "Swift Swim",
+      "Damp"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -981,9 +1073,10 @@
     ],
     "abilities": [
       "Water Absorb",
-      "Damp",
-      "Swift Swim"
+      "Swift Swim",
+      "Damp"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -996,10 +1089,11 @@
       "Psychic"
     ],
     "abilities": [
-      "Synchronize",
-      "Inner Focus",
-      "Magic Guard"
+      "Synchronise",
+      "Magic Guard",
+      "Inner Focus"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1012,10 +1106,11 @@
       "Psychic"
     ],
     "abilities": [
-      "Synchronize",
-      "Inner Focus",
-      "Magic Guard"
+      "Synchronise",
+      "Magic Guard",
+      "Inner Focus"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1028,10 +1123,11 @@
       "Psychic"
     ],
     "abilities": [
-      "Synchronize",
-      "Inner Focus",
-      "Magic Guard"
+      "Synchronise",
+      "Magic Guard",
+      "Inner Focus"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1044,10 +1140,11 @@
       "Fighting"
     ],
     "abilities": [
-      "Guts",
+      "Steadfast",
       "No Guard",
       "Steadfast"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1060,10 +1157,11 @@
       "Fighting"
     ],
     "abilities": [
-      "Guts",
+      "Steadfast",
       "No Guard",
       "Steadfast"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1080,6 +1178,7 @@
       "No Guard",
       "Steadfast"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -1094,8 +1193,10 @@
     ],
     "abilities": [
       "Chlorophyll",
-      "Gluttony"
+      "Gluttony",
+      "Chlorophyll"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1110,8 +1211,10 @@
     ],
     "abilities": [
       "Chlorophyll",
-      "Gluttony"
+      "Gluttony",
+      "Chlorophyll"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1126,8 +1229,10 @@
     ],
     "abilities": [
       "Chlorophyll",
-      "Gluttony"
+      "Gluttony",
+      "Chlorophyll"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1142,9 +1247,10 @@
     ],
     "abilities": [
       "Clear Body",
-      "Liquid Ooze",
-      "Rain Dish"
+      "Rain Dish",
+      "Liquid Ooze"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1159,9 +1265,10 @@
     ],
     "abilities": [
       "Clear Body",
-      "Liquid Ooze",
-      "Rain Dish"
+      "Rain Dish",
+      "Liquid Ooze"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1179,6 +1286,7 @@
       "Sturdy",
       "Sand Veil"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -1196,6 +1304,7 @@
       "Sturdy",
       "Sand Veil"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -1213,6 +1322,7 @@
       "Sturdy",
       "Sand Veil"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -1225,10 +1335,11 @@
       "Fire"
     ],
     "abilities": [
-      "Run Away",
-      "Flash Fire",
+      "Flame Body",
+      "-",
       "Flame Body"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1238,13 +1349,15 @@
     "name": "Rapidash",
     "slug": "rapidash",
     "types": [
-      "Fire"
+      "Fire",
+      "Fairy"
     ],
     "abilities": [
-      "Run Away",
-      "Flash Fire",
+      "Flame Body",
+      "-",
       "Flame Body"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1258,10 +1371,11 @@
       "Psychic"
     ],
     "abilities": [
-      "Oblivious",
+      "Regenerator",
       "Own Tempo",
       "Regenerator"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1275,10 +1389,11 @@
       "Psychic"
     ],
     "abilities": [
-      "Oblivious",
+      "Regenerator",
       "Own Tempo",
       "Regenerator"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1292,10 +1407,11 @@
       "Steel"
     ],
     "abilities": [
-      "Magnet Pull",
+      "Analytic",
       "Sturdy",
-      "Analytic"
+      "Magnet Pull"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1309,10 +1425,11 @@
       "Steel"
     ],
     "abilities": [
-      "Magnet Pull",
+      "Analytic",
       "Sturdy",
-      "Analytic"
+      "Magnet Pull"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1322,14 +1439,15 @@
     "name": "Farfetchd",
     "slug": "farfetchd",
     "types": [
-      "Normal",
+      "Fighting",
       "Flying"
     ],
     "abilities": [
-      "Keen Eye",
-      "Inner Focus",
-      "Defiant"
+      "Defeatist",
+      "-",
+      "-"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -1343,10 +1461,11 @@
       "Flying"
     ],
     "abilities": [
-      "Run Away",
+      "Tangled Feet",
       "Early Bird",
       "Tangled Feet"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1360,10 +1479,11 @@
       "Flying"
     ],
     "abilities": [
-      "Run Away",
+      "Anger Point",
       "Early Bird",
       "Tangled Feet"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1380,6 +1500,7 @@
       "Hydration",
       "Ice Body"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -1397,6 +1518,7 @@
       "Hydration",
       "Ice Body"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -1409,10 +1531,11 @@
       "Poison"
     ],
     "abilities": [
+      "Poison Touch",
       "Stench",
-      "Sticky Hold",
       "Poison Touch"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -1425,10 +1548,11 @@
       "Poison"
     ],
     "abilities": [
+      "Poison Touch",
       "Stench",
-      "Sticky Hold",
       "Poison Touch"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1438,13 +1562,15 @@
     "name": "Shellder",
     "slug": "shellder",
     "types": [
-      "Water"
+      "Water",
+      "Ice"
     ],
     "abilities": [
       "Shell Armor",
       "Skill Link",
       "Overcoat"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -1462,6 +1588,7 @@
       "Skill Link",
       "Overcoat"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -1475,8 +1602,11 @@
       "Poison"
     ],
     "abilities": [
+      "Levitate",
+      "Cursed Body",
       "Levitate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1490,8 +1620,11 @@
       "Poison"
     ],
     "abilities": [
+      "Levitate",
+      "Cursed Body",
       "Levitate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1505,8 +1638,11 @@
       "Poison"
     ],
     "abilities": [
-      "Cursed Body"
+      "Levitate",
+      "Cursed Body",
+      "Levitate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1520,10 +1656,11 @@
       "Ground"
     ],
     "abilities": [
-      "Rock Head",
+      "Weak Armor",
       "Sturdy",
-      "Weak Armor"
+      "Rock Head"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -1536,10 +1673,11 @@
       "Psychic"
     ],
     "abilities": [
+      "Bad Dreams",
       "Insomnia",
-      "Forewarn",
-      "Inner Focus"
+      "Forewarn"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -1552,10 +1690,11 @@
       "Psychic"
     ],
     "abilities": [
+      "Bad Dreams",
       "Insomnia",
-      "Forewarn",
-      "Inner Focus"
+      "Forewarn"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -1568,10 +1707,11 @@
       "Water"
     ],
     "abilities": [
-      "Hyper Cutter",
+      "Sheer Force",
       "Shell Armor",
       "Sheer Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1584,10 +1724,11 @@
       "Water"
     ],
     "abilities": [
-      "Hyper Cutter",
+      "Sheer Force",
       "Shell Armor",
       "Sheer Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1604,6 +1745,7 @@
       "Static",
       "Aftermath"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -1620,6 +1762,7 @@
       "Static",
       "Aftermath"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -1634,8 +1777,10 @@
     ],
     "abilities": [
       "Chlorophyll",
+      "Harvest",
       "Harvest"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1650,8 +1795,10 @@
     ],
     "abilities": [
       "Chlorophyll",
+      "Harvest",
       "Harvest"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1664,10 +1811,11 @@
       "Ground"
     ],
     "abilities": [
-      "Rock Head",
+      "Battle Armor",
       "Lightning Rod",
-      "Battle Armor"
+      "Rock Head"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1680,10 +1828,11 @@
       "Ground"
     ],
     "abilities": [
-      "Rock Head",
+      "Battle Armor",
       "Lightning Rod",
-      "Battle Armor"
+      "Rock Head"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1696,10 +1845,11 @@
       "Fighting"
     ],
     "abilities": [
-      "Limber",
+      "Unburden",
       "Reckless",
-      "Unburden"
+      "Limber"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1712,10 +1862,11 @@
       "Fighting"
     ],
     "abilities": [
-      "Keen Eye",
       "Iron Fist",
+      "Keen Eye",
       "Inner Focus"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1728,10 +1879,11 @@
       "Normal"
     ],
     "abilities": [
-      "Own Tempo",
-      "Oblivious",
+      "Cloud Nine",
+      "Gluttony",
       "Cloud Nine"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1748,6 +1900,7 @@
       "Neutralizing Gas",
       "Stench"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -1764,6 +1917,7 @@
       "Neutralizing Gas",
       "Stench"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -1781,6 +1935,7 @@
       "Rock Head",
       "Reckless"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -1798,6 +1953,7 @@
       "Rock Head",
       "Reckless"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -1814,6 +1970,7 @@
       "Serene Grace",
       "Healer"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -1826,10 +1983,11 @@
       "Grass"
     ],
     "abilities": [
-      "Chlorophyll",
+      "Regenerator",
       "Leaf Guard",
       "Regenerator"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1846,6 +2004,7 @@
       "Scrappy",
       "Inner Focus"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -1862,6 +2021,7 @@
       "Sniper",
       "Damp"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -1878,6 +2038,7 @@
       "Sniper",
       "Damp"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -1890,10 +2051,11 @@
       "Water"
     ],
     "abilities": [
+      "Lightning Rod",
       "Swift Swim",
-      "Water Veil",
-      "Lightning Rod"
+      "Water Veil"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -1906,10 +2068,11 @@
       "Water"
     ],
     "abilities": [
+      "Lightning Rod",
       "Swift Swim",
-      "Water Veil",
-      "Lightning Rod"
+      "Water Veil"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -1922,10 +2085,11 @@
       "Water"
     ],
     "abilities": [
-      "Illuminate",
+      "Regenerator",
       "Natural Cure",
       "Analytic"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1939,10 +2103,11 @@
       "Psychic"
     ],
     "abilities": [
-      "Illuminate",
+      "Analytic",
       "Natural Cure",
       "Analytic"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -1956,11 +2121,12 @@
       "Fairy"
     ],
     "abilities": [
-      "Soundproof",
+      "Technician",
       "Filter",
       "Technician"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
   },
@@ -1977,6 +2143,7 @@
       "Technician",
       "Steadfast"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -1990,10 +2157,11 @@
       "Psychic"
     ],
     "abilities": [
-      "Oblivious",
-      "Forewarn",
+      "Trace",
+      "Dry Skin",
       "Dry Skin"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -2007,8 +2175,10 @@
     ],
     "abilities": [
       "Static",
+      "Vital Spirit",
       "Vital Spirit"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2022,8 +2192,10 @@
     ],
     "abilities": [
       "Flame Body",
+      "Vital Spirit",
       "Vital Spirit"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2036,10 +2208,11 @@
       "Bug"
     ],
     "abilities": [
-      "Hyper Cutter",
+      "Moxie",
       "Mold Breaker",
       "Moxie"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2053,9 +2226,10 @@
     ],
     "abilities": [
       "Intimidate",
-      "Anger Point",
-      "Sheer Force"
+      "Sheer Force",
+      "Anger Point"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -2069,8 +2243,10 @@
     ],
     "abilities": [
       "Swift Swim",
+      "Rattled",
       "Rattled"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2085,8 +2261,10 @@
     ],
     "abilities": [
       "Intimidate",
+      "Moxie",
       "Moxie"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2104,6 +2282,7 @@
       "Shell Armor",
       "Hydration"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -2116,9 +2295,11 @@
       "Normal"
     ],
     "abilities": [
-      "Limber",
-      "Imposter"
+      "Imposter",
+      "-",
+      "-"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2131,10 +2312,11 @@
       "Normal"
     ],
     "abilities": [
-      "Run Away",
       "Adaptability",
+      "Run Away",
       "Anticipation"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2148,8 +2330,10 @@
     ],
     "abilities": [
       "Water Absorb",
+      "Hydration",
       "Hydration"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2163,8 +2347,10 @@
     ],
     "abilities": [
       "Volt Absorb",
+      "Quick Feet",
       "Quick Feet"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2178,8 +2364,10 @@
     ],
     "abilities": [
       "Flash Fire",
+      "Guts",
       "Guts"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -2196,6 +2384,7 @@
       "Download",
       "Analytic"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -2213,6 +2402,7 @@
       "Shell Armor",
       "Weak Armor"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -2230,6 +2420,7 @@
       "Shell Armor",
       "Weak Armor"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -2247,6 +2438,7 @@
       "Battle Armor",
       "Weak Armor"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -2264,6 +2456,7 @@
       "Battle Armor",
       "Weak Armor"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -2281,6 +2474,7 @@
       "Pressure",
       "Unnerve"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -2297,6 +2491,7 @@
       "Thick Fat",
       "Gluttony"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -2311,8 +2506,10 @@
     ],
     "abilities": [
       "Pressure",
+      "Snow Warning",
       "Snow Cloak"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2329,6 +2526,7 @@
       "Pressure",
       "Static"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -2345,6 +2543,7 @@
       "Pressure",
       "Flame Body"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -2358,8 +2557,10 @@
     ],
     "abilities": [
       "Shed Skin",
+      "Marvel Scale",
       "Marvel Scale"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2373,8 +2574,10 @@
     ],
     "abilities": [
       "Shed Skin",
+      "Marvel Scale",
       "Marvel Scale"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2389,8 +2592,10 @@
     ],
     "abilities": [
       "Inner Focus",
+      "Multiscale",
       "Multiscale"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2406,6 +2611,7 @@
       "Pressure",
       "Unnerve"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -2420,6 +2626,7 @@
     "abilities": [
       "Synchronize"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -2432,9 +2639,11 @@
       "Grass"
     ],
     "abilities": [
+      "Serene Grace",
       "Overgrow",
       "Leaf Guard"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2444,12 +2653,15 @@
     "name": "Bayleef",
     "slug": "bayleef",
     "types": [
-      "Grass"
+      "Grass",
+      "Fairy"
     ],
     "abilities": [
+      "Serene Grace",
       "Overgrow",
       "Leaf Guard"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2459,12 +2671,15 @@
     "name": "Meganium",
     "slug": "meganium",
     "types": [
-      "Grass"
+      "Grass",
+      "Fairy"
     ],
     "abilities": [
+      "Serene Grace",
       "Overgrow",
       "Leaf Guard"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -2477,9 +2692,11 @@
       "Fire"
     ],
     "abilities": [
+      "Flash Fire",
       "Blaze",
       "Flash Fire"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2492,9 +2709,11 @@
       "Fire"
     ],
     "abilities": [
+      "Flash Fire",
       "Blaze",
       "Flash Fire"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2507,9 +2726,11 @@
       "Fire"
     ],
     "abilities": [
+      "Flash Fire",
       "Blaze",
       "Flash Fire"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -2522,9 +2743,11 @@
       "Water"
     ],
     "abilities": [
+      "Sheer Force",
       "Torrent",
       "Sheer Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2537,9 +2760,11 @@
       "Water"
     ],
     "abilities": [
+      "Sheer Force",
       "Torrent",
       "Sheer Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -2552,9 +2777,11 @@
       "Water"
     ],
     "abilities": [
+      "Sheer Force",
       "Torrent",
       "Sheer Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -2567,10 +2794,11 @@
       "Normal"
     ],
     "abilities": [
-      "Run Away",
+      "Quick Feet",
       "Keen Eye",
-      "Frisk"
+      "Run Away"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -2583,10 +2811,11 @@
       "Normal"
     ],
     "abilities": [
-      "Run Away",
-      "Keen Eye",
-      "Frisk"
+      "Quick Feet",
+      "Hustle",
+      "Run Away"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -2600,10 +2829,11 @@
       "Flying"
     ],
     "abilities": [
+      "Tinted Lens",
       "Insomnia",
-      "Keen Eye",
-      "Tinted Lens"
+      "Keen Eye"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2613,14 +2843,15 @@
     "name": "Noctowl",
     "slug": "noctowl",
     "types": [
-      "Normal",
+      "Psychic",
       "Flying"
     ],
     "abilities": [
+      "Tinted Lens",
       "Insomnia",
-      "Keen Eye",
-      "Tinted Lens"
+      "Keen Eye"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -2634,10 +2865,11 @@
       "Flying"
     ],
     "abilities": [
-      "Swarm",
-      "Early Bird",
-      "Rattled"
+      "Rattled",
+      "Iron Fist",
+      "Swarm"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -2651,10 +2883,11 @@
       "Flying"
     ],
     "abilities": [
-      "Swarm",
-      "Early Bird",
-      "Iron Fist"
+      "Rattled",
+      "Iron Fist",
+      "Swarm"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -2668,10 +2901,11 @@
       "Poison"
     ],
     "abilities": [
-      "Swarm",
+      "Sniper",
       "Insomnia",
       "Sniper"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2685,10 +2919,11 @@
       "Poison"
     ],
     "abilities": [
-      "Swarm",
+      "Sniper",
       "Insomnia",
       "Sniper"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -2703,8 +2938,10 @@
     ],
     "abilities": [
       "Inner Focus",
+      "Infiltrator",
       "Infiltrator"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2719,9 +2956,10 @@
     ],
     "abilities": [
       "Volt Absorb",
-      "Illuminate",
-      "Water Absorb"
+      "Water Absorb",
+      "Illuminate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2736,9 +2974,10 @@
     ],
     "abilities": [
       "Volt Absorb",
-      "Illuminate",
-      "Water Absorb"
+      "Water Absorb",
+      "Illuminate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -2752,8 +2991,10 @@
     ],
     "abilities": [
       "Static",
+      "Lightning Rod",
       "Lightning Rod"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2770,7 +3011,8 @@
       "Magic Guard",
       "Friend Guard"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": false
   },
@@ -2784,10 +3026,11 @@
     ],
     "abilities": [
       "Cute Charm",
-      "Competitive",
+      "Friend Guard",
       "Friend Guard"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
   },
@@ -2799,11 +3042,12 @@
       "Fairy"
     ],
     "abilities": [
-      "Hustle",
+      "Super Luck",
       "Serene Grace",
       "Super Luck"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
   },
@@ -2816,11 +3060,12 @@
       "Flying"
     ],
     "abilities": [
-      "Hustle",
+      "Super Luck",
       "Serene Grace",
       "Super Luck"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
   },
@@ -2833,10 +3078,11 @@
       "Flying"
     ],
     "abilities": [
-      "Synchronize",
-      "Early Bird",
+      "Synchronise",
+      "Magic Bounce",
       "Magic Bounce"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2850,10 +3096,11 @@
       "Flying"
     ],
     "abilities": [
-      "Synchronize",
-      "Early Bird",
+      "Synchronise",
+      "Magic Bounce",
       "Magic Bounce"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -2867,8 +3114,10 @@
     ],
     "abilities": [
       "Static",
+      "Overcoat",
       "Plus"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -2882,8 +3131,10 @@
     ],
     "abilities": [
       "Static",
+      "Overcoat",
       "Plus"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -2893,12 +3144,15 @@
     "name": "Ampharos",
     "slug": "ampharos",
     "types": [
-      "Electric"
+      "Electric",
+      "Dragon"
     ],
     "abilities": [
       "Static",
+      "Overcoat",
       "Plus"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -2912,8 +3166,10 @@
     ],
     "abilities": [
       "Chlorophyll",
+      "Cloud Nine",
       "Healer"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2927,11 +3183,12 @@
       "Fairy"
     ],
     "abilities": [
-      "Thick Fat",
       "Huge Power",
+      "Thick Fat",
       "Sap Sipper"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
   },
@@ -2944,11 +3201,12 @@
       "Fairy"
     ],
     "abilities": [
-      "Thick Fat",
       "Huge Power",
+      "Thick Fat",
       "Sap Sipper"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
   },
@@ -2964,6 +3222,7 @@
       "Rock Head",
       "Rattled"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -2977,9 +3236,10 @@
     ],
     "abilities": [
       "Water Absorb",
-      "Damp",
+      "Drizzle",
       "Drizzle"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -2993,10 +3253,11 @@
       "Flying"
     ],
     "abilities": [
-      "Chlorophyll",
+      "Prankster",
       "Leaf Guard",
       "Infiltrator"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -3010,10 +3271,11 @@
       "Flying"
     ],
     "abilities": [
-      "Chlorophyll",
+      "Prankster",
       "Leaf Guard",
       "Infiltrator"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -3027,10 +3289,11 @@
       "Flying"
     ],
     "abilities": [
-      "Chlorophyll",
+      "Prankster",
       "Leaf Guard",
       "Infiltrator"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -3043,10 +3306,11 @@
       "Normal"
     ],
     "abilities": [
-      "Run Away",
-      "Pickup",
-      "Skill Link"
+      "Skill Link",
+      "Technician",
+      "Pick Up"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3061,8 +3325,9 @@
     "abilities": [
       "Chlorophyll",
       "Solar Power",
-      "Early Bird"
+      "Chlorophyll"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -3075,10 +3340,11 @@
       "Grass"
     ],
     "abilities": [
-      "Chlorophyll",
+      "Drought",
       "Solar Power",
-      "Early Bird"
+      "Chlorophyll"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -3096,6 +3362,7 @@
       "Compound Eyes",
       "Frisk"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3109,10 +3376,11 @@
       "Ground"
     ],
     "abilities": [
-      "Damp",
       "Water Absorb",
-      "Unaware"
+      "Unaware",
+      "Damp"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -3126,10 +3394,11 @@
       "Ground"
     ],
     "abilities": [
-      "Damp",
       "Water Absorb",
-      "Unaware"
+      "Unaware",
+      "Damp"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -3142,9 +3411,11 @@
       "Psychic"
     ],
     "abilities": [
-      "Synchronize",
+      "Synchronise",
+      "Magic Bounce",
       "Magic Bounce"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3157,9 +3428,11 @@
       "Dark"
     ],
     "abilities": [
-      "Synchronize",
-      "Inner Focus"
+      "Synchronise",
+      "Poison Touch",
+      "Poison Touch"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3173,10 +3446,11 @@
       "Flying"
     ],
     "abilities": [
-      "Insomnia",
+      "Prankster",
       "Super Luck",
       "Prankster"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3190,10 +3464,11 @@
       "Psychic"
     ],
     "abilities": [
-      "Oblivious",
+      "Regenerator",
       "Own Tempo",
       "Regenerator"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3203,11 +3478,15 @@
     "name": "Misdreavus",
     "slug": "misdreavus",
     "types": [
-      "Ghost"
+      "Ghost",
+      "Fairy"
     ],
     "abilities": [
-      "Levitate"
+      "Infiltrator",
+      "-",
+      "-"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3222,6 +3501,7 @@
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -3235,8 +3515,10 @@
     ],
     "abilities": [
       "Shadow Tag",
+      "Telepathy",
       "Telepathy"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3250,10 +3532,11 @@
       "Psychic"
     ],
     "abilities": [
-      "Inner Focus",
-      "Early Bird",
+      "Sap Sipper",
+      "Rattled",
       "Sap Sipper"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -3267,8 +3550,10 @@
     ],
     "abilities": [
       "Sturdy",
+      "Overcoat",
       "Overcoat"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3283,8 +3568,10 @@
     ],
     "abilities": [
       "Sturdy",
+      "Overcoat",
       "Overcoat"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3301,6 +3588,7 @@
       "Run Away",
       "Rattled"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -3315,9 +3603,10 @@
     ],
     "abilities": [
       "Hyper Cutter",
-      "Sand Veil",
+      "Immunity",
       "Immunity"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3331,10 +3620,11 @@
       "Ground"
     ],
     "abilities": [
-      "Rock Head",
+      "Sheer Force",
       "Sturdy",
-      "Sheer Force"
+      "Rock Head"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -3344,6 +3634,7 @@
     "name": "Snubbull",
     "slug": "snubbull",
     "types": [
+      "Fighting",
       "Fairy"
     ],
     "abilities": [
@@ -3351,6 +3642,7 @@
       "Run Away",
       "Rattled"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3360,6 +3652,7 @@
     "name": "Granbull",
     "slug": "granbull",
     "types": [
+      "Fighting",
       "Fairy"
     ],
     "abilities": [
@@ -3367,6 +3660,7 @@
       "Quick Feet",
       "Rattled"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3380,10 +3674,11 @@
       "Poison"
     ],
     "abilities": [
-      "Poison Point",
+      "Intimidate",
       "Swift Swim",
-      "Intimidate"
+      "Poison Point"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -3401,6 +3696,7 @@
       "Technician",
       "Light Metal"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3415,9 +3711,10 @@
     ],
     "abilities": [
       "Sturdy",
-      "Gluttony",
-      "Contrary"
+      "Contrary",
+      "Gluttony"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3431,10 +3728,11 @@
       "Fighting"
     ],
     "abilities": [
-      "Swarm",
-      "Guts",
-      "Moxie"
+      "Moxie",
+      "Skill Link",
+      "Guts"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3452,6 +3750,7 @@
       "Keen Eye",
       "Pickpocket"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3461,13 +3760,15 @@
     "name": "Teddiursa",
     "slug": "teddiursa",
     "types": [
-      "Normal"
+      "Normal",
+      "Ground"
     ],
     "abilities": [
       "Pickup",
       "Quick Feet",
       "Honey Gather"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3477,13 +3778,15 @@
     "name": "Ursaring",
     "slug": "ursaring",
     "types": [
-      "Normal"
+      "Normal",
+      "Ground"
     ],
     "abilities": [
       "Guts",
       "Quick Feet",
       "Unnerve"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3493,13 +3796,15 @@
     "name": "Slugma",
     "slug": "slugma",
     "types": [
-      "Fire"
+      "Fire",
+      "Rock"
     ],
     "abilities": [
       "Magma Armor",
       "Flame Body",
       "Weak Armor"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -3513,10 +3818,11 @@
       "Rock"
     ],
     "abilities": [
-      "Magma Armor",
+      "Solid Rock",
       "Flame Body",
       "Weak Armor"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -3530,10 +3836,11 @@
       "Ground"
     ],
     "abilities": [
-      "Oblivious",
+      "Thick Fat",
       "Snow Cloak",
-      "Thick Fat"
+      "Oblivious"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3547,10 +3854,11 @@
       "Ground"
     ],
     "abilities": [
-      "Oblivious",
+      "Thick Fat",
       "Snow Cloak",
-      "Thick Fat"
+      "Oblivious"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3564,10 +3872,11 @@
       "Rock"
     ],
     "abilities": [
-      "Hustle",
+      "Regenerator",
       "Natural Cure",
-      "Regenerator"
+      "Hustle"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -3584,6 +3893,7 @@
       "Sniper",
       "Moody"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3596,10 +3906,11 @@
       "Water"
     ],
     "abilities": [
-      "Suction Cups",
+      "Mold Breaker",
       "Sniper",
-      "Moody"
+      "Suction Cups"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -3613,10 +3924,11 @@
       "Flying"
     ],
     "abilities": [
-      "Vital Spirit",
-      "Hustle",
+      "Technician",
+      "Sheer Force",
       "Insomnia"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -3634,6 +3946,7 @@
       "Water Absorb",
       "Water Veil"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3651,6 +3964,7 @@
       "Sturdy",
       "Weak Armor"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3664,10 +3978,11 @@
       "Fire"
     ],
     "abilities": [
-      "Early Bird",
       "Flash Fire",
+      "Intimidate",
       "Unnerve"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3681,10 +3996,11 @@
       "Fire"
     ],
     "abilities": [
-      "Early Bird",
       "Flash Fire",
+      "Intimidate",
       "Unnerve"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3702,6 +4018,7 @@
       "Sniper",
       "Damp"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3717,6 +4034,7 @@
       "Pickup",
       "Sand Veil"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3732,6 +4050,7 @@
       "Sturdy",
       "Sand Veil"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3748,6 +4067,7 @@
       "Download",
       "Analytic"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3760,10 +4080,11 @@
       "Normal"
     ],
     "abilities": [
-      "Intimidate",
+      "Sap Sipper",
       "Frisk",
-      "Sap Sipper"
+      "Intimidate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -3780,6 +4101,7 @@
       "Technician",
       "Moody"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3796,6 +4118,7 @@
       "Steadfast",
       "Vital Spirit"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3812,6 +4135,7 @@
       "Technician",
       "Steadfast"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3825,10 +4149,11 @@
       "Psychic"
     ],
     "abilities": [
-      "Oblivious",
+      "Dry Skin",
       "Forewarn",
-      "Hydration"
+      "Oblivious"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -3842,8 +4167,10 @@
     ],
     "abilities": [
       "Static",
+      "Vital Spirit",
       "Vital Spirit"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3857,8 +4184,10 @@
     ],
     "abilities": [
       "Flame Body",
+      "Vital Spirit",
       "Vital Spirit"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3875,6 +4204,7 @@
       "Scrappy",
       "Sap Sipper"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3891,6 +4221,7 @@
       "Serene Grace",
       "Healer"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3906,6 +4237,7 @@
       "Pressure",
       "Inner Focus"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3921,6 +4253,7 @@
       "Pressure",
       "Inner Focus"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3936,6 +4269,7 @@
       "Pressure",
       "Inner Focus"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -3950,8 +4284,10 @@
     ],
     "abilities": [
       "Guts",
+      "Hustle",
       "Sand Veil"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3965,8 +4301,11 @@
       "Ground"
     ],
     "abilities": [
+      "Shed Skin",
+      "Shell Armor",
       "Shed Skin"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3981,8 +4320,10 @@
     ],
     "abilities": [
       "Sand Stream",
+      "Battle Armor",
       "Unnerve"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -3999,6 +4340,7 @@
       "Pressure",
       "Multiscale"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -4015,6 +4357,7 @@
       "Pressure",
       "Regenerator"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -4030,6 +4373,7 @@
     "abilities": [
       "Natural Cure"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -4042,9 +4386,11 @@
       "Grass"
     ],
     "abilities": [
+      "Unburden",
       "Overgrow",
       "Unburden"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4057,9 +4403,11 @@
       "Grass"
     ],
     "abilities": [
+      "Unburden",
       "Overgrow",
       "Unburden"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4069,12 +4417,15 @@
     "name": "Sceptile",
     "slug": "sceptile",
     "types": [
-      "Grass"
+      "Grass",
+      "Dragon"
     ],
     "abilities": [
+      "Unburden",
       "Overgrow",
       "Unburden"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -4087,9 +4438,11 @@
       "Fire"
     ],
     "abilities": [
+      "Quick Feet",
       "Blaze",
-      "Speed Boost"
+      "Quick Feet"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4103,9 +4456,11 @@
       "Fighting"
     ],
     "abilities": [
+      "Quick Feet",
       "Blaze",
-      "Speed Boost"
+      "Quick Feet"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4119,9 +4474,11 @@
       "Fighting"
     ],
     "abilities": [
+      "Reckless",
       "Blaze",
-      "Speed Boost"
+      "Reckless"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -4134,9 +4491,11 @@
       "Water"
     ],
     "abilities": [
+      "Water Veil",
       "Torrent",
       "Damp"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4150,9 +4509,11 @@
       "Ground"
     ],
     "abilities": [
+      "Water Veil",
       "Torrent",
       "Damp"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4166,9 +4527,11 @@
       "Ground"
     ],
     "abilities": [
+      "Water Veil",
       "Torrent",
       "Damp"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4181,10 +4544,11 @@
       "Dark"
     ],
     "abilities": [
+      "Rattled",
       "Run Away",
-      "Quick Feet",
-      "Rattled"
+      "Quick Feet"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -4198,9 +4562,10 @@
     ],
     "abilities": [
       "Intimidate",
-      "Quick Feet",
-      "Moxie"
+      "Moxie",
+      "Quick Feet"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -4217,6 +4582,7 @@
       "Gluttony",
       "Quick Feet"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -4233,6 +4599,7 @@
       "Gluttony",
       "Quick Feet"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -4246,8 +4613,10 @@
     ],
     "abilities": [
       "Shield Dust",
+      "Run Away",
       "Run Away"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4260,8 +4629,11 @@
       "Bug"
     ],
     "abilities": [
+      "Shell Armor",
+      "Shed Skin",
       "Shed Skin"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4275,9 +4647,11 @@
       "Flying"
     ],
     "abilities": [
+      "Rivalry",
       "Swarm",
       "Rivalry"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -4290,8 +4664,11 @@
       "Bug"
     ],
     "abilities": [
+      "Shell Armor",
+      "Shed Skin",
       "Shed Skin"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4305,9 +4682,11 @@
       "Poison"
     ],
     "abilities": [
+      "Compound Eyes",
       "Shield Dust",
       "Compound Eyes"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -4325,6 +4704,7 @@
       "Rain Dish",
       "Own Tempo"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -4342,6 +4722,7 @@
       "Rain Dish",
       "Own Tempo"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -4359,6 +4740,7 @@
       "Rain Dish",
       "Own Tempo"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -4372,9 +4754,10 @@
     ],
     "abilities": [
       "Chlorophyll",
-      "Early Bird",
-      "Pickpocket"
+      "Rattled",
+      "Early Bird"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4389,9 +4772,10 @@
     ],
     "abilities": [
       "Chlorophyll",
-      "Early Bird",
-      "Pickpocket"
+      "Rattled",
+      "Early Bird"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4406,9 +4790,10 @@
     ],
     "abilities": [
       "Chlorophyll",
-      "Wind Rider",
-      "Pickpocket"
+      "Rattled",
+      "Early Bird"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4422,9 +4807,11 @@
       "Flying"
     ],
     "abilities": [
-      "Guts",
+      "Early Bird",
+      "Scrappy",
       "Scrappy"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4439,8 +4826,10 @@
     ],
     "abilities": [
       "Guts",
+      "Scrappy",
       "Scrappy"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -4454,10 +4843,11 @@
       "Flying"
     ],
     "abilities": [
-      "Keen Eye",
       "Hydration",
-      "Rain Dish"
+      "Rain Dish",
+      "Keen Eye"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4471,10 +4861,11 @@
       "Flying"
     ],
     "abilities": [
-      "Keen Eye",
       "Drizzle",
-      "Rain Dish"
+      "Rain Dish",
+      "Keen Eye"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -4492,7 +4883,8 @@
       "Trace",
       "Telepathy"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": false
   },
@@ -4509,7 +4901,8 @@
       "Trace",
       "Telepathy"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": false
   },
@@ -4526,7 +4919,8 @@
       "Trace",
       "Telepathy"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": false
   },
@@ -4540,8 +4934,10 @@
     ],
     "abilities": [
       "Swift Swim",
+      "Rain Dish",
       "Rain Dish"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -4552,12 +4948,13 @@
     "slug": "masquerain",
     "types": [
       "Bug",
-      "Flying"
+      "Water"
     ],
     "abilities": [
       "Intimidate",
       "Unnerve"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -4574,6 +4971,7 @@
       "Poison Heal",
       "Quick Feet"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -4587,10 +4985,11 @@
       "Fighting"
     ],
     "abilities": [
-      "Effect Spore",
+      "Technician",
       "Poison Heal",
       "Technician"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4603,8 +5002,11 @@
       "Normal"
     ],
     "abilities": [
+      "Truant",
+      "Slow Start",
       "Truant"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4617,8 +5019,11 @@
       "Normal"
     ],
     "abilities": [
+      "Vital Spirit",
+      "Sheer Force",
       "Vital Spirit"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4631,8 +5036,11 @@
       "Normal"
     ],
     "abilities": [
+      "Truant",
+      "Slow Start",
       "Truant"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4647,8 +5055,10 @@
     ],
     "abilities": [
       "Compound Eyes",
+      "Run Away",
       "Run Away"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4663,8 +5073,10 @@
     ],
     "abilities": [
       "Speed Boost",
+      "Infiltrator",
       "Infiltrator"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4680,6 +5092,7 @@
     "abilities": [
       "Wonder Guard"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -4693,8 +5106,10 @@
     ],
     "abilities": [
       "Soundproof",
+      "Scrappy",
       "Rattled"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4708,8 +5123,10 @@
     ],
     "abilities": [
       "Soundproof",
-      "Scrappy"
+      "Scrappy",
+      "Rattled"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4723,8 +5140,10 @@
     ],
     "abilities": [
       "Soundproof",
-      "Scrappy"
+      "Scrappy",
+      "Rattled"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -4741,6 +5160,7 @@
       "Guts",
       "Sheer Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -4757,6 +5177,7 @@
       "Guts",
       "Sheer Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -4770,11 +5191,12 @@
       "Fairy"
     ],
     "abilities": [
-      "Thick Fat",
       "Huge Power",
+      "Thick Fat",
       "Sap Sipper"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
   },
@@ -4787,9 +5209,10 @@
     ],
     "abilities": [
       "Sturdy",
-      "Magnet Pull",
-      "Sand Force"
+      "Sand Force",
+      "Magnet Pull"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -4802,10 +5225,11 @@
       "Normal"
     ],
     "abilities": [
-      "Cute Charm",
+      "Wonder Skin",
       "Normalize",
       "Wonder Skin"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -4818,10 +5242,11 @@
       "Normal"
     ],
     "abilities": [
-      "Cute Charm",
+      "Wonder Skin",
       "Normalize",
       "Wonder Skin"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -4835,10 +5260,11 @@
       "Ghost"
     ],
     "abilities": [
-      "Keen Eye",
+      "Prankster",
       "Stall",
-      "Prankster"
+      "Keen Eye"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -4852,11 +5278,12 @@
       "Fairy"
     ],
     "abilities": [
-      "Hyper Cutter",
+      "Huge Power",
       "Intimidate",
       "Sheer Force"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
   },
@@ -4869,10 +5296,11 @@
       "Rock"
     ],
     "abilities": [
-      "Sturdy",
+      "Filter",
       "Rock Head",
-      "Heavy Metal"
+      "Sturdy"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4886,10 +5314,11 @@
       "Rock"
     ],
     "abilities": [
-      "Sturdy",
+      "Filter",
       "Rock Head",
-      "Heavy Metal"
+      "Sturdy"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4903,10 +5332,11 @@
       "Rock"
     ],
     "abilities": [
-      "Sturdy",
+      "Filter",
       "Rock Head",
-      "Heavy Metal"
+      "Sturdy"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -4923,6 +5353,7 @@
       "Pure Power",
       "Telepathy"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -4939,6 +5370,7 @@
       "Pure Power",
       "Telepathy"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -4951,10 +5383,11 @@
       "Electric"
     ],
     "abilities": [
+      "Intimidate",
       "Static",
-      "Lightning Rod",
-      "Minus"
+      "Lightningrod"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4967,10 +5400,11 @@
       "Electric"
     ],
     "abilities": [
+      "Intimidate",
       "Static",
-      "Lightning Rod",
-      "Minus"
+      "Lightningrod"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -4984,8 +5418,10 @@
     ],
     "abilities": [
       "Plus",
+      "Lightning Rod",
       "Lightning Rod"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -4999,8 +5435,10 @@
     ],
     "abilities": [
       "Minus",
+      "Volt Absorb",
       "Volt Absorb"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -5010,13 +5448,15 @@
     "name": "Volbeat",
     "slug": "volbeat",
     "types": [
-      "Bug"
+      "Bug",
+      "Electric"
     ],
     "abilities": [
-      "Illuminate",
-      "Swarm",
-      "Prankster"
+      "Prankster",
+      "Tinted Lens",
+      "Illuminate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -5026,13 +5466,15 @@
     "name": "Illumise",
     "slug": "illumise",
     "types": [
-      "Bug"
+      "Bug",
+      "Fairy"
     ],
     "abilities": [
-      "Oblivious",
+      "Prankster",
       "Tinted Lens",
-      "Prankster"
+      "Oblivious"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -5050,6 +5492,7 @@
       "Poison Point",
       "Leaf Guard"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -5066,6 +5509,7 @@
       "Sticky Hold",
       "Gluttony"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -5082,6 +5526,7 @@
       "Sticky Hold",
       "Gluttony"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -5096,8 +5541,10 @@
     ],
     "abilities": [
       "Rough Skin",
+      "Speed Boost",
       "Speed Boost"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5112,8 +5559,10 @@
     ],
     "abilities": [
       "Rough Skin",
+      "Speed Boost",
       "Speed Boost"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5127,9 +5576,10 @@
     ],
     "abilities": [
       "Water Veil",
-      "Oblivious",
+      "Pressure",
       "Pressure"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5143,9 +5593,10 @@
     ],
     "abilities": [
       "Water Veil",
-      "Oblivious",
+      "Pressure",
       "Pressure"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -5163,6 +5614,7 @@
       "Simple",
       "Own Tempo"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -5176,10 +5628,11 @@
       "Ground"
     ],
     "abilities": [
-      "Magma Armor",
       "Solid Rock",
+      "Simple",
       "Anger Point"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -5192,10 +5645,11 @@
       "Fire"
     ],
     "abilities": [
-      "White Smoke",
       "Drought",
-      "Shell Armor"
+      "Shell Armor",
+      "White Smoke"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5212,6 +5666,7 @@
       "Own Tempo",
       "Gluttony"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -5228,6 +5683,7 @@
       "Own Tempo",
       "Gluttony"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -5240,10 +5696,11 @@
       "Normal"
     ],
     "abilities": [
-      "Own Tempo",
+      "Contrary",
       "Tangled Feet",
       "Contrary"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -5253,13 +5710,15 @@
     "name": "Trapinch",
     "slug": "trapinch",
     "types": [
+      "Bug",
       "Ground"
     ],
     "abilities": [
       "Hyper Cutter",
-      "Arena Trap",
-      "Sheer Force"
+      "Sheer Force",
+      "Arena Trap"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -5269,12 +5728,13 @@
     "name": "Vibrava",
     "slug": "vibrava",
     "types": [
-      "Ground",
+      "Bug",
       "Dragon"
     ],
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -5284,12 +5744,13 @@
     "name": "Flygon",
     "slug": "flygon",
     "types": [
-      "Ground",
+      "Bug",
       "Dragon"
     ],
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -5299,12 +5760,15 @@
     "name": "Cacnea",
     "slug": "cacnea",
     "types": [
-      "Grass"
+      "Grass",
+      "Dark"
     ],
     "abilities": [
-      "Sand Veil",
+      "Unnerve",
+      "Water Absorb",
       "Water Absorb"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5318,9 +5782,11 @@
       "Dark"
     ],
     "abilities": [
-      "Sand Veil",
+      "Unnerve",
+      "Water Absorb",
       "Water Absorb"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5330,13 +5796,15 @@
     "name": "Swablu",
     "slug": "swablu",
     "types": [
-      "Normal",
+      "Fairy",
       "Flying"
     ],
     "abilities": [
       "Natural Cure",
+      "Cloud Nine",
       "Cloud Nine"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -5347,12 +5815,14 @@
     "slug": "altaria",
     "types": [
       "Dragon",
-      "Flying"
+      "Fairy"
     ],
     "abilities": [
       "Natural Cure",
+      "Cloud Nine",
       "Cloud Nine"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -5366,8 +5836,10 @@
     ],
     "abilities": [
       "Immunity",
+      "Toxic Boost",
       "Toxic Boost"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -5381,8 +5853,10 @@
     ],
     "abilities": [
       "Shed Skin",
+      "Infiltrator",
       "Infiltrator"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -5398,6 +5872,7 @@
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -5413,6 +5888,7 @@
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -5426,10 +5902,11 @@
       "Ground"
     ],
     "abilities": [
-      "Oblivious",
+      "Simple",
       "Anticipation",
       "Hydration"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5443,10 +5920,11 @@
       "Ground"
     ],
     "abilities": [
-      "Oblivious",
+      "Simple",
       "Anticipation",
       "Hydration"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -5459,10 +5937,11 @@
       "Water"
     ],
     "abilities": [
+      "Adaptability",
       "Hyper Cutter",
-      "Shell Armor",
       "Adaptability"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5476,10 +5955,11 @@
       "Dark"
     ],
     "abilities": [
+      "Adaptability",
       "Hyper Cutter",
-      "Shell Armor",
       "Adaptability"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5495,6 +5975,7 @@
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -5510,6 +5991,7 @@
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -5524,8 +6006,10 @@
     ],
     "abilities": [
       "Suction Cups",
+      "Storm Drain",
       "Storm Drain"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5540,8 +6024,10 @@
     ],
     "abilities": [
       "Suction Cups",
+      "Storm Drain",
       "Storm Drain"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5556,8 +6042,10 @@
     ],
     "abilities": [
       "Battle Armor",
+      "Swift Swim",
       "Swift Swim"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5572,8 +6060,10 @@
     ],
     "abilities": [
       "Battle Armor",
+      "Swift Swim",
       "Swift Swim"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5590,6 +6080,7 @@
       "Oblivious",
       "Adaptability"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -5606,6 +6097,7 @@
       "Competitive",
       "Cute Charm"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -5620,6 +6112,7 @@
     "abilities": [
       "Forecast"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -5633,8 +6126,10 @@
     ],
     "abilities": [
       "Color Change",
-      "Protean"
+      "Adaptability",
+      "Adaptability"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -5647,10 +6142,11 @@
       "Ghost"
     ],
     "abilities": [
-      "Insomnia",
+      "Cursed Body",
       "Frisk",
       "Cursed Body"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5660,13 +6156,15 @@
     "name": "Banette",
     "slug": "banette",
     "types": [
-      "Ghost"
+      "Ghost",
+      "Normal"
     ],
     "abilities": [
-      "Insomnia",
+      "Cursed Body",
       "Frisk",
       "Cursed Body"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -5682,6 +6180,7 @@
       "Levitate",
       "Frisk"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -5697,6 +6196,7 @@
       "Pressure",
       "Frisk"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -5714,6 +6214,7 @@
       "Solar Power",
       "Harvest"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -5728,6 +6229,7 @@
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -5740,10 +6242,11 @@
       "Dark"
     ],
     "abilities": [
-      "Pressure",
+      "Justified",
       "Super Luck",
-      "Justified"
+      "Pressure"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -5757,8 +6260,10 @@
     ],
     "abilities": [
       "Shadow Tag",
+      "Telepathy",
       "Telepathy"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5775,6 +6280,7 @@
       "Ice Body",
       "Moody"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -5784,13 +6290,15 @@
     "name": "Glalie",
     "slug": "glalie",
     "types": [
-      "Ice"
+      "Ice",
+      "Rock"
     ],
     "abilities": [
-      "Inner Focus",
-      "Ice Body",
-      "Moody"
+      "Levitate",
+      "-",
+      "-"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -5808,6 +6316,7 @@
       "Ice Body",
       "Oblivious"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -5825,6 +6334,7 @@
       "Ice Body",
       "Oblivious"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -5842,6 +6352,7 @@
       "Ice Body",
       "Oblivious"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -5857,6 +6368,7 @@
       "Shell Armor",
       "Rattled"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -5872,6 +6384,7 @@
       "Swift Swim",
       "Water Veil"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -5887,6 +6400,7 @@
       "Swift Swim",
       "Hydration"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -5900,10 +6414,11 @@
       "Rock"
     ],
     "abilities": [
-      "Swift Swim",
+      "Sturdy",
       "Rock Head",
       "Sturdy"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5913,12 +6428,15 @@
     "name": "Luvdisc",
     "slug": "luvdisc",
     "types": [
-      "Water"
+      "Water",
+      "Fairy"
     ],
     "abilities": [
       "Swift Swim",
+      "Hydration",
       "Hydration"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -5932,8 +6450,10 @@
     ],
     "abilities": [
       "Rock Head",
+      "Sheer Force",
       "Sheer Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5947,8 +6467,10 @@
     ],
     "abilities": [
       "Rock Head",
+      "Overcoat",
       "Overcoat"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5963,8 +6485,10 @@
     ],
     "abilities": [
       "Intimidate",
+      "Moxie",
       "Moxie"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5979,8 +6503,10 @@
     ],
     "abilities": [
       "Clear Body",
-      "Light Metal"
+      "Rock Head",
+      "Heavy Metal"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -5995,8 +6521,10 @@
     ],
     "abilities": [
       "Clear Body",
-      "Light Metal"
+      "Iron Fist",
+      "Heavy Metal"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6011,8 +6539,10 @@
     ],
     "abilities": [
       "Clear Body",
-      "Light Metal"
+      "Iron Fist",
+      "Heavy Metal"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6025,9 +6555,11 @@
       "Rock"
     ],
     "abilities": [
-      "Clear Body",
-      "Sturdy"
+      "Solid Rock",
+      "Sturdy",
+      "Clear Body"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6040,9 +6572,11 @@
       "Ice"
     ],
     "abilities": [
-      "Clear Body",
-      "Ice Body"
+      "Filter",
+      "Ice Body",
+      "Clear Body"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6055,9 +6589,11 @@
       "Steel"
     ],
     "abilities": [
+      "Heatproof",
       "Clear Body",
       "Light Metal"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6073,6 +6609,7 @@
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -6088,6 +6625,7 @@
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -6102,6 +6640,7 @@
     "abilities": [
       "Drizzle"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -6116,6 +6655,7 @@
     "abilities": [
       "Drought"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -6131,6 +6671,7 @@
     "abilities": [
       "Air Lock"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -6146,6 +6687,7 @@
     "abilities": [
       "Serene Grace"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -6157,12 +6699,11 @@
     "types": [
       "Psychic"
     ],
-    "abilities": [
-      "Pressure"
-    ],
+    "abilities": [],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": true,
-    "hasStatChanges": true,
-    "hasAbilityChanges": true
+    "hasStatChanges": false,
+    "hasAbilityChanges": false
   },
   {
     "dex": 387,
@@ -6172,9 +6713,11 @@
       "Grass"
     ],
     "abilities": [
+      "Shell Armor",
       "Overgrow",
       "Shell Armor"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6187,9 +6730,11 @@
       "Grass"
     ],
     "abilities": [
+      "Rock Head",
       "Overgrow",
       "Shell Armor"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6203,9 +6748,11 @@
       "Ground"
     ],
     "abilities": [
+      "Rock Head",
       "Overgrow",
       "Shell Armor"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -6218,9 +6765,11 @@
       "Fire"
     ],
     "abilities": [
+      "Iron Fist",
       "Blaze",
       "Iron Fist"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6234,9 +6783,11 @@
       "Fighting"
     ],
     "abilities": [
+      "Iron Fist",
       "Blaze",
       "Iron Fist"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6250,9 +6801,11 @@
       "Fighting"
     ],
     "abilities": [
+      "Iron Fist",
       "Blaze",
       "Iron Fist"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -6265,9 +6818,11 @@
       "Water"
     ],
     "abilities": [
+      "Defiant",
       "Torrent",
-      "Competitive"
+      "Defiant"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6280,9 +6835,11 @@
       "Water"
     ],
     "abilities": [
+      "Defiant",
       "Torrent",
-      "Competitive"
+      "Defiant"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6296,9 +6853,11 @@
       "Steel"
     ],
     "abilities": [
+      "Defiant",
       "Torrent",
-      "Competitive"
+      "Defiant"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -6312,9 +6871,11 @@
       "Flying"
     ],
     "abilities": [
+      "Reckless",
       "Keen Eye",
       "Reckless"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6328,9 +6889,11 @@
       "Flying"
     ],
     "abilities": [
+      "Reckless",
       "Intimidate",
       "Reckless"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6344,9 +6907,11 @@
       "Flying"
     ],
     "abilities": [
+      "Reckless",
       "Intimidate",
       "Reckless"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6363,6 +6928,7 @@
       "Unaware",
       "Moody"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -6380,6 +6946,7 @@
       "Unaware",
       "Moody"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -6393,8 +6960,10 @@
     ],
     "abilities": [
       "Shed Skin",
-      "Run Away"
+      "Run Away",
+      "Swarm"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -6407,9 +6976,11 @@
       "Bug"
     ],
     "abilities": [
-      "Swarm",
-      "Technician"
+      "Technician",
+      "Soundproof",
+      "Swarm"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -6426,6 +6997,7 @@
       "Intimidate",
       "Guts"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -6442,6 +7014,7 @@
       "Intimidate",
       "Guts"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -6451,13 +7024,15 @@
     "name": "Luxray",
     "slug": "luxray",
     "types": [
-      "Electric"
+      "Electric",
+      "Dark"
     ],
     "abilities": [
-      "Rivalry",
+      "Guts",
       "Intimidate",
       "Guts"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6475,6 +7050,7 @@
       "Poison Point",
       "Leaf Guard"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -6492,6 +7068,7 @@
       "Poison Point",
       "Technician"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -6505,8 +7082,10 @@
     ],
     "abilities": [
       "Mold Breaker",
+      "Sheer Force",
       "Sheer Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6520,8 +7099,10 @@
     ],
     "abilities": [
       "Mold Breaker",
+      "Sheer Force",
       "Sheer Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6536,8 +7117,10 @@
     ],
     "abilities": [
       "Sturdy",
+      "Soundproof",
       "Soundproof"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -6552,8 +7135,10 @@
     ],
     "abilities": [
       "Sturdy",
+      "Soundproof",
       "Soundproof"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -6567,8 +7152,10 @@
     ],
     "abilities": [
       "Shed Skin",
+      "Overcoat",
       "Overcoat"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -6581,13 +7168,11 @@
       "Bug",
       "Grass"
     ],
-    "abilities": [
-      "Anticipation",
-      "Overcoat"
-    ],
+    "abilities": [],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
-    "hasStatChanges": true,
-    "hasAbilityChanges": true
+    "hasStatChanges": false,
+    "hasAbilityChanges": false
   },
   {
     "dex": 414,
@@ -6599,8 +7184,10 @@
     ],
     "abilities": [
       "Swarm",
+      "Tinted Lens",
       "Tinted Lens"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -6615,8 +7202,10 @@
     ],
     "abilities": [
       "Honey Gather",
+      "Hustle",
       "Hustle"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6630,9 +7219,11 @@
       "Flying"
     ],
     "abilities": [
+      "Intimidate",
       "Pressure",
       "Unnerve"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -6645,10 +7236,11 @@
       "Electric"
     ],
     "abilities": [
-      "Run Away",
+      "Volt Absorb",
       "Pickup",
-      "Volt Absorb"
+      "Run Away"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -6662,8 +7254,10 @@
     ],
     "abilities": [
       "Swift Swim",
+      "Water Veil",
       "Water Veil"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6677,8 +7271,10 @@
     ],
     "abilities": [
       "Swift Swim",
+      "Water Veil",
       "Water Veil"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6693,6 +7289,7 @@
     "abilities": [
       "Chlorophyll"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -6707,6 +7304,7 @@
     "abilities": [
       "Flower Gift"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -6723,6 +7321,7 @@
       "Storm Drain",
       "Sand Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -6740,6 +7339,7 @@
       "Storm Drain",
       "Sand Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -6752,10 +7352,11 @@
       "Normal"
     ],
     "abilities": [
+      "Skill Link",
       "Technician",
-      "Pickup",
-      "Skill Link"
+      "Pick Up"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -6769,10 +7370,11 @@
       "Flying"
     ],
     "abilities": [
-      "Aftermath",
+      "Flare Boost",
       "Unburden",
-      "Flare Boost"
+      "Aftermath"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6786,10 +7388,11 @@
       "Flying"
     ],
     "abilities": [
-      "Aftermath",
+      "Flare Boost",
       "Unburden",
-      "Flare Boost"
+      "Aftermath"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6803,9 +7406,10 @@
     ],
     "abilities": [
       "Run Away",
-      "Klutz",
-      "Limber"
+      "Limber",
+      "Klutz"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6815,13 +7419,15 @@
     "name": "Lopunny",
     "slug": "lopunny",
     "types": [
-      "Normal"
+      "Normal",
+      "Fighting"
     ],
     "abilities": [
-      "Cute Charm",
-      "Klutz",
+      "Scrappy",
+      "Scrappy",
       "Limber"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -6831,11 +7437,15 @@
     "name": "Mismagius",
     "slug": "mismagius",
     "types": [
-      "Ghost"
+      "Ghost",
+      "Fairy"
     ],
     "abilities": [
-      "Levitate"
+      "Infiltrator",
+      "-",
+      "-"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -6849,10 +7459,11 @@
       "Flying"
     ],
     "abilities": [
-      "Insomnia",
+      "Moxie",
       "Super Luck",
       "Moxie"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -6869,6 +7480,7 @@
       "Own Tempo",
       "Keen Eye"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -6882,9 +7494,10 @@
     ],
     "abilities": [
       "Thick Fat",
-      "Own Tempo",
+      "Defiant",
       "Defiant"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -6899,6 +7512,7 @@
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -6916,6 +7530,7 @@
       "Aftermath",
       "Keen Eye"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -6933,6 +7548,7 @@
       "Aftermath",
       "Keen Eye"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -6950,6 +7566,7 @@
       "Heatproof",
       "Heavy Metal"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -6967,6 +7584,7 @@
       "Heatproof",
       "Heavy Metal"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -6983,6 +7601,7 @@
       "Rock Head",
       "Rattled"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -6996,11 +7615,12 @@
       "Fairy"
     ],
     "abilities": [
-      "Soundproof",
+      "Technician",
       "Filter",
-      "Technician"
+      "Soundproof"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
   },
@@ -7016,6 +7636,7 @@
       "Serene Grace",
       "Friend Guard"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7029,10 +7650,11 @@
       "Flying"
     ],
     "abilities": [
-      "Keen Eye",
+      "Soundproof",
       "Tangled Feet",
       "Big Pecks"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -7047,8 +7669,10 @@
     ],
     "abilities": [
       "Pressure",
+      "Infiltrator",
       "Infiltrator"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7063,8 +7687,10 @@
     ],
     "abilities": [
       "Sand Veil",
+      "Rough Skin",
       "Rough Skin"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7079,8 +7705,10 @@
     ],
     "abilities": [
       "Sand Veil",
+      "Rough Skin",
       "Rough Skin"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7095,8 +7723,10 @@
     ],
     "abilities": [
       "Sand Veil",
+      "Rough Skin",
       "Rough Skin"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7113,6 +7743,7 @@
       "Thick Fat",
       "Gluttony"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7125,10 +7756,11 @@
       "Fighting"
     ],
     "abilities": [
+      "Prankster",
       "Steadfast",
-      "Inner Focus",
-      "Prankster"
+      "Inner Focus"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7142,10 +7774,11 @@
       "Steel"
     ],
     "abilities": [
+      "Justified",
       "Steadfast",
-      "Inner Focus",
-      "Justified"
+      "Inner Focus"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7159,8 +7792,10 @@
     ],
     "abilities": [
       "Sand Stream",
+      "Sand Force",
       "Sand Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7174,8 +7809,10 @@
     ],
     "abilities": [
       "Sand Stream",
+      "Sand Force",
       "Sand Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7193,6 +7830,7 @@
       "Sniper",
       "Keen Eye"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7210,6 +7848,7 @@
       "Sniper",
       "Keen Eye"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7223,10 +7862,11 @@
       "Fighting"
     ],
     "abilities": [
-      "Anticipation",
+      "Poison Touch",
       "Dry Skin",
       "Poison Touch"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7240,10 +7880,11 @@
       "Fighting"
     ],
     "abilities": [
-      "Anticipation",
+      "Poison Touch",
       "Dry Skin",
       "Poison Touch"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7258,6 +7899,7 @@
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -7274,6 +7916,7 @@
       "Storm Drain",
       "Water Veil"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -7290,6 +7933,7 @@
       "Storm Drain",
       "Water Veil"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -7307,6 +7951,7 @@
       "Water Absorb",
       "Water Veil"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7321,8 +7966,10 @@
     ],
     "abilities": [
       "Snow Warning",
+      "Soundproof",
       "Soundproof"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7337,8 +7984,10 @@
     ],
     "abilities": [
       "Snow Warning",
+      "Soundproof",
       "Soundproof"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7355,6 +8004,7 @@
       "Pressure",
       "Pickpocket"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7368,10 +8018,11 @@
       "Steel"
     ],
     "abilities": [
-      "Magnet Pull",
+      "Analytic",
       "Sturdy",
-      "Analytic"
+      "Magnet Pull"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7384,10 +8035,11 @@
       "Normal"
     ],
     "abilities": [
-      "Own Tempo",
-      "Oblivious",
+      "Cloud Nine",
+      "Gluttony",
       "Cloud Nine"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7405,6 +8057,7 @@
       "Solid Rock",
       "Reckless"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7417,10 +8070,11 @@
       "Grass"
     ],
     "abilities": [
-      "Chlorophyll",
+      "Regenerator",
       "Leaf Guard",
       "Regenerator"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7430,12 +8084,15 @@
     "name": "Electivire",
     "slug": "electivire",
     "types": [
-      "Electric"
+      "Electric",
+      "Fighting"
     ],
     "abilities": [
       "Motor Drive",
+      "Vital Spirit",
       "Vital Spirit"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7449,8 +8106,10 @@
     ],
     "abilities": [
       "Flame Body",
+      "Vital Spirit",
       "Vital Spirit"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -7464,11 +8123,12 @@
       "Flying"
     ],
     "abilities": [
-      "Hustle",
+      "Super Luck",
       "Serene Grace",
       "Super Luck"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
   },
@@ -7485,6 +8145,7 @@
       "Tinted Lens",
       "Frisk"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7497,9 +8158,11 @@
       "Grass"
     ],
     "abilities": [
-      "Leaf Guard",
+      "Super Luck",
+      "Chlorophyll",
       "Chlorophyll"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7513,8 +8176,10 @@
     ],
     "abilities": [
       "Snow Cloak",
-      "Ice Body"
+      "Serene Grace",
+      "Serene Grace"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -7529,12 +8194,13 @@
     ],
     "abilities": [
       "Hyper Cutter",
-      "Sand Veil",
+      "Poison Heal",
       "Poison Heal"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
-    "hasAbilityChanges": false
+    "hasAbilityChanges": true
   },
   {
     "dex": 473,
@@ -7545,10 +8211,11 @@
       "Ground"
     ],
     "abilities": [
-      "Oblivious",
+      "Thick Fat",
       "Snow Cloak",
-      "Thick Fat"
+      "Oblivious"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7565,6 +8232,7 @@
       "Download",
       "Analytic"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7578,10 +8246,11 @@
       "Fighting"
     ],
     "abilities": [
-      "Steadfast",
-      "Sharpness",
+      "Justified",
+      "Hyper Cutter",
       "Justified"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -7592,13 +8261,14 @@
     "slug": "probopass",
     "types": [
       "Rock",
-      "Steel"
+      "Electric"
     ],
     "abilities": [
       "Sturdy",
-      "Magnet Pull",
-      "Sand Force"
+      "Clear Body",
+      "Magnet Pull"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -7611,9 +8281,11 @@
       "Ghost"
     ],
     "abilities": [
-      "Pressure",
-      "Frisk"
+      "Iron Fist",
+      "Cursed Body",
+      "Pressure"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7628,8 +8300,10 @@
     ],
     "abilities": [
       "Snow Cloak",
+      "Cursed Body",
       "Cursed Body"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -7645,6 +8319,7 @@
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7654,11 +8329,13 @@
     "name": "Uxie",
     "slug": "uxie",
     "types": [
-      "Psychic"
+      "Psychic",
+      "Fairy"
     ],
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7668,11 +8345,13 @@
     "name": "Mesprit",
     "slug": "mesprit",
     "types": [
-      "Psychic"
+      "Psychic",
+      "Fairy"
     ],
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7682,11 +8361,13 @@
     "name": "Azelf",
     "slug": "azelf",
     "types": [
-      "Psychic"
+      "Psychic",
+      "Fairy"
     ],
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7703,6 +8384,7 @@
       "Pressure",
       "Telepathy"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7719,6 +8401,7 @@
       "Pressure",
       "Telepathy"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7735,6 +8418,7 @@
       "Flash Fire",
       "Flame Body"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7747,8 +8431,11 @@
       "Normal"
     ],
     "abilities": [
+      "Slow Start",
+      "Defeatist",
       "Slow Start"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7761,13 +8448,11 @@
       "Ghost",
       "Dragon"
     ],
-    "abilities": [
-      "Pressure",
-      "Telepathy"
-    ],
+    "abilities": [],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": true,
-    "hasStatChanges": true,
-    "hasAbilityChanges": true
+    "hasStatChanges": false,
+    "hasAbilityChanges": false
   },
   {
     "dex": 488,
@@ -7779,6 +8464,7 @@
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7793,6 +8479,7 @@
     "abilities": [
       "Hydration"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7807,6 +8494,7 @@
     "abilities": [
       "Hydration"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7821,6 +8509,7 @@
     "abilities": [
       "Bad Dreams"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7832,12 +8521,11 @@
     "types": [
       "Grass"
     ],
-    "abilities": [
-      "Natural Cure"
-    ],
+    "abilities": [],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": true,
-    "hasStatChanges": true,
-    "hasAbilityChanges": true
+    "hasStatChanges": false,
+    "hasAbilityChanges": false
   },
   {
     "dex": 493,
@@ -7849,6 +8537,7 @@
     "abilities": [
       "Multitype"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7864,6 +8553,7 @@
     "abilities": [
       "Victory Star"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -7876,9 +8566,11 @@
       "Grass"
     ],
     "abilities": [
+      "Contrary",
       "Overgrow",
       "Contrary"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7888,12 +8580,15 @@
     "name": "Servine",
     "slug": "servine",
     "types": [
-      "Grass"
+      "Grass",
+      "Dragon"
     ],
     "abilities": [
+      "Contrary",
       "Overgrow",
       "Contrary"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7903,12 +8598,15 @@
     "name": "Serperior",
     "slug": "serperior",
     "types": [
-      "Grass"
+      "Grass",
+      "Dragon"
     ],
     "abilities": [
+      "Contrary",
       "Overgrow",
       "Contrary"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -7921,9 +8619,11 @@
       "Fire"
     ],
     "abilities": [
+      "Sheer Force",
       "Blaze",
-      "Thick Fat"
+      "Sheer Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7934,12 +8634,14 @@
     "slug": "pignite",
     "types": [
       "Fire",
-      "Fighting"
+      "Ground"
     ],
     "abilities": [
+      "Sheer Force",
       "Blaze",
-      "Thick Fat"
+      "Sheer Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7950,12 +8652,14 @@
     "slug": "emboar",
     "types": [
       "Fire",
-      "Fighting"
+      "Ground"
     ],
     "abilities": [
+      "Mold Breaker",
       "Blaze",
       "Reckless"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -7968,9 +8672,11 @@
       "Water"
     ],
     "abilities": [
+      "Shell Armor",
       "Torrent",
       "Shell Armor"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7980,12 +8686,15 @@
     "name": "Dewott",
     "slug": "dewott",
     "types": [
-      "Water"
+      "Water",
+      "Fighting"
     ],
     "abilities": [
+      "Shell Armor",
       "Torrent",
       "Shell Armor"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -7995,12 +8704,15 @@
     "name": "Samurott",
     "slug": "samurott",
     "types": [
-      "Water"
+      "Water",
+      "Fighting"
     ],
     "abilities": [
+      "Shell Armor",
       "Torrent",
       "Shell Armor"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -8013,10 +8725,11 @@
       "Normal"
     ],
     "abilities": [
-      "Run Away",
+      "Analytic",
       "Keen Eye",
       "Analytic"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -8029,10 +8742,11 @@
       "Normal"
     ],
     "abilities": [
-      "Illuminate",
+      "Analytic",
       "Keen Eye",
       "Analytic"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -8049,6 +8763,7 @@
       "Pickup",
       "Run Away"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -8065,6 +8780,7 @@
       "Sand Rush",
       "Scrappy"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -8081,6 +8797,7 @@
       "Sand Rush",
       "Scrappy"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -8093,10 +8810,11 @@
       "Dark"
     ],
     "abilities": [
-      "Limber",
+      "Prankster",
       "Unburden",
       "Prankster"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8109,10 +8827,11 @@
       "Dark"
     ],
     "abilities": [
-      "Limber",
+      "Prankster",
       "Unburden",
       "Prankster"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -8126,8 +8845,10 @@
     ],
     "abilities": [
       "Gluttony",
+      "Overgrow",
       "Overgrow"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8141,8 +8862,10 @@
     ],
     "abilities": [
       "Gluttony",
+      "Overgrow",
       "Overgrow"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -8156,8 +8879,10 @@
     ],
     "abilities": [
       "Gluttony",
+      "Blaze",
       "Blaze"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8171,8 +8896,10 @@
     ],
     "abilities": [
       "Gluttony",
+      "Blaze",
       "Blaze"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -8186,8 +8913,10 @@
     ],
     "abilities": [
       "Gluttony",
+      "Torrent",
       "Torrent"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8201,8 +8930,10 @@
     ],
     "abilities": [
       "Gluttony",
+      "Torrent",
       "Torrent"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -8212,13 +8943,15 @@
     "name": "Munna",
     "slug": "munna",
     "types": [
-      "Psychic"
+      "Psychic",
+      "Fairy"
     ],
     "abilities": [
-      "Forewarn",
-      "Synchronize",
+      "Analytic",
+      "Synchronise",
       "Telepathy"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8228,13 +8961,15 @@
     "name": "Musharna",
     "slug": "musharna",
     "types": [
-      "Psychic"
+      "Psychic",
+      "Fairy"
     ],
     "abilities": [
-      "Forewarn",
-      "Synchronize",
+      "Analytic",
+      "Synchronise",
       "Telepathy"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8248,10 +8983,11 @@
       "Flying"
     ],
     "abilities": [
-      "Big Pecks",
+      "Unaware",
       "Super Luck",
       "Rivalry"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -8265,10 +9001,11 @@
       "Flying"
     ],
     "abilities": [
-      "Big Pecks",
+      "Unaware",
       "Super Luck",
       "Rivalry"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -8282,10 +9019,11 @@
       "Flying"
     ],
     "abilities": [
-      "Big Pecks",
+      "Unaware",
       "Super Luck",
       "Rivalry"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -8298,10 +9036,11 @@
       "Electric"
     ],
     "abilities": [
-      "Lightning Rod",
       "Motor Drive",
-      "Sap Sipper"
+      "Sap Sipper",
+      "Lightning Rod"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8314,10 +9053,11 @@
       "Electric"
     ],
     "abilities": [
-      "Lightning Rod",
       "Motor Drive",
-      "Sap Sipper"
+      "Sap Sipper",
+      "Lightning Rod"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8334,6 +9074,7 @@
       "Weak Armor",
       "Sand Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -8350,6 +9091,7 @@
       "Weak Armor",
       "Sand Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -8366,6 +9108,7 @@
       "Sand Stream",
       "Sand Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -8380,9 +9123,10 @@
     ],
     "abilities": [
       "Unaware",
-      "Klutz",
+      "Simple",
       "Simple"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -8397,9 +9141,10 @@
     ],
     "abilities": [
       "Unaware",
-      "Klutz",
+      "Simple",
       "Simple"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -8413,9 +9158,10 @@
     ],
     "abilities": [
       "Sand Rush",
-      "Sand Force",
-      "Mold Breaker"
+      "Mold Breaker",
+      "Sand Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8430,9 +9176,10 @@
     ],
     "abilities": [
       "Sand Rush",
-      "Sand Force",
-      "Mold Breaker"
+      "Mold Breaker",
+      "Sand Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8442,13 +9189,15 @@
     "name": "Audino",
     "slug": "audino",
     "types": [
-      "Normal"
+      "Normal",
+      "Fairy"
     ],
     "abilities": [
-      "Healer",
+      "Natural Cure",
       "Regenerator",
       "Klutz"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8461,10 +9210,11 @@
       "Fighting"
     ],
     "abilities": [
-      "Guts",
       "Sheer Force",
-      "Iron Fist"
+      "Iron Fist",
+      "Sheer Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8477,10 +9227,11 @@
       "Fighting"
     ],
     "abilities": [
-      "Guts",
       "Sheer Force",
-      "Iron Fist"
+      "Iron Fist",
+      "Sheer Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8494,9 +9245,10 @@
     ],
     "abilities": [
       "Guts",
-      "Sheer Force",
-      "Iron Fist"
+      "Iron Fist",
+      "Sheer Force"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8509,10 +9261,11 @@
       "Water"
     ],
     "abilities": [
-      "Swift Swim",
+      "Water Absorb",
       "Hydration",
-      "Water Absorb"
+      "Swift Swim"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8526,10 +9279,11 @@
       "Ground"
     ],
     "abilities": [
-      "Swift Swim",
+      "Water Absorb",
       "Hydration",
-      "Water Absorb"
+      "Swift Swim"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8543,10 +9297,11 @@
       "Ground"
     ],
     "abilities": [
-      "Swift Swim",
+      "Water Absorb",
       "Poison Touch",
-      "Water Absorb"
+      "Swift Swim"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8560,9 +9315,10 @@
     ],
     "abilities": [
       "Guts",
-      "Inner Focus",
+      "Mold Breaker",
       "Mold Breaker"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8576,9 +9332,10 @@
     ],
     "abilities": [
       "Sturdy",
-      "Inner Focus",
+      "Mold Breaker",
       "Mold Breaker"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8596,6 +9353,7 @@
       "Chlorophyll",
       "Overcoat"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -8613,6 +9371,7 @@
       "Chlorophyll",
       "Overcoat"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -8630,6 +9389,7 @@
       "Chlorophyll",
       "Overcoat"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -8643,10 +9403,11 @@
       "Poison"
     ],
     "abilities": [
+      "Quick Feet",
       "Poison Point",
-      "Swarm",
-      "Speed Boost"
+      "Swarm"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8660,10 +9421,11 @@
       "Poison"
     ],
     "abilities": [
+      "Speed Boost",
       "Poison Point",
-      "Swarm",
-      "Speed Boost"
+      "Swarm"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8677,10 +9439,11 @@
       "Poison"
     ],
     "abilities": [
+      "Speed Boost",
       "Poison Point",
-      "Swarm",
-      "Speed Boost"
+      "Swarm"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8698,7 +9461,8 @@
       "Infiltrator",
       "Chlorophyll"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": false
   },
@@ -8715,7 +9479,8 @@
       "Infiltrator",
       "Chlorophyll"
     ],
-    "hasTypeChanges": false,
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": false
   },
@@ -8731,6 +9496,7 @@
       "Own Tempo",
       "Leaf Guard"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -8747,6 +9513,7 @@
       "Own Tempo",
       "Leaf Guard"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -8758,14 +9525,11 @@
     "types": [
       "Water"
     ],
-    "abilities": [
-      "Reckless",
-      "Adaptability",
-      "Mold Breaker"
-    ],
+    "abilities": [],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
-    "hasStatChanges": true,
-    "hasAbilityChanges": true
+    "hasStatChanges": false,
+    "hasAbilityChanges": false
   },
   {
     "dex": 551,
@@ -8780,6 +9544,7 @@
       "Moxie",
       "Anger Point"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -8797,6 +9562,7 @@
       "Moxie",
       "Anger Point"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -8814,6 +9580,7 @@
       "Moxie",
       "Anger Point"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -8826,9 +9593,11 @@
       "Fire"
     ],
     "abilities": [
-      "Hustle",
+      "Sheer Force",
+      "Sheer Force",
       "Inner Focus"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8844,9 +9613,10 @@
       "Sheer Force",
       "Zen Mode"
     ],
-    "hasTypeChanges": true,
-    "hasStatChanges": true,
-    "hasAbilityChanges": true
+    "isLegendaryOrUnique": false,
+    "hasTypeChanges": false,
+    "hasStatChanges": false,
+    "hasAbilityChanges": false
   },
   {
     "dex": 556,
@@ -8857,9 +9627,10 @@
     ],
     "abilities": [
       "Water Absorb",
-      "Chlorophyll",
+      "Storm Drain",
       "Storm Drain"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -8877,6 +9648,7 @@
       "Shell Armor",
       "Weak Armor"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -8894,6 +9666,7 @@
       "Shell Armor",
       "Weak Armor"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -8907,10 +9680,11 @@
       "Fighting"
     ],
     "abilities": [
-      "Shed Skin",
+      "Intimidate",
       "Moxie",
-      "Intimidate"
+      "Shed Skin"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8924,10 +9698,11 @@
       "Fighting"
     ],
     "abilities": [
-      "Shed Skin",
+      "Intimidate",
       "Moxie",
-      "Intimidate"
+      "Shed Skin"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8941,10 +9716,11 @@
       "Flying"
     ],
     "abilities": [
-      "Wonder Skin",
+      "Tinted Lens",
       "Magic Guard",
-      "Tinted Lens"
+      "Wonder Skin"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -8959,6 +9735,7 @@
     "abilities": [
       "Mummy"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -8973,6 +9750,7 @@
     "abilities": [
       "Mummy"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -8990,6 +9768,7 @@
       "Sturdy",
       "Swift Swim"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9007,6 +9786,7 @@
       "Sturdy",
       "Swift Swim"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9022,6 +9802,7 @@
     "abilities": [
       "Defeatist"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9037,6 +9818,7 @@
     "abilities": [
       "Defeatist"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9049,10 +9831,11 @@
       "Poison"
     ],
     "abilities": [
+      "Aftermath",
       "Stench",
-      "Sticky Hold",
-      "Aftermath"
+      "Sticky Hold"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -9065,10 +9848,11 @@
       "Poison"
     ],
     "abilities": [
+      "Aftermath",
       "Stench",
-      "Weak Armor",
-      "Aftermath"
+      "Sticky Hold"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -9083,6 +9867,7 @@
     "abilities": [
       "Illusion"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9097,6 +9882,7 @@
     "abilities": [
       "Illusion"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9109,10 +9895,11 @@
       "Normal"
     ],
     "abilities": [
-      "Cute Charm",
+      "Skill Link",
       "Technician",
-      "Skill Link"
+      "Cute Charm"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9125,10 +9912,11 @@
       "Normal"
     ],
     "abilities": [
-      "Cute Charm",
+      "Skill Link",
       "Technician",
-      "Skill Link"
+      "Cute Charm"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -9138,13 +9926,15 @@
     "name": "Gothita",
     "slug": "gothita",
     "types": [
-      "Psychic"
+      "Psychic",
+      "Dark"
     ],
     "abilities": [
+      "Shadow Tag",
       "Frisk",
-      "Competitive",
-      "Shadow Tag"
+      "Frisk"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9154,13 +9944,15 @@
     "name": "Gothorita",
     "slug": "gothorita",
     "types": [
-      "Psychic"
+      "Psychic",
+      "Dark"
     ],
     "abilities": [
+      "Shadow Tag",
       "Frisk",
-      "Competitive",
-      "Shadow Tag"
+      "Frisk"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9170,13 +9962,15 @@
     "name": "Gothitelle",
     "slug": "gothitelle",
     "types": [
-      "Psychic"
+      "Psychic",
+      "Dark"
     ],
     "abilities": [
+      "Shadow Tag",
       "Frisk",
-      "Competitive",
-      "Shadow Tag"
+      "Frisk"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9189,10 +9983,11 @@
       "Psychic"
     ],
     "abilities": [
-      "Overcoat",
+      "Regenerator",
       "Magic Guard",
-      "Regenerator"
+      "Overcoat"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9205,10 +10000,11 @@
       "Psychic"
     ],
     "abilities": [
-      "Overcoat",
+      "Regenerator",
       "Magic Guard",
-      "Regenerator"
+      "Overcoat"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9221,10 +10017,11 @@
       "Psychic"
     ],
     "abilities": [
-      "Overcoat",
+      "Regenerator",
       "Magic Guard",
-      "Regenerator"
+      "Overcoat"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9238,10 +10035,11 @@
       "Flying"
     ],
     "abilities": [
-      "Keen Eye",
+      "Friend Guard",
       "Big Pecks",
       "Hydration"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9255,10 +10053,11 @@
       "Flying"
     ],
     "abilities": [
-      "Keen Eye",
+      "Friend Guard",
       "Big Pecks",
       "Hydration"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -9275,6 +10074,7 @@
       "Snow Cloak",
       "Weak Armor"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9291,6 +10091,7 @@
       "Snow Cloak",
       "Weak Armor"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9300,13 +10101,15 @@
     "name": "Vanilluxe",
     "slug": "vanilluxe",
     "types": [
-      "Ice"
+      "Ice",
+      "Fairy"
     ],
     "abilities": [
       "Ice Body",
       "Snow Warning",
       "Weak Armor"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9324,6 +10127,7 @@
       "Sap Sipper",
       "Serene Grace"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9341,6 +10145,7 @@
       "Sap Sipper",
       "Serene Grace"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -9355,8 +10160,10 @@
     ],
     "abilities": [
       "Static",
+      "Motor Drive",
       "Motor Drive"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -9370,9 +10177,10 @@
     ],
     "abilities": [
       "Swarm",
-      "Shed Skin",
-      "No Guard"
+      "No Guard",
+      "Shed Skin"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9386,10 +10194,11 @@
       "Steel"
     ],
     "abilities": [
-      "Swarm",
       "Shell Armor",
+      "No Guard",
       "Overcoat"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9404,8 +10213,10 @@
     ],
     "abilities": [
       "Effect Spore",
+      "Regenerator",
       "Regenerator"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9420,8 +10231,10 @@
     ],
     "abilities": [
       "Effect Spore",
+      "Regenerator",
       "Regenerator"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9439,6 +10252,7 @@
       "Cursed Body",
       "Damp"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9456,6 +10270,7 @@
       "Cursed Body",
       "Damp"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9468,10 +10283,11 @@
       "Water"
     ],
     "abilities": [
-      "Healer",
+      "Regenerator",
       "Hydration",
       "Regenerator"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9489,6 +10305,7 @@
       "Unnerve",
       "Swarm"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9506,6 +10323,7 @@
       "Unnerve",
       "Swarm"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": false
@@ -9521,6 +10339,7 @@
     "abilities": [
       "Iron Barbs"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9537,6 +10356,7 @@
       "Iron Barbs",
       "Anticipation"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9549,10 +10369,11 @@
       "Steel"
     ],
     "abilities": [
-      "Plus",
-      "Minus",
-      "Clear Body"
+      "Levitate",
+      "-",
+      "-"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9565,10 +10386,11 @@
       "Steel"
     ],
     "abilities": [
-      "Plus",
-      "Minus",
-      "Clear Body"
+      "Levitate",
+      "-",
+      "-"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9581,10 +10403,11 @@
       "Steel"
     ],
     "abilities": [
-      "Plus",
-      "Minus",
-      "Clear Body"
+      "Levitate",
+      "-",
+      "-"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9599,6 +10422,7 @@
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9613,6 +10437,7 @@
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9627,6 +10452,7 @@
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9639,10 +10465,11 @@
       "Psychic"
     ],
     "abilities": [
-      "Telepathy",
-      "Synchronize",
+      "Analytic",
+      "Synchronise",
       "Analytic"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9655,10 +10482,11 @@
       "Psychic"
     ],
     "abilities": [
-      "Telepathy",
-      "Synchronize",
+      "Analytic",
+      "Synchronise",
       "Analytic"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9676,6 +10504,7 @@
       "Flame Body",
       "Infiltrator"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9693,6 +10522,7 @@
       "Flame Body",
       "Infiltrator"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9708,8 +10538,9 @@
     "abilities": [
       "Flash Fire",
       "Flame Body",
-      "Infiltrator"
+      "Shadow Tag"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9726,6 +10557,7 @@
       "Mold Breaker",
       "Unnerve"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9742,6 +10574,7 @@
       "Mold Breaker",
       "Unnerve"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9758,6 +10591,7 @@
       "Mold Breaker",
       "Unnerve"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9771,9 +10605,10 @@
     ],
     "abilities": [
       "Snow Cloak",
-      "Slush Rush",
+      "Rattled",
       "Rattled"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9783,13 +10618,15 @@
     "name": "Beartic",
     "slug": "beartic",
     "types": [
-      "Ice"
+      "Ice",
+      "Fighting"
     ],
     "abilities": [
       "Snow Cloak",
-      "Slush Rush",
+      "Sheer Force",
       "Swift Swim"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": true,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -9804,6 +10641,7 @@
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9816,10 +10654,11 @@
       "Bug"
     ],
     "abilities": [
-      "Hydration",
+      "Overcoat",
       "Shell Armor",
-      "Overcoat"
+      "Hydration"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9832,10 +10671,11 @@
       "Bug"
     ],
     "abilities": [
-      "Hydration",
-      "Sticky Hold",
-      "Unburden"
+      "Infiltrator",
+      "Unburden",
+      "Sticky Hold"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9850,9 +10690,10 @@
     ],
     "abilities": [
       "Static",
-      "Limber",
+      "Lightning Rod",
       "Sand Veil"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -9865,10 +10706,11 @@
       "Fighting"
     ],
     "abilities": [
-      "Inner Focus",
+      "Reckless",
       "Regenerator",
       "Reckless"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9881,10 +10723,11 @@
       "Fighting"
     ],
     "abilities": [
-      "Inner Focus",
+      "Reckless",
       "Regenerator",
       "Reckless"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9901,6 +10744,7 @@
       "Sheer Force",
       "Mold Breaker"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9915,9 +10759,10 @@
     ],
     "abilities": [
       "Iron Fist",
-      "Klutz",
-      "No Guard"
+      "No Guard",
+      "Klutz"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -9932,9 +10777,10 @@
     ],
     "abilities": [
       "Iron Fist",
-      "Klutz",
-      "No Guard"
+      "No Guard",
+      "Klutz"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": true,
     "hasAbilityChanges": true
@@ -9952,6 +10798,7 @@
       "Inner Focus",
       "Pressure"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9969,6 +10816,7 @@
       "Inner Focus",
       "Pressure"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9985,6 +10833,7 @@
       "Sap Sipper",
       "Soundproof"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -9998,10 +10847,11 @@
       "Flying"
     ],
     "abilities": [
-      "Keen Eye",
+      "Hustle",
       "Sheer Force",
       "Hustle"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -10015,10 +10865,11 @@
       "Flying"
     ],
     "abilities": [
-      "Keen Eye",
+      "Defiant",
       "Sheer Force",
       "Defiant"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -10032,10 +10883,11 @@
       "Flying"
     ],
     "abilities": [
-      "Big Pecks",
       "Overcoat",
-      "Weak Armor"
+      "Weak Armor",
+      "Overcoat"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -10049,10 +10901,11 @@
       "Flying"
     ],
     "abilities": [
-      "Big Pecks",
       "Overcoat",
-      "Weak Armor"
+      "Weak Armor",
+      "Overcoat"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -10065,10 +10918,11 @@
       "Fire"
     ],
     "abilities": [
-      "Gluttony",
+      "Mold Breaker",
       "Flash Fire",
       "White Smoke"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -10082,10 +10936,11 @@
       "Steel"
     ],
     "abilities": [
-      "Swarm",
+      "Heatproof",
       "Hustle",
       "Truant"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -10101,6 +10956,7 @@
     "abilities": [
       "Hustle"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -10116,6 +10972,7 @@
     "abilities": [
       "Hustle"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -10131,6 +10988,7 @@
     "abilities": [
       "Levitate"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -10145,8 +11003,10 @@
     ],
     "abilities": [
       "Flame Body",
+      "Swarm",
       "Swarm"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -10161,8 +11021,10 @@
     ],
     "abilities": [
       "Flame Body",
+      "Swarm",
       "Swarm"
     ],
+    "isLegendaryOrUnique": false,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": true
@@ -10178,6 +11040,7 @@
     "abilities": [
       "Justified"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -10193,6 +11056,7 @@
     "abilities": [
       "Justified"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -10208,6 +11072,7 @@
     "abilities": [
       "Justified"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -10223,9 +11088,10 @@
       "Prankster",
       "Defiant"
     ],
-    "hasTypeChanges": true,
-    "hasStatChanges": true,
-    "hasAbilityChanges": true
+    "isLegendaryOrUnique": true,
+    "hasTypeChanges": false,
+    "hasStatChanges": false,
+    "hasAbilityChanges": false
   },
   {
     "dex": 642,
@@ -10239,9 +11105,10 @@
       "Prankster",
       "Defiant"
     ],
-    "hasTypeChanges": true,
-    "hasStatChanges": true,
-    "hasAbilityChanges": true
+    "isLegendaryOrUnique": true,
+    "hasTypeChanges": false,
+    "hasStatChanges": false,
+    "hasAbilityChanges": false
   },
   {
     "dex": 643,
@@ -10254,6 +11121,7 @@
     "abilities": [
       "Turboblaze"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -10269,6 +11137,7 @@
     "abilities": [
       "Teravolt"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false
@@ -10285,26 +11154,26 @@
       "Sand Force",
       "Sheer Force"
     ],
-    "hasTypeChanges": true,
-    "hasStatChanges": true,
-    "hasAbilityChanges": true
+    "isLegendaryOrUnique": true,
+    "hasTypeChanges": false,
+    "hasStatChanges": false,
+    "hasAbilityChanges": false
   },
   {
     "dex": 646,
     "name": "Kyurem",
     "slug": "kyurem",
     "types": [
-      "Grass",
-      "Fairy"
+      "Dragon",
+      "Ice"
     ],
     "abilities": [
-      "Prankster",
-      "Infiltrator",
-      "Chlorophyll"
+      "Pressure"
     ],
-    "hasTypeChanges": true,
-    "hasStatChanges": true,
-    "hasAbilityChanges": true
+    "isLegendaryOrUnique": true,
+    "hasTypeChanges": false,
+    "hasStatChanges": false,
+    "hasAbilityChanges": false
   },
   {
     "dex": 647,
@@ -10314,12 +11183,11 @@
       "Water",
       "Fighting"
     ],
-    "abilities": [
-      "Justified"
-    ],
+    "abilities": [],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": true,
-    "hasStatChanges": true,
-    "hasAbilityChanges": true
+    "hasStatChanges": false,
+    "hasAbilityChanges": false
   },
   {
     "dex": 648,
@@ -10329,12 +11197,11 @@
       "Normal",
       "Psychic"
     ],
-    "abilities": [
-      "Serene Grace"
-    ],
+    "abilities": [],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": true,
-    "hasStatChanges": true,
-    "hasAbilityChanges": true
+    "hasStatChanges": false,
+    "hasAbilityChanges": false
   },
   {
     "dex": 649,
@@ -10347,6 +11214,7 @@
     "abilities": [
       "Download"
     ],
+    "isLegendaryOrUnique": true,
     "hasTypeChanges": false,
     "hasStatChanges": false,
     "hasAbilityChanges": false

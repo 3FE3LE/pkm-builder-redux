@@ -28,6 +28,13 @@ describe("runState", () => {
           excludeUniquePokemon: false,
           excludeOtherStarters: false,
           excludeExactTypeDuplicates: false,
+          preferReduxUpgrades: false,
+        },
+        userPreferences: {
+          playstyle: "balanced",
+          favoriteTypes: [],
+          avoidedTypes: [],
+          preferredRoles: [],
         },
         battleWeather: "clear",
         theme: "dark",

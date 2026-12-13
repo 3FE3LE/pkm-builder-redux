@@ -8,6 +8,26 @@ import { TypeBadge } from "@/components/BuilderShared";
 import { Input } from "@/components/ui/Input";
 import { type MultiplierBucket } from "@/lib/domain/typeChart";
 
+const statWidgetDeltaLabelClassName = "micro-copy";
+const statWidgetLegendClassName =
+  "mt-1 flex items-center gap-3 micro-label text-muted";
+const spreadInputLabelClassName =
+  "display-face micro-text-8 block text-center leading-none tracking-ui-relaxed text-muted";
+const spreadInputLabelResponsiveClassName = "lg:text-center micro-text-8-lg";
+const spreadInputStepButtonClassName =
+  "app-control-surface app-control-interactive flex h-10 w-full items-center justify-center px-0 text-xs leading-none text-muted";
+const spreadInputHorizontalStepButtonClassName =
+  "app-control-surface app-control-interactive flex h-10 w-9 shrink-0 items-center justify-center text-xs text-muted";
+const spreadInputErrorClassName = "mt-2 block micro-copy text-danger";
+const statWidgetDeltaPositiveClassName = "text-accent-soft";
+const statWidgetDeltaNegativeClassName = "text-danger-soft";
+const statWidgetDeltaPositiveSurfaceClassName = "bg-accent-fill-hover";
+const statWidgetDeltaNegativeSurfaceClassName = "bg-danger-fill-hover";
+const statWidgetRegularMarkerClassName = "bg-info-line";
+const statWidgetGoodMarkerClassName = "bg-accent-line-strong";
+const statWidgetRegularLegendMarkerClassName = "bg-info";
+const statWidgetGoodLegendMarkerClassName = "bg-accent";
+
 export function CoverageBadge({
   label: _label,
   type,
@@ -69,24 +89,29 @@ export function StatBar({
           {delta ? (
             <span
               className={clsx(
-                "text-[11px]",
-                delta > 0 ? "text-[hsl(161_84%_67%)]" : "text-[hsl(9_90%_70%)]",
+                statWidgetDeltaLabelClassName,
+                delta > 0
+                  ? statWidgetDeltaPositiveClassName
+                  : statWidgetDeltaNegativeClassName,
               )}
             >
               {delta > 0 ? `+${delta}` : delta}
             </span>
           ) : null}
           {isOverflow ? (
-            <span title={`Excede la escala visual base de ${max}`} className="text-warning-strong">
+            <span
+              title={`Excede la escala visual base de ${max}`}
+              className="text-warning-strong"
+            >
               *
             </span>
           ) : null}
         </span>
       </div>
-      <div className="relative h-3 rounded-[6px] bg-surface-6">
+      <div className="relative h-3 rounded-md bg-surface-6">
         {baselineWidth !== null && delta ? (
           <span
-            className="absolute inset-y-0 left-0 rounded-[6px] border border-dashed border-white/20 bg-white/5"
+            className="absolute inset-y-0 left-0 rounded-md border border-dashed border-white/20 bg-white/5"
             style={{ width: `${baselineWidth}%` }}
             aria-hidden="true"
           />
@@ -94,10 +119,10 @@ export function StatBar({
         {deltaSegment ? (
           <span
             className={clsx(
-              "absolute inset-y-0 rounded-[6px]",
+              "absolute inset-y-0 rounded-md",
               (delta ?? 0) > 0
-                ? "bg-[rgba(94,240,203,0.38)]"
-                : "bg-[rgba(255,122,92,0.42)]",
+                ? statWidgetDeltaPositiveSurfaceClassName
+                : statWidgetDeltaNegativeSurfaceClassName,
             )}
             style={deltaSegment}
             aria-hidden="true"
@@ -105,7 +130,7 @@ export function StatBar({
         ) : null}
         {baselineWidth !== null && delta ? (
           <span
-            className="absolute inset-y-[-2px] w-[2px] -translate-x-1/2 rounded-full bg-white/75 shadow-[0_0_0_1px_rgba(0,0,0,0.15)]"
+            className="absolute -inset-y-0.5 w-0.5 -translate-x-1/2 rounded-full bg-white/75 shadow-[0_0_0_1px_rgba(0,0,0,0.15)]"
             style={{ left: `${baselineWidth}%` }}
             aria-hidden="true"
           />
@@ -116,23 +141,27 @@ export function StatBar({
           aria-hidden="true"
         />
         <span
-          className="absolute -inset-y-0.75 w-px bg-[rgba(111,184,255,0.55)]"
+          className={clsx(
+            "absolute -inset-y-0.75 w-px",
+            statWidgetRegularMarkerClassName,
+          )}
           style={{ left: `${regularMarker}%` }}
           aria-hidden="true"
         />
         <span
-          className="absolute -inset-y-0.75 w-px bg-[rgba(94,240,203,0.6)]"
+          className={clsx(
+            "absolute -inset-y-0.75 w-px",
+            statWidgetGoodMarkerClassName,
+          )}
           style={{ left: `${goodMarker}%` }}
           aria-hidden="true"
         />
         <motion.div
-          className={`h-full rounded-[6px] ${fillClass}`}
+          className={`h-full rounded-md ${fillClass}`}
           initial={reduceMotion ? false : { width: 0 }}
           animate={{ width: `${width}%` }}
           transition={
-            reduceMotion
-              ? undefined
-              : { duration: 0.55, ease: "easeInOut" }
+            reduceMotion ? undefined : { duration: 0.55, ease: "easeInOut" }
           }
           style={{ width: `${width}%` }}
         />
@@ -150,17 +179,17 @@ export function StatBar({
 /** Leyenda de las marcas de StatBar: se muestra una vez por grupo de barras. */
 export function StatScaleLegend({ className }: { className?: string }) {
   return (
-    <div className={clsx("flex flex-wrap items-center gap-3 text-[10px] text-muted", className)}>
+    <div className={clsx(statWidgetLegendClassName, "mt-0 flex-wrap", className)}>
       <span className="inline-flex items-center gap-1">
         <span className="h-2 w-px bg-warning-mark-strong" />
         60 malo
       </span>
       <span className="inline-flex items-center gap-1">
-        <span className="h-2 w-px bg-[rgba(111,184,255,0.75)]" />
+        <span className={clsx("h-2 w-px", statWidgetRegularLegendMarkerClassName)} />
         80 regular
       </span>
       <span className="inline-flex items-center gap-1">
-        <span className="h-2 w-px bg-[rgba(94,240,203,0.8)]" />
+        <span className={clsx("h-2 w-px", statWidgetGoodLegendMarkerClassName)} />
         100 bueno
       </span>
     </div>
@@ -242,7 +271,13 @@ export function SpreadInput({
     const stopHold = () => {
       clearHold();
     };
-    const listeners: Array<[keyof WindowEventMap, EventListenerOrEventListenerObject, boolean | AddEventListenerOptions | undefined]> = [
+    const listeners: Array<
+      [
+        keyof WindowEventMap,
+        EventListenerOrEventListenerObject,
+        boolean | AddEventListenerOptions | undefined,
+      ]
+    > = [
       ["pointerup", stopHold, undefined],
       ["pointercancel", stopHold, undefined],
       ["blur", stopHold, undefined],
@@ -274,17 +309,15 @@ export function SpreadInput({
     <label
       ref={handleRootRef}
       className={clsx(
-        isVertical
-          ? "inline-flex w-auto flex-col items-center"
-          : "block",
+        isVertical ? "inline-flex w-auto flex-col items-center" : "block",
         isResponsive && "lg:inline-flex lg:w-auto lg:flex-col lg:items-center",
       )}
     >
       {hideLabel ? null : (
         <span
           className={clsx(
-            "display-face block text-center text-[8px] leading-none tracking-[0.08em] text-muted",
-            isResponsive && "lg:text-center lg:text-[9px]",
+            spreadInputLabelClassName,
+            isResponsive && spreadInputLabelResponsiveClassName,
           )}
         >
           {label}
@@ -295,7 +328,8 @@ export function SpreadInput({
           className={clsx(
             "mx-auto flex w-[2.45rem] flex-col items-center",
             !hideLabel && "mt-1.5",
-            isResponsive && "lg:mx-0 lg:mt-0 lg:flex-1 lg:w-auto lg:flex-row lg:items-center",
+            isResponsive &&
+              "lg:mx-0 lg:mt-0 lg:flex-1 lg:w-auto lg:flex-row lg:items-center",
           )}
         >
           <button
@@ -303,13 +337,15 @@ export function SpreadInput({
             onPointerDown={(event) => {
               event.preventDefault();
               startHold(() =>
-                isResponsive ? Math.max(0, valueRef.current - 1) : Math.min(max, valueRef.current + 1),
+                isResponsive
+                  ? Math.max(0, valueRef.current - 1)
+                  : Math.min(max, valueRef.current + 1),
               );
             }}
             className={clsx(
-              "flex h-6 w-full items-center justify-center rounded-t-[6px] border border-line bg-surface-2 px-0 text-[11px] leading-none text-muted transition hover:bg-surface-6",
+              `${spreadInputStepButtonClassName} radius-control-lg rounded-b-none`,
               isResponsive &&
-                "lg:h-8 lg:w-7 lg:shrink-0 lg:rounded-b-none lg:rounded-l-[6px] lg:rounded-r-none",
+                "lg:h-10 lg:w-9 lg:shrink-0 lg:rounded-b-none lg:rounded-l-[0.9rem] lg:rounded-r-none",
             )}
             aria-label={isResponsive ? `Bajar ${label}` : `Subir ${label}`}
           >
@@ -326,8 +362,9 @@ export function SpreadInput({
               onChange(Number.isNaN(parsedValue) ? 0 : parsedValue);
             }}
             className={clsx(
-              "h-8 min-w-0 w-full rounded-none border-x border-y-0 border-line bg-surface-6 px-0.5 text-center text-sm font-semibold tabular-nums [appearance:textfield]",
-              isResponsive && "lg:h-8 lg:w-[3.25rem] lg:flex-none lg:border-y lg:border-x-0",
+              "input-joined h-10 min-w-0 w-full border-x border-y-0 border-line bg-surface-6 px-0.5 text-center text-sm font-semibold tabular-nums [appearance:textfield]",
+              isResponsive &&
+                "lg:h-10 lg:w-14 lg:flex-none lg:border-y lg:border-x-0",
             )}
             aria-invalid={Boolean(error)}
           />
@@ -336,13 +373,15 @@ export function SpreadInput({
             onPointerDown={(event) => {
               event.preventDefault();
               startHold(() =>
-                isResponsive ? Math.min(max, valueRef.current + 1) : Math.max(0, valueRef.current - 1),
+                isResponsive
+                  ? Math.min(max, valueRef.current + 1)
+                  : Math.max(0, valueRef.current - 1),
               );
             }}
             className={clsx(
-              "flex h-6 w-full items-center justify-center rounded-b-[6px] border border-line bg-surface-2 px-0 text-[11px] leading-none text-muted transition hover:bg-surface-6",
+              `${spreadInputStepButtonClassName} radius-control-lg rounded-t-none`,
               isResponsive &&
-                "lg:h-8 lg:w-7 lg:shrink-0 lg:rounded-t-none lg:rounded-l-none lg:rounded-r-[6px]",
+                "lg:h-10 lg:w-9 lg:shrink-0 lg:rounded-t-none lg:rounded-l-none lg:rounded-r-[0.9rem]",
             )}
             aria-label={isResponsive ? `Subir ${label}` : `Bajar ${label}`}
           >
@@ -357,7 +396,7 @@ export function SpreadInput({
               event.preventDefault();
               startHold(() => Math.max(0, valueRef.current - 1));
             }}
-            className="flex h-8 w-7 shrink-0 items-center justify-center rounded-l-[6px] border border-line bg-surface-2 text-xs text-muted transition hover:bg-surface-6"
+            className={`${spreadInputHorizontalStepButtonClassName} rounded-l-[0.9rem]`}
             aria-label={`Bajar ${label}`}
           >
             -
@@ -372,7 +411,7 @@ export function SpreadInput({
               const parsedValue = parseInt(event.target.value, 10);
               onChange(Number.isNaN(parsedValue) ? 0 : parsedValue);
             }}
-            className="h-8 min-w-[3rem] w-[3.25rem] flex-1 rounded-none border-y border-x-0 border-line bg-surface-6 px-1 text-center text-base font-semibold tabular-nums [appearance:textfield]"
+            className="input-joined h-10 min-w-12 w-14 flex-1 border-y border-x-0 border-line bg-surface-6 px-1 text-center text-base font-semibold tabular-nums [appearance:textfield]"
             aria-invalid={Boolean(error)}
           />
           <button
@@ -381,7 +420,7 @@ export function SpreadInput({
               event.preventDefault();
               startHold(() => Math.min(max, valueRef.current + 1));
             }}
-            className="flex h-8 w-7 shrink-0 items-center justify-center rounded-r-[6px] border border-line bg-surface-2 text-xs text-muted transition hover:bg-surface-6"
+            className={`${spreadInputHorizontalStepButtonClassName} rounded-r-[0.9rem]`}
             aria-label={`Subir ${label}`}
           >
             +
@@ -389,7 +428,7 @@ export function SpreadInput({
         </div>
       )}
       {error ? (
-        <span className="mt-2 block text-[11px] text-danger">{error}</span>
+        <span className={spreadInputErrorClassName}>{error}</span>
       ) : null}
     </label>
   );
@@ -397,7 +436,7 @@ export function SpreadInput({
 
 export function StatCard({ label, value }: { label: string; value: string }) {
   return (
-    <article className="rounded-[0.75rem] border border-line bg-surface-3 p-4">
+    <article className="rounded-xl border border-line bg-surface-3 p-4">
       <p className="display-face text-xs text-muted">{label}</p>
       <p className="mono-face mt-3 text-3xl text-accent">{value}</p>
     </article>

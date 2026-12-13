@@ -62,6 +62,8 @@ export type RunProgression = {
   encounters: RunEncounterDefinition[];
 };
 
+export type EncounterSeason = "spring" | "summer" | "autumn" | "winter";
+
 export const challengeRunEncounters: RunEncounterDefinition[] = [
   {
     id: "hugh-1",
@@ -617,13 +619,18 @@ export function getFurthestMilestoneIdIn(
 export function getContextualSourceAreasForMilestone(
   milestoneId: string,
   progression?: RunProgression | null,
+  season?: EncounterSeason,
 ) {
   const resolved = progression ?? REDUX_PROGRESSION;
   const order = resolved.milestoneOrder;
   const targetIndex = Math.max(0, order.indexOf(getFurthestMilestoneIdIn(resolved, milestoneId)));
 
   return Array.from(
-    new Set(order.slice(0, targetIndex + 1).flatMap((key) => resolved.areaChunks[key] ?? [])),
+    new Set(
+      order
+        .slice(0, targetIndex + 1)
+        .flatMap((key) => (resolved.areaChunks[key] ?? []).flatMap((area) => resolveSeasonalArea(area, season))),
+    ),
   );
 }
 
@@ -666,6 +673,34 @@ export const REDUX_PROGRESSION: RunProgression = {
   encounters: challengeRunEncounters,
 };
 
-export function getContextualSourceAreas(order: number) {
-  return getContextualSourceAreasForMilestone(mapEncounterOrderToMilestoneId(order));
+export function getContextualSourceAreas(order: number, season?: EncounterSeason) {
+  return getContextualSourceAreasForMilestone(mapEncounterOrderToMilestoneId(order), REDUX_PROGRESSION, season);
+}
+
+function resolveSeasonalArea(area: string, season?: EncounterSeason) {
+  if (!season) {
+    return [area];
+  }
+
+  const titleSeason = season[0].toUpperCase() + season.slice(1);
+  const singleSeasonMatch = area.match(/^(.*)\s-\s(Spring|Summer|Autumn|Winter)$/);
+  if (singleSeasonMatch) {
+    return [`${singleSeasonMatch[1]} - ${titleSeason}`];
+  }
+
+  const groupedSeasonMatch = area.match(/^(.*)\s-\s(Spring,\sSummer,\sAutumn|Spring\/Summer\/Autumn)$/);
+  if (groupedSeasonMatch) {
+    return season === "winter"
+      ? [`${groupedSeasonMatch[1]} - Winter`]
+      : [area];
+  }
+
+  const winterSeasonMatch = area.match(/^(.*)\s-\sWinter$/);
+  if (winterSeasonMatch) {
+    return season === "winter"
+      ? [area]
+      : [`${winterSeasonMatch[1]} - Spring, Summer, Autumn`];
+  }
+
+  return [area];
 }

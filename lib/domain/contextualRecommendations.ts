@@ -1,4 +1,6 @@
 import { findArea, findGift, findTrade, type ParsedDocs } from "../docsSchema";
+import { normalizeName as normalizeSpeciesLookupName } from "./names";
+import { buildSignatureCeiling } from "./signatureCeiling";
 import {
   buildDecisionDeltas,
   inferProjectedLevel,
@@ -13,6 +15,7 @@ import { extractEncounterSpecies, extractGiftSpecies, sanitizeSpeciesName } from
 import {
   getContextualSourceAreasForMilestone,
   getEncounterMilestoneId,
+  type EncounterSeason,
   type RunEncounterDefinition,
   type RunProgression,
 } from "../runEncounters";
@@ -60,6 +63,22 @@ export type CaptureRecommendation = {
   projectedMoves: string[];
   delta: DecisionDelta;
   candidateMember: DecisionDeltaTeamMember;
+  recommendationScore: number;
+  redux: {
+    score: number;
+    sortBonus: number;
+    hasTypeChanges: boolean;
+    hasAbilityChanges: boolean;
+    hasStatChanges: boolean;
+    labels: string[];
+  };
+  lateGame: {
+    finalSpecies: string;
+    finalTypes: string[];
+    finalBst?: number;
+    score: number;
+    notes: string[];
+  };
 };
 
 export function buildCaptureRecommendations({
@@ -70,8 +89,11 @@ export function buildCaptureRecommendations({
   progression,
   pokemonByName,
   moveIndex,
+  reduxBySpecies = {},
   starter,
   filters,
+  season,
+  limit = 8,
 }: {
   docs: ParsedDocs;
   team: Array<ResolvedTeamMember & { locked?: boolean }>;
@@ -80,8 +102,18 @@ export function buildCaptureRecommendations({
   progression?: RunProgression | null;
   pokemonByName: Record<string, RemotePokemon | null | undefined>;
   moveIndex: Record<string, RemoteMove | null | undefined>;
+  reduxBySpecies?: Record<
+    string,
+    {
+      hasTypeChanges: boolean;
+      hasAbilityChanges: boolean;
+      hasStatChanges: boolean;
+    }
+  >;
   starter: StarterKey;
   filters: RecommendationFilters;
+  season?: EncounterSeason;
+  limit?: number;
 }): CaptureRecommendation[] {
   const activeTeam = team.filter((member) => member.species.trim());
   if (!nextEncounter || activeTeam.length >= 6) {
@@ -93,7 +125,7 @@ export function buildCaptureRecommendations({
     (progression ? getEncounterMilestoneId(nextEncounter, progression) : inferCheckpointIdFromOrder(nextEncounter.order));
   const candidatePool = collectCandidateSources({
     docs,
-    areas: getContextualSourceAreasForMilestone(checkpointId, progression),
+    areas: getContextualSourceAreasForMilestone(checkpointId, progression, season),
     existingSpecies: new Set(activeTeam.map((member) => normalizeWords(member.species))),
     pokemonByName,
   });
@@ -107,13 +139,14 @@ export function buildCaptureRecommendations({
     .map((entry) => entry.defenseType);
 
   const projectedByCandidateId = new Map<string, DecisionDeltaTeamMember>();
+  const effectiveStarter = resolveStarterKey(activeTeam, starter);
   const starterFamily = new Set(
-    starters[starter].stageSpecies.map((species) => normalizeWords(species)),
+    starters[effectiveStarter].stageSpecies.map((species) => normalizeWords(species)),
   );
   const lockedStarterLine = activeTeam.find(
     (member) => member.locked && starterFamily.has(normalizeWords(member.species)),
   );
-  const lockedStarterFinalTypes = getStarterFinalTypes(starter, pokemonByName);
+  const lockedStarterFinalTypes = getStarterFinalTypes(effectiveStarter, pokemonByName);
 
   const candidates = candidatePool
     .map((source) => {
@@ -217,6 +250,18 @@ export function buildCaptureRecommendations({
         return null;
       }
 
+      const reduxScoring = buildReduxScoring({
+        species: delta.species,
+        reduxBySpecies,
+        pokemonByName,
+        preferReduxUpgrades: filters.preferReduxUpgrades,
+      });
+      const lateGameScoring = buildLateGameScoring({
+        species: delta.species,
+        currentMember: candidateMember,
+        pokemonByName,
+      });
+
       return {
         id: delta.id,
         species: delta.species,
@@ -226,19 +271,234 @@ export function buildCaptureRecommendations({
         projectedMoves: delta.projectedMoves,
         delta,
         candidateMember,
+        recommendationScore: reduxScoring.recommendationScore,
+        redux: reduxScoring.redux,
+        lateGame: lateGameScoring,
         sortRisk: delta.riskDelta - duplicatePenalty,
         sortScore: delta.scoreDelta - duplicatePenalty * 1.4,
+        finalSortScore:
+          delta.scoreDelta -
+          duplicatePenalty * 1.4 +
+          reduxScoring.redux.sortBonus +
+          lateGameScoring.score,
       };
     })
     .filter((entry): entry is NonNullable<typeof entry> => Boolean(entry))
     .sort(
       (left, right) =>
+        right.finalSortScore - left.finalSortScore ||
         right.sortRisk - left.sortRisk ||
         right.sortScore - left.sortScore ||
         left.species.localeCompare(right.species),
     )
-    .slice(0, 4)
-    .map(({ sortRisk: _sortRisk, sortScore: _sortScore, ...entry }) => entry);
+    .slice(0, limit)
+    .map(({ sortRisk: _sortRisk, sortScore: _sortScore, finalSortScore: _finalSortScore, ...entry }) => entry);
+}
+
+function resolveStarterKey(
+  team: Array<ResolvedTeamMember & { locked?: boolean }>,
+  starter: StarterKey,
+) {
+  for (const key of Object.keys(starters) as StarterKey[]) {
+    const family = new Set(starters[key].stageSpecies.map((species) => normalizeWords(species)));
+    if (team.some((member) => family.has(normalizeWords(member.species)))) {
+      return key;
+    }
+  }
+
+  return starter;
+}
+
+function buildLateGameScoring({
+  species,
+  currentMember,
+  pokemonByName,
+}: {
+  species: string;
+  currentMember: DecisionDeltaTeamMember;
+  pokemonByName: Record<string, RemotePokemon | null | undefined>;
+}) {
+  const terminalProfile = getTerminalLineProfile(species, pokemonByName);
+  if (!terminalProfile) {
+    return {
+      finalSpecies: species,
+      finalTypes: currentMember.resolvedTypes,
+      finalBst: currentMember.resolvedStats?.bst,
+      score: 0,
+      notes: [],
+    };
+  }
+
+  const currentBst = currentMember.resolvedStats?.bst ?? 0;
+  const terminalBst = terminalProfile.stats?.bst ?? currentBst;
+  const bstGrowth = Math.max(0, terminalBst - currentBst);
+  const bstBonus = Math.min(5, round(bstGrowth / 55, 1));
+  const currentTypeSignature = buildTypeSignature(currentMember.resolvedTypes);
+  const terminalTypeSignature = buildTypeSignature(terminalProfile.types ?? []);
+  const typingBonus = terminalTypeSignature && terminalTypeSignature !== currentTypeSignature ? 1.8 : 0;
+  const currentAbilitySignature = buildAbilitySignature(pokemonByName[normalizeKey(species)] ?? null);
+  const terminalAbilitySignature = buildAbilitySignature(terminalProfile);
+  const abilityBonus =
+    terminalAbilitySignature && terminalAbilitySignature !== currentAbilitySignature ? 1.2 : 0;
+  const signatureCeiling = buildSignatureCeiling({
+    abilities: terminalProfile.abilities ?? [],
+    moves: terminalProfile.learnsets?.levelUp?.map((entry) => entry.move) ?? [],
+  });
+  const notes = [
+    bstBonus > 0 ? `${terminalProfile.name} sube el techo de BST a ${terminalBst}.` : null,
+    typingBonus > 0 ? `${terminalProfile.name} cambia la proyección de typing a ${terminalProfile.types.join("/")}.` : null,
+    abilityBonus > 0 ? `${terminalProfile.name} abre habilidades finales distintas.` : null,
+    ...signatureCeiling.notes.map((note) => `${terminalProfile.name}: ${note}`),
+  ].filter((entry): entry is string => Boolean(entry));
+
+  return {
+    finalSpecies: terminalProfile.name ?? species,
+    finalTypes: terminalProfile.types ?? currentMember.resolvedTypes,
+    finalBst: terminalProfile.stats?.bst,
+    score: round(bstBonus + typingBonus + abilityBonus + signatureCeiling.score, 1),
+    notes,
+  };
+}
+
+function getTerminalLineProfile(
+  species: string,
+  pokemonByName: Record<string, RemotePokemon | null | undefined>,
+  visited = new Set<string>(),
+): RemotePokemon | null {
+  const key = normalizeKey(species);
+  if (!key || visited.has(key)) {
+    return null;
+  }
+  visited.add(key);
+
+  const pokemon = pokemonByName[key] ?? null;
+  if (!pokemon) {
+    return null;
+  }
+  if (!pokemon.nextEvolutions?.length) {
+    return pokemon;
+  }
+
+  const terminals = pokemon.nextEvolutions
+    .map((nextSpecies) => getTerminalLineProfile(nextSpecies, pokemonByName, new Set(visited)))
+    .filter((entry): entry is RemotePokemon => Boolean(entry));
+
+  if (!terminals.length) {
+    return pokemon;
+  }
+
+  return terminals.sort(
+    (left, right) =>
+      (right.stats?.bst ?? 0) - (left.stats?.bst ?? 0) ||
+      (right.types?.length ?? 0) - (left.types?.length ?? 0) ||
+      String(left.name ?? "").localeCompare(String(right.name ?? "")),
+  )[0] ?? pokemon;
+}
+
+function buildAbilitySignature(pokemon: RemotePokemon | null | undefined) {
+  return [...(pokemon?.abilities ?? [])]
+    .filter(Boolean)
+    .map((ability) => normalizeWords(ability))
+    .sort()
+    .join("|");
+}
+
+function buildReduxScoring({
+  species,
+  reduxBySpecies,
+  pokemonByName,
+  preferReduxUpgrades,
+}: {
+  species: string;
+  reduxBySpecies: Record<
+    string,
+    {
+      hasTypeChanges: boolean;
+      hasAbilityChanges: boolean;
+      hasStatChanges: boolean;
+    }
+  >;
+  pokemonByName: Record<string, RemotePokemon | null | undefined>;
+  preferReduxUpgrades: boolean;
+}) {
+  const lineSpecies = collectEvolutionLineSpecies(species, pokemonByName);
+  const reduxEntry = lineSpecies.reduce(
+    (acc, currentSpecies) => {
+      const currentEntry =
+        reduxBySpecies[normalizeSpeciesLookupName(currentSpecies)] ??
+        reduxBySpecies[normalizeWords(currentSpecies)] ??
+        {
+          hasTypeChanges: false,
+          hasAbilityChanges: false,
+          hasStatChanges: false,
+        };
+
+      return {
+        hasTypeChanges: acc.hasTypeChanges || currentEntry.hasTypeChanges,
+        hasAbilityChanges: acc.hasAbilityChanges || currentEntry.hasAbilityChanges,
+        hasStatChanges: acc.hasStatChanges || currentEntry.hasStatChanges,
+      };
+    },
+    {
+      hasTypeChanges: false,
+      hasAbilityChanges: false,
+      hasStatChanges: false,
+    },
+  );
+  const reduxScore =
+    (reduxEntry.hasTypeChanges ? 4 : 0) +
+    (reduxEntry.hasAbilityChanges ? 3 : 0) +
+    (reduxEntry.hasStatChanges ? 2 : 0);
+  const combinedChanges =
+    Number(reduxEntry.hasTypeChanges) +
+    Number(reduxEntry.hasAbilityChanges) +
+    Number(reduxEntry.hasStatChanges);
+  const labels = [
+    reduxEntry.hasTypeChanges ? "Typing Redux" : null,
+    reduxEntry.hasAbilityChanges ? "Habilidad Redux" : null,
+    reduxEntry.hasStatChanges ? "Stats Redux" : null,
+  ].filter((entry): entry is string => Boolean(entry));
+  const combinedBonus =
+    combinedChanges >= 3 ? 6 : combinedChanges === 2 ? 3 : 0;
+  const sortBonus = round(
+    reduxScore * (preferReduxUpgrades ? 2.2 : 0.65) +
+      (preferReduxUpgrades ? combinedBonus : combinedBonus * 0.4),
+    1,
+  );
+
+  return {
+    recommendationScore: reduxScore,
+    redux: {
+      score: reduxScore,
+      sortBonus,
+      hasTypeChanges: reduxEntry.hasTypeChanges,
+      hasAbilityChanges: reduxEntry.hasAbilityChanges,
+      hasStatChanges: reduxEntry.hasStatChanges,
+      labels,
+    },
+  };
+}
+
+function collectEvolutionLineSpecies(
+  species: string,
+  pokemonByName: Record<string, RemotePokemon | null | undefined>,
+  visited = new Set<string>(),
+): string[] {
+  const normalized = normalizeWords(species);
+  if (!normalized || visited.has(normalized)) {
+    return [];
+  }
+
+  visited.add(normalized);
+  const current = pokemonByName[normalizeSpeciesLookupName(species)] ?? pokemonByName[normalized];
+  const nextSpecies = current?.nextEvolutions ?? [];
+
+  return [
+    species,
+    ...nextSpecies.flatMap((entry) =>
+      collectEvolutionLineSpecies(entry, pokemonByName, new Set(visited)),
+    ),
+  ];
 }
 
 function getExactTypeDuplicatePenalty({
@@ -452,10 +712,15 @@ function sourcePriority(source: CandidateSource["source"]) {
   }[source];
 }
 
+function round(value: number, decimals = 1) {
+  const factor = 10 ** decimals;
+  return Math.round(value * factor) / factor;
+}
+
 function normalizeWords(input: string) {
   return input.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 }
 
 function normalizeKey(input: string) {
-  return input.toLowerCase().replace(/[^a-z0-9]+/g, "");
+  return normalizeSpeciesLookupName(input);
 }

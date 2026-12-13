@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useSyncExternalStore } from "react";
-import Image from "next/image";
 import clsx from "clsx";
 
 function subscribeAnimationCapability(callback: () => void) {
@@ -46,7 +45,7 @@ export function PokemonSprite({
   spriteUrl?: string;
   animatedSpriteUrl?: string;
   isEvolving?: boolean;
-  size?: "tiny" | "small" | "default" | "large";
+  size?: "tiny" | "small" | "default" | "large" | "fill";
   chrome?: "framed" | "plain";
   eager?: boolean;
   allowCoarsePointerAnimation?: boolean;
@@ -64,7 +63,7 @@ export function PokemonSprite({
       ? animatedSpriteUrl
       : spriteUrl;
   const imageSize =
-    size === "large" ? 140 : size === "small" ? 64 : size === "tiny" ? 40 : 112;
+    size === "large" ? 140 : size === "small" ? 64 : size === "tiny" ? 40 : size === "fill" ? 192 : 112;
 
   return (
     <div
@@ -72,34 +71,37 @@ export function PokemonSprite({
         "relative flex shrink-0 items-center justify-center overflow-hidden",
         chrome === "framed"
           ? size === "tiny"
-            ? "sprite-frame h-9 w-9 rounded-[0.55rem]"
+            ? "sprite-frame h-9 w-9 rounded-3xl"
             : size === "small"
-              ? "sprite-frame h-14 w-14 rounded-[0.75rem]"
-              : "sprite-frame h-24 w-24 rounded-[0.875rem]"
+              ? "sprite-frame h-14 w-14 rounded-xl"
+              : size === "fill"
+                ? "sprite-frame h-full w-full rounded-[inherit]"
+              : "sprite-frame h-24 w-24 rounded-xl"
           : size === "large"
-            ? "h-36 w-36 rounded-[1rem] bg-transparent"
+            ? "h-36 w-36 rounded-2xl bg-transparent"
             : size === "tiny"
-              ? "h-9 w-9 rounded-[0.55rem] bg-transparent"
-              : size === "small"
-                ? "h-14 w-14 rounded-[0.75rem] bg-transparent"
-              : "h-24 w-24 rounded-[0.875rem] bg-transparent",
+              ? "h-9 w-9 rounded-3xl bg-transparent"
+            : size === "small"
+              ? "h-14 w-14 rounded-xl bg-transparent"
+            : size === "fill"
+                ? "h-full w-full rounded-[inherit] bg-transparent"
+              : "h-24 w-24 rounded-xl bg-transparent",
         isEvolving && "animate-[pulse_1.4s_ease-in-out_infinite]",
       )}
     >
       {source ? (
-        <Image
+        <img
           src={source}
           alt={species}
           width={imageSize}
           height={imageSize}
-          loading={eager ? "eager" : undefined}
+          loading={eager ? "eager" : "lazy"}
+          decoding="async"
           className={clsx(
             "pixelated h-full w-full object-contain transition-[filter,transform] duration-300",
             isEvolving ? "scale-[1.08] brightness-125 saturate-150" : "brightness-100",
           )}
-          // Los sprites son PNG/GIF pequeños: el optimizador los re-escala con suavizado
-          // y se pierde el pixel art, así que se sirven tal cual.
-          unoptimized
+          draggable={false}
           onError={() => {
             if (useAnimated && spriteUrl) {
               setUseAnimated(false);

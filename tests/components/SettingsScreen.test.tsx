@@ -92,7 +92,7 @@ describe("SettingsScreen", () => {
 
     render(<SettingsScreen />);
 
-    expect(screen.getByText("Preferencias del builder")).toBeTruthy();
+    expect(screen.getByText("Ajustes")).toBeTruthy();
     expect(screen.getByText("prefs-rain")).toBeTruthy();
     expect(screen.getByText("theme-dark")).toBeTruthy();
 
@@ -110,6 +110,6 @@ describe("SettingsScreen", () => {
 
     await user.click(screen.getByRole("button", { name: "reset-run" }));
     expect(mocked.resetRun).toHaveBeenCalled();
-    expect(mocked.routerReplace).toHaveBeenCalledWith("/onboarding");
+    expect(mocked.routerReplace).toHaveBeenCalledWith("/team");
   });
 });

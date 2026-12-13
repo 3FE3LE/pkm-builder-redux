@@ -1,25 +1,17 @@
 import { NextResponse } from "next/server";
 
+import { normalizeName } from "@/lib/domain/names";
 import {
   getLocalAbilityIndex,
   getLocalItemIndex,
   getLocalMoveIndex,
   getLocalPokemonIndex,
   getLocalSpeciesList,
+  getPokemonAbilitySlots,
 } from "@/lib/localDex";
 import { GAME_COOKIE, resolveGameId } from "@/lib/games";
 
 export const runtime = "nodejs";
-
-function normalize(input: string) {
-  return input
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .trim()
-    .toLowerCase()
-    .replace(/['’.:]/g, "")
-    .replace(/\s+/g, "-");
-}
 
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);
@@ -45,14 +37,19 @@ export async function GET(request: Request) {
   if (movesList) {
     const moveIndex = getLocalMoveIndex(game) as Record<string, any>;
     const pokemonIndex = getLocalPokemonIndex(game) as Record<string, any>;
+    const speciesList = getLocalSpeciesList(game);
     const ownersByMove = new Map<string, { levelUp: string[]; machines: string[] }>();
 
-    Object.values(pokemonIndex).forEach((pokemon: any) => {
+    speciesList.forEach((species) => {
+      const pokemon = pokemonIndex[normalizeName(species.slug)] ?? pokemonIndex[normalizeName(species.name)];
+      if (!pokemon) {
+        return;
+      }
       const seenLevelUp = new Set<string>();
       const seenMachines = new Set<string>();
 
       (pokemon.learnsets?.levelUp ?? []).forEach((entry: any) => {
-        const key = normalize(entry.move);
+        const key = normalizeName(entry.move);
         if (!key || seenLevelUp.has(key)) {
           return;
         }
@@ -65,7 +62,7 @@ export async function GET(request: Request) {
       });
 
       (pokemon.learnsets?.machines ?? []).forEach((entry: any) => {
-        const key = normalize(entry.move);
+        const key = normalizeName(entry.move);
         if (!key || seenMachines.has(key)) {
           return;
         }
@@ -95,19 +92,37 @@ export async function GET(request: Request) {
   if (abilitiesList) {
     const abilityIndex = getLocalAbilityIndex(game) as Record<string, any>;
     const pokemonIndex = getLocalPokemonIndex(game) as Record<string, any>;
+    const speciesList = getLocalSpeciesList(game);
     const ownersByAbility = new Map<string, { regular: string[]; hidden: string[] }>();
 
-    Object.values(pokemonIndex).forEach((pokemon: any) => {
-      (pokemon.abilities ?? []).forEach((ability: string, index: number, abilities: string[]) => {
-        const key = normalize(ability);
+    speciesList.forEach((species) => {
+      const pokemon = pokemonIndex[normalizeName(species.slug)] ?? pokemonIndex[normalizeName(species.name)];
+      if (!pokemon) {
+        return;
+      }
+      const abilitySlots = getPokemonAbilitySlots(pokemon.slug ?? pokemon.name, game);
+
+      abilitySlots.regular.forEach((ability: string) => {
+        const key = normalizeName(ability);
         if (!key) {
           return;
         }
         const current = ownersByAbility.get(key) ?? { regular: [], hidden: [] };
-        const isHidden = abilities.length >= 3 && index >= 2;
         ownersByAbility.set(key, {
-          regular: isHidden ? current.regular : [...current.regular, pokemon.name],
-          hidden: isHidden ? [...current.hidden, pokemon.name] : current.hidden,
+          regular: [...current.regular, pokemon.name],
+          hidden: current.hidden,
+        });
+      });
+
+      abilitySlots.hidden.forEach((ability: string) => {
+        const key = normalizeName(ability);
+        if (!key) {
+          return;
+        }
+        const current = ownersByAbility.get(key) ?? { regular: [], hidden: [] };
+        ownersByAbility.set(key, {
+          regular: current.regular,
+          hidden: [...current.hidden, pokemon.name],
         });
       });
     });
@@ -140,7 +155,7 @@ export async function GET(request: Request) {
   if (pokemon) {
     const pokemonIndex = getLocalPokemonIndex(game) as Record<string, any>;
     const moveIndex = getLocalMoveIndex(game) as Record<string, any>;
-    const entry = pokemonIndex[normalize(pokemon)];
+    const entry = pokemonIndex[normalizeName(pokemon)];
     if (!entry) {
       return NextResponse.json({ error: `Pokemon not found: ${pokemon}` }, { status: 404 });
     }
@@ -150,11 +165,11 @@ export async function GET(request: Request) {
       learnsets: {
         levelUp: entry.learnsets.levelUp.map((item: any) => ({
           ...item,
-          details: moveIndex[normalize(item.move)] ?? null,
+          details: moveIndex[normalizeName(item.move)] ?? null,
         })),
         machines: entry.learnsets.machines.map((item: any) => ({
           ...item,
-          details: moveIndex[normalize(item.move)] ?? null,
+          details: moveIndex[normalizeName(item.move)] ?? null,
         })),
       },
     });
@@ -162,7 +177,7 @@ export async function GET(request: Request) {
 
   const moveIndex = getLocalMoveIndex(game) as Record<string, any>;
   if (move) {
-    const entry = moveIndex[normalize(move)];
+    const entry = moveIndex[normalizeName(move)];
     if (!entry) {
       return NextResponse.json({ error: `Move not found: ${move}` }, { status: 404 });
     }
@@ -174,7 +189,7 @@ export async function GET(request: Request) {
 
   if (item) {
     const itemIndex = getLocalItemIndex(game) as Record<string, any>;
-    const entry = itemIndex[normalize(item)];
+    const entry = itemIndex[normalizeName(item)];
     if (!entry) {
       return NextResponse.json({ error: `Item not found: ${item}` }, { status: 404 });
     }
@@ -185,7 +200,7 @@ export async function GET(request: Request) {
   }
 
   const abilityIndex = getLocalAbilityIndex(game) as Record<string, any>;
-  const entry = abilityIndex[normalize(ability!)];
+  const entry = abilityIndex[normalizeName(ability!)];
   if (!entry) {
     return NextResponse.json({ error: `Ability not found: ${ability}` }, { status: 404 });
   }

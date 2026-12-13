@@ -1,16 +1,18 @@
 "use client";
 
-import { useEffect, useMemo } from "react";
+import { useMemo } from "react";
 import { useParams, useRouter } from "next/navigation";
 
 import {
   useTeamAnalysis,
   useTeamCatalogs,
   useTeamCompare,
+  useTeamEvolution,
   useTeamMovePicker,
   useTeamRoster,
   useTeamSession,
 } from "@/components/BuilderProvider";
+import { OnboardingScreen } from "@/components/onboarding/OnboardingScreen";
 import { EditorPage } from "@/components/team/editor/Page";
 import { EvolutionModalHost } from "@/components/team/workspace/EvolutionModalHost";
 import { LoadingState } from "@/components/team/screens/LoadingState";
@@ -18,6 +20,8 @@ import { RouteGuardScreen } from "@/components/team/screens/RouteGuardScreen";
 import { starters } from "@/lib/builder";
 import { createId } from "@/lib/createId";
 import { buildEvolutionEligibility } from "@/lib/domain/evolutionEligibility";
+import { getBaseSpeciesName } from "@/lib/forms";
+import { normalizeName } from "@/lib/domain/names";
 
 export function EditorPageRoute() {
   const params = useParams<{ memberId?: string }>();
@@ -28,13 +32,8 @@ export function EditorPageRoute() {
   const team = useTeamRoster();
   const analysis = useTeamAnalysis();
   const compare = useTeamCompare();
+  const evolution = useTeamEvolution();
   const movePicker = useTeamMovePicker();
-
-  useEffect(() => {
-    if (session.hydrated && !session.builderStarted) {
-      router.replace("/onboarding");
-    }
-  }, [router, session.builderStarted, session.hydrated]);
 
   const member = useMemo(
     () =>
@@ -46,6 +45,30 @@ export function EditorPageRoute() {
     () => team.resolvedTeam.find((entry) => entry.key === memberId),
     [memberId, team.resolvedTeam],
   );
+  const dexSpeciesEntry = useMemo(() => {
+    const candidates = [
+      resolved?.species,
+      member?.species,
+      member ? getBaseSpeciesName(member.species) : "",
+    ]
+      .map((value) => String(value ?? "").trim())
+      .filter(Boolean);
+
+    for (const candidate of candidates) {
+      const normalizedCandidate = normalizeName(candidate);
+      const directMatch = catalogs.speciesCatalog.find(
+        (entry) =>
+          entry.slug === normalizedCandidate ||
+          normalizeName(entry.name) === normalizedCandidate,
+      );
+      if (directMatch) {
+        return directMatch;
+      }
+    }
+
+    return null;
+  }, [catalogs.speciesCatalog, member, resolved]);
+  const dexDetailHref = dexSpeciesEntry ? `/team/dex/pokemon/${dexSpeciesEntry.slug}` : undefined;
   const editorEvolutionEligibility = useMemo(
     () =>
       buildEvolutionEligibility(
@@ -76,7 +99,7 @@ export function EditorPageRoute() {
   }
 
   if (!session.builderStarted) {
-    return <LoadingState variant="editor" />;
+    return <OnboardingScreen />;
   }
 
   if (!member) {
@@ -94,7 +117,6 @@ export function EditorPageRoute() {
     <>
     <EditorPage
       member={member}
-      pokemonIndex={catalogs.pokemonIndex}
       resolved={resolved}
       weather={session.battleWeather}
       roleRecommendation={analysis.checkpointRisk.roleSnapshot.members.find(
@@ -105,6 +127,8 @@ export function EditorPageRoute() {
       speciesCatalog={catalogs.speciesCatalog}
       abilityCatalog={catalogs.abilityCatalog}
       itemCatalog={catalogs.itemCatalog}
+      pokemonIndex={catalogs.pokemonIndex as Record<string, { name?: string; nextEvolutions?: string[] }>}
+      resolvedTeam={team.resolvedTeam}
       onChange={(next) => team.actions.updateMember(next.id, next)}
       onImportToPc={team.actions.saveMemberToPc}
       onOpenMoveModal={(slotIndex) => movePicker.actions.open(member.id, slotIndex)}
@@ -149,6 +173,17 @@ export function EditorPageRoute() {
       onCloseMovePicker={movePicker.actions.close}
       onPickMove={movePicker.actions.pickMove}
       getMoveSurfaceStyle={movePicker.getSurfaceStyle}
+      dexDetailHref={dexDetailHref}
+      dexSpeciesSlug={dexSpeciesEntry?.slug}
+      evolutionState={evolution.state}
+      localTime={team.localTime}
+      evolutionConstraints={session.evolutionConstraints}
+      onAutoRequestEvolution={(projectedResolved) =>
+        evolution.actions.openProjected(member.id, projectedResolved)
+      }
+      onSelectEvolution={evolution.actions.select}
+      onCloseEvolution={evolution.actions.close}
+      onConfirmEvolution={evolution.actions.confirm}
     />
     <EvolutionModalHost />
     </>

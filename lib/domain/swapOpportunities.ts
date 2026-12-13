@@ -8,6 +8,7 @@ import {
 } from "@/lib/builder";
 import { buildCoverageSummary } from "@/lib/domain/battle";
 import { extractEncounterSpecies, extractGiftSpecies, sanitizeSpeciesName } from "@/lib/domain/sourceData";
+import { normalizeName as normalizeSpeciesLookupName } from "@/lib/domain/names";
 import { buildTeamRoleSnapshot } from "@/lib/domain/roleAnalysis";
 import { ROLE_LABELS } from "@/lib/domain/roleLabels";
 import { getTypeEffectiveness } from "@/lib/domain/typeChart";
@@ -15,6 +16,7 @@ import type { RemoteMove, RemotePokemon, ResolvedTeamMember } from "@/lib/teamAn
 import {
   getContextualSourceAreasForMilestone,
   getEncounterMilestoneId,
+  type EncounterSeason,
   type RunEncounterDefinition,
   type RunProgression,
 } from "@/lib/runEncounters";
@@ -86,8 +88,10 @@ export function buildSwapOpportunities({
   progression,
   pokemonByName,
   moveIndex,
+  reduxBySpecies: _reduxBySpecies,
   starter,
   filters,
+  season,
 }: {
   docs: ParsedDocs;
   team: Array<ResolvedTeamMember & { locked?: boolean }>;
@@ -96,8 +100,17 @@ export function buildSwapOpportunities({
   progression?: RunProgression | null;
   pokemonByName: Record<string, RemotePokemon | null | undefined>;
   moveIndex: Record<string, RemoteMove | null | undefined>;
+  reduxBySpecies?: Record<
+    string,
+    {
+      hasTypeChanges: boolean;
+      hasAbilityChanges: boolean;
+      hasStatChanges: boolean;
+    }
+  >;
   starter: StarterKey;
   filters: RecommendationFilters;
+  season?: EncounterSeason;
 }): SwapOpportunity[] {
   const activeTeam = team.filter((member) => member.species.trim());
   if (!nextEncounter || !activeTeam.length) {
@@ -109,7 +122,7 @@ export function buildSwapOpportunities({
 
   const candidatePool = collectCandidateSources({
     docs,
-    areas: getContextualSourceAreasForMilestone(checkpointId, progression),
+    areas: getContextualSourceAreasForMilestone(checkpointId, progression, season),
     existingSpecies: new Set(activeTeam.map((member) => normalizeWords(member.species))),
     pokemonByName,
   });
@@ -609,5 +622,5 @@ function normalizeWords(input: string) {
 }
 
 function normalizeKey(input: string) {
-  return input.toLowerCase().replace(/[^a-z0-9]+/g, "");
+  return normalizeSpeciesLookupName(input);
 }

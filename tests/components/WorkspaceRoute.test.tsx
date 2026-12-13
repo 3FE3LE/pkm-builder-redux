@@ -17,6 +17,7 @@ const mocked = vi.hoisted(() => ({
     game: "redux",
     member: { id: "imported-1", species: "Lucario" },
   })),
+  redirect: vi.fn(),
 }));
 
 vi.mock("@/lib/builderStore", () => ({
@@ -43,6 +44,7 @@ vi.mock("next/navigation", () => ({
   }),
   useParams: () => mocked.params,
   useSearchParams: () => mocked.searchParams,
+  redirect: mocked.redirect,
 }));
 
 vi.mock("@/lib/pokemonTransfer", () => ({
@@ -92,6 +94,7 @@ describe("WorkspaceRoute", () => {
     mocked.writeGameCookie.mockReset();
     mocked.run = { game: "redux", started: true };
     mocked.importPokemonFromHash.mockReset();
+    mocked.redirect.mockReset();
     mocked.importPokemonFromHash.mockReturnValue({
       ok: true,
       game: "redux",
@@ -107,13 +110,12 @@ describe("WorkspaceRoute", () => {
     expect(screen.getByText("loading-screen")).toBeTruthy();
   });
 
-  it("shows the route hint when there is no active run", () => {
+  it("redirects when there is no active run", () => {
     mocked.builderStarted = false;
 
     render(<WorkspaceRoute />);
 
-    expect(screen.getByText("loading-screen")).toBeTruthy();
-    expect(mocked.routerReplace).toHaveBeenCalledWith("/onboarding");
+    expect(mocked.redirect).toHaveBeenCalledWith("/onboarding");
   });
 
   it("renders the active screen when the run is ready", () => {

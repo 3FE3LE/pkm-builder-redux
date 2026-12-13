@@ -8,6 +8,17 @@ import { ROLE_LABELS } from "@/lib/domain/roleLabels";
 type CheckpointRisk = ReturnType<typeof import("@/lib/domain/checkpointScoring").buildCheckpointRiskSnapshot>;
 type SwapOpportunity = ReturnType<typeof import("@/lib/domain/swapOpportunities").buildSwapOpportunities>[number];
 
+const intelligenceSectionTitleClassName = "display-face text-sm text-accent";
+const intelligenceSectionEyebrowClassName = "display-face micro-copy text-accent";
+const intelligenceHeaderRowClassName = "flex flex-wrap items-center justify-between gap-3";
+const intelligenceTokenPillClassName = "token-card px-3 py-1 micro-copy text-muted";
+const intelligenceCompactGridClassName = "mt-3 grid gap-2 sm:grid-cols-2";
+const intelligenceSectionShellClassName = "mt-3 px-1 py-1";
+const intelligenceSectionTopRowClassName = "flex items-start justify-between gap-3";
+const intelligenceCardClassName = "surface-card px-3 py-3";
+const intelligenceAlertTagClassName = "micro-label-wide rounded-md border px-3 py-1 uppercase";
+const intelligenceRoleTagClassName = "micro-label token-card px-2 py-1 uppercase";
+
 export function IntelligencePanel({
   teamSize,
   supportsContextualSwaps,
@@ -20,25 +31,25 @@ export function IntelligencePanel({
   swapOpportunities: SwapOpportunity[];
 }) {
   return (
-    <div className="min-w-0 overflow-x-hidden rounded-[1rem] px-2 py-3 sm:px-3 sm:py-4 lg:px-4 lg:py-5">
+    <div className="min-w-0 overflow-x-hidden rounded-2xl px-2 py-3 sm:px-3 sm:py-4 lg:px-4 lg:py-5">
       {teamSize >= 5 && supportsContextualSwaps && swapOpportunities.length ? (
         <SectionBlock title="Swaps del tramo">
           <div className="mt-2 space-y-2">
             {swapOpportunities.slice(0, 4).map((opportunity) => (
               <div
                 key={`${opportunity.replacedSpecies}-${opportunity.candidateSpecies}`}
-                className="rounded-[0.65rem] px-2 py-2"
+                className={intelligenceCardClassName}
               >
-                <div className="flex flex-wrap items-center justify-between gap-3">
+                <div className={intelligenceHeaderRowClassName}>
                   <div>
-                    <p className="display-face text-xs text-accent">{opportunity.replacedSpecies}</p>
+                    <p className={intelligenceSectionEyebrowClassName}>{opportunity.replacedSpecies}</p>
                     <p className="mt-1 text-xs text-muted">
                       {opportunity.candidateSpecies} entra mejor ahora desde {opportunity.area}.
                     </p>
                   </div>
                   <span
                     className={clsx(
-                      "micro-label-wide rounded-[6px] border px-3 py-1 uppercase",
+                      intelligenceAlertTagClassName,
                       opportunity.riskDelta >= 1.5
                         ? "border-danger-line bg-danger-fill text-danger-soft"
                         : opportunity.riskDelta >= 0.7
@@ -50,13 +61,13 @@ export function IntelligencePanel({
                   </span>
                 </div>
                 <div className="mt-2 flex flex-wrap gap-2">
-                  <span className="token-card px-3 py-1 text-xs text-muted">
+                  <span className={intelligenceTokenPillClassName}>
                     role {opportunity.candidateRole}
                   </span>
-                  <span className="token-card px-3 py-1 text-xs text-muted">
+                  <span className={intelligenceTokenPillClassName}>
                     risk -{opportunity.riskDelta.toFixed(1)}
                   </span>
-                  <span className="token-card px-3 py-1 text-xs text-muted">
+                  <span className={intelligenceTokenPillClassName}>
                     score +{opportunity.scoreDelta.toFixed(1)}
                   </span>
                 </div>
@@ -80,19 +91,24 @@ export function IntelligencePanel({
         <p className="text-xs text-muted">
           Cada slot recibe un rol sugerido según stats, naturaleza, habilidad y moves.
         </p>
-        <div className="mt-3 grid gap-2 sm:grid-cols-2">
+        <div className={intelligenceCompactGridClassName}>
           {checkpointRisk.roleSnapshot.members.map((member) => (
             <div
               key={`role-${member.species}`}
-              className="rounded-[0.65rem] px-2 py-2"
+              className={intelligenceCardClassName}
             >
-              <div className="flex flex-wrap items-center justify-between gap-3">
-                <span className="display-face text-xs text-accent">{member.species}</span>
+              <div className={intelligenceHeaderRowClassName}>
+                <span className={intelligenceSectionEyebrowClassName}>{member.species}</span>
                 <div className="flex flex-wrap gap-1.5">
-                  <span className="micro-label token-card px-2 py-1 uppercase text-muted">
+                  <span className={clsx(intelligenceRoleTagClassName, "text-muted")}>
                     natural {ROLE_LABELS[member.naturalRole]}
                   </span>
-                  <span className="micro-label token-card border-accent-line bg-accent-fill px-2 py-1 uppercase text-accent-soft">
+                  <span
+                    className={clsx(
+                      intelligenceRoleTagClassName,
+                      "border-accent-line bg-accent-fill text-accent-soft",
+                    )}
+                  >
                     team {ROLE_LABELS[member.recommendedRole]}
                   </span>
                 </div>
@@ -111,7 +127,7 @@ export function IntelligencePanel({
             </div>
           ))}
         </div>
-        <div className="mt-3 grid gap-2 sm:grid-cols-2">
+        <div className={intelligenceCompactGridClassName}>
           <RoleBucket
             label="Cubiertos"
             values={checkpointRisk.roleSnapshot.coveredRoles.map((role) => ROLE_LABELS[role])}
@@ -146,9 +162,9 @@ function SectionBlock({
   aside?: ReactNode;
 }) {
   return (
-    <section className="mt-3 px-1 py-1">
-      <div className="flex items-start justify-between gap-3">
-        <p className="display-face text-sm text-accent">{title}</p>
+    <section className={intelligenceSectionShellClassName}>
+      <div className={intelligenceSectionTopRowClassName}>
+        <p className={intelligenceSectionTitleClassName}>{title}</p>
         {aside ?? null}
       </div>
       <div className="mt-2">{children}</div>
@@ -158,7 +174,7 @@ function SectionBlock({
 
 function RoleBucket({ label, values }: { label: string; values: string[] }) {
   return (
-    <div className="rounded-[0.65rem] px-1.5 py-2">
+    <div className="surface-card px-3 py-3">
       <div className="flex items-center justify-between gap-3">
         <span className="display-face micro-copy text-accent">{label}</span>
       </div>

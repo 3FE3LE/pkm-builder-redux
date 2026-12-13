@@ -23,7 +23,7 @@ export function MovePowerBadge({
   adjustedPower?: number | null;
 }) {
   return (
-    <span className="inline-flex shrink-0 items-center gap-1 text-[11px] text-current/80">
+    <span className="inline-flex shrink-0 items-center gap-1 micro-copy text-current/80">
       {damageClass === "physical" ? (
         <Sword className="h-3.5 w-3.5" />
       ) : damageClass === "special" ? (
@@ -131,7 +131,7 @@ export function MoveSlotSurface({
           "fit-offense-surface rounded-[0.625rem_0.375rem_0.625rem_0.375rem]",
         fit?.kind === "defense" &&
           "fit-defense-surface rounded-[0.375rem_0.625rem_0.375rem_0.625rem]",
-        !fit && "rounded-[4px]",
+        !fit && "rounded-lg",
         move.hasStab && "move-stab-surface",
         className,
       )}
@@ -144,7 +144,7 @@ export function MoveSlotSurface({
             : undefined)
       }
     >
-      <span className="pixel-face min-w-0 flex-1 truncate text-[12px] leading-none tracking-[0.12em] font-normal sm:text-[13px] md:text-[14px] lg:text-[16px]">
+      <span className="pixel-face min-w-0 flex-1 truncate text-xs leading-none tracking-ui-wide font-normal sm:text-sm md:text-sm lg:text-base">
         {move.name}
       </span>
       <MovePowerBadge

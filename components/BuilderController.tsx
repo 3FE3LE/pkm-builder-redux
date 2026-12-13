@@ -1,11 +1,10 @@
 "use client";
 
-import { useEffect, useMemo } from "react";
+import { useMemo } from "react";
 
 import { starters } from "@/lib/builder";
 import { TYPE_COLORS } from "@/lib/domain/typeChart";
 import { getRunEncounterCatalog } from "@/lib/runEncounters";
-import { applyTheme } from "@/lib/theme/applyTheme";
 
 import type { BuilderDataProps } from "@/hooks/types";
 import { useBuilderActions } from "@/hooks/useBuilderActions";
@@ -32,6 +31,7 @@ export function useBuilderController({
   itemCatalog,
   game,
   progression = null,
+  reduxBySpecies,
 }: BuilderDataProps) {
   const data = {
     game,
@@ -44,16 +44,13 @@ export function useBuilderController({
     pokemonIndex,
     abilityCatalog,
     itemCatalog,
+    reduxBySpecies,
   };
 
   const store = useBuilderStoreState();
   const ui = useBuilderUiState();
   const derived = useBuilderDerivedData(data, store, ui);
   const actions = useBuilderActions(data, store, ui, derived);
-
-  useEffect(() => {
-    applyTheme(store.theme, ui.localTime.hour24);
-  }, [store.theme, ui.localTime.hour24]);
 
   const session = useMemo(
     () => ({
@@ -63,6 +60,7 @@ export function useBuilderController({
       starter: store.starter,
       evolutionConstraints: store.evolutionConstraints,
       recommendationFilters: store.recommendationFilters,
+      userPreferences: store.userPreferences,
       battleWeather: store.battleWeather,
       theme: store.theme,
       milestoneId: store.milestoneId,
@@ -73,6 +71,10 @@ export function useBuilderController({
         toggleEncounterCompleted: store.toggleEncounterCompleted,
         setEvolutionConstraint: store.setEvolutionConstraint,
         setRecommendationFilter: store.setRecommendationFilter,
+        setRecommendationPlaystyle: store.setRecommendationPlaystyle,
+        toggleFavoriteType: store.toggleFavoriteType,
+        toggleAvoidedType: store.toggleAvoidedType,
+        togglePreferredRole: store.togglePreferredRole,
         setBattleWeather: store.setBattleWeather,
         setTheme: store.setTheme,
       },
@@ -84,6 +86,7 @@ export function useBuilderController({
       store.starter,
       store.evolutionConstraints,
       store.recommendationFilters,
+      store.userPreferences,
       store.battleWeather,
       store.theme,
       store.milestoneId,
@@ -91,6 +94,10 @@ export function useBuilderController({
       store.toggleEncounterCompleted,
       store.setEvolutionConstraint,
       store.setRecommendationFilter,
+      store.setRecommendationPlaystyle,
+      store.toggleFavoriteType,
+      store.toggleAvoidedType,
+      store.togglePreferredRole,
       store.setBattleWeather,
       store.setTheme,
       store.setBuilderStarted,
@@ -109,6 +116,7 @@ export function useBuilderController({
       itemCatalog,
       encounterCatalog: getRunEncounterCatalog(store.run.progress.mode, progression),
       progression,
+      reduxBySpecies,
     }),
     [
       docs,
@@ -121,6 +129,7 @@ export function useBuilderController({
       itemCatalog,
       progression,
       game,
+      reduxBySpecies,
       store.run.progress.mode,
     ],
   );
@@ -310,9 +319,16 @@ export function useBuilderController({
         select: actions.selectEvolution,
         close: actions.cancelEvolution,
         confirm: actions.confirmEvolution,
+        openProjected: actions.requestEvolutionForResolvedMember,
       },
     }),
-    [ui.evolutionState, actions.selectEvolution, actions.cancelEvolution, actions.confirmEvolution],
+    [
+      ui.evolutionState,
+      actions.selectEvolution,
+      actions.cancelEvolution,
+      actions.confirmEvolution,
+      actions.requestEvolutionForResolvedMember,
+    ],
   );
 
   return {
