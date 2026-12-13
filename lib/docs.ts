@@ -1,5 +1,4 @@
 import { readFileSync } from "node:fs";
-import path from "node:path";
 
 import type {
   BaseStats,
@@ -18,6 +17,7 @@ import type {
 } from "@/lib/docsSchema";
 
 import { DEFAULT_GAME_ID, getGameConfig, type GameId } from "@/lib/games";
+import { resolveDocsPath } from "@/lib/dataPaths";
 
 function createEmptyParsedDocs(): ParsedDocs {
   return {
@@ -38,7 +38,7 @@ function createEmptyParsedDocs(): ParsedDocs {
 
 function createDocReader(docsDir: string) {
   return (fileName: string) =>
-    readFileSync(path.join(process.cwd(), docsDir, fileName), "utf8").replace(/\r/g, "");
+    readFileSync(resolveDocsPath(docsDir, fileName), "utf8").replace(/\r/g, "");
 }
 
 function cleanLine(line: string) {

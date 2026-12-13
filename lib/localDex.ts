@@ -1,8 +1,8 @@
 import { existsSync, readFileSync, statSync } from "node:fs";
-import path from "node:path";
 import type { GiftPokemon, ItemLocation, ItemShop, TradePokemon, WildArea } from "@/lib/docsSchema";
 import { normalizeName } from "@/lib/domain/names";
 import { DEFAULT_GAME_ID, getGameConfig, type GameId } from "@/lib/games";
+import { resolveDataPath } from "@/lib/dataPaths";
 
 type PokemonIndex = Record<string, unknown>;
 type MoveIndex = Record<string, unknown>;
@@ -134,8 +134,8 @@ function getLocalDexVersionFiles(game: GameId) {
     files.abilityOverrides,
   ].filter((file): file is string => Boolean(file));
   return [
-    ...LOCAL_DEX_FILES.map((file) => path.join(process.cwd(), files.localDexDir, file)),
-    ...referenceFiles.map((file) => path.join(process.cwd(), files.referenceDir, file)),
+    ...LOCAL_DEX_FILES.map((file) => resolveDataPath(files.localDexDir, file)),
+    ...referenceFiles.map((file) => resolveDataPath(files.referenceDir, file)),
   ];
 }
 
@@ -157,7 +157,7 @@ function sortSpeciesList(list: SpeciesList) {
 }
 
 function readJson(game: GameId, fileName: string) {
-  const filePath = path.join(process.cwd(), getGameConfig(game).files.localDexDir, fileName);
+  const filePath = resolveDataPath(getGameConfig(game).files.localDexDir, fileName);
   if (!existsSync(filePath)) {
     if (fileName === "species-list.json") {
       return [];
@@ -171,7 +171,7 @@ function readReferenceJson(game: GameId, fileName: string | null | undefined) {
   if (!fileName) {
     return null;
   }
-  const filePath = path.join(process.cwd(), getGameConfig(game).files.referenceDir, fileName);
+  const filePath = resolveDataPath(getGameConfig(game).files.referenceDir, fileName);
   if (!existsSync(filePath)) {
     return null;
   }

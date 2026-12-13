@@ -1,6 +1,6 @@
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import type { ReactNode } from "react";
+import type { ComponentProps, ReactNode } from "react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 const mocked = vi.hoisted(() => ({
@@ -234,6 +234,7 @@ import {
 } from "@/components/team/screens/DexScreen";
 
 const dexListData = {
+  game: "redux",
   speciesCatalog: [
     { name: "Mareep", slug: "mareep", dex: 179, types: ["Electric"] },
     { name: "Charizard", slug: "charizard", dex: 6, types: ["Fire", "Flying"] },
@@ -276,6 +277,7 @@ const dexListData = {
     trades: [{ requested: "Basculin", received: "Mareep", location: "Nimbasa City", traits: [] }],
     wildAreas: [{ area: "Route 1", methods: [{ method: "Grass", encounters: [{ species: "Mareep", level: "4" }] }] }],
     itemLocations: [{ area: "Castelia City", items: ["Repel -> Leftovers"] }],
+    itemShops: [],
     moveReplacements: [],
     moveTypeChanges: [],
     moveTypeOverrides: [],
@@ -285,7 +287,7 @@ const dexListData = {
     pokemonProfiles: [],
     evolutionChanges: [],
   },
-} as const;
+} as unknown as ComponentProps<typeof DexScreen>["data"];
 
 describe("DexScreen", () => {
   beforeEach(() => {
