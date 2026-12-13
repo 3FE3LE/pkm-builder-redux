@@ -112,7 +112,7 @@ export function PokemonDexCard({
               <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(255,255,255,0.08),transparent_38%,rgba(0,0,0,0.12))]" />
             </div>
           </ViewTransition>
-          <div className="min-w-0 flex-1">
+          <div className={clsx("min-w-0 flex-1", expanded && "pr-12")}>
             <div className="flex flex-wrap items-center gap-2">
               <span className="pixel-face text-xs text-text-faint">#{String(pokemon.dex).padStart(3, "0")}</span>
               <h2 className={clsx("display-face text-sm text-text", expanded && "text-base")}>{pokemon.name}</h2>
@@ -126,8 +126,8 @@ export function PokemonDexCard({
                   <div className="mt-2 flex flex-wrap items-center gap-2">
                     {pokemon.generation ? <StatChip label={pokemon.generation} /> : null}
                     {pokemon.category ? <StatChip label={pokemon.category} /> : null}
-                    {typeof pokemon.height === "number" ? <StatChip label={`Height ${pokemon.height.toFixed(1)} m`} /> : null}
-                    {typeof pokemon.weight === "number" ? <StatChip label={`Weight ${pokemon.weight.toFixed(1)} kg`} /> : null}
+                    {typeof pokemon.height === "number" ? <StatChip label={`Altura ${pokemon.height.toFixed(1)} m`} /> : null}
+                    {typeof pokemon.weight === "number" ? <StatChip label={`Peso ${pokemon.weight.toFixed(1)} kg`} /> : null}
                   </div>
                 ) : null}
                 <div className="mt-2 flex flex-wrap items-center gap-2">

@@ -21,6 +21,7 @@ vi.mock("@/components/team/UI", () => ({
     type: string;
     bucket: string;
   }) => <span>{`${type}-${bucket}`}</span>,
+  StatScaleLegend: () => null,
   StatBar: ({
     label,
     value,
@@ -78,7 +79,7 @@ describe("AnalysisPanels", () => {
 
     rerender(<CoveragePanel coveredCoverage={[]} uncoveredCoverage={[]} />);
     expect(screen.getByText("Todavía no hay cobertura super efectiva clara.")).toBeTruthy();
-    expect(screen.getByText("Sin datos.")).toBeTruthy();
+    expect(screen.getByText("Agrega movimientos para calcular la cobertura.")).toBeTruthy();
   });
 
   it("renders defensive threats and empty defensive sections", () => {

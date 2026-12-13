@@ -32,7 +32,7 @@ export function SettingsScreen() {
     <main className="relative overflow-hidden px-4 py-5 sm:px-6 lg:px-8">
       <section className="mx-auto max-w-4xl">
         <div className="mb-4">
-          <p className="display-face text-sm text-accent">Settings</p>
+          <p className="display-face text-sm text-accent">Ajustes</p>
           <h1 className="mt-2 text-2xl text-text">Preferencias del builder</h1>
         </div>
         <div className="mb-5 px-1 py-1">

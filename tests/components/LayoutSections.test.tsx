@@ -210,7 +210,7 @@ describe("Team Sections", () => {
       />,
     );
 
-    expect(screen.getByText("Day Time")).toBeTruthy();
+    expect(screen.getByText("De día")).toBeTruthy();
     expect(screen.getByText("13:45")).toBeTruthy();
 
     rerender(
@@ -221,7 +221,7 @@ describe("Team Sections", () => {
       />,
     );
 
-    expect(screen.getByText("Night Time")).toBeTruthy();
+    expect(screen.getByText("De noche")).toBeTruthy();
     expect(screen.getByText("SYNC...")).toBeTruthy();
   });
 
@@ -350,7 +350,7 @@ describe("Team Sections", () => {
       />,
     );
 
-    expect(screen.getByText("Preferences")).toBeTruthy();
+    expect(screen.getByText("Preferencias")).toBeTruthy();
     expect(screen.getByText("Tema de la interfaz")).toBeTruthy();
     expect(screen.getByText("Clima de combate")).toBeTruthy();
     expect(screen.getByText("Filtros de recomendaciones")).toBeTruthy();

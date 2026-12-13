@@ -137,20 +137,6 @@ export function StatBar({
           style={{ width: `${width}%` }}
         />
       </div>
-      <div className="mt-1 flex items-center gap-3 text-[10px] text-muted">
-        <span className="inline-flex items-center gap-1">
-          <span className="h-2 w-px bg-warning-mark-strong" />
-          60 malo
-        </span>
-        <span className="inline-flex items-center gap-1">
-          <span className="h-2 w-px bg-[rgba(111,184,255,0.75)]" />
-          80 regular
-        </span>
-        <span className="inline-flex items-center gap-1">
-          <span className="h-2 w-px bg-[rgba(94,240,203,0.8)]" />
-          100 bueno
-        </span>
-      </div>
     </div>
   );
 
@@ -159,6 +145,26 @@ export function StatBar({
   }
 
   return <ViewTransition name={transitionName}>{content}</ViewTransition>;
+}
+
+/** Leyenda de las marcas de StatBar: se muestra una vez por grupo de barras. */
+export function StatScaleLegend({ className }: { className?: string }) {
+  return (
+    <div className={clsx("flex flex-wrap items-center gap-3 text-[10px] text-muted", className)}>
+      <span className="inline-flex items-center gap-1">
+        <span className="h-2 w-px bg-warning-mark-strong" />
+        60 malo
+      </span>
+      <span className="inline-flex items-center gap-1">
+        <span className="h-2 w-px bg-[rgba(111,184,255,0.75)]" />
+        80 regular
+      </span>
+      <span className="inline-flex items-center gap-1">
+        <span className="h-2 w-px bg-[rgba(94,240,203,0.8)]" />
+        100 bueno
+      </span>
+    </div>
+  );
 }
 
 export function MiniPill({

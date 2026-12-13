@@ -1,7 +1,7 @@
 "use client";
 
 import { TypeBadge } from "@/components/BuilderShared";
-import { CoverageBadge, StatBar } from "@/components/team/UI";
+import { CoverageBadge, StatBar, StatScaleLegend } from "@/components/team/UI";
 import clsx from "clsx";
 
 type CoverageEntry = {
@@ -37,6 +37,7 @@ export function TeamAverageStatsPanel({
             <StatBar label="SpD promedio" value={averageStats.spd} />
             <StatBar label="Spe promedio" value={averageStats.spe} />
           </div>
+          <StatScaleLegend className="mt-3" />
         </div>
       ) : (
         <p className="mt-3 text-sm text-muted">
@@ -58,7 +59,7 @@ export function CoveragePanel({
     <div className="rounded-[1rem] p-3 sm:p-4">
       <p className="display-face text-sm text-accent">Cobertura ofensiva</p>
       <p className="mt-1 text-sm text-muted">
-        El label se calcula con el mejor multiplicador que tu moveset actual consigue contra cada tipo.
+        Cada tipo se marca con el mejor multiplicador que consigue tu moveset actual.
       </p>
       <div className="mt-3 space-y-3">
         <CompactBadgeRow
@@ -75,6 +76,11 @@ export function CoveragePanel({
         />
         <CompactBadgeRow
           title="Sin cubrir"
+          emptyLabel={
+            coveredCoverage.length
+              ? "Ninguno: tu moveset golpea bien a todos los tipos."
+              : "Agrega movimientos para calcular la cobertura."
+          }
           items={uncoveredCoverage.map((entry) => (
             <CoverageBadge
               key={entry.defenseType}
@@ -174,7 +180,7 @@ export function TeamRosterReadingPanel({
         </div>
       </div>
       <p className="mt-3 text-xs text-muted">
-        Menor es mejor. Los subscores van al revés: más alto es mejor.
+        La fricción total es mejor cuanto más baja; cada área de abajo es mejor cuanto más alta.
       </p>
       <div className="mt-3 grid gap-2 sm:grid-cols-2 xl:grid-cols-3">
         <ReadingPill label="Ataque" value={checkpointRisk.offense.score} summary={checkpointRisk.offense.summary} />

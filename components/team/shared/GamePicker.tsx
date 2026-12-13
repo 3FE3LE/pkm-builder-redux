@@ -22,7 +22,7 @@ export function GamePicker({
 
   return (
     <div className={className}>
-      <SegmentedControl role="radiogroup" aria-label="Juego">
+      <SegmentedControl role="radiogroup" aria-label="Juego" className="w-fit max-w-full flex-wrap">
         {GAME_IDS.map((id: GameId) => (
           <SegmentedControlItem
             key={id}

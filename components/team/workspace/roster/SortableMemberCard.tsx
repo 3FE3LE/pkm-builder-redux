@@ -110,7 +110,7 @@ export function SortableMemberCard({
     {
       key: "ability",
       label: null,
-      value: currentAbility || "-",
+      value: currentAbility || "Sin hab.",
       hint: resolved?.abilityDetails?.effect ?? null,
     },
     {
@@ -122,7 +122,7 @@ export function SortableMemberCard({
     {
       key: "item",
       label: null,
-      value: currentItem || "Item",
+      value: currentItem || "Sin objeto",
       hint: resolved?.itemDetails?.effect ?? null,
     },
     {
@@ -187,7 +187,7 @@ export function SortableMemberCard({
                 <div className="mt-2 flex flex-wrap gap-1.5">
                   {resolved?.resolvedTypes.length ? (
                     resolved.resolvedTypes.map((type) => (
-                      <TypeBadge key={`${member.id}-${type}-desktop`} type={type} />
+                      <TypeBadge key={`${member.id}-${type}-desktop`} type={type} size="sm" />
                     ))
                   ) : (
                     <MiniPill className="micro-copy px-2.5 py-1">tipo pendiente</MiniPill>

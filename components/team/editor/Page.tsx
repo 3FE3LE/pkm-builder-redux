@@ -191,7 +191,7 @@ export function EditorPage({
           href={previousMemberHref}
           transitionTypes={backTransition}
           aria-label={previousMemberLabel ?? "Pokemon anterior"}
-          className="fixed left-1.5 top-1/2 z-30 inline-flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-line-soft bg-surface-2/88 text-text shadow-[0_18px_42px_hsl(0_0%_0%_/_0.24)] backdrop-blur-[16px] transition-colors hover:border-warning-line hover:bg-surface-3 sm:left-2"
+          className="fixed left-1.5 top-1/2 z-30 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-line-soft bg-surface-2/88 md:inline-flex text-text shadow-[0_18px_42px_hsl(0_0%_0%_/_0.24)] backdrop-blur-[16px] transition-colors hover:border-warning-line hover:bg-surface-3 sm:left-2"
           style={{ left: "max(0.375rem, env(safe-area-inset-left))" }}
         >
           <ChevronLeft className="h-4 w-4" />
@@ -202,13 +202,40 @@ export function EditorPage({
           href={nextMemberHref}
           transitionTypes={backTransition}
           aria-label={nextMemberLabel ?? "Pokemon siguiente"}
-          className="fixed right-1.5 top-1/2 z-30 inline-flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-line-soft bg-surface-2/88 text-text shadow-[0_18px_42px_hsl(0_0%_0%_/_0.24)] backdrop-blur-[16px] transition-colors hover:border-warning-line hover:bg-surface-3 sm:right-2"
+          className="fixed right-1.5 top-1/2 z-30 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-line-soft bg-surface-2/88 md:inline-flex text-text shadow-[0_18px_42px_hsl(0_0%_0%_/_0.24)] backdrop-blur-[16px] transition-colors hover:border-warning-line hover:bg-surface-3 sm:right-2"
           style={{ right: "max(0.375rem, env(safe-area-inset-right))" }}
         >
           <ChevronRight className="h-4 w-4" />
         </Link>
       ) : null}
       <section className="mx-auto max-w-6xl">
+        {previousMemberHref || nextMemberHref ? (
+          // En móvil las flechas fijas taparían los campos: van en una fila propia.
+          <div className="mb-3 flex items-center justify-between gap-2 md:hidden">
+            {previousMemberHref ? (
+              <Link
+                href={previousMemberHref}
+                transitionTypes={backTransition}
+                className="inline-flex items-center gap-1 rounded-full border border-line-soft bg-surface-2/80 px-3 py-1.5 text-xs text-text"
+              >
+                <ChevronLeft className="h-3.5 w-3.5" />
+                {previousMemberLabel?.split(": ").pop() ?? "Anterior"}
+              </Link>
+            ) : (
+              <span />
+            )}
+            {nextMemberHref ? (
+              <Link
+                href={nextMemberHref}
+                transitionTypes={backTransition}
+                className="inline-flex items-center gap-1 rounded-full border border-line-soft bg-surface-2/80 px-3 py-1.5 text-xs text-text"
+              >
+                {nextMemberLabel?.split(": ").pop() ?? "Siguiente"}
+                <ChevronRight className="h-3.5 w-3.5" />
+              </Link>
+            ) : null}
+          </div>
+        ) : null}
         <div className="mb-4">
           <Link
             href="/team"

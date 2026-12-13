@@ -12,6 +12,7 @@ import {
   MiniPill,
   SpreadInput,
   StatBar,
+  StatScaleLegend,
 } from '@/components/team/UI';
 import { statKeys } from '@/lib/builderForm';
 import {
@@ -140,7 +141,7 @@ export function StatsSection({
           <MiniPill>BST {resolved.resolvedStats.bst}</MiniPill>
         ) : null}
       </div>
-      <div className="grid gap-3 lg:grid-cols-4 lg:items-start">
+      <div className="grid gap-3 lg:grid-cols-[auto_minmax(0,26rem)_auto] lg:items-start lg:justify-center lg:gap-10">
         <div>
           <p className="display-face text-sm text-accent">IV 0-31</p>
           <div className="mt-3 flex flex-nowrap items-start justify-between gap-1 lg:flex-col lg:gap-2">
@@ -165,7 +166,7 @@ export function StatsSection({
             ))}
           </div>
         </div>
-        <div className="min-w-0 lg:col-span-2 lg:self-center">
+        <div className="mx-auto w-full min-w-0 max-w-[28rem] lg:self-center">
           {previewEffectiveStats && resolved?.resolvedStats ? (
             <EffectiveStatsRadar
               effectiveStats={previewEffectiveStats}
@@ -260,6 +261,7 @@ export function StatsSection({
                 value={previewSummaryStats?.spe ?? resolved.resolvedStats.spe}
                 max={160}
               />
+              <StatScaleLegend className="pt-1" />
             </div>
           </div>
         ) : null}

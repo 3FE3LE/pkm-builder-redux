@@ -27,7 +27,7 @@ export function DragOverlayCard({
             {resolved?.species || member.species || "slot pendiente"} · Lv {member.level}
           </p>
           <div className="mt-2 flex flex-wrap gap-1.5">
-            {types.length ? types.map((type) => <TypeBadge key={`drag-${type}`} type={type} />) : null}
+            {types.length ? types.map((type) => <TypeBadge key={`drag-${type}`} type={type} size="sm" />) : null}
           </div>
         </div>
         <PokemonSprite

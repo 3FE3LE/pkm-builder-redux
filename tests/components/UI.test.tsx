@@ -46,8 +46,6 @@ describe("team UI helpers", () => {
     expect(screen.getByText("Speed")).toBeTruthy();
     expect(screen.getByTitle("Excede la escala visual base de 120")).toBeTruthy();
     expect(container.querySelector(".stat-bar-fill-good")).toBeTruthy();
-    expect(screen.getByText("60 malo")).toBeTruthy();
-    expect(screen.getByText("100 bueno")).toBeTruthy();
   });
 
   it("updates horizontal spread inputs through buttons and direct typing", async () => {

@@ -117,7 +117,7 @@ describe("OnboardingScreen", () => {
     expect(screen.getAllByText("Grass").length).toBeGreaterThan(0);
     expect(screen.getAllByText("Fire").length).toBeGreaterThan(0);
     expect(screen.getAllByText("Water").length).toBeGreaterThan(0);
-    expect(screen.getAllByText("choose").length).toBe(3);
+    expect(screen.getAllByText("Elegir").length).toBe(3);
     expect(screen.getByText(/sprite-Snivy/)).toBeTruthy();
     expect(screen.getByText(/sprite-Tepig/)).toBeTruthy();
     expect(screen.getByText(/sprite-Oshawott/)).toBeTruthy();

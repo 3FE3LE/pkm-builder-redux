@@ -68,8 +68,8 @@ export function DexPokemonDetailScreen({ detail }: { detail: DexDetailPageData }
         </Link>
       ) : null}
       <section className="mx-auto max-w-6xl">
-        <div className="panel panel-frame overflow-hidden">
-          <div className="flex justify-end px-4 pt-4 sm:px-5 sm:pt-5">
+        <div className="panel panel-frame relative overflow-hidden">
+          <div className="absolute right-3 top-3 z-10 sm:right-4 sm:top-4">
             <Link
               href={detail.closeHref}
               prefetch
