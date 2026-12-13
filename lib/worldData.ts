@@ -1,5 +1,4 @@
 import { existsSync, readFileSync } from "node:fs";
-import path from "node:path";
 
 import { DEFAULT_GAME_ID, getGameConfig, type GameId } from "@/lib/games";
 import type { RunProgression } from "@/lib/runEncounters";
@@ -13,9 +12,10 @@ import type {
   WorldItemLocation,
   WorldTrade,
 } from "@/lib/worldDataSchema";
+import { resolveDataPath } from "@/lib/dataPaths";
 
 function readReferenceArray<T>(game: GameId, fileName: string): T[] {
-  const filePath = path.join(process.cwd(), getGameConfig(game).files.referenceDir, fileName);
+  const filePath = resolveDataPath(getGameConfig(game).files.referenceDir, fileName);
   if (!existsSync(filePath)) {
     return [];
   }
@@ -48,7 +48,7 @@ export function getMachines(game: GameId = DEFAULT_GAME_ID): GameMachine[] {
 
 /** Progresión generada (BB2). Redux devuelve null y usa la progresión escrita a mano. */
 export function getRunProgression(game: GameId = DEFAULT_GAME_ID): RunProgression | null {
-  const filePath = path.join(process.cwd(), getGameConfig(game).files.referenceDir, "run-progression.json");
+  const filePath = resolveDataPath(getGameConfig(game).files.referenceDir, "run-progression.json");
   if (game === DEFAULT_GAME_ID || !existsSync(filePath)) {
     return null;
   }

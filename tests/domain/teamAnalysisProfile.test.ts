@@ -28,6 +28,7 @@ describe("resolvePokemonProfile", () => {
         name: "Ursaring",
         types: ["Normal", "Ground"],
         abilities: ["Guts"],
+        stats: { hp: 90, atk: 130, def: 75, spa: 75, spd: 75, spe: 55, bst: 500 },
         nextEvolutions: ["Ursaluna"],
         evolutionDetails: [
           {

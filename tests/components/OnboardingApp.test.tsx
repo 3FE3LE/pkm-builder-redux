@@ -55,13 +55,13 @@ describe("BuilderOnboarding", () => {
   it("shows loading while hydration is pending", () => {
     mocked.hydrated = false;
 
-    render(<BuilderOnboarding docs={{} as never} speciesOptions={[]} speciesCatalog={[]} moveIndex={{}} abilityCatalog={[]} itemCatalog={[]} pokemonIndex={{}} canonicalPokemonIndex={{}} />);
+    render(<BuilderOnboarding docs={{} as never} speciesOptions={[]} speciesCatalog={[]} moveIndex={{}} abilityCatalog={[]} itemCatalog={[]} pokemonIndex={{}} canonicalPokemonIndex={{}} reduxBySpecies={{}} />);
 
     expect(screen.getByText("loading-screen")).toBeTruthy();
   });
 
   it("shows onboarding when the builder has not started", () => {
-    render(<BuilderOnboarding docs={{} as never} speciesOptions={[]} speciesCatalog={[]} moveIndex={{}} abilityCatalog={[]} itemCatalog={[]} pokemonIndex={{}} canonicalPokemonIndex={{}} />);
+    render(<BuilderOnboarding docs={{} as never} speciesOptions={[]} speciesCatalog={[]} moveIndex={{}} abilityCatalog={[]} itemCatalog={[]} pokemonIndex={{}} canonicalPokemonIndex={{}} reduxBySpecies={{}} />);
 
     expect(screen.getByText("onboarding-screen")).toBeTruthy();
     expect(mocked.builderProviderProps).toMatchObject({
@@ -79,7 +79,7 @@ describe("BuilderOnboarding", () => {
   it("shows loading when the builder already started and waits for the route transition", () => {
     mocked.builderStarted = true;
 
-    render(<BuilderOnboarding docs={{} as never} speciesOptions={[]} speciesCatalog={[]} moveIndex={{}} abilityCatalog={[]} itemCatalog={[]} pokemonIndex={{}} canonicalPokemonIndex={{}} />);
+    render(<BuilderOnboarding docs={{} as never} speciesOptions={[]} speciesCatalog={[]} moveIndex={{}} abilityCatalog={[]} itemCatalog={[]} pokemonIndex={{}} canonicalPokemonIndex={{}} reduxBySpecies={{}} />);
 
     expect(screen.getByText("loading-screen")).toBeTruthy();
     expect(mocked.redirect).not.toHaveBeenCalled();
