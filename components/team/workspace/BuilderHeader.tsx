@@ -8,18 +8,18 @@ import { getSeasonFromMonth, type RecommendationSeason } from "@/lib/domain/scor
 
 function getSeasonLabel(season: RecommendationSeason) {
   if (season === "spring") {
-    return "Spring";
+    return "Primavera";
   }
 
   if (season === "summer") {
-    return "Summer";
+    return "Verano";
   }
 
   if (season === "autumn") {
-    return "Autumn";
+    return "Otoño";
   }
 
-  return "Winter";
+  return "Invierno";
 }
 
 export function BuilderHeader({
@@ -41,21 +41,22 @@ export function BuilderHeader({
           ? Sun
           : MoonStar;
 
+  // Hora y estación solo importan para encuentros y evoluciones que dependen de ellas:
+  // un indicador compacto, no el titular de la pantalla.
   return (
-    <div className="mb-3 flex justify-center">
-      <div className="inline-flex w-full min-w-0 items-center justify-center gap-2 px-1 py-1 sm:gap-3 lg:w-auto">
-        <TimeIcon className="h-8 w-8 shrink-0 text-accent sm:h-10 sm:w-10" />
-        <div className="min-w-0 text-center">
-          <div className="display-face text-xs uppercase tracking-display-xwide text-accent">
-            {localTime.period === "day" ? "De día" : "De noche"}
-          </div>
-          <div className="pixel-face text-[2rem] leading-none tracking-display-wide font-normal text-text sm:text-[2.6rem] lg:text-[3rem]">
-            {localTime.ready ? localTime.label : "SYNC..."}
-          </div>
-          <div className="mt-1 display-face text-[0.7rem] uppercase tracking-display-xwide text-muted sm:text-xs">
-            {getSeasonLabel(season)} Season
-          </div>
-        </div>
+    <div className="mb-3 flex justify-end">
+      <div
+        className="inline-flex items-center gap-2 rounded-full border border-line bg-surface-3 px-3 py-1.5 text-xs text-muted"
+        title="La hora y la estación cambian encuentros y algunas evoluciones"
+      >
+        <TimeIcon aria-hidden className="h-4 w-4 shrink-0 text-accent" />
+        <span className="pixel-face text-sm leading-none text-text tabular-nums">
+          {localTime.ready ? localTime.label : "--:--"}
+        </span>
+        <span aria-hidden className="text-line-strong">·</span>
+        <span>{localTime.period === "day" ? "De día" : "De noche"}</span>
+        <span aria-hidden className="text-line-strong">·</span>
+        <span>{getSeasonLabel(season)}</span>
       </div>
     </div>
   );

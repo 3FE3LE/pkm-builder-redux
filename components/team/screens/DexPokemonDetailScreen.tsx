@@ -20,7 +20,7 @@ export function DexPokemonDetailScreen({ detail }: { detail: DexDetailPageData }
   const backTransition = useSafeTransitionTypes(["dex-back"]);
   const forwardTransition = useSafeTransitionTypes(["dex-forward"]);
   const toolForwardTransition = useSafeTransitionTypes(["tool-forward"]);
-  const { capturedSpecies, suggestedSpecies } = useDexRunMarkers();
+  const { capturedSpecies, suggestedSpecies } = useDexRunMarkers(detail.game);
   const moveDetailsByName = useMemo(
     () => new Map(Object.entries(detail.moveDetailsByName)),
     [detail.moveDetailsByName],

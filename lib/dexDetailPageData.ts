@@ -559,6 +559,25 @@ function buildEvolutionChains(
   return chains.filter((chain) => chain.some((node) => node.current));
 }
 
+const EVOLUTION_TRIGGER_LABELS: Record<string, string> = {
+  "use-item": "Objeto",
+  trade: "Intercambio",
+  shed: "Hueco en el equipo",
+  spin: "Girar",
+  "tower-of-darkness": "Torre de la Oscuridad",
+  "tower-of-waters": "Torre del Agua",
+  "three-critical-hits": "3 golpes críticos",
+  "take-damage": "Recibir daño",
+  other: "Método especial",
+};
+
+const TIME_OF_DAY_LABELS: Record<string, string> = {
+  day: "De día",
+  night: "De noche",
+  dusk: "Al atardecer",
+  "full-moon": "Luna llena",
+};
+
 function summarizeEvolution(
   detail:
     | {
@@ -574,21 +593,30 @@ function summarizeEvolution(
     | undefined,
 ) {
   if (!detail) {
-    return "Metodo no detallado en la data local.";
+    return "Método no detallado en la data local.";
   }
 
+  // "level-up" con nivel ya queda dicho por "Nv 16"; el resto de disparadores se traduce.
+  const triggerLabel =
+    detail.trigger === "level-up"
+      ? detail.minLevel
+        ? null
+        : "Subir de nivel"
+      : detail.trigger
+        ? (EVOLUTION_TRIGGER_LABELS[detail.trigger] ?? detail.trigger)
+        : null;
   const parts = [
-    detail.minLevel ? `Lv ${detail.minLevel}` : null,
-    detail.trigger,
+    detail.minLevel ? `Nv ${detail.minLevel}` : null,
+    triggerLabel,
     detail.item ? `Usa ${detail.item}` : null,
     detail.heldItem ? `Con ${detail.heldItem}` : null,
     detail.knownMove ? `Sabiendo ${detail.knownMove}` : null,
     detail.knownMoveType ? `Movimiento ${detail.knownMoveType}` : null,
-    detail.timeOfDay ? `Tiempo ${detail.timeOfDay}` : null,
+    detail.timeOfDay ? (TIME_OF_DAY_LABELS[detail.timeOfDay] ?? detail.timeOfDay) : null,
     detail.location ? `En ${detail.location}` : null,
   ].filter(Boolean);
 
-  return parts.length ? parts.join(" · ") : "Metodo no detallado en la data local.";
+  return parts.length ? parts.join(" · ") : "Método no detallado en la data local.";
 }
 
 function sameStringList(left: string[] = [], right: string[] = []) {

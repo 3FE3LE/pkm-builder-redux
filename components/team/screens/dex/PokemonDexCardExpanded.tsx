@@ -229,7 +229,7 @@ export function PokemonDexCardExpanded({
         <CollapsibleTrigger className="flex w-full cursor-pointer items-center justify-between gap-2 text-left">
           <div>
             <p className="display-face text-xs text-text">Ver movimientos</p>
-            <p className="mt-1 text-xs text-muted">{pokemon.learnsets?.levelUp?.length ?? 0} level up · {pokemon.learnsets?.machines?.length ?? 0} machines</p>
+            <p className="mt-1 text-xs text-muted">{pokemon.learnsets?.levelUp?.length ?? 0} por nivel · {pokemon.learnsets?.machines?.length ?? 0} por MT/MO</p>
           </div>
           <span className="text-xs text-text-faint transition-transform data-panel-open:rotate-180">⌄</span>
         </CollapsibleTrigger>

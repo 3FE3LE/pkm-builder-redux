@@ -180,12 +180,12 @@ export function buildCheckpointRiskSnapshot({
       speed: {
         score: 0,
         summary: "Sin lectura de velocidad",
-        signals: ["Completa niveles y especies para estimar speed tiers."],
+        signals: ["Completa niveles y especies para estimar la velocidad."],
       },
       roles: {
         score: 0,
         summary: "Sin roles detectados",
-        signals: ["Todavia no hay slots suficientes para leer roles."],
+        signals: ["Todavía no hay miembros suficientes para leer roles."],
       },
       roleSnapshot: buildTeamRoleSnapshot([]),
       consistency: {
@@ -271,7 +271,7 @@ function scoreOffense(team: CheckpointMember[], preferredCoverage: string[]): Sc
 
   return {
     score: round(score, 1),
-    summary: `${coveredTypes.length}/18 tipos cubiertos; ${strongStabCount} slots con STAB fuerte.`,
+    summary: `${coveredTypes.length}/18 tipos cubiertos; ${strongStabCount} con STAB fuerte.`,
     signals: [
       preferredHits.length
         ? `Ya cubres objetivos del checkpoint: ${preferredHits.join(", ")}.`
@@ -316,7 +316,7 @@ function scoreDefense(team: CheckpointMember[], preferredResists: string[]): Sco
 
   return {
     score: round(score, 1),
-    summary: `${safeSwitchCount} pivots fiables; ${threats.length} presiones defensivas visibles.`,
+    summary: `${safeSwitchCount} entradas seguras; ${threats.length} tipos que presionan al equipo.`,
     signals: [
       threats.length
         ? `Amenazas abiertas: ${threats.slice(0, 3).map((entry) => entry.attackType).join(", ")}.`
@@ -358,13 +358,13 @@ function scoreSpeed(
 
   return {
     score: round(score, 1),
-    summary: `${fastCount} slots por encima del speed tier ${threshold}; ${priorityCount + controlCount} formas de speed control.`,
+    summary: `${fastCount} superan ${threshold} de velocidad; ${priorityCount + controlCount} con prioridad o control de velocidad.`,
     signals: [
       fastCount >= 2
-        ? "Hay al menos dos slots que pueden jugar el tempo del checkpoint."
+        ? "Al menos dos miembros pueden atacar primero en este tramo."
         : "El equipo llega corto de velocidad pura para el siguiente tramo.",
       slowSlots >= 3
-        ? `${slowSlots} slots quedan expuestos si el rival snowballea.`
+        ? `${slowSlots} miembros quedan expuestos si el rival toma ventaja.`
         : "La parte lenta del equipo todavia es manejable.",
     ],
   };
@@ -380,14 +380,14 @@ function scoreRoles(roleSnapshot: ReturnType<typeof buildTeamRoleSnapshot>): Sco
 
   return {
     score: round(score, 1),
-    summary: `${coveredRoles.length}/8 roles cubiertos; ${redundantRoles.length} saturados.`,
+    summary: `${coveredRoles.length}/8 roles cubiertos; ${redundantRoles.length} repetidos.`,
     signals: [
       missingRoles.length
         ? `Faltan roles: ${missingRoles.map((role) => ROLE_LABELS[role]).join(", ")}.`
         : "El equipo ya enseña una estructura funcional de roles.",
       redundantRoles.length
         ? `Roles redundantes: ${redundantRoles.map((role) => ROLE_LABELS[role]).join(", ")}.`
-        : "No hay redundancias graves entre los slots cargados.",
+        : "No hay roles muy repetidos en el equipo.",
     ],
   };
 }
@@ -417,14 +417,14 @@ function scoreConsistency(team: CheckpointMember[]): ScoreBreakdown {
 
   return {
     score: round(score, 1),
-    summary: `${setupCount} slots dependen de setup; ${shakyAccuracyCount} ataques por debajo de 90% accuracy.`,
+    summary: `${setupCount} dependen de subir stats; ${shakyAccuracyCount} ataques con menos de 90% de precisión.`,
     signals: [
       setupCount >= 2
-        ? "Hay varias líneas de setup, así que la ejecución importa más que una lectura plana de riesgo."
-        : "La wincon no descansa demasiado en setup forzado.",
+        ? "Varios miembros necesitan subir stats antes de rendir: el orden de juego importa."
+        : "El plan de victoria no depende de subir stats.",
       incompleteSlots > 0
-        ? `${incompleteSlots} slots siguen incompletos y recortan consistencia real.`
-        : "Los slots cargados ya tienen una base razonable de execution.",
+        ? `${incompleteSlots} miembros siguen incompletos.`
+        : "Los miembros cargados ya tienen una base razonable.",
     ],
   };
 }
@@ -446,7 +446,7 @@ function scoreCeiling(team: CheckpointMember[]): ScoreBreakdown {
 
   return {
     score: round(score, 1),
-    summary: `${signatures.length} slots con ceiling alto por habilidad o combo; valor total ${round(totalSignatureValue, 1)}.`,
+    summary: `${signatures.length} con techo alto por habilidad o combo.`,
     signals: signatures.length
       ? signatures
           .flatMap((entry) =>
@@ -461,12 +461,12 @@ function scoreCeiling(team: CheckpointMember[]): ScoreBreakdown {
 
 function buildRiskHeadline(totalRisk: number, label: string) {
   if (totalRisk >= 7.5) {
-    return `Run risk alto para ${label}: el equipo todavia tiene huecos serios.`;
+    return `Riesgo alto para ${label}: el equipo todavía tiene huecos serios.`;
   }
   if (totalRisk >= 5) {
-    return `Run risk medio para ${label}: hay plan, pero todavia no es estable.`;
+    return `Riesgo medio para ${label}: hay plan, pero todavía no es estable.`;
   }
-  return `Run risk controlado para ${label}: la estructura ya aguanta bien este tramo.`;
+  return `Riesgo controlado para ${label}: el equipo aguanta bien este tramo.`;
 }
 
 function collectTopSignals(sections: ScoreBreakdown[], limit: number) {

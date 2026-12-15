@@ -188,9 +188,9 @@ function OwnerSpriteChip({
   );
 }
 
-export function StatChip({ label }: { label: string }) {
+export function StatChip({ label, title }: { label: string; title?: string }) {
   return (
-    <span className={clsx(dexStatChipClassName)}>
+    <span className={clsx(dexStatChipClassName)} title={title}>
       {label}
     </span>
   );
