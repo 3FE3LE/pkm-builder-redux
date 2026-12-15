@@ -11,7 +11,6 @@ export function WorkspacePanels({
   workspaceTab,
   setWorkspaceTab,
   analysisTeamSize,
-  averageStats,
   coveredCoverage,
   uncoveredCoverage,
   defensiveSections,
@@ -35,7 +34,6 @@ export function WorkspacePanels({
   workspaceTab: WorkspaceTab;
   setWorkspaceTab: (tab: WorkspaceTab) => void;
   analysisTeamSize: number;
-  averageStats: Parameters<typeof AnalysisSection>[0]["averageStats"];
   coveredCoverage: Parameters<typeof AnalysisSection>[0]["coveredCoverage"];
   uncoveredCoverage: Parameters<typeof AnalysisSection>[0]["uncoveredCoverage"];
   defensiveSections: Parameters<typeof AnalysisSection>[0]["defensiveSections"];
@@ -81,7 +79,6 @@ export function WorkspacePanels({
         <TabsContent value="builder" className="tab-panel">
           {workspaceTab === "builder" ? (
             <AnalysisSection
-              averageStats={averageStats}
               coveredCoverage={coveredCoverage}
               uncoveredCoverage={uncoveredCoverage}
               defensiveSections={defensiveSections}

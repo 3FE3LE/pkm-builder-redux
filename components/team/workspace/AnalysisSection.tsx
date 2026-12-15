@@ -3,7 +3,6 @@
 import {
   CoveragePanel,
   DefensiveThreatsPanel,
-  TeamAverageStatsPanel,
   TeamRosterReadingPanel,
 } from "@/components/team/workspace/AnalysisPanels";
 import { RecommendationsPanel } from "@/components/team/checkpoints";
@@ -19,7 +18,6 @@ type CaptureRecommendation = ReturnType<
 type DefensiveSections = ReturnType<typeof import("@/lib/teamAnalysis").buildDefensiveSections>;
 
 export function AnalysisSection({
-  averageStats,
   coveredCoverage,
   uncoveredCoverage,
   defensiveSections,
@@ -30,7 +28,6 @@ export function AnalysisSection({
   speciesCatalog,
   onSendCaptureToIvCalc,
 }: {
-  averageStats: ReturnType<typeof import("@/lib/teamAnalysis").buildAverageStats> | null;
   coveredCoverage: {
     defenseType: string;
     bucket: "x0" | "x0.25" | "x0.5" | "x1" | "x2" | "x4";
@@ -49,7 +46,6 @@ export function AnalysisSection({
 }) {
   return (
     <section className="space-y-2">
-      <TeamAverageStatsPanel averageStats={averageStats} />
       <TeamRosterReadingPanel checkpointRisk={checkpointRisk} />
       <RecommendationsPanel
         teamSize={teamSize}

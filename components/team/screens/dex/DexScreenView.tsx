@@ -60,9 +60,9 @@ export function DexScreenView({
           <div className="mb-3 flex flex-col gap-2 sm:mb-6 sm:gap-4 sm:flex-row sm:items-center sm:justify-between">
             <TabsList className="tab-strip scrollbar-thin">
               <TabsTrigger value="pokemon" className="tab-trigger-soft">Pokemon</TabsTrigger>
-              <TabsTrigger value="moves" className="tab-trigger-soft">Moves</TabsTrigger>
-              <TabsTrigger value="abilities" className="tab-trigger-soft">Abilities</TabsTrigger>
-              <TabsTrigger value="items" className="tab-trigger-soft">Items</TabsTrigger>
+              <TabsTrigger value="moves" className="tab-trigger-soft">Movimientos</TabsTrigger>
+              <TabsTrigger value="abilities" className="tab-trigger-soft">Habilidades</TabsTrigger>
+              <TabsTrigger value="items" className="tab-trigger-soft">Objetos</TabsTrigger>
             </TabsList>
             <DexResultSummary model={model} />
           </div>

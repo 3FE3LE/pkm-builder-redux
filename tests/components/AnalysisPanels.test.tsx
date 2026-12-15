@@ -34,34 +34,10 @@ vi.mock("@/components/team/UI", () => ({
 import {
   CoveragePanel,
   DefensiveThreatsPanel,
-  TeamAverageStatsPanel,
   TeamRosterReadingPanel,
 } from "@/components/team/workspace/AnalysisPanels";
 
 describe("AnalysisPanels", () => {
-  it("renders average stats and fallback when data is missing", () => {
-    const { rerender } = render(
-      <TeamAverageStatsPanel
-        averageStats={{
-          hp: 80,
-          atk: 95,
-          def: 70,
-          spa: 88,
-          spd: 75,
-          spe: 90,
-          bst: 498,
-        }}
-      />,
-    );
-
-    expect(screen.getByText("BST promedio")).toBeTruthy();
-    expect(screen.getByText("HP promedio:80")).toBeTruthy();
-    expect(screen.getByText("Spe promedio:90")).toBeTruthy();
-
-    rerender(<TeamAverageStatsPanel averageStats={null} />);
-    expect(screen.getByText("Completa especies válidas para calcular promedios.")).toBeTruthy();
-  });
-
   it("renders coverage rows and their empty states", () => {
     const { rerender } = render(
       <CoveragePanel
@@ -73,12 +49,12 @@ describe("AnalysisPanels", () => {
       />,
     );
 
-    expect(screen.getByText("Water-x2")).toBeTruthy();
-    expect(screen.getByText("Flying-x4")).toBeTruthy();
+    // Solo se listan los huecos; los tipos cubiertos se resumen en un conteo.
+    expect(screen.getByText("Golpeas súper efectivo a 2 de 18 tipos.")).toBeTruthy();
+    expect(screen.queryByText("Water-x2")).toBeNull();
     expect(screen.getByText("Steel-x1")).toBeTruthy();
 
     rerender(<CoveragePanel coveredCoverage={[]} uncoveredCoverage={[]} />);
-    expect(screen.getByText("Todavía no hay cobertura super efectiva clara.")).toBeTruthy();
     expect(screen.getByText("Agrega movimientos para calcular la cobertura.")).toBeTruthy();
   });
 
@@ -112,56 +88,59 @@ describe("AnalysisPanels", () => {
     expect(screen.getByText("Todavía no aparece una inmunidad tipada clara.")).toBeTruthy();
   });
 
-  it("renders roster reading pills, notes and risk bands", () => {
+  it("lists only weak areas, worst first, plus notes and risk band", () => {
     const { rerender } = render(
       <TeamRosterReadingPanel
         checkpointRisk={{
           totalRisk: 7.4,
-          offense: { score: 8.2, summary: "Buen daño inmediato." },
-          defense: { score: 6.3, summary: "Bulk aceptable." },
-          speed: { score: 4.4, summary: "Velocidad ajustada." },
-          roles: { score: 3.8, summary: "Faltan roles." },
-          consistency: { score: 5.5, summary: "Inconsistente a ratos." },
+          offense: { score: 82, summary: "Buen daño inmediato." },
+          defense: { score: 63, summary: "Bulk aceptable." },
+          speed: { score: 44, summary: "Velocidad ajustada." },
+          roles: { score: 38, summary: "Faltan roles." },
+          consistency: { score: 75, summary: "Consistente." },
           notes: ["Falta resistir hielo.", "Buen pivot.", "Necesita speed control.", "Extra note"],
         } as never}
       />,
     );
 
-    expect(screen.getByText("7.4 / 10")).toBeTruthy();
-    expect(screen.getByText("friccion alta")).toBeTruthy();
-    expect(screen.getByText("Buen daño inmediato.")).toBeTruthy();
+    expect(screen.getByText("Fricción alta")).toBeTruthy();
+    expect(screen.queryByText("Buen daño inmediato.")).toBeNull();
+    const summaries = screen.getAllByText(/^(Faltan roles|Velocidad ajustada|Bulk aceptable)\.$/).map((node) => node.textContent);
+    expect(summaries).toEqual(["Faltan roles.", "Velocidad ajustada.", "Bulk aceptable."]);
+    expect(screen.getByText("38")).toBeTruthy();
+    expect(screen.getByText("Bien cubierto: ataque, consistencia.")).toBeTruthy();
     expect(screen.getByText("Falta resistir hielo.")).toBeTruthy();
-    expect(screen.getByText("Necesita speed control.")).toBeTruthy();
     expect(screen.queryByText("Extra note")).toBeNull();
 
     rerender(
       <TeamRosterReadingPanel
         checkpointRisk={{
           totalRisk: 5.2,
-          offense: { score: 6, summary: "Ok." },
-          defense: { score: 6, summary: "Ok." },
-          speed: { score: 6, summary: "Ok." },
-          roles: { score: 6, summary: "Ok." },
-          consistency: { score: 6, summary: "Ok." },
+          offense: { score: 60, summary: "Ok." },
+          defense: { score: 80, summary: "Ok." },
+          speed: { score: 80, summary: "Ok." },
+          roles: { score: 80, summary: "Ok." },
+          consistency: { score: 80, summary: "Ok." },
           notes: [],
         } as never}
       />,
     );
-    expect(screen.getByText("friccion media")).toBeTruthy();
+    expect(screen.getByText("Fricción media")).toBeTruthy();
 
     rerender(
       <TeamRosterReadingPanel
         checkpointRisk={{
           totalRisk: 3.4,
-          offense: { score: 8.5, summary: "Ok." },
-          defense: { score: 8.5, summary: "Ok." },
-          speed: { score: 8.5, summary: "Ok." },
-          roles: { score: 8.5, summary: "Ok." },
-          consistency: { score: 8.5, summary: "Ok." },
+          offense: { score: 85, summary: "Ok." },
+          defense: { score: 85, summary: "Ok." },
+          speed: { score: 85, summary: "Ok." },
+          roles: { score: 85, summary: "Ok." },
+          consistency: { score: 85, summary: "Ok." },
           notes: [],
         } as never}
       />,
     );
-    expect(screen.getByText("friccion baja")).toBeTruthy();
+    expect(screen.getByText("Fricción baja")).toBeTruthy();
+    expect(screen.getByText("Sin áreas flojas: el equipo está equilibrado.")).toBeTruthy();
   });
 });

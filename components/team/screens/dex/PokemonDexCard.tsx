@@ -197,12 +197,10 @@ export function PokemonDexCard({
             </div>
             {expanded ? (
               <>
-                {(pokemon.generation || pokemon.category || pokemon.height || pokemon.weight) ? (
+                {(pokemon.category || pokemon.weight) ? (
                   <div className="mt-2 flex flex-wrap items-center justify-center gap-2 lg:justify-start">
-                    {pokemon.generation ? <StatChip label={pokemon.generation} /> : null}
                     {pokemon.category ? <StatChip label={pokemon.category} /> : null}
-                    {typeof pokemon.height === "number" ? <StatChip label={`Altura ${pokemon.height.toFixed(1)} m`} /> : null}
-                    {typeof pokemon.weight === "number" ? <StatChip label={`Peso ${pokemon.weight.toFixed(1)} kg`} /> : null}
+                    {typeof pokemon.weight === "number" ? <StatChip label={`Peso ${pokemon.weight.toFixed(1)} kg`} title="Afecta a Patada Baja, Hierba Lazo y Cuerpo Pesado" /> : null}
                   </div>
                 ) : null}
                 <div className="mt-2 flex flex-wrap items-center justify-center gap-2 lg:justify-start">

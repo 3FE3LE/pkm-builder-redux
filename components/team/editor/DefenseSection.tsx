@@ -174,7 +174,7 @@ export function DefenseSection({
                         />
                       ))
                     ) : (
-                      <span className="text-xs text-muted">Sin targets inmunes.</span>
+                      <span className="text-xs text-muted">Ningún tipo es inmune.</span>
                     )}
                   </div>
                 </div>

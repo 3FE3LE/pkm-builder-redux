@@ -48,7 +48,6 @@ vi.mock("motion/react", () => ({
 }));
 
 vi.mock("@/components/team/workspace/AnalysisPanels", () => ({
-  TeamAverageStatsPanel: ({ averageStats }: { averageStats: unknown }) => <div>{`avg-${averageStats ? "yes" : "no"}`}</div>,
   TeamRosterReadingPanel: ({ checkpointRisk }: { checkpointRisk: { summary?: string } }) => <div>{`reading-${checkpointRisk.summary ?? "none"}`}</div>,
   CoveragePanel: ({ coveredCoverage, uncoveredCoverage }: { coveredCoverage: unknown[]; uncoveredCoverage: unknown[] }) => (
     <div>{`coverage-${coveredCoverage.length}-${uncoveredCoverage.length}`}</div>
@@ -212,7 +211,7 @@ describe("Team Sections", () => {
 
     expect(screen.getByText("De día")).toBeTruthy();
     expect(screen.getByText("13:45")).toBeTruthy();
-    expect(screen.getByText(/Season$/)).toBeTruthy();
+    expect(screen.getByText(/^(Primavera|Verano|Otoño|Invierno)$/)).toBeTruthy();
 
     rerender(
       <BuilderHeader
@@ -223,8 +222,8 @@ describe("Team Sections", () => {
     );
 
     expect(screen.getByText("De noche")).toBeTruthy();
-    expect(screen.getByText("SYNC...")).toBeTruthy();
-    expect(screen.getByText(/Season$/)).toBeTruthy();
+    expect(screen.getByText("--:--")).toBeTruthy();
+    expect(screen.getByText(/^(Primavera|Verano|Otoño|Invierno)$/)).toBeTruthy();
   });
 
   it("composes the analysis section panels and forwards iv calc action", async () => {
@@ -233,7 +232,6 @@ describe("Team Sections", () => {
 
     render(
       <AnalysisSection
-        averageStats={{ atk: 100 } as any}
         coveredCoverage={[{ defenseType: "Grass", bucket: "x0.5" }]}
         uncoveredCoverage={[{ defenseType: "Steel", bucket: "x2" }]}
         defensiveSections={[{ title: "Weak" }] as any}
@@ -246,7 +244,6 @@ describe("Team Sections", () => {
       />,
     );
 
-    expect(screen.getByText("avg-yes")).toBeTruthy();
     expect(screen.getByText("reading-stable")).toBeTruthy();
     expect(screen.getByText("captures-4-true-false")).toBeTruthy();
     expect(screen.getByText("coverage-1-1")).toBeTruthy();

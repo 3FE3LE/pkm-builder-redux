@@ -167,9 +167,14 @@ export function SortableMemberCard({
       hint: resolved?.abilityDetails?.effect ?? null,
     },
     {
+      // El efecto dice más que el nombre: "+SPA −ATK"; una naturaleza neutra no cambia nada.
       key: "nature",
       label: null,
-      value: currentNature || "-",
+      value: !currentNature
+        ? "Sin naturaleza"
+        : resolved?.natureEffect?.up && resolved.natureEffect.down
+          ? `+${resolved.natureEffect.up.toUpperCase()} −${resolved.natureEffect.down.toUpperCase()}`
+          : "Neutra",
       hint: getNatureSummary(currentNature, resolved?.natureEffect),
     },
     {
@@ -179,14 +184,10 @@ export function SortableMemberCard({
       hint: resolved?.itemDetails?.effect ?? null,
     },
     {
-      key: "bst",
-      label: "BST",
-      value: String(
-        resolved?.resolvedStats?.bst ??
-          resolved?.summaryStats?.bst ??
-          resolved?.effectiveStats?.bst ??
-          "-",
-      ),
+      // El nivel importa frente al level cap; el BST de la especie no cambia nada al armar el slot.
+      key: "level",
+      label: "Nv",
+      value: String(member.level ?? "-"),
       hint: null,
     },
   ];

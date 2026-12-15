@@ -128,7 +128,7 @@ export function useDexScreenModel(
   );
   const currentTeam = useBuilderStore((state) => state.run.roster.currentTeam);
   const gameQuery = gameQuerySuffix(readGameCookie());
-  const { capturedSpecies, suggestedSpecies } = useDexRunMarkers();
+  const { capturedSpecies, suggestedSpecies } = useDexRunMarkers(data.game);
   const { data: movesPayload } = useSWR<DexMovesPayload>(tab === "moves" ? `/api/dex?movesList=1${gameQuery}` : null, fetcher);
   const { data: abilitiesPayload } = useSWR<DexAbilitiesPayload>(tab === "abilities" ? `/api/dex?abilitiesList=1${gameQuery}` : null, fetcher);
   const { data: itemsPayload } = useSWR<DexItemsPayload>(tab === "items" ? `/api/dex?itemsList=1${gameQuery}` : null, fetcher);

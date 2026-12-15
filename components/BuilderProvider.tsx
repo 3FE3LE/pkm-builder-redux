@@ -1,7 +1,6 @@
 "use client";
 
 import { createContext, useContext, useMemo, type ReactNode } from "react";
-import { usePathname } from "next/navigation";
 
 import {
   useBuilderController,
@@ -10,7 +9,6 @@ import {
 import { ActiveGameProvider } from "@/components/providers/ActiveGameContext";
 import type { BuilderDataProps } from "@/hooks/types";
 import { unpackPokemonIndex } from "@/lib/learnsetPack";
-import { getRunEncounterCatalog } from "@/lib/runEncounters";
 import { resolveAppliedTheme } from "@/lib/theme/applyTheme";
 
 type BuilderContextValue = BuilderController;
@@ -36,45 +34,10 @@ export function BuilderProvider({
     [packedPokemonIndex, learnsetPack],
   );
   const data: BuilderDataProps = { ...rest, pokemonIndex };
-  const pathname = usePathname() ?? "";
-  const isDexRoute = pathname.startsWith("/team/dex");
-
-  if (isDexRoute) {
-    return (
-      <ActiveGameProvider game={data.game}>
-        <CatalogsOnlyProvider data={data}>{children}</CatalogsOnlyProvider>
-      </ActiveGameProvider>
-    );
-  }
-
   return (
     <ActiveGameProvider game={data.game}>
       <FullBuilderProvider data={data}>{children}</FullBuilderProvider>
     </ActiveGameProvider>
-  );
-}
-
-export function CatalogsOnlyProvider({
-  data,
-  children,
-}: {
-  data: BuilderDataProps;
-  children: ReactNode;
-}) {
-  const catalogs = useMemo(
-    () => ({
-      ...data,
-      game: data.game ?? null,
-      progression: data.progression ?? null,
-      encounterCatalog: getRunEncounterCatalog("challenge", data.progression),
-    }),
-    [data],
-  );
-
-  return (
-    <CatalogsContext.Provider value={catalogs}>
-      {children}
-    </CatalogsContext.Provider>
   );
 }
 

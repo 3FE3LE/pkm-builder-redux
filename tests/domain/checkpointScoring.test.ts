@@ -15,8 +15,8 @@ describe("checkpointScoring", () => {
     });
 
     expect(snapshot.speed.score).toBeGreaterThan(0);
-    expect(snapshot.speed.summary).toContain("speed tier 105");
-    expect(snapshot.speed.summary).toContain("2 slots");
+    expect(snapshot.speed.summary).toContain("superan 105 de velocidad");
+    expect(snapshot.speed.summary).toContain("2 superan");
   });
 
   it("recognizes high-ceiling ability and move combos like Contrary plus Leaf Storm", () => {
@@ -29,7 +29,7 @@ describe("checkpointScoring", () => {
     });
 
     expect(snapshot.ceiling.score).toBeGreaterThan(0);
-    expect(snapshot.ceiling.summary).toContain("slots con ceiling alto");
+    expect(snapshot.ceiling.summary).toContain("con techo alto");
     expect(snapshot.ceiling.signals.some((note) => note.includes("Contrary"))).toBe(true);
     expect(snapshot.totalScore).toBeGreaterThan(20);
   });

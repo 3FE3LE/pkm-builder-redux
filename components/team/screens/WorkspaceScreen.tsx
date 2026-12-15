@@ -226,7 +226,6 @@ export function WorkspaceScreen() {
             workspaceTab={workspaceTab}
             setWorkspaceTab={setWorkspaceTab}
             analysisTeamSize={analysisTeamSize}
-            averageStats={analysis.averageStats}
             coveredCoverage={analysis.coveredCoverage}
             uncoveredCoverage={analysis.uncoveredCoverage}
             defensiveSections={analysis.defensiveSections}

@@ -39,6 +39,6 @@ describe("EditorDefenseSection", () => {
     expect(screen.getAllByText("Water-x0.5").length).toBeGreaterThan(0);
     expect(screen.getAllByText("Rock-x2").length).toBeGreaterThan(0);
     expect(screen.getByText("Dragon-x0.5")).toBeTruthy();
-    expect(screen.getAllByText("Sin targets inmunes.").length).toBe(2);
+    expect(screen.getAllByText("Ningún tipo es inmune.").length).toBe(2);
   });
 });
