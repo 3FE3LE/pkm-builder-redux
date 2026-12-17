@@ -18,6 +18,7 @@ import { ActionDock } from "@/components/team/workspace/roster/ActionDock";
 import { SelectedMemberInsightCard } from "@/components/team/workspace/roster/SelectedMemberInsightCard";
 import { SlotModals, type ResetFields } from "@/components/team/workspace/roster/SlotModals";
 import { EvolutionModal } from "@/components/team/workspace/EvolutionModal";
+import type { MoveModalTab } from "@/hooks/types";
 import type { EditableMember } from "@/lib/builderStore";
 import type { BattleWeather } from "@/lib/domain/battle";
 import {
@@ -66,10 +67,10 @@ type EditorPageProps = {
   onSelectMoveIndex: (index: number | null) => void;
   movePickerMemberId: string | null;
   movePickerSlotIndex: number | null;
-  movePickerTab: "levelUp" | "machines";
+  movePickerTab: MoveModalTab;
   movePickerActiveMember?: ResolvedTeamMember;
   currentMoves: string[];
-  onMovePickerTabChange: (tab: "levelUp" | "machines") => void;
+  onMovePickerTabChange: (tab: MoveModalTab) => void;
   onCloseMovePicker: () => void;
   onPickMove: (moveName: string) => void;
   getMoveSurfaceStyle: (type?: string | null) => React.CSSProperties | undefined;

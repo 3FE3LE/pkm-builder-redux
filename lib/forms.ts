@@ -120,16 +120,25 @@ function getFormGroups(pokemonIndex: FormIndex) {
   return groups;
 }
 
+const modernFormsCache = new WeakMap<object, boolean>();
+
 function hasModernForms(pokemonIndex?: FormIndex | null): pokemonIndex is FormIndex {
   if (!pokemonIndex) {
     return false;
   }
+  const cached = modernFormsCache.get(pokemonIndex);
+  if (cached !== undefined) {
+    return cached;
+  }
+  let modern = false;
   for (const value of Object.values(pokemonIndex)) {
     if ((value as FormIndexEntry | undefined)?.baseSpecies) {
-      return true;
+      modern = true;
+      break;
     }
   }
-  return false;
+  modernFormsCache.set(pokemonIndex, modern);
+  return modern;
 }
 
 /**
