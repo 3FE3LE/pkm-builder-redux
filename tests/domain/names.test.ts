@@ -14,60 +14,31 @@ describe("names utilities", () => {
     expect(formatName("  mime jr ")).toBe("Mime Jr");
     expect(toTitleCase("sERPERIOR")).toBe("Serperior");
   });
-
-  it("builds special-case sprite urls for synthetic forms", () => {
-    expect(buildSpriteUrls("Darmanitan-Zen", 555)).toEqual({
-      spriteUrl:
-        "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10017.png",
-      animatedSpriteUrl:
-        "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/10017.gif",
-    });
-
-    expect(buildSpriteUrls("Shaymin-Sky", 492)).toEqual({
-      spriteUrl:
-        "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10006.png",
-      animatedSpriteUrl:
-        "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/10006.gif",
-    });
-  });
-
-  it("builds generation v static and animated sprite urls including shiny variants", () => {
-    expect(buildSpriteUrls("Serperior", 497)).toEqual({
-      spriteUrl:
-        "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/497.png",
-      animatedSpriteUrl:
-        "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/497.gif",
-    });
-
-    expect(buildSpriteUrls("Serperior", 497, { shiny: true })).toEqual({
-      spriteUrl:
-        "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/shiny/497.png",
-      animatedSpriteUrl:
-        "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/497.gif",
-    });
-  });
-
-  it("returns undefined urls when there is no dex number", () => {
-    expect(buildSpriteUrls("MissingNo")).toEqual({
-      spriteUrl: undefined,
-      animatedSpriteUrl: undefined,
-    });
-  });
 });
 
-describe("buildSpriteUrls modern species", () => {
-  it("keeps Black/White sprites for Gen 1-5 species", () => {
-    expect(buildSpriteUrls("Pikachu", 25).spriteUrl).toContain("generation-v/black-white/25.png");
+describe("buildSpriteUrls", () => {
+  it("uses one local pixel sprite per name, for every generation and form", () => {
+    expect(buildSpriteUrls("Serperior", 497)).toEqual({
+      spriteUrl: "/sprites/pokemon/serperior.png",
+      animatedSpriteUrl: undefined,
+      fallbackSpriteUrl: "/sprites/pokemon/dex/497.png",
+    });
+    expect(buildSpriteUrls("Hatterene", 858).spriteUrl).toBe("/sprites/pokemon/hatterene.png");
+    expect(buildSpriteUrls("Charizard-Mega-X", 6).spriteUrl).toBe("/sprites/pokemon/charizard-mega-x.png");
+    expect(buildSpriteUrls("Darmanitan-Zen", 555).spriteUrl).toBe("/sprites/pokemon/darmanitan-zen.png");
   });
 
-  it("uses 2D PokéAPI sprites for species after Gen 5", () => {
-    const sprites = buildSpriteUrls("Sprigatito", 906);
-    expect(sprites.spriteUrl).toMatch(/sprites\/pokemon\/906\.png$/);
-    expect(sprites.animatedSpriteUrl).toMatch(/other\/showdown\/906\.gif$/);
+  it("puts shiny sprites in their own folder and encodes odd names", () => {
+    expect(buildSpriteUrls("Pikachu-Cosplay", 25, { shiny: true }).spriteUrl).toBe("/sprites/pokemon/shiny/pikachu-cosplay.png");
+    expect(buildSpriteUrls("Nidoran♀", 29).spriteUrl).toBe("/sprites/pokemon/nidoran-f.png");
+    expect(buildSpriteUrls("Zygarde-50%", 718).spriteUrl).toBe("/sprites/pokemon/zygarde-50%25.png");
   });
 
-  it("maps modern forms such as megas and cosplay pikachu to their own sprite", () => {
-    expect(buildSpriteUrls("Charizard-Mega-X", 6).spriteUrl).toMatch(/\/10034\.png$/);
-    expect(buildSpriteUrls("Pikachu-Cosplay", 25, { shiny: true }).spriteUrl).toMatch(/\/shiny\/10085\.png$/);
+  it("has no dex fallback without a dex number", () => {
+    expect(buildSpriteUrls("MissingNo")).toEqual({
+      spriteUrl: "/sprites/pokemon/missingno.png",
+      animatedSpriteUrl: undefined,
+      fallbackSpriteUrl: undefined,
+    });
   });
 });

@@ -25,6 +25,7 @@
     "build:effect-lists": "node scripts/build-effect-name-lists.mjs",
     "fetch:effects": "node scripts/fetch-effect-dex.mjs",
     "fetch:learnsets": "node scripts/fetch-pokemon-learnsets-gen5.mjs",
+    "data:sprites": "node scripts/fetch-sprites.mjs",
     "extract:world": "node scripts/extract-world-data.mjs",
     "extract:item-overrides": "node scripts/extract-item-overrides.mjs",
     "fetch:bb2": "node scripts/fetch-showdown-modern.mjs",

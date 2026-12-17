@@ -1,3 +1,6 @@
+import { readFile } from "node:fs/promises";
+import path from "node:path";
+
 import { ImageResponse } from "next/og";
 
 import { getBuilderPageData } from "@/lib/builderPageData";
@@ -12,6 +15,24 @@ export const size = {
 
 export const contentType = "image/png";
 
+/** Lee el sprite de public/ como data URL (ver buildSpriteUrls); prueba el de la forma y luego el de la especie. */
+async function readSpriteDataUrl(urls: (string | undefined)[]) {
+  for (const url of urls) {
+    const file = url?.match(/^\/sprites\/pokemon\/(.+\.png)$/)?.[1];
+    if (!file) continue;
+    try {
+      // Incluidos en el trace vía outputFileTracingIncludes (next.config.ts).
+      const bytes = await readFile(
+        path.join(/*turbopackIgnore: true*/ process.cwd(), "public", "sprites", "pokemon", decodeURIComponent(file)),
+      );
+      return `data:image/png;base64,${bytes.toString("base64")}`;
+    } catch {
+      // siguiente candidato
+    }
+  }
+  return null;
+}
+
 export default async function ShareOpenGraphImage({
   params,
 }: {
@@ -23,7 +44,8 @@ export default async function ShareOpenGraphImage({
   const speciesMeta = shared
     ? data.speciesCatalog.find((entry) => normalizeName(entry.name) === normalizeName(shared.species))
     : null;
-  const sprites = shared ? buildSpriteUrls(shared.species, speciesMeta?.dex, { shiny: shared.shiny }) : { spriteUrl: undefined };
+  const sprites = shared ? buildSpriteUrls(shared.species, speciesMeta?.dex, { shiny: shared.shiny }) : null;
+  const spriteDataUrl = sprites ? await readSpriteDataUrl([sprites.spriteUrl, sprites.fallbackSpriteUrl]) : null;
 
   return new ImageResponse(
     (
@@ -138,13 +160,13 @@ export default async function ShareOpenGraphImage({
               boxShadow: "0 24px 80px rgba(0,0,0,0.28)",
             }}
           >
-            {sprites.spriteUrl ? (
+            {spriteDataUrl ? (
               <img
-                src={sprites.spriteUrl}
+                src={spriteDataUrl}
                 alt={shared?.species ?? "Pokemon"}
                 width={260}
                 height={260}
-                style={{ width: 260, height: 260 }}
+                style={{ width: 260, height: 260, imageRendering: "pixelated" }}
               />
             ) : null}
           </div>

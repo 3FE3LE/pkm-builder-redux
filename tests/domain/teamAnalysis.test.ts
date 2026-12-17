@@ -170,8 +170,8 @@ describe("resolvePokemonProfile ability resolution", () => {
         learnsets: remote.learnsets,
       }),
     );
-    expect(resolved?.spriteUrl).toContain("/shiny/1.png");
-    expect(resolved?.animatedSpriteUrl).toContain("/animated/shiny/1.gif");
+    expect(resolved?.spriteUrl).toMatch(/^\/sprites\/pokemon\/shiny\/[a-z-]+\.png$/);
+    expect(resolved?.animatedSpriteUrl).toBeUndefined();
     expect(resolved?.evolutionHints).toEqual([
       {
         target: "Ivysaur",
@@ -458,7 +458,8 @@ describe("resolvePokemonProfile ability resolution", () => {
         evolutionHints: [],
       }),
     );
-    expect(resolved?.spriteUrl).toBeUndefined();
+    // Sin número de dex igual hay sprite por nombre; solo falta el respaldo por número.
+    expect(resolved?.spriteUrl).toBe("/sprites/pokemon/mr-mime.png");
     expect(resolved?.animatedSpriteUrl).toBeUndefined();
   });
 

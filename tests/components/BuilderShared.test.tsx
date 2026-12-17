@@ -235,22 +235,26 @@ describe("BuilderShared", () => {
     expect(screen.queryByPlaceholderText("Buscar por nombre o dex")).toBeNull();
   });
 
-  it("renders pokemon sprites with animated fallback and species fallback text", () => {
+  it("renders the static sprite, falls back by dex number and then to the species name", () => {
     const { rerender } = render(
       <PokemonSprite
         species="Lucario"
-        spriteUrl="/lucario.png"
+        spriteUrl="/sprites/pokemon/lucario-mega-z.png"
         animatedSpriteUrl="/lucario.gif"
+        fallbackSpriteUrl="/sprites/pokemon/dex/448.png"
         isEvolving
         size="large"
         chrome="framed"
       />,
     );
 
-    const animatedImage = screen.getByAltText("Lucario");
-    expect(animatedImage.getAttribute("src")).toBe("/lucario.gif");
-    fireEvent.error(animatedImage);
-    expect(screen.getByAltText("Lucario").getAttribute("src")).toBe("/lucario.png");
+    const image = screen.getByAltText("Lucario");
+    expect(image.getAttribute("src")).toBe("/sprites/pokemon/lucario-mega-z.png");
+    fireEvent.error(image);
+    expect(screen.getByAltText("Lucario").getAttribute("src")).toBe("/sprites/pokemon/dex/448.png");
+    fireEvent.error(screen.getByAltText("Lucario"));
+    expect(screen.queryByAltText("Lucario")).toBeNull();
+    expect(screen.getByText("Lucario")).toBeTruthy();
 
     rerender(<PokemonSprite species="Mareep" chrome="plain" size="small" />);
     expect(screen.getByText("Mareep")).toBeTruthy();

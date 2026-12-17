@@ -147,7 +147,7 @@ describe("RecommendationsPanel", () => {
     expect(mareepScope.getByText("Sí")).toBeTruthy();
     expect(screen.getByText("Electric")).toBeTruthy();
     expect(screen.getByText("Dark")).toBeTruthy();
-    expect(screen.getByText("sprite-Mareep-https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/179.png")).toBeTruthy();
+    expect(screen.getByText("sprite-Mareep-/sprites/pokemon/mareep.png")).toBeTruthy();
 
     await user.click(mareepCard as HTMLElement);
     expect(screen.getByText("Motivos de la recomendación")).toBeTruthy();
