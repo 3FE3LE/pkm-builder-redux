@@ -58,7 +58,7 @@ export function TeamScreenHeader({
 
   return (
     <div className={clsx("mb-4 space-y-2", className)}>
-      {eyebrow ? <p className="display-face text-sm text-accent">{eyebrow}</p> : null}
+      {eyebrow ? <p className="display-face text-base text-accent">{eyebrow}</p> : null}
       {title ? <h1 className={clsx("pixel-face text-2xl text-text sm:text-[2rem]", titleClassName)}>{title}</h1> : null}
       {children}
     </div>

@@ -24,7 +24,7 @@ import type { MemberRoleRecommendation } from "@/lib/domain/roleAnalysis";
 import type { ResolvedTeamMember } from "@/lib/teamAnalysis";
 import type { EditableMember } from "@/lib/builderStore";
 
-const editorSectionTitleClassName = "display-face text-sm text-accent";
+const editorSectionTitleClassName = "display-face text-base text-accent";
 const editorSectionHeaderRowClassName = "flex flex-wrap items-center justify-between gap-3";
 
 export function StatsSection({

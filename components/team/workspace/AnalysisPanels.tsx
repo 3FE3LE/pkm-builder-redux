@@ -5,7 +5,7 @@ import { CoverageBadge } from "@/components/team/UI";
 import clsx from "clsx";
 
 const analysisPanelShellClassName = "rounded-2xl p-3 sm:p-4";
-const analysisPanelTitleClassName = "display-face text-sm text-accent";
+const analysisPanelTitleClassName = "display-face text-base text-accent";
 const analysisPanelDescriptionClassName = "mt-1 text-sm text-muted";
 const analysisPillClassName = "rounded-xl border border-line bg-surface-2 px-3 py-2";
 const analysisPillAccentEyebrowClassName = "display-face micro-label text-accent";
@@ -33,25 +33,23 @@ export function CoveragePanel({
           ? `Golpeas súper efectivo a ${coveredCoverage.length} de 18 tipos.`
           : "Agrega movimientos para calcular la cobertura."}
       </p>
-      <div className="mt-3 space-y-3">
-        <CompactBadgeRow
-          title="Sin súper efectivo"
-          emptyLabel={
-            coveredCoverage.length
-              ? "Ninguno: tu moveset golpea bien a todos los tipos."
-              : "—"
-          }
-          items={uncoveredCoverage.map((entry) => (
-            <CoverageBadge
-              key={entry.defenseType}
-              type={entry.defenseType}
-              label={entry.defenseType}
-              bucket={entry.bucket}
-              compact
-            />
-          ))}
-        />
-      </div>
+      {coveredCoverage.length ? (
+        <div className="mt-3 space-y-3">
+          <CompactBadgeRow
+            title="Sin súper efectivo"
+            emptyLabel="Ninguno: tu moveset golpea bien a todos los tipos."
+            items={uncoveredCoverage.map((entry) => (
+              <CoverageBadge
+                key={entry.defenseType}
+                type={entry.defenseType}
+                label={entry.defenseType}
+                bucket={entry.bucket}
+                compact
+              />
+            ))}
+          />
+        </div>
+      ) : null}
     </div>
   );
 }

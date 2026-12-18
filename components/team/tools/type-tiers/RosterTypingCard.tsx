@@ -17,7 +17,7 @@ export function RosterTypingCard({
     <div className={rosterTypingPanelClassName}>
       <div className="flex items-start justify-between gap-3">
         <div>
-          <p className="display-face text-sm text-accent">Ranking del roster</p>
+          <p className="display-face text-base text-accent">Ranking del roster</p>
           <p className="mt-1 text-sm text-muted">
             Lectura tipada del equipo actual. No usa moveset; solo la combinación de tipos de cada slot.
           </p>

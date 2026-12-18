@@ -1,67 +1,39 @@
 "use client";
 
-import { useState, useSyncExternalStore } from "react";
+import { useState } from "react";
 import clsx from "clsx";
-
-function subscribeAnimationCapability(callback: () => void) {
-  if (typeof window === "undefined") {
-    return () => {};
-  }
-
-  const coarsePointerQuery = window.matchMedia("(pointer: coarse)");
-  const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
-
-  coarsePointerQuery.addEventListener("change", callback);
-  reducedMotionQuery.addEventListener("change", callback);
-
-  return () => {
-    coarsePointerQuery.removeEventListener("change", callback);
-    reducedMotionQuery.removeEventListener("change", callback);
-  };
-}
-
-function getAnimationCapabilitySnapshot() {
-  if (typeof window === "undefined") {
-    return true;
-  }
-
-  return (
-    !window.matchMedia("(pointer: coarse)").matches &&
-    !window.matchMedia("(prefers-reduced-motion: reduce)").matches
-  );
-}
 
 export function PokemonSprite({
   species,
   spriteUrl,
-  animatedSpriteUrl,
+  fallbackSpriteUrl,
   isEvolving = false,
   size = "default",
   chrome = "framed",
   eager = false,
-  allowCoarsePointerAnimation = false,
 }: {
   species: string;
   spriteUrl?: string;
+  /** Se ignora: la app usa un solo estilo de sprite, estático. Se acepta por compatibilidad. */
   animatedSpriteUrl?: string;
+  fallbackSpriteUrl?: string;
   isEvolving?: boolean;
   size?: "tiny" | "small" | "default" | "large" | "fill";
   chrome?: "framed" | "plain";
   eager?: boolean;
+  /** Se ignora (sprites estáticos). */
   allowCoarsePointerAnimation?: boolean;
 }) {
-  const [useAnimated, setUseAnimated] = useState(true);
-  const canUseAnimatedSprites = useSyncExternalStore(
-    subscribeAnimationCapability,
-    getAnimationCapabilitySnapshot,
-    () => true,
-  );
-  const hasAnimated = Boolean(animatedSpriteUrl);
-  const canAnimateHere = canUseAnimatedSprites || allowCoarsePointerAnimation;
+  // Si el sprite falla, se prueba el respaldo por número de Pokédex y, si tampoco está, el nombre.
+  const [failedSource, setFailedSource] = useState<string | null>(null);
   const source =
-    hasAnimated && useAnimated && canAnimateHere
-      ? animatedSpriteUrl
-      : spriteUrl;
+    failedSource === spriteUrl
+      ? fallbackSpriteUrl && fallbackSpriteUrl !== spriteUrl
+        ? fallbackSpriteUrl
+        : undefined
+      : failedSource && failedSource === fallbackSpriteUrl
+        ? undefined
+        : spriteUrl;
   const imageSize =
     size === "large" ? 140 : size === "small" ? 64 : size === "tiny" ? 40 : size === "fill" ? 192 : 112;
 
@@ -98,15 +70,11 @@ export function PokemonSprite({
           loading={eager ? "eager" : "lazy"}
           decoding="async"
           className={clsx(
-            "pixelated h-full w-full object-contain transition-[filter,transform] duration-300",
+            "pixelated h-full w-full object-contain transition-[filter,transform] duration-200 ease-out",
             isEvolving ? "scale-[1.08] brightness-125 saturate-150" : "brightness-100",
           )}
           draggable={false}
-          onError={() => {
-            if (useAnimated && spriteUrl) {
-              setUseAnimated(false);
-            }
-          }}
+          onError={() => setFailedSource(source ?? null)}
         />
       ) : (
         <div className="display-face micro-copy text-center text-muted">{species}</div>

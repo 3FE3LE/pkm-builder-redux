@@ -104,7 +104,7 @@ export function HomeLanding() {
             <span className="icon-tile-md border border-primary-line-soft bg-primary-fill text-primary-soft">
               <Gamepad2 className="h-4 w-4" />
             </span>
-            <h2 id="choose-game" className="display-face text-sm text-accent">
+            <h2 id="choose-game" className="display-face text-base text-accent">
               Elige tu juego
             </h2>
           </div>
@@ -138,7 +138,7 @@ export function HomeLanding() {
               <Flag className="h-4 w-4" />
             </span>
             <div>
-              <h2 className="display-face text-sm text-accent">Créditos y fuentes</h2>
+              <h2 className="display-face text-base text-accent">Créditos y fuentes</h2>
               <p className="text-xs text-muted">Hacks originales y documentación</p>
             </div>
           </div>

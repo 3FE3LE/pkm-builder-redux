@@ -59,7 +59,7 @@ export function MovesSection({
   return (
     <section>
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <p className="display-face text-sm text-accent">Moveset</p>
+        <p className="display-face text-base text-accent">Moveset</p>
         <div
           aria-label="Drop to delete"
           onDragOver={(event) => {

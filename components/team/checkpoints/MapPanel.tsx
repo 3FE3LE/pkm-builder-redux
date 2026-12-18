@@ -26,7 +26,7 @@ export function MapPanel({
     <div className="min-w-0 overflow-x-hidden px-1 py-1">
       <div className="flex items-start justify-between gap-4">
         <div>
-          <p className="display-face text-sm text-accent">Locations</p>
+          <p className="display-face text-base text-accent">Locations</p>
         </div>
       </div>
       <div className="scrollbar-thin mt-3 max-h-136 space-y-2.5 overflow-y-auto overflow-x-hidden">

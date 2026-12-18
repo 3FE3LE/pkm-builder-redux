@@ -278,10 +278,10 @@ function DimensionBar({
       <div className="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-surface-3">
         <div
           className={clsx(
-            "h-full rounded-full transition-all",
+            "h-full origin-left rounded-full transition-transform duration-200 ease-out",
             pct >= 70 ? "bg-accent" : pct >= 40 ? "bg-primary" : "bg-info",
           )}
-          style={{ width: `${pct}%` }}
+          style={{ transform: `scaleX(${Math.min(100, Math.max(0, pct)) / 100})` }}
         />
       </div>
     </div>

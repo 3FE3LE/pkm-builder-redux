@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight, LayoutGrid } from "lucide-react";
 import { useMemo } from "react";
 
 import { PokemonDexCard } from "@/components/team/screens/DexScreen";
@@ -50,7 +50,7 @@ export function DexPokemonDetailScreen({ detail }: { detail: DexDetailPageData }
           prefetch
           transitionTypes={backTransition}
           aria-label={`Pokemon anterior: ${detail.previousSpecies.name}`}
-          className="app-icon-button app-floating-icon-button inline-flex items-center justify-center fixed left-1.5 top-1/2 z-30 h-11 w-11 -translate-y-1/2 hover:border-warning-line hover:bg-surface-3 active:scale-95 sm:left-2"
+          className="app-icon-button app-floating-icon-button hidden items-center justify-center md:inline-flex fixed left-1.5 top-1/2 z-30 h-11 w-11 -translate-y-1/2 hover:border-warning-line hover:bg-surface-3 active:scale-95 sm:left-2"
           style={{ left: "max(0.375rem, env(safe-area-inset-left))" }}
           onPointerDown={() => prepareRoute(`/team/dex/pokemon/${detail.previousSpecies?.slug}${detail.dexQuery}`, "dex-detail-to-previous")}
           onClick={() => prepareRoute(`/team/dex/pokemon/${detail.previousSpecies?.slug}${detail.dexQuery}`, "dex-detail-to-previous")}
@@ -64,7 +64,7 @@ export function DexPokemonDetailScreen({ detail }: { detail: DexDetailPageData }
           prefetch
           transitionTypes={forwardTransition}
           aria-label={`Pokemon siguiente: ${detail.nextSpecies.name}`}
-          className="app-icon-button app-floating-icon-button inline-flex items-center justify-center fixed right-1.5 top-1/2 z-30 h-11 w-11 -translate-y-1/2 hover:border-warning-line hover:bg-surface-3 active:scale-95 sm:right-2"
+          className="app-icon-button app-floating-icon-button hidden items-center justify-center md:inline-flex fixed right-1.5 top-1/2 z-30 h-11 w-11 -translate-y-1/2 hover:border-warning-line hover:bg-surface-3 active:scale-95 sm:right-2"
           style={{ right: "max(0.375rem, env(safe-area-inset-right))" }}
           onPointerDown={() => prepareRoute(`/team/dex/pokemon/${detail.nextSpecies?.slug}${detail.dexQuery}`, "dex-detail-to-next")}
           onClick={() => prepareRoute(`/team/dex/pokemon/${detail.nextSpecies?.slug}${detail.dexQuery}`, "dex-detail-to-next")}
@@ -102,6 +102,19 @@ export function DexPokemonDetailScreen({ detail }: { detail: DexDetailPageData }
           </div>
         </div>
         <div className="mobile-roster-action-dock mobile-roster-action-dock-editor-open left-1/2 z-40 flex -translate-x-1/2 items-center gap-1 md:hidden">
+          {/* En móvil, anterior/siguiente viven en el dock: flotando a media pantalla tapaban el contenido. */}
+          {detail.previousSpecies ? (
+            <Link
+              href={`/team/dex/pokemon/${detail.previousSpecies.slug}${detail.dexQuery}`}
+              prefetch
+              transitionTypes={backTransition}
+              aria-label={`Pokemon anterior: ${detail.previousSpecies.name}`}
+              className={dexDockMobileActionClassName}
+              onPointerDown={() => prepareRoute(`/team/dex/pokemon/${detail.previousSpecies?.slug}${detail.dexQuery}`, "dex-detail-to-previous")}
+            >
+              <ChevronLeft className="h-4 w-4" />
+            </Link>
+          ) : null}
           <Link
             href={captureHref}
             prefetch
@@ -123,8 +136,20 @@ export function DexPokemonDetailScreen({ detail }: { detail: DexDetailPageData }
             onPointerDown={() => prepareRoute(detail.closeHref, "dex-detail-to-list")}
             onClick={() => prepareRoute(detail.closeHref, "dex-detail-to-list")}
           >
-            <ChevronLeft className="h-4 w-4" />
+            <LayoutGrid className="h-4 w-4" />
           </Link>
+          {detail.nextSpecies ? (
+            <Link
+              href={`/team/dex/pokemon/${detail.nextSpecies.slug}${detail.dexQuery}`}
+              prefetch
+              transitionTypes={forwardTransition}
+              aria-label={`Pokemon siguiente: ${detail.nextSpecies.name}`}
+              className={dexDockMobileActionClassName}
+              onPointerDown={() => prepareRoute(`/team/dex/pokemon/${detail.nextSpecies?.slug}${detail.dexQuery}`, "dex-detail-to-next")}
+            >
+              <ChevronRight className="h-4 w-4" />
+            </Link>
+          ) : null}
         </div>
         <PokemonDexCard
           pokemon={detail.pokemon}

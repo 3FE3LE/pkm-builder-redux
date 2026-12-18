@@ -81,7 +81,7 @@ export function SlotModals({
               exit={{ opacity: 0, y: 8, scale: 0.98 }}
               className={`${slotModalSurfaceClassName} max-w-lg`}
             >
-              <p className="display-face text-sm text-accent">Reset del slot</p>
+              <p className="display-face text-base text-accent">Reset del slot</p>
               <p className="mt-2 text-sm text-muted">
                 Elige exactamente qué quieres restablecer. Todas las opciones vienen marcadas por defecto.
               </p>
