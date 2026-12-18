@@ -33,25 +33,23 @@ export function CoveragePanel({
           ? `Golpeas súper efectivo a ${coveredCoverage.length} de 18 tipos.`
           : "Agrega movimientos para calcular la cobertura."}
       </p>
-      <div className="mt-3 space-y-3">
-        <CompactBadgeRow
-          title="Sin súper efectivo"
-          emptyLabel={
-            coveredCoverage.length
-              ? "Ninguno: tu moveset golpea bien a todos los tipos."
-              : "—"
-          }
-          items={uncoveredCoverage.map((entry) => (
-            <CoverageBadge
-              key={entry.defenseType}
-              type={entry.defenseType}
-              label={entry.defenseType}
-              bucket={entry.bucket}
-              compact
-            />
-          ))}
-        />
-      </div>
+      {coveredCoverage.length ? (
+        <div className="mt-3 space-y-3">
+          <CompactBadgeRow
+            title="Sin súper efectivo"
+            emptyLabel="Ninguno: tu moveset golpea bien a todos los tipos."
+            items={uncoveredCoverage.map((entry) => (
+              <CoverageBadge
+                key={entry.defenseType}
+                type={entry.defenseType}
+                label={entry.defenseType}
+                bucket={entry.bucket}
+                compact
+              />
+            ))}
+          />
+        </div>
+      ) : null}
     </div>
   );
 }

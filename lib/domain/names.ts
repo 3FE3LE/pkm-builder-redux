@@ -1,5 +1,3 @@
-import modernFormSpriteIds from "@/data/games/bb2/reference/sprite-form-ids.json";
-
 export function normalizeName(input?: string | null) {
   return (input ?? "")
     .trim()
@@ -22,74 +20,27 @@ export function toTitleCase(value: string) {
   return value.charAt(0).toUpperCase() + value.slice(1).toLowerCase();
 }
 
+/** Carpeta pública con el único estilo de sprite de la app (ver scripts/fetch-sprites.mjs). */
+export const POKEMON_SPRITE_BASE = "/sprites/pokemon";
+
+/**
+ * Sprite de un Pokémon: pixel art estático estilo Black/White para todas las especies y formas,
+ * servido desde la propia app. `fallbackSpriteUrl` es el de la especie por número de Pokédex,
+ * para formas sin sprite propio (p. ej. megas nuevas) o nombres que no estén en los datos.
+ *
+ * `animatedSpriteUrl` se mantiene por compatibilidad pero ya no se usa: un solo estilo, estático.
+ */
 export function buildSpriteUrls(
-  _name: string,
+  name: string,
   dexNumber?: number,
   options?: { shiny?: boolean },
-) {
-  const normalizedName = normalizeName(_name);
-  const shiny = options?.shiny ?? false;
-  const syntheticFormIds: Record<string, number> = {
-    "deoxys-attack": 10001,
-    "deoxys-defense": 10002,
-    "deoxys-speed": 10003,
-    "wormadam-sandy": 10004,
-    "wormadam-trash": 10005,
-    "shaymin-sky": 10006,
-    "giratina-origin": 10007,
-    "rotom-heat": 10008,
-    "rotom-wash": 10009,
-    "rotom-frost": 10010,
-    "rotom-fan": 10011,
-    "rotom-mow": 10012,
-    "castform-sunny": 10013,
-    "castform-rainy": 10014,
-    "castform-snowy": 10015,
-    "basculin-blue-striped": 10016,
-    "darmanitan-zen": 10017,
-    "meloetta-pirouette": 10018,
-    "tornadus-therian": 10019,
-    "thundurus-therian": 10020,
-    "landorus-therian": 10021,
-    "kyurem-black": 10022,
-    "kyurem-white": 10023,
-    "keldeo-resolute": 10024,
-  };
-  const formId = syntheticFormIds[normalizedName];
-  if (formId) {
-    return {
-      spriteUrl: `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${shiny ? `shiny/${formId}` : formId}.png`,
-      animatedSpriteUrl: `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/${shiny ? `shiny/${formId}` : formId}.gif`,
-    };
-  }
-
-  // Formas modernas (megas, regionales, etc.): sprite 2D estático + animado estilo BW.
-  const modernFormId = (modernFormSpriteIds as Record<string, number>)[normalizedName];
-  if (modernFormId) {
-    return buildModernSpriteUrls(modernFormId, shiny);
-  }
-
-  // Especies posteriores a Gen 5: no existen sprites de Black/White.
-  if (dexNumber && dexNumber > GEN5_LAST_DEX) {
-    return buildModernSpriteUrls(dexNumber, shiny);
-  }
-
-  const gen5Base = dexNumber
-    ? "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white"
-    : undefined;
-
+): { spriteUrl?: string; animatedSpriteUrl?: string; fallbackSpriteUrl?: string } {
+  const key = normalizeName(name);
+  const folder = options?.shiny ? `${POKEMON_SPRITE_BASE}/shiny` : POKEMON_SPRITE_BASE;
+  const fallbackSpriteUrl = dexNumber ? `${POKEMON_SPRITE_BASE}/dex/${dexNumber}.png` : undefined;
   return {
-    spriteUrl: gen5Base ? `${gen5Base}/${shiny ? "shiny/" : ""}${dexNumber}.png` : undefined,
-    animatedSpriteUrl: gen5Base ? `${gen5Base}/animated/${shiny ? "shiny/" : ""}${dexNumber}.gif` : undefined,
-  };
-}
-
-const GEN5_LAST_DEX = 649;
-const POKEAPI_SPRITES = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon";
-
-function buildModernSpriteUrls(pokeApiId: number, shiny: boolean) {
-  return {
-    spriteUrl: `${POKEAPI_SPRITES}/${shiny ? "shiny/" : ""}${pokeApiId}.png`,
-    animatedSpriteUrl: `${POKEAPI_SPRITES}/other/showdown/${shiny ? "shiny/" : ""}${pokeApiId}.gif`,
+    spriteUrl: key ? `${folder}/${encodeURIComponent(key)}.png` : fallbackSpriteUrl,
+    animatedSpriteUrl: undefined,
+    fallbackSpriteUrl,
   };
 }
