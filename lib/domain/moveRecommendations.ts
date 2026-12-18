@@ -37,6 +37,7 @@ type RecommendationMember = {
   learnsets?: {
     levelUp: LearnsetEntry[];
     machines: LearnsetEntry[];
+    egg?: LearnsetEntry[];
   };
 };
 
@@ -77,6 +78,11 @@ export function getMoveRecommendations({
     ...(member.learnsets.machines ?? []).map((entry) => ({
       ...entry,
       source: entry.source ?? "TM",
+    })),
+    ...(member.learnsets.egg ?? []).map((entry) => ({
+      ...entry,
+      level: undefined,
+      source: "Huevo",
     })),
   ];
 

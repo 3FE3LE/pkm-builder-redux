@@ -66,7 +66,7 @@ describe("EditorMovesSection", () => {
       />,
     );
 
-    await user.click(screen.getAllByRole("button", { name: /empty move slot/i })[0]!);
+    await user.click(screen.getAllByRole("button", { name: /espacio libre/i })[0]!);
 
     expect(onSelectMoveIndex).toHaveBeenCalledWith(null);
     expect(onOpenMoveModal).toHaveBeenCalledWith(null);
@@ -192,7 +192,7 @@ describe("EditorMovesSection", () => {
       />,
     );
 
-    expect(screen.getAllByRole("button", { name: /empty move slot/i })).toHaveLength(4);
+    expect(screen.getAllByRole("button", { name: /espacio libre/i })).toHaveLength(4);
 
     const trashTarget = screen.getByLabelText(/drop to delete/i);
     fireEvent.dragOver(trashTarget!);

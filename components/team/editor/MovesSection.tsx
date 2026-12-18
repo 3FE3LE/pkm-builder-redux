@@ -151,7 +151,7 @@ export function MovesSection({
                 }}
                 className="flex h-10.5 touch-manipulation items-center radius-control-md border border-dashed border-line-soft bg-surface-1 px-3 text-sm text-muted transition hover:border-primary-line-emphasis hover:bg-primary-fill"
               >
-                empty move slot
+                Espacio libre
               </button>
             ),
         )}

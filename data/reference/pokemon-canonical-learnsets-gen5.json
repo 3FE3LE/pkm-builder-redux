@@ -825,6 +825,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Ancient Power",
+      "Block",
+      "Curse",
+      "Giga Drain",
+      "Ingrain",
+      "Leaf Storm",
+      "Lucky Chant",
+      "Moonlight",
+      "Natural Gift",
+      "Nature Power",
+      "Power Swap",
+      "Skill Swap",
+      "Synthesis"
     ]
   },
   "exeggutor": {
@@ -1485,6 +1500,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Ancient Power",
+      "Belly Drum",
+      "Chip Away",
+      "Detect",
+      "Double Kick",
+      "Endure",
+      "Iron Head",
+      "Perish Song",
+      "Screech",
+      "Skull Bash"
     ]
   },
   "marowak": {
@@ -2903,6 +2930,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Belly Drum",
+      "Body Slam",
+      "Curse",
+      "Hammer Arm",
+      "Magnitude",
+      "Muddy Water",
+      "Sleep Talk",
+      "Smelling Salts",
+      "Snore",
+      "Zen Headbutt"
     ]
   },
   "koffing": {
@@ -3181,6 +3221,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Curse",
+      "Destiny Bond",
+      "Grudge",
+      "Pain Split",
+      "Psybeam",
+      "Psywave",
+      "Screech",
+      "Spit Up",
+      "Spite",
+      "Stockpile",
+      "Swallow"
     ]
   },
   "weezing": {
@@ -3835,6 +3888,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Counter",
+      "Crunch",
+      "Crush Claw",
+      "Curse",
+      "Dragon Rush",
+      "Fire Fang",
+      "Ice Fang",
+      "Iron Tail",
+      "Magnitude",
+      "Reversal",
+      "Rock Climb",
+      "Skull Bash",
+      "Thunder Fang"
     ]
   },
   "rhydon": {
@@ -4781,6 +4849,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aromatherapy",
+      "Counter",
+      "Endure",
+      "Gravity",
+      "Heal Bell",
+      "Helping Hand",
+      "Metronome",
+      "Mud Bomb",
+      "Natural Gift",
+      "Present"
     ]
   },
   "tangela": {
@@ -5075,6 +5155,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Confusion",
+      "Endeavor",
+      "Flail",
+      "Giga Drain",
+      "Leaf Storm",
+      "Leech Seed",
+      "Mega Drain",
+      "Natural Gift",
+      "Nature Power",
+      "Power Swap",
+      "Rage Powder"
     ]
   },
   "kangaskhan": {
@@ -5513,6 +5607,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Circle Throw",
+      "Counter",
+      "Crush Claw",
+      "Disable",
+      "Double-Edge",
+      "Endeavor",
+      "Focus Energy",
+      "Focus Punch",
+      "Foresight",
+      "Hammer Arm",
+      "Stomp",
+      "Trump Card",
+      "Uproar"
     ]
   },
   "horsea": {
@@ -5735,6 +5844,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aurora Beam",
+      "Clear Smog",
+      "Disable",
+      "Dragon Breath",
+      "Dragon Rage",
+      "Flail",
+      "Muddy Water",
+      "Octazooka",
+      "Outrage",
+      "Razor Wind",
+      "Signal Beam",
+      "Splash",
+      "Water Pulse"
     ]
   },
   "seadra": {
@@ -6217,6 +6341,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aqua Tail",
+      "Body Slam",
+      "Haze",
+      "Hydro Pump",
+      "Mud Shot",
+      "Mud Sport",
+      "Mud-Slap",
+      "Psybeam",
+      "Signal Beam",
+      "Skull Bash",
+      "Sleep Talk"
     ]
   },
   "seaking": {
@@ -7555,6 +7692,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Confuse Ray",
+      "Fake Out",
+      "Future Sight",
+      "Hypnosis",
+      "Icy Wind",
+      "Magic Room",
+      "Mimic",
+      "Nasty Plot",
+      "Power Split",
+      "Teeter Dance",
+      "Trick",
+      "Wake-Up Slap"
     ]
   },
   "scyther": {
@@ -7837,6 +7988,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Baton Pass",
+      "Bug Buzz",
+      "Counter",
+      "Defog",
+      "Endure",
+      "Night Slash",
+      "Razor Wind",
+      "Reversal",
+      "Silver Wind",
+      "Steel Wing"
     ]
   },
   "jynx": {
@@ -9211,6 +9374,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bug Bite",
+      "Close Combat",
+      "Feint",
+      "Feint Attack",
+      "Flail",
+      "Fury Attack",
+      "Me First",
+      "Quick Attack",
+      "Superpower"
     ]
   },
   "tauros": {
@@ -10289,6 +10463,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Ancient Power",
+      "Avalanche",
+      "Curse",
+      "Dragon Dance",
+      "Dragon Pulse",
+      "Fissure",
+      "Foresight",
+      "Future Sight",
+      "Horn Drill",
+      "Refresh",
+      "Sleep Talk",
+      "Tickle",
+      "Whirlpool"
     ]
   },
   "ditto": {
@@ -10522,6 +10711,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Charm",
+      "Covet",
+      "Curse",
+      "Detect",
+      "Endure",
+      "Fake Tears",
+      "Flail",
+      "Natural Gift",
+      "Stored Power",
+      "Synchronoise",
+      "Tickle",
+      "Wish",
+      "Yawn"
     ]
   },
   "vaporeon": {
@@ -12078,6 +12282,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aurora Beam",
+      "Bide",
+      "Bubble Beam",
+      "Haze",
+      "Knock Off",
+      "Muddy Water",
+      "Slam",
+      "Spikes",
+      "Supersonic",
+      "Toxic Spikes",
+      "Water Pulse",
+      "Whirlpool",
+      "Wring Out"
     ]
   },
   "omastar": {
@@ -12652,6 +12871,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aurora Beam",
+      "Bubble Beam",
+      "Confuse Ray",
+      "Flail",
+      "Foresight",
+      "Giga Drain",
+      "Icy Wind",
+      "Knock Off",
+      "Mud Shot",
+      "Rapid Spin",
+      "Screech"
     ]
   },
   "kabutops": {
@@ -13394,6 +13626,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Assurance",
+      "Curse",
+      "Dragon Breath",
+      "Foresight",
+      "Pursuit",
+      "Roost",
+      "Steel Wing",
+      "Tailwind",
+      "Whirlwind"
     ]
   },
   "snorlax": {
@@ -13818,6 +14061,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "After You",
+      "Charm",
+      "Counter",
+      "Curse",
+      "Double-Edge",
+      "Fissure",
+      "Lick",
+      "Natural Gift",
+      "Pursuit",
+      "Whirlwind"
     ]
   },
   "articuno": {
@@ -14966,6 +15221,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aqua Jet",
+      "Dragon Breath",
+      "Dragon Dance",
+      "Dragon Pulse",
+      "Dragon Rush",
+      "Extreme Speed",
+      "Haze",
+      "Iron Tail",
+      "Mist",
+      "Supersonic",
+      "Water Pulse"
     ]
   },
   "dragonair": {
@@ -17592,6 +17860,22 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Ancient Power",
+      "Aromatherapy",
+      "Body Slam",
+      "Counter",
+      "Flail",
+      "Grass Whistle",
+      "Heal Pulse",
+      "Ingrain",
+      "Leaf Storm",
+      "Leech Seed",
+      "Nature Power",
+      "Refresh",
+      "Vine Whip",
+      "Wring Out"
     ]
   },
   "bayleef": {
@@ -18420,6 +18704,22 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Covet",
+      "Crush Claw",
+      "Double Kick",
+      "Double-Edge",
+      "Extrasensory",
+      "Flame Burst",
+      "Flare Blitz",
+      "Foresight",
+      "Fury Swipes",
+      "Howl",
+      "Nature Power",
+      "Quick Attack",
+      "Reversal",
+      "Thrash"
     ]
   },
   "quilava": {
@@ -19370,6 +19670,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Ancient Power",
+      "Aqua Jet",
+      "Block",
+      "Crunch",
+      "Dragon Dance",
+      "Fake Tears",
+      "Hydro Pump",
+      "Ice Punch",
+      "Metal Claw",
+      "Mud Sport",
+      "Thrash",
+      "Water Pulse",
+      "Water Sport"
     ]
   },
   "croconaw": {
@@ -20482,6 +20797,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Assist",
+      "Charm",
+      "Covet",
+      "Double-Edge",
+      "Focus Energy",
+      "Iron Tail",
+      "Last Resort",
+      "Natural Gift",
+      "Pursuit",
+      "Reversal",
+      "Slash",
+      "Trick"
     ]
   },
   "furret": {
@@ -21166,6 +21495,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Agility",
+      "Defog",
+      "Feather Dance",
+      "Feint Attack",
+      "Mirror Move",
+      "Night Shade",
+      "Sky Attack",
+      "Supersonic",
+      "Whirlwind",
+      "Wing Attack"
     ]
   },
   "noctowl": {
@@ -21756,6 +22097,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bide",
+      "Bug Bite",
+      "Bug Buzz",
+      "Dizzy Punch",
+      "Drain Punch",
+      "Encore",
+      "Focus Punch",
+      "Knock Off",
+      "Psybeam",
+      "Screech",
+      "Silver Wind"
     ]
   },
   "ledian": {
@@ -22332,6 +22686,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Baton Pass",
+      "Disable",
+      "Electroweb",
+      "Night Slash",
+      "Psybeam",
+      "Pursuit",
+      "Rage Powder",
+      "Signal Beam",
+      "Sonic Boom",
+      "Toxic Spikes",
+      "Twineedle"
     ]
   },
   "ariados": {
@@ -23192,6 +23559,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Agility",
+      "Amnesia",
+      "Brine",
+      "Flail",
+      "Mist",
+      "Psybeam",
+      "Screech",
+      "Shock Wave",
+      "Water Pulse",
+      "Whirlpool"
     ]
   },
   "lanturn": {
@@ -23712,6 +24091,23 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bestow",
+      "Bide",
+      "Charge",
+      "Double Slap",
+      "Encore",
+      "Endure",
+      "Fake Out",
+      "Flail",
+      "Lucky Chant",
+      "Present",
+      "Reversal",
+      "Thunder Punch",
+      "Tickle",
+      "Volt Tackle",
+      "Wish"
     ]
   },
   "cleffa": {
@@ -24064,6 +24460,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Aromatherapy",
+      "Belly Drum",
+      "Covet",
+      "Fake Tears",
+      "Metronome",
+      "Mimic",
+      "Present",
+      "Splash",
+      "Stored Power",
+      "Tickle",
+      "Wish"
     ]
   },
   "igglybuff": {
@@ -24388,6 +24798,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Captivate",
+      "Covet",
+      "Fake Tears",
+      "Feint Attack",
+      "Gravity",
+      "Last Resort",
+      "Perish Song",
+      "Present",
+      "Punishment",
+      "Sleep Talk",
+      "Wish"
     ]
   },
   "togepi": {
@@ -24736,6 +25159,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Extrasensory",
+      "Foresight",
+      "Future Sight",
+      "Lucky Chant",
+      "Mirror Move",
+      "Morning Sun",
+      "Nasty Plot",
+      "Peck",
+      "Present",
+      "Psycho Shift",
+      "Secret Power",
+      "Stored Power"
     ]
   },
   "togetic": {
@@ -25496,6 +25933,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Drill Peck",
+      "Feather Dance",
+      "Feint Attack",
+      "Haze",
+      "Quick Attack",
+      "Refresh",
+      "Roost",
+      "Skill Swap",
+      "Steel Wing",
+      "Sucker Punch",
+      "Synchronoise",
+      "Zen Headbutt"
     ]
   },
   "xatu": {
@@ -26116,6 +26567,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "After You",
+      "Agility",
+      "Body Slam",
+      "Charge",
+      "Flatter",
+      "Iron Tail",
+      "Odor Sleuth",
+      "Sand Attack",
+      "Screech",
+      "Take Down"
     ]
   },
   "flaaffy": {
@@ -27284,6 +27747,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Aqua Jet",
+      "Belly Drum",
+      "Body Slam",
+      "Future Sight",
+      "Muddy Water",
+      "Perish Song",
+      "Present",
+      "Refresh",
+      "Superpower",
+      "Supersonic",
+      "Water Sport"
     ]
   },
   "azumarill": {
@@ -27980,6 +28457,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Curse",
+      "Defense Curl",
+      "Endure",
+      "Harden",
+      "Headbutt",
+      "Rollout",
+      "Sand Tomb",
+      "Self-Destruct",
+      "Stealth Rock"
     ]
   },
   "politoed": {
@@ -28530,6 +29018,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Aromatherapy",
+      "Confusion",
+      "Cotton Guard",
+      "Double-Edge",
+      "Encore",
+      "Endure",
+      "Helping Hand",
+      "Seed Bomb",
+      "Worry Seed"
     ]
   },
   "skiploom": {
@@ -29492,6 +29992,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Agility",
+      "Beat Up",
+      "Bounce",
+      "Counter",
+      "Covet",
+      "Double Slap",
+      "Fake Out",
+      "Pursuit",
+      "Revenge",
+      "Screech",
+      "Slam",
+      "Spite",
+      "Switcheroo"
     ]
   },
   "sunkern": {
@@ -29760,6 +30275,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bide",
+      "Curse",
+      "Encore",
+      "Endure",
+      "Grass Whistle",
+      "Helping Hand",
+      "Ingrain",
+      "Leech Seed",
+      "Morning Sun",
+      "Natural Gift",
+      "Nature Power",
+      "Sweet Scent"
     ]
   },
   "sunflora": {
@@ -30288,6 +30817,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Double-Edge",
+      "Feint",
+      "Feint Attack",
+      "Leech Life",
+      "Pursuit",
+      "Reversal",
+      "Secret Power",
+      "Signal Beam",
+      "Silver Wind",
+      "Whirlwind"
     ]
   },
   "wooper": {
@@ -30568,6 +31109,22 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Acid Spray",
+      "After You",
+      "Ancient Power",
+      "Body Slam",
+      "Counter",
+      "Curse",
+      "Double Kick",
+      "Encore",
+      "Mud Sport",
+      "Recover",
+      "Sleep Talk",
+      "Spit Up",
+      "Stockpile",
+      "Swallow"
     ]
   },
   "quagsire": {
@@ -31894,6 +32451,22 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Assurance",
+      "Brave Bird",
+      "Confuse Ray",
+      "Drill Peck",
+      "Feather Dance",
+      "Feint Attack",
+      "Mirror Move",
+      "Perish Song",
+      "Psycho Shift",
+      "Roost",
+      "Screech",
+      "Sky Attack",
+      "Whirlwind",
+      "Wing Attack"
     ]
   },
   "slowking": {
@@ -32736,6 +33309,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Curse",
+      "Destiny Bond",
+      "Imprison",
+      "Memento",
+      "Nasty Plot",
+      "Ominous Wind",
+      "Screech",
+      "Shadow Sneak",
+      "Skill Swap",
+      "Spite",
+      "Sucker Punch",
+      "Wonder Room"
     ]
   },
   "unown": {
@@ -33148,6 +33735,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Beat Up",
+      "Double Kick",
+      "Foresight",
+      "Future Sight",
+      "Magic Coat",
+      "Mean Look",
+      "Mirror Coat",
+      "Razor Wind",
+      "Secret Power",
+      "Skill Swap",
+      "Take Down",
+      "Wish"
     ]
   },
   "pineco": {
@@ -33438,6 +34040,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Counter",
+      "Double-Edge",
+      "Endure",
+      "Flail",
+      "Pin Missile",
+      "Power Trick",
+      "Revenge",
+      "Sand Tomb",
+      "Stealth Rock",
+      "Swift",
+      "Toxic Spikes"
     ]
   },
   "forretress": {
@@ -34210,6 +34825,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Agility",
+      "Ancient Power",
+      "Astonish",
+      "Bide",
+      "Bite",
+      "Curse",
+      "Headbutt",
+      "Hex",
+      "Magic Coat",
+      "Secret Power",
+      "Sleep Talk",
+      "Snore",
+      "Trump Card"
     ]
   },
   "gligar": {
@@ -34594,6 +35224,22 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Agility",
+      "Baton Pass",
+      "Counter",
+      "Cross Poison",
+      "Double-Edge",
+      "Feint",
+      "Metal Claw",
+      "Night Slash",
+      "Poison Tail",
+      "Power Trick",
+      "Razor Wind",
+      "Rock Climb",
+      "Sand Tomb",
+      "Wing Attack"
     ]
   },
   "steelix": {
@@ -35374,6 +36020,22 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Close Combat",
+      "Crunch",
+      "Double-Edge",
+      "Feint Attack",
+      "Fire Fang",
+      "Focus Punch",
+      "Heal Bell",
+      "Ice Fang",
+      "Metronome",
+      "Mimic",
+      "Present",
+      "Smelling Salts",
+      "Snore",
+      "Thunder Fang"
     ]
   },
   "granbull": {
@@ -36116,6 +36778,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Acid Spray",
+      "Aqua Jet",
+      "Astonish",
+      "Brine",
+      "Bubble Beam",
+      "Flail",
+      "Haze",
+      "Signal Beam",
+      "Supersonic",
+      "Water Pulse"
     ]
   },
   "scizor": {
@@ -36776,6 +37450,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Acid",
+      "Acupressure",
+      "Final Gambit",
+      "Helping Hand",
+      "Knock Off",
+      "Mud-Slap",
+      "Rock Blast",
+      "Sand Tomb",
+      "Sweet Scent"
     ]
   },
   "heracross": {
@@ -37118,6 +37803,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bide",
+      "Double-Edge",
+      "Flail",
+      "Focus Punch",
+      "Harden",
+      "Megahorn",
+      "Pursuit",
+      "Revenge",
+      "Seismic Toss"
     ]
   },
   "sneasel": {
@@ -37518,6 +38214,22 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Assist",
+      "Avalanche",
+      "Bite",
+      "Counter",
+      "Crush Claw",
+      "Double Hit",
+      "Fake Out",
+      "Feint",
+      "Foresight",
+      "Ice Punch",
+      "Ice Shard",
+      "Punishment",
+      "Pursuit",
+      "Spite"
     ]
   },
   "teddiursa": {
@@ -37862,6 +38574,22 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Belly Drum",
+      "Chip Away",
+      "Close Combat",
+      "Counter",
+      "Cross Chop",
+      "Crunch",
+      "Double-Edge",
+      "Fake Tears",
+      "Metal Claw",
+      "Night Slash",
+      "Seismic Toss",
+      "Sleep Talk",
+      "Take Down",
+      "Yawn"
     ]
   },
   "ursaring": {
@@ -38496,6 +39224,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Acid Armor",
+      "Curse",
+      "Earth Power",
+      "Heat Wave",
+      "Inferno",
+      "Memento",
+      "Rollout",
+      "Smokescreen",
+      "Spit Up",
+      "Stockpile",
+      "Swallow"
     ]
   },
   "magcargo": {
@@ -39104,6 +39845,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Ancient Power",
+      "Avalanche",
+      "Bite",
+      "Body Slam",
+      "Curse",
+      "Double-Edge",
+      "Fissure",
+      "Icicle Crash",
+      "Icicle Spear",
+      "Mud Shot",
+      "Stealth Rock",
+      "Take Down"
     ]
   },
   "piloswine": {
@@ -39746,6 +40501,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Aqua Ring",
+      "Barrier",
+      "Bide",
+      "Confuse Ray",
+      "Curse",
+      "Head Smash",
+      "Icicle Spear",
+      "Ingrain",
+      "Mist",
+      "Nature Power",
+      "Screech",
+      "Water Pulse"
     ]
   },
   "remoraid": {
@@ -40020,6 +40790,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Acid Spray",
+      "Aurora Beam",
+      "Flail",
+      "Haze",
+      "Mud Shot",
+      "Octazooka",
+      "Rock Blast",
+      "Screech",
+      "Snore",
+      "Supersonic",
+      "Swift",
+      "Water Pulse",
+      "Water Spout"
     ]
   },
   "octillery": {
@@ -40562,6 +41347,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aurora Beam",
+      "Bestow",
+      "Fake Out",
+      "Future Sight",
+      "Ice Ball",
+      "Ice Punch",
+      "Ice Shard",
+      "Icy Wind",
+      "Quick Attack",
+      "Rapid Spin",
+      "Splash"
     ]
   },
   "mantine": {
@@ -40882,6 +41680,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Haze",
+      "Hydro Pump",
+      "Mirror Coat",
+      "Mud Sport",
+      "Slam",
+      "Splash",
+      "Twister",
+      "Water Sport",
+      "Wide Guard"
     ]
   },
   "skarmory": {
@@ -41194,6 +42004,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Assurance",
+      "Brave Bird",
+      "Curse",
+      "Drill Peck",
+      "Endure",
+      "Guard Swap",
+      "Pursuit",
+      "Sky Attack",
+      "Stealth Rock",
+      "Whirlwind"
     ]
   },
   "houndour": {
@@ -41528,6 +42350,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Beat Up",
+      "Counter",
+      "Feint",
+      "Fire Fang",
+      "Fire Spin",
+      "Nasty Plot",
+      "Punishment",
+      "Pursuit",
+      "Rage",
+      "Reversal",
+      "Spite",
+      "Sucker Punch",
+      "Thunder Fang"
     ]
   },
   "houndoom": {
@@ -42422,6 +43259,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Ancient Power",
+      "Body Slam",
+      "Counter",
+      "Endeavor",
+      "Fissure",
+      "Focus Energy",
+      "Head Smash",
+      "Heavy Slam",
+      "Ice Shard",
+      "Mud-Slap",
+      "Snore"
     ]
   },
   "donphan": {
@@ -43474,6 +44324,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bite",
+      "Disable",
+      "Double Kick",
+      "Extrasensory",
+      "Me First",
+      "Megahorn",
+      "Mud Sport",
+      "Rage",
+      "Spite",
+      "Thrash",
+      "Zen Headbutt"
     ]
   },
   "smeargle": {
@@ -43733,6 +44596,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bullet Punch",
+      "Counter",
+      "Endure",
+      "Feint",
+      "Helping Hand",
+      "High Jump Kick",
+      "Mach Punch",
+      "Mind Reader",
+      "Pursuit",
+      "Rapid Spin",
+      "Vacuum Wave"
     ]
   },
   "hitmontop": {
@@ -44385,6 +45261,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Captivate",
+      "Fake Out",
+      "Ice Punch",
+      "Meditate",
+      "Miracle Eye",
+      "Nasty Plot",
+      "Wake-Up Slap",
+      "Wish"
     ]
   },
   "elekid": {
@@ -44681,6 +45567,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Barrier",
+      "Cross Chop",
+      "Dynamic Punch",
+      "Feint",
+      "Fire Punch",
+      "Focus Punch",
+      "Hammer Arm",
+      "Ice Punch",
+      "Karate Chop",
+      "Meditate",
+      "Rolling Kick"
     ]
   },
   "magby": {
@@ -44947,6 +45846,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Barrier",
+      "Belly Drum",
+      "Cross Chop",
+      "Dynamic Punch",
+      "Flare Blitz",
+      "Focus Energy",
+      "Iron Tail",
+      "Karate Chop",
+      "Mach Punch",
+      "Mega Punch",
+      "Screech",
+      "Thunder Punch"
     ]
   },
   "miltank": {
@@ -45323,6 +46236,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Curse",
+      "Dizzy Punch",
+      "Double-Edge",
+      "Endure",
+      "Hammer Arm",
+      "Heart Stamp",
+      "Helping Hand",
+      "Natural Gift",
+      "Present",
+      "Punishment",
+      "Reversal",
+      "Seismic Toss",
+      "Sleep Talk"
     ]
   },
   "blissey": {
@@ -47079,6 +48007,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Ancient Power",
+      "Assurance",
+      "Curse",
+      "Dragon Dance",
+      "Focus Energy",
+      "Iron Defense",
+      "Iron Head",
+      "Iron Tail",
+      "Outrage",
+      "Pursuit",
+      "Stealth Rock",
+      "Stomp"
     ]
   },
   "pupitar": {
@@ -49495,6 +50437,23 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bullet Seed",
+      "Crunch",
+      "Crush Claw",
+      "Double Kick",
+      "Dragon Breath",
+      "Endeavor",
+      "Grass Whistle",
+      "Leaf Storm",
+      "Leech Seed",
+      "Magical Leaf",
+      "Mud Sport",
+      "Natural Gift",
+      "Razor Wind",
+      "Synthesis",
+      "Worry Seed"
     ]
   },
   "grovyle": {
@@ -50503,6 +51462,22 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Agility",
+      "Baton Pass",
+      "Counter",
+      "Crush Claw",
+      "Curse",
+      "Endure",
+      "Feather Dance",
+      "Feint",
+      "Flame Burst",
+      "Last Resort",
+      "Low Kick",
+      "Night Slash",
+      "Reversal",
+      "Smelling Salts"
     ]
   },
   "combusken": {
@@ -51571,6 +52546,24 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Ancient Power",
+      "Avalanche",
+      "Bite",
+      "Counter",
+      "Curse",
+      "Double-Edge",
+      "Ice Ball",
+      "Mirror Coat",
+      "Mud Bomb",
+      "Refresh",
+      "Sludge",
+      "Stomp",
+      "Uproar",
+      "Whirlpool",
+      "Wide Guard",
+      "Yawn"
     ]
   },
   "marshtomp": {
@@ -52549,6 +53542,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Astonish",
+      "Covet",
+      "Fire Fang",
+      "Ice Fang",
+      "Leer",
+      "Me First",
+      "Poison Fang",
+      "Sleep Talk",
+      "Snatch",
+      "Sucker Punch",
+      "Thunder Fang",
+      "Yawn"
     ]
   },
   "mightyena": {
@@ -53189,6 +54196,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Charm",
+      "Helping Hand",
+      "Mud-Slap",
+      "Pursuit",
+      "Rock Climb",
+      "Simple Beam",
+      "Sleep Talk",
+      "Tickle",
+      "Trick"
     ]
   },
   "linoone": {
@@ -54449,6 +55467,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Counter",
+      "Flail",
+      "Giga Drain",
+      "Leech Seed",
+      "Razor Leaf",
+      "Sweet Scent",
+      "Synthesis",
+      "Teeter Dance",
+      "Tickle",
+      "Water Gun"
     ]
   },
   "lombre": {
@@ -55317,6 +56347,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Beat Up",
+      "Bullet Seed",
+      "Defog",
+      "Foul Play",
+      "Leech Seed",
+      "Nasty Plot",
+      "Power Swap",
+      "Quick Attack",
+      "Razor Wind",
+      "Take Down",
+      "Worry Seed"
     ]
   },
   "nuzleaf": {
@@ -56229,6 +57273,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Brave Bird",
+      "Defog",
+      "Mirror Move",
+      "Pursuit",
+      "Rage",
+      "Refresh",
+      "Roost",
+      "Sky Attack",
+      "Steel Wing",
+      "Supersonic",
+      "Whirlwind"
     ]
   },
   "swellow": {
@@ -56709,6 +57766,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Agility",
+      "Aqua Ring",
+      "Brine",
+      "Gust",
+      "Knock Off",
+      "Mist",
+      "Roost",
+      "Twister",
+      "Water Sport"
     ]
   },
   "pelipper": {
@@ -57425,6 +58493,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Confuse Ray",
+      "Destiny Bond",
+      "Disable",
+      "Encore",
+      "Grudge",
+      "Mean Look",
+      "Memento",
+      "Shadow Sneak",
+      "Skill Swap",
+      "Synchronoise"
     ]
   },
   "kirlia": {
@@ -58491,6 +59571,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aqua Jet",
+      "Bug Bite",
+      "Endure",
+      "Foresight",
+      "Hydro Pump",
+      "Mind Reader",
+      "Mud Shot",
+      "Psybeam",
+      "Signal Beam"
     ]
   },
   "masquerain": {
@@ -59017,6 +60108,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bullet Seed",
+      "Charm",
+      "Drain Punch",
+      "Fake Tears",
+      "Focus Punch",
+      "Helping Hand",
+      "Natural Gift",
+      "Seed Bomb",
+      "Wake-Up Slap",
+      "Worry Seed"
     ]
   },
   "breloom": {
@@ -59697,6 +60800,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "After You",
+      "Body Slam",
+      "Crush Claw",
+      "Curse",
+      "Hammer Arm",
+      "Night Slash",
+      "Pursuit",
+      "Slash",
+      "Sleep Talk",
+      "Snore",
+      "Tickle"
     ]
   },
   "vigoroth": {
@@ -60693,6 +61809,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bug Bite",
+      "Bug Buzz",
+      "Endure",
+      "Feint Attack",
+      "Final Gambit",
+      "Gust",
+      "Night Slash",
+      "Silver Wind"
     ]
   },
   "ninjask": {
@@ -61523,6 +62649,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Circle Throw",
+      "Endeavor",
+      "Extrasensory",
+      "Fake Tears",
+      "Hammer Arm",
+      "Smelling Salts",
+      "Smokescreen",
+      "Snore",
+      "Take Down"
     ]
   },
   "loudred": {
@@ -62609,6 +63746,22 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bullet Punch",
+      "Chip Away",
+      "Counter",
+      "Cross Chop",
+      "Detect",
+      "Dynamic Punch",
+      "Feint",
+      "Feint Attack",
+      "Focus Punch",
+      "Foresight",
+      "Helping Hand",
+      "Revenge",
+      "Wake-Up Slap",
+      "Wide Guard"
     ]
   },
   "hariyama": {
@@ -63203,6 +64356,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Body Slam",
+      "Encore",
+      "Fake Tears",
+      "Muddy Water",
+      "Refresh",
+      "Sing",
+      "Slam",
+      "Soak",
+      "Tickle",
+      "Water Sport"
     ]
   },
   "nosepass": {
@@ -63531,6 +64696,14 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Block",
+      "Double-Edge",
+      "Endure",
+      "Magnitude",
+      "Rollout",
+      "Stealth Rock"
     ]
   },
   "skitty": {
@@ -63875,6 +65048,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Baton Pass",
+      "Captivate",
+      "Fake Out",
+      "Fake Tears",
+      "Helping Hand",
+      "Last Resort",
+      "Mud Bomb",
+      "Simple Beam",
+      "Sucker Punch",
+      "Tickle",
+      "Uproar",
+      "Wish",
+      "Zen Headbutt"
     ]
   },
   "delcatty": {
@@ -64633,6 +65821,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Captivate",
+      "Feint",
+      "Flatter",
+      "Mean Look",
+      "Metal Burst",
+      "Moonlight",
+      "Nasty Plot",
+      "Recover",
+      "Sucker Punch",
+      "Trick"
     ]
   },
   "mawile": {
@@ -65043,6 +66243,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Ancient Power",
+      "Captivate",
+      "Fire Fang",
+      "Guard Swap",
+      "Ice Fang",
+      "Metal Burst",
+      "Poison Fang",
+      "Punishment",
+      "Slam",
+      "Sucker Punch",
+      "Thunder Fang",
+      "Tickle"
     ]
   },
   "aron": {
@@ -65353,6 +66567,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Body Slam",
+      "Curse",
+      "Dragon Rush",
+      "Endeavor",
+      "Head Smash",
+      "Iron Head",
+      "Screech",
+      "Smelling Salts",
+      "Stealth Rock",
+      "Stomp",
+      "Superpower"
     ]
   },
   "lairon": {
@@ -66571,6 +67798,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Baton Pass",
+      "Bullet Punch",
+      "Drain Punch",
+      "Dynamic Punch",
+      "Fake Out",
+      "Fire Punch",
+      "Foresight",
+      "Guard Swap",
+      "Ice Punch",
+      "Power Swap",
+      "Psycho Cut",
+      "Secret Power",
+      "Thunder Punch"
     ]
   },
   "medicham": {
@@ -67251,6 +68493,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Crunch",
+      "Curse",
+      "Discharge",
+      "Electro Ball",
+      "Fire Fang",
+      "Flame Burst",
+      "Headbutt",
+      "Ice Fang",
+      "Shock Wave",
+      "Swift",
+      "Switcheroo",
+      "Thunder Fang",
+      "Uproar"
     ]
   },
   "manectric": {
@@ -67815,6 +69072,13 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Discharge",
+      "Lucky Chant",
+      "Sing",
+      "Sweet Kiss",
+      "Wish"
     ]
   },
   "minun": {
@@ -68091,6 +69355,13 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Discharge",
+      "Lucky Chant",
+      "Sing",
+      "Sweet Kiss",
+      "Wish"
     ]
   },
   "volbeat": {
@@ -68401,6 +69672,15 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Baton Pass",
+      "Bug Buzz",
+      "Dizzy Punch",
+      "Encore",
+      "Seismic Toss",
+      "Silver Wind",
+      "Trick"
     ]
   },
   "illumise": {
@@ -68701,6 +69981,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Baton Pass",
+      "Bug Buzz",
+      "Captivate",
+      "Confuse Ray",
+      "Encore",
+      "Fake Tears",
+      "Growth",
+      "Silver Wind"
     ]
   },
   "roselia": {
@@ -68963,6 +70253,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Cotton Spore",
+      "Giga Drain",
+      "Grass Whistle",
+      "Leaf Storm",
+      "Mind Reader",
+      "Natural Gift",
+      "Pin Missile",
+      "Razor Leaf",
+      "Seed Bomb",
+      "Sleep Powder",
+      "Spikes",
+      "Synthesis"
     ]
   },
   "gulpin": {
@@ -69239,6 +70543,15 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Acid Armor",
+      "Curse",
+      "Destiny Bond",
+      "Gunk Shot",
+      "Mud-Slap",
+      "Pain Split",
+      "Smog"
     ]
   },
   "swalot": {
@@ -69829,6 +71142,14 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Ancient Power",
+      "Brine",
+      "Double-Edge",
+      "Hydro Pump",
+      "Swift",
+      "Thrash"
     ]
   },
   "sharpedo": {
@@ -70443,6 +71764,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aqua Ring",
+      "Body Slam",
+      "Curse",
+      "Defense Curl",
+      "Double-Edge",
+      "Fissure",
+      "Sleep Talk",
+      "Snore",
+      "Soak",
+      "Thrash",
+      "Tickle",
+      "Zen Headbutt"
     ]
   },
   "wailord": {
@@ -71023,6 +72358,23 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Ancient Power",
+      "Body Slam",
+      "Defense Curl",
+      "Endure",
+      "Heat Wave",
+      "Howl",
+      "Iron Head",
+      "Mud Bomb",
+      "Rollout",
+      "Scary Face",
+      "Spit Up",
+      "Stockpile",
+      "Stomp",
+      "Swallow",
+      "Yawn"
     ]
   },
   "camerupt": {
@@ -71673,6 +73025,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Clear Smog",
+      "Endure",
+      "Eruption",
+      "Fissure",
+      "Flame Burst",
+      "Skull Bash",
+      "Sleep Talk",
+      "Yawn"
     ]
   },
   "spoink": {
@@ -72021,6 +73383,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Endure",
+      "Extrasensory",
+      "Future Sight",
+      "Lucky Chant",
+      "Mirror Coat",
+      "Skill Swap",
+      "Trick",
+      "Whirlwind",
+      "Zen Headbutt"
     ]
   },
   "grumpig": {
@@ -72817,6 +74191,22 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Assist",
+      "Baton Pass",
+      "Disable",
+      "Encore",
+      "Fake Out",
+      "Fake Tears",
+      "Icy Wind",
+      "Psycho Cut",
+      "Rapid Spin",
+      "Role Play",
+      "Smelling Salts",
+      "Trick",
+      "Water Pulse",
+      "Wish"
     ]
   },
   "trapinch": {
@@ -73077,6 +74467,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bug Bite",
+      "Earth Power",
+      "Endure",
+      "Flail",
+      "Focus Energy",
+      "Fury Cutter",
+      "Gust",
+      "Mud Shot",
+      "Quick Attack",
+      "Signal Beam"
     ]
   },
   "vibrava": {
@@ -74071,6 +75473,22 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Acid",
+      "Block",
+      "Counter",
+      "Disable",
+      "Dynamic Punch",
+      "Grass Whistle",
+      "Low Kick",
+      "Magical Leaf",
+      "Nasty Plot",
+      "Seed Bomb",
+      "Smelling Salts",
+      "Switcheroo",
+      "Teeter Dance",
+      "Worry Seed"
     ]
   },
   "cacturne": {
@@ -74699,6 +76117,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Agility",
+      "Dragon Rush",
+      "Feather Dance",
+      "Haze",
+      "Hyper Voice",
+      "Power Swap",
+      "Pursuit",
+      "Rage",
+      "Roost",
+      "Steel Wing"
     ]
   },
   "altaria": {
@@ -75487,6 +76917,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Counter",
+      "Curse",
+      "Disable",
+      "Double Hit",
+      "Double Kick",
+      "Feint",
+      "Final Gambit",
+      "Flail",
+      "Fury Swipes",
+      "Iron Tail",
+      "Metal Claw",
+      "Night Slash",
+      "Razor Wind"
     ]
   },
   "seviper": {
@@ -75797,6 +77242,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Assurance",
+      "Body Slam",
+      "Final Gambit",
+      "Iron Tail",
+      "Night Slash",
+      "Punishment",
+      "Scary Face",
+      "Spit Up",
+      "Stockpile",
+      "Swallow",
+      "Switcheroo",
+      "Wring Out"
     ]
   },
   "lunatone": {
@@ -76893,6 +78352,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Dragon Dance",
+      "Earth Power",
+      "Flail",
+      "Hydro Pump",
+      "Mud Shot",
+      "Muddy Water",
+      "Spark",
+      "Take Down",
+      "Thrash",
+      "Whirlpool"
     ]
   },
   "whiscash": {
@@ -77509,6 +78980,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Ancient Power",
+      "Body Slam",
+      "Chip Away",
+      "Double-Edge",
+      "Dragon Dance",
+      "Endeavor",
+      "Knock Off",
+      "Metal Claw",
+      "Mud Sport",
+      "Superpower",
+      "Trump Card"
     ]
   },
   "crawdaunt": {
@@ -78977,6 +80461,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Barrier",
+      "Curse",
+      "Endure",
+      "Mega Drain",
+      "Mirror Coat",
+      "Recover",
+      "Stealth Rock",
+      "Tickle",
+      "Wring Out"
     ]
   },
   "cradily": {
@@ -79571,6 +81066,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Cross Poison",
+      "Curse",
+      "Iron Defense",
+      "Knock Off",
+      "Rapid Spin",
+      "Sand Attack",
+      "Screech",
+      "Water Pulse"
     ]
   },
   "armaldo": {
@@ -80089,6 +81594,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Brine",
+      "Captivate",
+      "Confuse Ray",
+      "Dragon Breath",
+      "Dragon Pulse",
+      "Haze",
+      "Hypnosis",
+      "Iron Tail",
+      "Mirror Coat",
+      "Mist",
+      "Mud Sport",
+      "Tickle"
     ]
   },
   "milotic": {
@@ -80649,6 +82168,15 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Clear Smog",
+      "Disable",
+      "Future Sight",
+      "Hex",
+      "Lucky Chant",
+      "Ominous Wind"
     ]
   },
   "kecleon": {
@@ -81123,6 +82651,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Disable",
+      "Dizzy Punch",
+      "Fake Out",
+      "Foul Play",
+      "Magic Coat",
+      "Nasty Plot",
+      "Recover",
+      "Skill Swap",
+      "Snatch",
+      "Trick"
     ]
   },
   "shuppet": {
@@ -81459,6 +82999,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Astonish",
+      "Confuse Ray",
+      "Destiny Bond",
+      "Disable",
+      "Foresight",
+      "Gunk Shot",
+      "Imprison",
+      "Ominous Wind",
+      "Pursuit",
+      "Shadow Sneak"
     ]
   },
   "banette": {
@@ -82151,6 +83703,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Dark Pulse",
+      "Destiny Bond",
+      "Feint Attack",
+      "Grudge",
+      "Imprison",
+      "Memento",
+      "Ominous Wind",
+      "Pain Split",
+      "Skill Swap"
     ]
   },
   "dusclops": {
@@ -82881,6 +84444,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bullet Seed",
+      "Curse",
+      "Dragon Dance",
+      "Headbutt",
+      "Leaf Blade",
+      "Leaf Storm",
+      "Leech Seed",
+      "Natural Gift",
+      "Nature Power",
+      "Razor Wind",
+      "Slam",
+      "Synthesis"
     ]
   },
   "chimecho": {
@@ -83253,6 +84830,15 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Curse",
+      "Disable",
+      "Future Sight",
+      "Hypnosis",
+      "Skill Swap",
+      "Stored Power",
+      "Wish"
     ]
   },
   "absol": {
@@ -83727,6 +85313,22 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Assurance",
+      "Baton Pass",
+      "Curse",
+      "Double-Edge",
+      "Feint Attack",
+      "Hex",
+      "Magic Coat",
+      "Me First",
+      "Mean Look",
+      "Megahorn",
+      "Perish Song",
+      "Punishment",
+      "Sucker Punch",
+      "Zen Headbutt"
     ]
   },
   "wynaut": {
@@ -83970,6 +85572,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Avalanche",
+      "Bide",
+      "Block",
+      "Disable",
+      "Fake Tears",
+      "Hex",
+      "Rollout",
+      "Spikes",
+      "Weather Ball"
     ]
   },
   "glalie": {
@@ -84532,6 +86145,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aqua Ring",
+      "Curse",
+      "Fissure",
+      "Rollout",
+      "Signal Beam",
+      "Sleep Talk",
+      "Spit Up",
+      "Stockpile",
+      "Swallow",
+      "Water Pulse",
+      "Water Sport",
+      "Yawn"
     ]
   },
   "sealeo": {
@@ -85278,6 +86905,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aqua Ring",
+      "Barrier",
+      "Body Slam",
+      "Brine",
+      "Confuse Ray",
+      "Endure",
+      "Mud Sport",
+      "Muddy Water",
+      "Refresh",
+      "Supersonic",
+      "Water Pulse"
     ]
   },
   "huntail": {
@@ -86080,6 +87720,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Aqua Tail",
+      "Brine",
+      "Magnitude",
+      "Mud Shot",
+      "Mud-Slap",
+      "Muddy Water",
+      "Skull Bash",
+      "Sleep Talk",
+      "Snore",
+      "Water Sport",
+      "Zen Headbutt"
     ]
   },
   "luvdisc": {
@@ -86298,6 +87952,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aqua Jet",
+      "Aqua Ring",
+      "Brine",
+      "Captivate",
+      "Heal Pulse",
+      "Mud Sport",
+      "Splash",
+      "Supersonic",
+      "Water Sport"
     ]
   },
   "bagon": {
@@ -86562,6 +88227,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Defense Curl",
+      "Dragon Dance",
+      "Dragon Pulse",
+      "Dragon Rage",
+      "Dragon Rush",
+      "Endure",
+      "Fire Fang",
+      "Hydro Pump",
+      "Thrash",
+      "Twister"
     ]
   },
   "shelgon": {
@@ -92340,6 +94017,23 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Body Slam",
+      "Double-Edge",
+      "Earth Power",
+      "Growth",
+      "Sand Tomb",
+      "Seed Bomb",
+      "Spit Up",
+      "Stockpile",
+      "Superpower",
+      "Swallow",
+      "Thrash",
+      "Tickle",
+      "Wide Guard",
+      "Worry Seed"
     ]
   },
   "grotle": {
@@ -93340,6 +95034,22 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Assist",
+      "Blaze Kick",
+      "Counter",
+      "Double Kick",
+      "Encore",
+      "Fake Out",
+      "Fire Punch",
+      "Focus Energy",
+      "Focus Punch",
+      "Heat Wave",
+      "Helping Hand",
+      "Quick Guard",
+      "Submission",
+      "Thunder Punch"
     ]
   },
   "monferno": {
@@ -94494,6 +96204,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Agility",
+      "Aqua Ring",
+      "Bide",
+      "Double Hit",
+      "Feather Dance",
+      "Flail",
+      "Hydro Pump",
+      "Icy Wind",
+      "Mud Sport",
+      "Mud-Slap",
+      "Snore",
+      "Supersonic",
+      "Yawn"
     ]
   },
   "prinplup": {
@@ -95408,6 +97133,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Astonish",
+      "Detect",
+      "Double-Edge",
+      "Feather Dance",
+      "Foresight",
+      "Fury Attack",
+      "Pursuit",
+      "Revenge",
+      "Roost",
+      "Sand Attack",
+      "Steel Wing",
+      "Uproar"
     ]
   },
   "staravia": {
@@ -96186,6 +97925,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aqua Tail",
+      "Defense Curl",
+      "Double-Edge",
+      "Endure",
+      "Fury Swipes",
+      "Odor Sleuth",
+      "Quick Attack",
+      "Rock Climb",
+      "Rollout",
+      "Skull Bash",
+      "Sleep Talk",
+      "Water Sport"
     ]
   },
   "bibarel": {
@@ -97108,6 +98861,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Double Kick",
+      "Fire Fang",
+      "Helping Hand",
+      "Howl",
+      "Ice Fang",
+      "Night Slash",
+      "Quick Attack",
+      "Shock Wave",
+      "Signal Beam",
+      "Swift",
+      "Take Down",
+      "Thunder Fang"
     ]
   },
   "luxio": {
@@ -97828,6 +99595,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Cotton Spore",
+      "Extrasensory",
+      "Giga Drain",
+      "Grass Whistle",
+      "Leaf Storm",
+      "Mind Reader",
+      "Natural Gift",
+      "Pin Missile",
+      "Razor Leaf",
+      "Seed Bomb",
+      "Sleep Powder",
+      "Spikes",
+      "Synthesis"
     ]
   },
   "roserade": {
@@ -98418,6 +100200,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Crunch",
+      "Curse",
+      "Double-Edge",
+      "Hammer Arm",
+      "Iron Head",
+      "Iron Tail",
+      "Leer",
+      "Slam",
+      "Stomp",
+      "Thrash",
+      "Whirlwind"
     ]
   },
   "rampardos": {
@@ -99154,6 +100949,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Body Slam",
+      "Counter",
+      "Curse",
+      "Double-Edge",
+      "Fissure",
+      "Focus Energy",
+      "Headbutt",
+      "Rock Blast",
+      "Scary Face",
+      "Screech",
+      "Stealth Rock",
+      "Wide Guard"
     ]
   },
   "bastiodon": {
@@ -100774,6 +102583,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bestow",
+      "Bite",
+      "Charge",
+      "Covet",
+      "Defense Curl",
+      "Fake Tears",
+      "Flail",
+      "Flatter",
+      "Follow Me",
+      "Iron Tail",
+      "Rollout",
+      "Tail Whip"
     ]
   },
   "buizel": {
@@ -101034,6 +102857,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aqua Ring",
+      "Aqua Tail",
+      "Baton Pass",
+      "Double Slap",
+      "Fury Cutter",
+      "Fury Swipes",
+      "Headbutt",
+      "Me First",
+      "Mud-Slap",
+      "Odor Sleuth",
+      "Slash",
+      "Switcheroo",
+      "Tail Slap"
     ]
   },
   "floatzel": {
@@ -101568,6 +103406,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aromatherapy",
+      "Defense Curl",
+      "Grass Whistle",
+      "Heal Pulse",
+      "Healing Wish",
+      "Natural Gift",
+      "Nature Power",
+      "Razor Leaf",
+      "Rollout",
+      "Seed Bomb",
+      "Sweet Scent",
+      "Tickle",
+      "Weather Ball"
     ]
   },
   "cherrim": {
@@ -101984,6 +103837,23 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Brine",
+      "Clear Smog",
+      "Counter",
+      "Curse",
+      "Fissure",
+      "Memento",
+      "Mirror Coat",
+      "Mist",
+      "Sludge",
+      "Spit Up",
+      "Stockpile",
+      "Swallow",
+      "Trump Card",
+      "Yawn"
     ]
   },
   "gastrodon": {
@@ -103036,6 +104906,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Body Slam",
+      "Clear Smog",
+      "Defog",
+      "Destiny Bond",
+      "Disable",
+      "Haze",
+      "Hypnosis",
+      "Memento",
+      "Weather Ball"
     ]
   },
   "drifblim": {
@@ -103738,6 +105619,23 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Circle Throw",
+      "Copycat",
+      "Double Hit",
+      "Encore",
+      "Fake Out",
+      "Fake Tears",
+      "Fire Punch",
+      "Flail",
+      "Focus Punch",
+      "Ice Punch",
+      "Low Kick",
+      "Sky Uppercut",
+      "Sweet Kiss",
+      "Switcheroo",
+      "Thunder Punch"
     ]
   },
   "lopunny": {
@@ -105114,6 +107012,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Assurance",
+      "Bite",
+      "Fake Tears",
+      "Flail",
+      "Last Resort",
+      "Quick Attack",
+      "Sand Attack",
+      "Snatch",
+      "Tail Whip",
+      "Wake-Up Slap"
     ]
   },
   "purugly": {
@@ -105800,6 +107710,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Curse",
+      "Disable",
+      "Future Sight",
+      "Hypnosis",
+      "Recover",
+      "Skill Swap",
+      "Stored Power",
+      "Wish"
     ]
   },
   "stunky": {
@@ -106086,6 +108006,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Astonish",
+      "Crunch",
+      "Double-Edge",
+      "Flame Burst",
+      "Foul Play",
+      "Haze",
+      "Iron Tail",
+      "Leer",
+      "Punishment",
+      "Pursuit",
+      "Scary Face",
+      "Smog"
     ]
   },
   "skuntank": {
@@ -107450,6 +109384,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Curse",
+      "Defense Curl",
+      "Endure",
+      "Harden",
+      "Headbutt",
+      "Rollout",
+      "Sand Tomb",
+      "Self-Destruct",
+      "Stealth Rock"
     ]
   },
   "mime-jr": {
@@ -107846,6 +109791,22 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Charm",
+      "Confuse Ray",
+      "Fake Out",
+      "Future Sight",
+      "Healing Wish",
+      "Hypnosis",
+      "Icy Wind",
+      "Magic Room",
+      "Mimic",
+      "Nasty Plot",
+      "Power Split",
+      "Teeter Dance",
+      "Trick",
+      "Wake-Up Slap"
     ]
   },
   "happiny": {
@@ -108142,6 +110103,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aromatherapy",
+      "Counter",
+      "Endure",
+      "Gravity",
+      "Heal Bell",
+      "Helping Hand",
+      "Last Resort",
+      "Metronome",
+      "Mud Bomb",
+      "Natural Gift",
+      "Present"
     ]
   },
   "chatot": {
@@ -108400,6 +110374,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Agility",
+      "Air Cutter",
+      "Defog",
+      "Encore",
+      "Nasty Plot",
+      "Night Shade",
+      "Sleep Talk",
+      "Steel Wing",
+      "Supersonic"
     ]
   },
   "spiritomb": {
@@ -108716,6 +110701,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Captivate",
+      "Destiny Bond",
+      "Grudge",
+      "Imprison",
+      "Nightmare",
+      "Pain Split",
+      "Shadow Sneak",
+      "Smokescreen"
     ]
   },
   "gible": {
@@ -109008,6 +111003,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Body Slam",
+      "Double-Edge",
+      "Dragon Breath",
+      "Iron Head",
+      "Iron Tail",
+      "Metal Claw",
+      "Mud Shot",
+      "Outrage",
+      "Rock Climb",
+      "Sand Tomb",
+      "Scary Face",
+      "Thrash",
+      "Twister"
     ]
   },
   "gabite": {
@@ -110088,6 +112098,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "After You",
+      "Charm",
+      "Counter",
+      "Curse",
+      "Double-Edge",
+      "Lick",
+      "Natural Gift",
+      "Pursuit",
+      "Self-Destruct",
+      "Whirlwind",
+      "Zen Headbutt"
     ]
   },
   "riolu": {
@@ -110414,6 +112437,23 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Agility",
+      "Bite",
+      "Blaze Kick",
+      "Bullet Punch",
+      "Circle Throw",
+      "Cross Chop",
+      "Crunch",
+      "Detect",
+      "Follow Me",
+      "High Jump Kick",
+      "Iron Defense",
+      "Low Kick",
+      "Mind Reader",
+      "Sky Uppercut",
+      "Vacuum Wave"
     ]
   },
   "lucario": {
@@ -111050,6 +113090,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Body Slam",
+      "Curse",
+      "Revenge",
+      "Sand Tomb",
+      "Slack Off",
+      "Sleep Talk",
+      "Spit Up",
+      "Stockpile",
+      "Swallow",
+      "Whirlwind"
     ]
   },
   "hippowdon": {
@@ -111640,6 +113692,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Agility",
+      "Confuse Ray",
+      "Feint Attack",
+      "Iron Tail",
+      "Night Slash",
+      "Poison Tail",
+      "Pursuit",
+      "Sand Attack",
+      "Screech",
+      "Slash",
+      "Twineedle",
+      "Whirlwind"
     ]
   },
   "drapion": {
@@ -112440,6 +114506,22 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Acupressure",
+      "Bullet Punch",
+      "Counter",
+      "Cross Chop",
+      "Drain Punch",
+      "Dynamic Punch",
+      "Fake Out",
+      "Feint",
+      "Headbutt",
+      "Me First",
+      "Meditate",
+      "Smelling Salts",
+      "Vacuum Wave",
+      "Wake-Up Slap"
     ]
   },
   "toxicroak": {
@@ -113158,6 +115240,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Giga Drain",
+      "Grass Whistle",
+      "Leech Seed",
+      "Magical Leaf",
+      "Rage Powder",
+      "Razor Leaf",
+      "Slam",
+      "Sleep Powder",
+      "Stun Spore",
+      "Synthesis",
+      "Worry Seed"
     ]
   },
   "finneon": {
@@ -113412,6 +115507,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Agility",
+      "Aqua Tail",
+      "Aurora Beam",
+      "Brine",
+      "Charm",
+      "Flail",
+      "Psybeam",
+      "Signal Beam",
+      "Splash",
+      "Sweet Kiss",
+      "Tickle"
     ]
   },
   "lumineon": {
@@ -113938,6 +116046,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Haze",
+      "Hydro Pump",
+      "Mirror Coat",
+      "Mud Sport",
+      "Signal Beam",
+      "Slam",
+      "Splash",
+      "Twister",
+      "Water Sport",
+      "Wide Guard"
     ]
   },
   "snover": {
@@ -114202,6 +116323,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Avalanche",
+      "Bullet Seed",
+      "Double-Edge",
+      "Growth",
+      "Leech Seed",
+      "Magical Leaf",
+      "Mist",
+      "Natural Gift",
+      "Seed Bomb",
+      "Skull Bash",
+      "Stomp"
     ]
   },
   "abomasnow": {
@@ -127824,6 +129958,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Captivate",
+      "Glare",
+      "Iron Tail",
+      "Magical Leaf",
+      "Mean Look",
+      "Mirror Coat",
+      "Natural Gift",
+      "Pursuit",
+      "Sweet Scent",
+      "Twister"
     ]
   },
   "servine": {
@@ -128790,6 +130936,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Body Slam",
+      "Covet",
+      "Curse",
+      "Endeavor",
+      "Heavy Slam",
+      "Magnitude",
+      "Sleep Talk",
+      "Superpower",
+      "Thrash",
+      "Yawn"
     ]
   },
   "pignite": {
@@ -129912,6 +132070,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Air Slash",
+      "Assurance",
+      "Brine",
+      "Copycat",
+      "Detect",
+      "Night Slash",
+      "Screech",
+      "Trump Card"
     ]
   },
   "dewott": {
@@ -130880,6 +133048,15 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Assurance",
+      "Flail",
+      "Foresight",
+      "Iron Tail",
+      "Pursuit",
+      "Revenge",
+      "Screech"
     ]
   },
   "watchog": {
@@ -131548,6 +133725,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Charm",
+      "Endure",
+      "Fire Fang",
+      "Howl",
+      "Ice Fang",
+      "Lick",
+      "Mud-Slap",
+      "Pursuit",
+      "Sand Attack",
+      "Thunder Fang",
+      "Yawn"
     ]
   },
   "herdier": {
@@ -132500,6 +134690,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Charm",
+      "Covet",
+      "Encore",
+      "Fake Tears",
+      "Feint Attack",
+      "Foul Play",
+      "Pay Day",
+      "Yawn"
     ]
   },
   "liepard": {
@@ -133218,6 +135418,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Astonish",
+      "Bullet Seed",
+      "Covet",
+      "Grass Whistle",
+      "Leaf Storm",
+      "Low Kick",
+      "Magical Leaf",
+      "Nasty Plot",
+      "Role Play",
+      "Tickle"
     ]
   },
   "simisage": {
@@ -133918,6 +136130,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Astonish",
+      "Covet",
+      "Fire Punch",
+      "Fire Spin",
+      "Heat Wave",
+      "Low Kick",
+      "Nasty Plot",
+      "Role Play",
+      "Sleep Talk",
+      "Tickle"
     ]
   },
   "simisear": {
@@ -134636,6 +136860,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aqua Ring",
+      "Aqua Tail",
+      "Astonish",
+      "Covet",
+      "Hydro Pump",
+      "Low Kick",
+      "Mud Sport",
+      "Nasty Plot",
+      "Role Play",
+      "Tickle"
     ]
   },
   "simipour": {
@@ -135344,6 +137580,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Barrier",
+      "Baton Pass",
+      "Curse",
+      "Helping Hand",
+      "Magic Coat",
+      "Secret Power",
+      "Sleep Talk",
+      "Sonic Boom",
+      "Swift"
     ]
   },
   "musharna": {
@@ -135888,6 +138135,15 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bestow",
+      "Hypnosis",
+      "Lucky Chant",
+      "Morning Sun",
+      "Steel Wing",
+      "Uproar",
+      "Wish"
     ]
   },
   "tranquill": {
@@ -136618,6 +138874,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Double Kick",
+      "Double-Edge",
+      "Endure",
+      "Me First",
+      "Rage",
+      "Sand Attack",
+      "Screech",
+      "Shock Wave",
+      "Take Down"
     ]
   },
   "zebstrika": {
@@ -137118,6 +139385,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Autotomize",
+      "Curse",
+      "Gravity",
+      "Heavy Slam",
+      "Lock-On",
+      "Magnitude",
+      "Rock Tomb",
+      "Take Down"
     ]
   },
   "boldore": {
@@ -138060,6 +140337,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Charm",
+      "Fake Tears",
+      "Flatter",
+      "Helping Hand",
+      "Knock Off",
+      "Roost",
+      "Stored Power",
+      "Supersonic",
+      "Synchronoise"
     ]
   },
   "swoobat": {
@@ -138764,6 +141052,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Crush Claw",
+      "Earth Power",
+      "Iron Defense",
+      "Metal Sound",
+      "Rapid Spin",
+      "Rock Climb",
+      "Skull Bash",
+      "Submission"
     ]
   },
   "excadrill": {
@@ -139570,6 +141868,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Bestow",
+      "Encore",
+      "Heal Bell",
+      "Healing Wish",
+      "Lucky Chant",
+      "Sleep Talk",
+      "Sweet Kiss",
+      "Wish",
+      "Yawn"
     ]
   },
   "timburr": {
@@ -139898,6 +142208,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Comet Punch",
+      "Counter",
+      "Detect",
+      "Drain Punch",
+      "Endure",
+      "Force Palm",
+      "Foresight",
+      "Mach Punch",
+      "Reversal",
+      "Smelling Salts",
+      "Wide Guard"
     ]
   },
   "gurdurr": {
@@ -140818,6 +143141,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Earth Power",
+      "Mist",
+      "Mud Bomb",
+      "Mud Sport",
+      "Refresh",
+      "Sleep Talk",
+      "Snore",
+      "Water Pulse"
     ]
   },
   "palpitoad": {
@@ -142378,6 +144711,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Agility",
+      "Air Slash",
+      "Baton Pass",
+      "Camouflage",
+      "Me First",
+      "Mind Reader",
+      "Razor Wind",
+      "Screech",
+      "Silver Wind"
     ]
   },
   "swadloon": {
@@ -143196,6 +145540,14 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Pin Missile",
+      "Rock Climb",
+      "Spikes",
+      "Take Down",
+      "Toxic Spikes",
+      "Twineedle"
     ]
   },
   "whirlipede": {
@@ -144000,6 +146352,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Beat Up",
+      "Encore",
+      "Fake Tears",
+      "Grass Whistle",
+      "Memento",
+      "Natural Gift",
+      "Switcheroo",
+      "Tickle",
+      "Worry Seed"
     ]
   },
   "whimsicott": {
@@ -144518,6 +146881,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bide",
+      "Charm",
+      "Endure",
+      "Grass Whistle",
+      "Healing Wish",
+      "Ingrain",
+      "Natural Gift",
+      "Sweet Scent",
+      "Worry Seed"
     ]
   },
   "lilligant": {
@@ -145338,6 +147712,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Beat Up",
+      "Counter",
+      "Double-Edge",
+      "Fire Fang",
+      "Focus Energy",
+      "Mean Look",
+      "Pursuit",
+      "Rock Climb",
+      "Thunder Fang",
+      "Uproar"
     ]
   },
   "krokorok": {
@@ -146508,6 +148894,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Encore",
+      "Endure",
+      "Flame Wheel",
+      "Focus Energy",
+      "Focus Punch",
+      "Hammer Arm",
+      "Sleep Talk",
+      "Take Down",
+      "Yawn"
     ]
   },
   "darmanitan-standard": {
@@ -147188,6 +149585,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bounce",
+      "Bullet Seed",
+      "Grass Whistle",
+      "Leech Seed",
+      "Seed Bomb",
+      "Spikes",
+      "Wood Hammer",
+      "Worry Seed"
     ]
   },
   "dwebble": {
@@ -147488,6 +149895,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Block",
+      "Counter",
+      "Curse",
+      "Endure",
+      "Iron Defense",
+      "Night Slash",
+      "Sand Tomb",
+      "Spikes"
     ]
   },
   "crustle": {
@@ -148230,6 +150647,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Counter",
+      "Detect",
+      "Dragon Dance",
+      "Drain Punch",
+      "Fake Out",
+      "Feint Attack",
+      "Fire Punch",
+      "Ice Punch",
+      "Thunder Punch",
+      "Zen Headbutt"
     ]
   },
   "scrafty": {
@@ -149066,6 +151496,14 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Ancient Power",
+      "Psycho Shift",
+      "Roost",
+      "Skill Swap",
+      "Steel Wing",
+      "Stored Power"
     ]
   },
   "yamask": {
@@ -149384,6 +151822,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Disable",
+      "Endure",
+      "Fake Tears",
+      "Heal Block",
+      "Imprison",
+      "Memento",
+      "Nasty Plot",
+      "Nightmare"
     ]
   },
   "cofagrigus": {
@@ -150044,6 +152492,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bide",
+      "Body Slam",
+      "Flail",
+      "Iron Defense",
+      "Knock Off",
+      "Rock Throw",
+      "Slam",
+      "Water Pulse",
+      "Whirlpool"
     ]
   },
   "carracosta": {
@@ -150756,6 +153215,15 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bite",
+      "Defog",
+      "Dragon Pulse",
+      "Earth Power",
+      "Head Smash",
+      "Knock Off",
+      "Steel Wing"
     ]
   },
   "archeops": {
@@ -151412,6 +153880,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Curse",
+      "Haze",
+      "Mud Sport",
+      "Rock Blast",
+      "Rollout",
+      "Sand Attack",
+      "Self-Destruct",
+      "Spikes"
     ]
   },
   "garbodor": {
@@ -152070,6 +154548,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Captivate",
+      "Counter",
+      "Dark Pulse",
+      "Detect",
+      "Extrasensory",
+      "Memento",
+      "Snatch",
+      "Sucker Punch"
     ]
   },
   "zoroark": {
@@ -152788,6 +155276,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aqua Tail",
+      "Endure",
+      "Fake Tears",
+      "Flail",
+      "Iron Tail",
+      "Knock Off",
+      "Mud-Slap",
+      "Sleep Talk",
+      "Tail Whip"
     ]
   },
   "cinccino": {
@@ -153482,6 +155981,14 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Captivate",
+      "Dark Pulse",
+      "Mean Look",
+      "Miracle Eye",
+      "Mirror Coat",
+      "Uproar"
     ]
   },
   "gothorita": {
@@ -154688,6 +157195,15 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Acid Armor",
+      "Astonish",
+      "Confuse Ray",
+      "Imprison",
+      "Night Shade",
+      "Secret Power",
+      "Trick"
     ]
   },
   "duosion": {
@@ -155750,6 +158266,15 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Air Cutter",
+      "Brine",
+      "Gust",
+      "Lucky Chant",
+      "Me First",
+      "Mirror Move",
+      "Steel Wing"
     ]
   },
   "swanna": {
@@ -156254,6 +158779,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Autotomize",
+      "Ice Shard",
+      "Imprison",
+      "Iron Defense",
+      "Magnet Rise",
+      "Natural Gift",
+      "Powder Snow",
+      "Water Pulse"
     ]
   },
   "vanillish": {
@@ -157044,6 +159579,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Agility",
+      "Baton Pass",
+      "Fake Tears",
+      "Grass Whistle",
+      "Natural Gift",
+      "Odor Sleuth",
+      "Sleep Talk",
+      "Synthesis",
+      "Worry Seed"
     ]
   },
   "sawsbuck": {
@@ -157648,6 +160194,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Air Slash",
+      "Astonish",
+      "Baton Pass",
+      "Charm",
+      "Covet",
+      "Iron Tail",
+      "Roost",
+      "Shock Wave",
+      "Tickle"
     ]
   },
   "karrablast": {
@@ -157876,6 +160433,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bug Bite",
+      "Counter",
+      "Feint Attack",
+      "Horn Attack",
+      "Knock Off",
+      "Megahorn",
+      "Pursuit",
+      "Screech"
     ]
   },
   "escavalier": {
@@ -158392,6 +160959,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Body Slam",
+      "Defense Curl",
+      "Endure",
+      "Gastro Acid",
+      "Growth",
+      "Poison Powder",
+      "Rollout",
+      "Stun Spore"
     ]
   },
   "amoonguss": {
@@ -159588,6 +162165,14 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Endure",
+      "Mirror Coat",
+      "Mist",
+      "Pain Split",
+      "Refresh",
+      "Tickle"
     ]
   },
   "joltik": {
@@ -159868,6 +162453,15 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Cross Poison",
+      "Disable",
+      "Feint Attack",
+      "Pin Missile",
+      "Poison Sting",
+      "Pursuit",
+      "Rock Climb"
     ]
   },
   "galvantula": {
@@ -160452,6 +163046,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bullet Seed",
+      "Gravity",
+      "Leech Seed",
+      "Rock Climb",
+      "Seed Bomb",
+      "Spikes",
+      "Stealth Rock",
+      "Worry Seed"
     ]
   },
   "ferrothorn": {
@@ -162664,6 +165268,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Astonish",
+      "Barrier",
+      "Disable",
+      "Guard Swap",
+      "Nasty Plot",
+      "Power Swap",
+      "Skill Swap",
+      "Teleport"
     ]
   },
   "beheeyem": {
@@ -163392,6 +166006,15 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Acid",
+      "Acid Armor",
+      "Captivate",
+      "Clear Smog",
+      "Endure",
+      "Haze",
+      "Heat Wave"
     ]
   },
   "lampent": {
@@ -164322,6 +166945,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Counter",
+      "Dragon Pulse",
+      "Endeavor",
+      "Endure",
+      "Focus Energy",
+      "Harden",
+      "Iron Tail",
+      "Night Slash",
+      "Razor Wind",
+      "Reversal"
     ]
   },
   "fraxure": {
@@ -165356,6 +167991,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Assurance",
+      "Avalanche",
+      "Encore",
+      "Focus Punch",
+      "Ice Punch",
+      "Night Slash",
+      "Sleep Talk",
+      "Yawn"
     ]
   },
   "beartic": {
@@ -166214,6 +168859,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Baton Pass",
+      "Double-Edge",
+      "Encore",
+      "Endure",
+      "Feint",
+      "Guard Split",
+      "Mind Reader",
+      "Mud-Slap",
+      "Pursuit",
+      "Spikes"
     ]
   },
   "accelgor": {
@@ -166784,6 +169441,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Astonish",
+      "Curse",
+      "Earth Power",
+      "Pain Split",
+      "Shock Wave",
+      "Sleep Talk",
+      "Spark",
+      "Spite",
+      "Yawn"
     ]
   },
   "mienfoo": {
@@ -167136,6 +169804,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Baton Pass",
+      "Endure",
+      "Feint",
+      "Knock Off",
+      "Low Kick",
+      "Me First",
+      "Smelling Salts",
+      "Vital Throw"
     ]
   },
   "mienshao": {
@@ -167942,6 +170620,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Crush Claw",
+      "Feint Attack",
+      "Fire Fang",
+      "Glare",
+      "Iron Tail",
+      "Metal Claw",
+      "Poison Tail",
+      "Pursuit",
+      "Snatch",
+      "Sucker Punch",
+      "Thunder Fang"
     ]
   },
   "golett": {
@@ -169094,6 +171785,15 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Headbutt",
+      "Mean Look",
+      "Psycho Cut",
+      "Pursuit",
+      "Revenge",
+      "Stealth Rock",
+      "Sucker Punch"
     ]
   },
   "bisharp": {
@@ -169818,6 +172518,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Headbutt",
+      "Iron Head",
+      "Mud Shot",
+      "Mud-Slap",
+      "Rock Climb",
+      "Skull Bash",
+      "Stomp"
     ]
   },
   "rufflet": {
@@ -170730,6 +173440,14 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Fake Tears",
+      "Knock Off",
+      "Mean Look",
+      "Roost",
+      "Scary Face",
+      "Steel Wing"
     ]
   },
   "mandibuzz": {
@@ -171422,6 +174140,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Body Slam",
+      "Curse",
+      "Feint Attack",
+      "Heat Wave",
+      "Night Slash",
+      "Pursuit",
+      "Sleep Talk",
+      "Sucker Punch",
+      "Tickle",
+      "Wrap"
     ]
   },
   "durant": {
@@ -171716,6 +174446,14 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Baton Pass",
+      "Endure",
+      "Feint Attack",
+      "Rock Climb",
+      "Screech",
+      "Thunder Fang"
     ]
   },
   "deino": {
@@ -172014,6 +174752,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Assurance",
+      "Astonish",
+      "Dark Pulse",
+      "Double Hit",
+      "Earth Power",
+      "Fire Fang",
+      "Head Smash",
+      "Ice Fang",
+      "Screech",
+      "Thunder Fang"
     ]
   },
   "zweilous": {
@@ -173034,6 +175784,15 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Endure",
+      "Foresight",
+      "Harden",
+      "Magnet Rise",
+      "Morning Sun",
+      "String Shot",
+      "Zen Headbutt"
     ]
   },
   "volcarona": {
@@ -178204,6 +180963,22 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Charm",
+      "Curse",
+      "Endure",
+      "Giga Drain",
+      "Grass Whistle",
+      "Ingrain",
+      "Leaf Storm",
+      "Magical Leaf",
+      "Nature Power",
+      "Petal Dance",
+      "Power Whip",
+      "Skull Bash",
+      "Sludge"
     ]
   },
   "ivysaur": {
@@ -179120,6 +181895,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Ancient Power",
+      "Beat Up",
+      "Belly Drum",
+      "Bite",
+      "Counter",
+      "Crunch",
+      "Dragon Dance",
+      "Dragon Pulse",
+      "Dragon Rush",
+      "Flare Blitz",
+      "Focus Punch",
+      "Metal Claw",
+      "Outrage"
     ]
   },
   "charmeleon": {
@@ -180118,6 +182908,22 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aqua Jet",
+      "Aqua Ring",
+      "Brine",
+      "Fake Out",
+      "Flail",
+      "Foresight",
+      "Haze",
+      "Mirror Coat",
+      "Mist",
+      "Mud Sport",
+      "Muddy Water",
+      "Refresh",
+      "Water Spout",
+      "Yawn"
     ]
   },
   "wartortle": {
@@ -181734,6 +184540,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Air Cutter",
+      "Air Slash",
+      "Brave Bird",
+      "Defog",
+      "Feint Attack",
+      "Foresight",
+      "Pursuit",
+      "Steel Wing",
+      "Uproar"
     ]
   },
   "pidgeotto": {
@@ -182518,6 +185335,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bite",
+      "Counter",
+      "Final Gambit",
+      "Flame Wheel",
+      "Fury Swipes",
+      "Last Resort",
+      "Me First",
+      "Revenge",
+      "Reversal",
+      "Screech",
+      "Uproar"
     ]
   },
   "raticate": {
@@ -183104,6 +185934,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Astonish",
+      "Feather Dance",
+      "Feint Attack",
+      "Quick Attack",
+      "Razor Wind",
+      "Scary Face",
+      "Sky Attack",
+      "Steel Wing",
+      "Tri Attack",
+      "Uproar",
+      "Whirlwind"
     ]
   },
   "fearow": {
@@ -183666,6 +186509,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Beat Up",
+      "Disable",
+      "Iron Tail",
+      "Poison Fang",
+      "Poison Tail",
+      "Pursuit",
+      "Scary Face",
+      "Slam",
+      "Snatch",
+      "Spite",
+      "Sucker Punch",
+      "Switcheroo"
     ]
   },
   "arbok": {
@@ -184884,6 +187741,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Chip Away",
+      "Counter",
+      "Crush Claw",
+      "Endure",
+      "Flail",
+      "Metal Claw",
+      "Mud Shot",
+      "Night Slash",
+      "Rapid Spin",
+      "Rock Climb"
     ]
   },
   "sandslash": {
@@ -185502,6 +188371,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Beat Up",
+      "Charm",
+      "Chip Away",
+      "Counter",
+      "Disable",
+      "Endure",
+      "Focus Energy",
+      "Iron Tail",
+      "Poison Tail",
+      "Pursuit",
+      "Skull Bash",
+      "Supersonic",
+      "Take Down"
     ]
   },
   "nidorina": {
@@ -186490,6 +189374,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Beat Up",
+      "Chip Away",
+      "Confusion",
+      "Counter",
+      "Disable",
+      "Endure",
+      "Head Smash",
+      "Iron Tail",
+      "Poison Tail",
+      "Sucker Punch",
+      "Supersonic",
+      "Take Down"
     ]
   },
   "nidorino": {
@@ -188490,6 +191389,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Disable",
+      "Extrasensory",
+      "Feint Attack",
+      "Flail",
+      "Flare Blitz",
+      "Heat Wave",
+      "Hex",
+      "Howl",
+      "Hypnosis",
+      "Power Swap",
+      "Secret Power",
+      "Spite",
+      "Tail Slap"
     ]
   },
   "ninetales": {
@@ -189918,6 +192832,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Brave Bird",
+      "Curse",
+      "Defog",
+      "Feint Attack",
+      "Giga Drain",
+      "Gust",
+      "Hypnosis",
+      "Nasty Plot",
+      "Pursuit",
+      "Quick Attack",
+      "Steel Wing",
+      "Whirlwind",
+      "Zen Headbutt"
     ]
   },
   "golbat": {
@@ -190444,6 +193373,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "After You",
+      "Charm",
+      "Flail",
+      "Ingrain",
+      "Nature Power",
+      "Razor Leaf",
+      "Secret Power",
+      "Synthesis",
+      "Teeter Dance",
+      "Tickle"
     ]
   },
   "gloom": {
@@ -191214,6 +194155,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Agility",
+      "Bug Bite",
+      "Counter",
+      "Cross Poison",
+      "Endure",
+      "Flail",
+      "Leech Seed",
+      "Metal Claw",
+      "Natural Gift",
+      "Psybeam",
+      "Pursuit",
+      "Screech",
+      "Sweet Scent"
     ]
   },
   "parasect": {
@@ -191760,6 +194716,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Agility",
+      "Baton Pass",
+      "Bug Bite",
+      "Giga Drain",
+      "Morning Sun",
+      "Rage Powder",
+      "Screech",
+      "Secret Power",
+      "Signal Beam",
+      "Skill Swap",
+      "Toxic Spikes"
     ]
   },
   "venomoth": {
@@ -192306,6 +195275,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Ancient Power",
+      "Astonish",
+      "Beat Up",
+      "Endure",
+      "Feint Attack",
+      "Final Gambit",
+      "Headbutt",
+      "Memento",
+      "Mud Bomb",
+      "Pursuit",
+      "Reversal",
+      "Screech",
+      "Uproar"
     ]
   },
   "dugtrio": {
@@ -192954,6 +195938,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Amnesia",
+      "Assist",
+      "Charm",
+      "Flail",
+      "Foul Play",
+      "Hypnosis",
+      "Iron Tail",
+      "Last Resort",
+      "Odor Sleuth",
+      "Punishment",
+      "Snatch",
+      "Spite",
+      "Tail Whip"
     ]
   },
   "persian": {
@@ -193694,6 +196693,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Confuse Ray",
+      "Cross Chop",
+      "Encore",
+      "Foresight",
+      "Future Sight",
+      "Hypnosis",
+      "Mud Bomb",
+      "Psybeam",
+      "Refresh",
+      "Secret Power",
+      "Sleep Talk",
+      "Synchronoise",
+      "Yawn"
     ]
   },
   "golduck": {
@@ -194488,6 +197502,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Beat Up",
+      "Close Combat",
+      "Counter",
+      "Encore",
+      "Focus Punch",
+      "Foresight",
+      "Meditate",
+      "Revenge",
+      "Reversal",
+      "Sleep Talk",
+      "Smelling Salts"
     ]
   },
   "primeape": {
@@ -195210,6 +198237,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Body Slam",
+      "Close Combat",
+      "Covet",
+      "Crunch",
+      "Double Kick",
+      "Double-Edge",
+      "Fire Spin",
+      "Flare Blitz",
+      "Heat Wave",
+      "Howl",
+      "Iron Tail",
+      "Morning Sun",
+      "Thrash"
     ]
   },
   "arcanine": {
@@ -195718,6 +198760,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bubble Beam",
+      "Encore",
+      "Endeavor",
+      "Endure",
+      "Haze",
+      "Ice Ball",
+      "Mind Reader",
+      "Mist",
+      "Mud Shot",
+      "Refresh",
+      "Splash",
+      "Water Pulse",
+      "Water Sport"
     ]
   },
   "poliwhirl": {
@@ -196644,6 +199701,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Barrier",
+      "Encore",
+      "Fire Punch",
+      "Guard Split",
+      "Guard Swap",
+      "Ice Punch",
+      "Knock Off",
+      "Power Trick",
+      "Skill Swap",
+      "Thunder Punch"
     ]
   },
   "kadabra": {
@@ -197818,6 +200887,22 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bullet Punch",
+      "Close Combat",
+      "Counter",
+      "Encore",
+      "Fire Punch",
+      "Heavy Slam",
+      "Ice Punch",
+      "Knock Off",
+      "Meditate",
+      "Power Trick",
+      "Rolling Kick",
+      "Smelling Salts",
+      "Thunder Punch",
+      "Tickle"
     ]
   },
   "machoke": {
@@ -198794,6 +201879,21 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Bullet Seed",
+      "Clear Smog",
+      "Encore",
+      "Giga Drain",
+      "Ingrain",
+      "Leech Life",
+      "Magical Leaf",
+      "Natural Gift",
+      "Power Whip",
+      "Synthesis",
+      "Tickle",
+      "Weather Ball",
+      "Worry Seed"
     ]
   },
   "weepinbell": {
@@ -199600,6 +202700,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Acupressure",
+      "Aqua Ring",
+      "Aurora Beam",
+      "Bubble",
+      "Confuse Ray",
+      "Haze",
+      "Knock Off",
+      "Mirror Coat",
+      "Muddy Water",
+      "Rapid Spin",
+      "Tickle"
     ]
   },
   "tentacruel": {
@@ -200216,6 +203329,17 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Autotomize",
+      "Block",
+      "Curse",
+      "Endure",
+      "Flail",
+      "Focus Punch",
+      "Hammer Arm",
+      "Mega Punch",
+      "Rock Climb"
     ]
   },
   "graveler": {
@@ -201122,6 +204246,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Captivate",
+      "Charm",
+      "Double Kick",
+      "Double-Edge",
+      "Flame Wheel",
+      "Horn Drill",
+      "Hypnosis",
+      "Low Kick",
+      "Morning Sun",
+      "Thrash"
     ]
   },
   "rapidash": {
@@ -201802,6 +204938,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Belly Drum",
+      "Block",
+      "Future Sight",
+      "Me First",
+      "Mud Sport",
+      "Sleep Talk",
+      "Snore",
+      "Stomp",
+      "Wonder Room",
+      "Zen Headbutt"
     ]
   },
   "slowbro": {
@@ -203178,6 +206326,23 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Covet",
+      "Curse",
+      "Feather Dance",
+      "Flail",
+      "Foresight",
+      "Gust",
+      "Leaf Blade",
+      "Mirror Move",
+      "Mud-Slap",
+      "Night Slash",
+      "Quick Attack",
+      "Revenge",
+      "Roost",
+      "Steel Wing",
+      "Trump Card"
     ]
   },
   "doduo": {
@@ -203386,6 +206551,18 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Assurance",
+      "Brave Bird",
+      "Endeavor",
+      "Feint Attack",
+      "Flail",
+      "Haze",
+      "Mirror Move",
+      "Natural Gift",
+      "Quick Attack",
+      "Supersonic"
     ]
   },
   "dodrio": {
@@ -203896,6 +207073,23 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Disable",
+      "Encore",
+      "Fake Out",
+      "Horn Drill",
+      "Icicle Spear",
+      "Iron Tail",
+      "Lick",
+      "Perish Song",
+      "Signal Beam",
+      "Slam",
+      "Sleep Talk",
+      "Spit Up",
+      "Stockpile",
+      "Swallow",
+      "Water Pulse"
     ]
   },
   "dewgong": {
@@ -204502,6 +207696,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Acid Spray",
+      "Curse",
+      "Haze",
+      "Imprison",
+      "Lick",
+      "Mean Look",
+      "Scary Face",
+      "Shadow Punch",
+      "Shadow Sneak",
+      "Spit Up",
+      "Stockpile",
+      "Swallow"
     ]
   },
   "muk": {
@@ -205084,6 +208292,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Aqua Ring",
+      "Avalanche",
+      "Barrier",
+      "Bubble Beam",
+      "Icicle Spear",
+      "Mud Shot",
+      "Rapid Spin",
+      "Rock Blast",
+      "Screech",
+      "Take Down",
+      "Twineedle",
+      "Water Pulse"
     ]
   },
   "cloyster": {
@@ -205656,6 +208878,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Astonish",
+      "Clear Smog",
+      "Disable",
+      "Fire Punch",
+      "Grudge",
+      "Haze",
+      "Ice Punch",
+      "Perish Song",
+      "Psywave",
+      "Scary Face",
+      "Smog",
+      "Thunder Punch"
     ]
   },
   "haunter": {
@@ -206812,6 +210048,16 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Block",
+      "Defense Curl",
+      "Flail",
+      "Heavy Slam",
+      "Rock Blast",
+      "Rock Climb",
+      "Rollout",
+      "Stealth Rock"
     ]
   },
   "drowzee": {
@@ -207186,6 +210432,20 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Assist",
+      "Barrier",
+      "Fire Punch",
+      "Flatter",
+      "Guard Swap",
+      "Ice Punch",
+      "Nasty Plot",
+      "Psycho Cut",
+      "Role Play",
+      "Secret Power",
+      "Skill Swap",
+      "Thunder Punch"
     ]
   },
   "hypno": {
@@ -207888,6 +211148,19 @@
         "tab": "tutor",
         "machineNumber": null
       }
+    ],
+    "eggMoves": [
+      "Agility",
+      "Amnesia",
+      "Ancient Power",
+      "Bide",
+      "Chip Away",
+      "Endure",
+      "Flail",
+      "Haze",
+      "Knock Off",
+      "Slam",
+      "Tickle"
     ]
   },
   "kingler": {

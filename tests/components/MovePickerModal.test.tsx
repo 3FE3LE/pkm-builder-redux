@@ -160,7 +160,7 @@ describe("MovePickerModal", () => {
     await user.click(screen.getByRole("button", { name: /growl/i }));
     expect(onPickMove).toHaveBeenCalledWith("Growl");
 
-    await user.click(screen.getByRole("button", { name: /tm 1/i }));
+    await user.click(screen.getByRole("button", { name: /^mt 1$/i }));
     expect(onTabChange).toHaveBeenCalledWith("machines");
   });
 
@@ -306,5 +306,62 @@ describe("MovePickerModal", () => {
     expect(screen.getByText("current")).toBeTruthy();
     expect(screen.getByText("100→180")).toBeTruthy();
     expect(screen.getByRole("button", { name: /weather ball/i }).getAttribute("aria-pressed")).toBe("true");
+  });
+
+  it("shows an egg tab only when the member has egg moves", async () => {
+    const user = userEvent.setup();
+    const onTabChange = vi.fn();
+    const onPickMove = vi.fn();
+    const member = {
+      item: "",
+      ability: "",
+      itemDetails: null,
+      abilityDetails: null,
+      resolvedTypes: ["Psychic", "Fairy"],
+      learnsets: {
+        levelUp: [],
+        machines: [],
+        egg: [
+          {
+            move: "Quash",
+            details: { name: "Quash", type: "Dark", damageClass: "status", power: null, accuracy: 100, pp: 15 },
+          },
+        ],
+      },
+    } as never;
+
+    const { rerender } = render(
+      <MovePickerModal
+        member={member}
+        currentMoves={[]}
+        slotIndex={null}
+        tab="egg"
+        weather="clear"
+        onTabChange={onTabChange}
+        onClose={() => {}}
+        onPickMove={onPickMove}
+        getMoveSurfaceStyle={() => undefined}
+      />,
+    );
+
+    await user.click(screen.getByRole("button", { name: /quash/i }));
+    expect(onPickMove).toHaveBeenCalledWith("Quash");
+    await user.click(screen.getByRole("button", { name: /huevo 1/i }));
+    expect(onTabChange).toHaveBeenCalledWith("egg");
+
+    rerender(
+      <MovePickerModal
+        member={{ ...(member as object), learnsets: { levelUp: [], machines: [] } } as never}
+        currentMoves={[]}
+        slotIndex={null}
+        tab="levelUp"
+        weather="clear"
+        onTabChange={onTabChange}
+        onClose={() => {}}
+        onPickMove={onPickMove}
+        getMoveSurfaceStyle={() => undefined}
+      />,
+    );
+    expect(screen.queryByRole("button", { name: /huevo/i })).toBeNull();
   });
 });

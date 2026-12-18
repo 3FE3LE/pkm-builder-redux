@@ -171,6 +171,7 @@ export async function GET(request: Request) {
           ...item,
           details: moveIndex[normalizeName(item.move)] ?? null,
         })),
+        eggMoves: entry.learnsets.eggMoves ?? [],
       },
     });
   }

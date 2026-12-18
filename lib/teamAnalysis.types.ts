@@ -32,6 +32,13 @@ export type RemotePokemon = {
       machineNumber?: number | null;
       details?: RemoteMove | null;
     }[];
+    /** Movimientos huevo, ya heredados de las fases previas (ver lib/localDex). */
+    eggMoves?: string[];
+    /** `eggMoves` con detalles, lo completa el resolver del builder. */
+    egg?: {
+      move: string;
+      details?: RemoteMove | null;
+    }[];
   };
 };
 

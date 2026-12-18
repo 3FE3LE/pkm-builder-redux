@@ -21,6 +21,7 @@ import {
 } from "@/lib/domain/moves";
 import type { BattleWeather } from "@/lib/domain/battle";
 import { normalizeName } from "@/lib/domain/names";
+import type { MoveModalTab } from "@/hooks/types";
 import type { RemoteMove, ResolvedTeamMember } from "@/lib/teamAnalysis";
 
 type MovePickerItem = {
@@ -44,9 +45,9 @@ export function MovePickerModal({
   member: ResolvedTeamMember;
   currentMoves: string[];
   slotIndex: number | null;
-  tab: "levelUp" | "machines";
+  tab: MoveModalTab;
   weather: BattleWeather;
-  onTabChange: (tab: "levelUp" | "machines") => void;
+  onTabChange: (tab: MoveModalTab) => void;
   onClose: () => void;
   onPickMove: (moveName: string) => void;
   getMoveSurfaceStyle: (type?: string | null) => CSSProperties | undefined;
@@ -58,7 +59,7 @@ export function MovePickerModal({
 
   const levelUpItems = (member.learnsets?.levelUp ?? []).map((entry) => ({
     key: `level-${entry.level}-${entry.move}`,
-    label: `Lv ${entry.level}`,
+    label: `Nv ${entry.level}`,
     move: entry.move,
     details: entry.details,
   }));
@@ -68,7 +69,18 @@ export function MovePickerModal({
     move: entry.move,
     details: entry.details,
   }));
-  const items = tab === "levelUp" ? levelUpItems : machineItems;
+  const eggItems = (member.learnsets?.egg ?? []).map((entry) => ({
+    key: `egg-${entry.move}`,
+    label: "Huevo",
+    move: entry.move,
+    details: entry.details,
+  }));
+  const tabs: { id: MoveModalTab; label: string; count: number }[] = [
+    { id: "levelUp", label: "Nivel", count: levelUpItems.length },
+    { id: "machines", label: "MT", count: machineItems.length },
+    { id: "egg", label: "Huevo", count: eggItems.length },
+  ];
+  const items = tab === "levelUp" ? levelUpItems : tab === "machines" ? machineItems : eggItems;
   const isReplaceMode = slotIndex !== null;
   const replaceMoveName = slotIndex !== null ? currentMoves[slotIndex] ?? null : null;
   const content = (
@@ -76,34 +88,26 @@ export function MovePickerModal({
       <div className={clsx("flex flex-wrap items-center justify-between gap-3", !isMobile && "border-t border-line-soft pt-3")}>
         <div className="min-w-0">
           <p className="micro-label text-accent">
-            {isReplaceMode ? `replace ${replaceMoveName ?? "move"}` : "add move"}
+            {isReplaceMode ? `Reemplazar ${replaceMoveName ?? "movimiento"}` : "Agregar movimiento"}
           </p>
         </div>
         <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={() => onTabChange("levelUp")}
-            className={clsx(
-              "touch-manipulation radius-control-sm border px-2 py-0.5 caption-dense uppercase tracking-widest",
-              tab === "levelUp"
-                ? "accent-badge-soft"
-                : "border-line text-muted",
-            )}
-          >
-            Lv up {levelUpItems.length}
-          </button>
-          <button
-            type="button"
-            onClick={() => onTabChange("machines")}
-            className={clsx(
-              "touch-manipulation radius-control-sm border px-2 py-0.5 caption-dense uppercase tracking-widest",
-              tab === "machines"
-                ? "accent-badge-soft"
-                : "border-line text-muted",
-            )}
-          >
-            TM {machineItems.length}
-          </button>
+          {tabs
+            .filter((entry) => entry.id !== "egg" || entry.count > 0)
+            .map((entry) => (
+              <button
+                key={entry.id}
+                type="button"
+                onClick={() => onTabChange(entry.id)}
+                aria-pressed={tab === entry.id}
+                className={clsx(
+                  "touch-manipulation radius-control-sm border px-2 py-0.5 caption-dense uppercase tracking-widest",
+                  tab === entry.id ? "accent-badge-soft" : "border-line text-muted",
+                )}
+              >
+                {entry.label} {entry.count}
+              </button>
+            ))}
           <button
             type="button"
             onClick={onClose}

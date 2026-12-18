@@ -74,4 +74,18 @@ describe("localDex (Boundless Black 2)", () => {
     expect(moves["ancient-power"]).toMatchObject({ name: "Ancient Power", type: "Rock" });
     expect(moves["electric-terrain"]?.description).toBeTruthy();
   });
+
+  it("keeps egg moves on every evolution stage, not only the first one", () => {
+    const index = getLocalPokemonIndex("bb2") as Record<string, any>;
+    for (const species of ["hatenna", "hattrem", "hatterene"]) {
+      expect(index[species]?.learnsets?.eggMoves).toContain("Quash");
+    }
+  });
+
+  it("adds Gen 5 egg moves to Redux and inherits them too", () => {
+    const index = getLocalPokemonIndex("redux") as Record<string, any>;
+    expect(index.riolu?.learnsets?.eggMoves).toContain("Bullet Punch");
+    expect(index.lucario?.learnsets?.eggMoves).toContain("Bullet Punch");
+    expect(index.dragonite?.learnsets?.eggMoves).toContain("Extreme Speed");
+  });
 });

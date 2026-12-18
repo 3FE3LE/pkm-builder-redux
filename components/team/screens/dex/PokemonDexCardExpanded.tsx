@@ -223,30 +223,41 @@ export function PokemonDexCardExpanded({
       </div>
     </InfoBlock>
   ) : null;
-  const learnsetBlock = pokemon.learnsets?.levelUp?.length || pokemon.learnsets?.machines?.length ? (
+  const eggEntries = (pokemon.learnsets?.eggMoves ?? []).map((move: string) => ({ move }));
+  const learnsetBlock =
+    pokemon.learnsets?.levelUp?.length || pokemon.learnsets?.machines?.length || eggEntries.length ? (
     <InfoBlock label="Movimientos">
       <Collapsible className="app-soft-panel radius-panel-sm px-2 py-1.5">
         <CollapsibleTrigger className="flex w-full cursor-pointer items-center justify-between gap-2 text-left">
           <div>
             <p className="display-face text-xs text-text">Ver movimientos</p>
-            <p className="mt-1 text-xs text-muted">{pokemon.learnsets?.levelUp?.length ?? 0} por nivel · {pokemon.learnsets?.machines?.length ?? 0} por MT/MO</p>
+            <p className="mt-1 text-xs text-muted">{pokemon.learnsets?.levelUp?.length ?? 0} por nivel · {pokemon.learnsets?.machines?.length ?? 0} por MT/MO
+              {eggEntries.length ? ` · ${eggEntries.length} huevo` : ""}</p>
           </div>
           <span className="text-xs text-text-faint transition-transform data-panel-open:rotate-180">⌄</span>
         </CollapsibleTrigger>
         <CollapsibleContent className="mt-2 max-h-104 space-y-2 overflow-y-auto pr-1">
           {(pokemon.learnsets?.levelUp?.length ?? 0) ? (
             <LearnsetSection
-              title="Level up"
+              title="Por nivel"
               entries={pokemon.learnsets?.levelUp ?? []}
-              eyebrowBuilder={(entry) => `Lv ${entry.level}`}
+              eyebrowBuilder={(entry) => `Nv ${entry.level}`}
               moveDetailsByName={moveDetailsByName}
             />
           ) : null}
           {(pokemon.learnsets?.machines?.length ?? 0) ? (
             <LearnsetSection
-              title="Machines"
+              title="MT / MO / Tutor"
               entries={pokemon.learnsets?.machines ?? []}
               eyebrowBuilder={(entry) => entry.source}
+              moveDetailsByName={moveDetailsByName}
+            />
+          ) : null}
+          {eggEntries.length ? (
+            <LearnsetSection
+              title="Huevo"
+              entries={eggEntries}
+              eyebrowBuilder={() => "Huevo"}
               moveDetailsByName={moveDetailsByName}
             />
           ) : null}

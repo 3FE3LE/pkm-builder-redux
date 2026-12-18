@@ -1032,7 +1032,9 @@ function buildPokemonIndex(
                 canonicalEntryLearnsets.machines ?? [],
                 reduxLearnsets.machines ?? [],
               ),
-          ...(reduxLearnsets.eggMoves ? { eggMoves: reduxLearnsets.eggMoves } : {}),
+          ...((reduxLearnsets.eggMoves ?? canonicalEntryLearnsets.eggMoves)
+            ? { eggMoves: reduxLearnsets.eggMoves ?? canonicalEntryLearnsets.eggMoves }
+            : {}),
         };
       })(),
       ...(reduxOverrides?.[key]?.evolutionDetails
@@ -1075,11 +1077,56 @@ function buildPokemonIndex(
     };
   }
 
+  inheritEggMoves(index);
+
   if (useSyntheticForms) {
     hydrateSyntheticForms(index);
   }
 
   return index;
+}
+
+/**
+ * Los datos solo listan los movimientos huevo en la primera fase (Hatenna, no Hatterene), pero se
+ * conservan al evolucionar: cada evolución recibe los de sus fases previas además de los suyos.
+ */
+function inheritEggMoves(index: Record<string, any>) {
+  const entries = Array.from(new Set(Object.values(index)));
+  const evolutionTargets = new Set<any>();
+  for (const entry of entries) {
+    for (const name of entry.nextEvolutions ?? []) {
+      const target = index[normalize(name)];
+      if (target && target !== entry) {
+        evolutionTargets.add(target);
+      }
+    }
+  }
+
+  const visited = new Set<any>();
+  const propagate = (entry: any, inherited: string[]) => {
+    if (visited.has(entry)) {
+      return;
+    }
+    visited.add(entry);
+    const own: string[] = entry.learnsets?.eggMoves ?? [];
+    const seen = new Set(own.map(normalize));
+    const eggMoves = [...own, ...inherited.filter((move) => !seen.has(normalize(move)))];
+    if (eggMoves.length && entry.learnsets) {
+      entry.learnsets = { ...entry.learnsets, eggMoves };
+    }
+    for (const name of entry.nextEvolutions ?? []) {
+      const target = index[normalize(name)];
+      if (target && target !== entry) {
+        propagate(target, eggMoves);
+      }
+    }
+  };
+
+  for (const entry of entries) {
+    if (!evolutionTargets.has(entry)) {
+      propagate(entry, []);
+    }
+  }
 }
 
 function hydrateSyntheticForms(index: Record<string, any>) {

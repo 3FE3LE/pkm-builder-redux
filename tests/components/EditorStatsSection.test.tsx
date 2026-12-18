@@ -2,12 +2,7 @@ import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it, vi } from "vitest";
 
-const mocked = vi.hoisted(() => ({
-  buildSummaryStats: vi.fn(),
-}));
-
 vi.mock("@/components/team/shared/StatRadar", () => ({
-  buildSummaryStats: mocked.buildSummaryStats,
   EffectiveStatsRadar: ({ level, nature }: { level: number; nature: string }) => (
     <div>{`radar-${level}-${nature}`}</div>
   ),
@@ -22,30 +17,6 @@ vi.mock("@/components/team/shared/RoleAxes", () => ({
 vi.mock("@/components/team/UI", () => ({
   MetaBadge: ({ label }: { label: string }) => <div>{label}</div>,
   MiniPill: ({ children }: { children: React.ReactNode }) => <div>{children}</div>,
-  SpreadInput: ({
-    label,
-    onChange,
-    error,
-  }: {
-    label: string;
-    onChange: (value: number) => void;
-    error?: string;
-  }) => (
-    <div>
-      <button
-        type="button"
-        aria-label={label}
-        onClick={() => onChange(label === "HP" ? -5 : label === "ATK" ? 999 : 42)}
-      >
-        {label}
-      </button>
-      {error ? <span>{error}</span> : null}
-    </div>
-  ),
-  StatScaleLegend: () => null,
-  StatBar: ({ label, value }: { label: string; value: number }) => (
-    <div>{`${label}:${value}`}</div>
-  ),
 }));
 
 import { StatsSection } from "@/components/team/editor/StatsSection";
@@ -71,7 +42,6 @@ function createMember(overrides: Record<string, unknown> = {}) {
 
 describe("EditorStatsSection", () => {
   it("shows the empty fallback when there is no resolved species data", () => {
-    mocked.buildSummaryStats.mockReset();
 
     render(
       <StatsSection
@@ -91,23 +61,14 @@ describe("EditorStatsSection", () => {
 
     expect(screen.getByText(/completa una especie válida/i)).toBeTruthy();
     expect(screen.queryByText(/bst/i)).toBeNull();
-    expect(screen.getByText("EV 390/510")).toBeTruthy();
+    expect(screen.getByText("390")).toBeTruthy();
+    expect(screen.getByText(/quedan 120/)).toBeTruthy();
   });
 
-  it("renders radar, role axes, summary bars, modifiers, and clamps iv/ev updates", async () => {
-    mocked.buildSummaryStats.mockReset();
-    mocked.buildSummaryStats.mockReturnValue({
-      hp: 81,
-      atk: 97,
-      def: 75,
-      spa: 88,
-      spd: 70,
-      spe: 101,
-      bst: 512,
-    });
-
+  it("renders radar, role axes, modifiers, issues and clamps iv/ev edits", async () => {
     const user = userEvent.setup();
     const updateEditorMember = vi.fn();
+    const lastUpdate = () => updateEditorMember.mock.calls.at(-1)?.[0](createMember());
 
     render(
       <StatsSection
@@ -157,39 +118,33 @@ describe("EditorStatsSection", () => {
     expect(screen.getByText("radar-35-Jolly")).toBeTruthy();
     expect(screen.getByText("speed control")).toBeTruthy();
     expect(screen.getByText("Ability: Huge Power")).toBeTruthy();
-    expect(screen.getByText("HP:81")).toBeTruthy();
-    expect(screen.getByText("Spe:101")).toBeTruthy();
     expect(screen.getByText("Too many EVs")).toBeTruthy();
-    expect(screen.getByText("HP IV issue")).toBeTruthy();
-    expect(screen.getByText("HP EV issue")).toBeTruthy();
-    expect(mocked.buildSummaryStats).toHaveBeenCalledWith(
-      expect.objectContaining({ bst: 440 }),
-      expect.any(Object),
-      expect.any(Array),
-    );
+    expect(screen.getByText("HP IV issue · HP EV issue")).toBeTruthy();
+    // Jolly: sube Spe, baja SpA.
+    expect(screen.getByText("Spe ↑")).toBeTruthy();
+    expect(screen.getByText("SpA ↓")).toBeTruthy();
 
-    await user.click(screen.getAllByRole("button", { name: "HP" })[0]!);
-    let updater = updateEditorMember.mock.calls.at(-1)?.[0];
-    expect(updater(createMember())).toMatchObject({
-      ivs: expect.objectContaining({ hp: 0 }),
-    });
+    // IV: se puede vaciar y reescribir; se confirma con Enter y se limita a 31.
+    const hpIv = screen.getByRole("textbox", { name: "IV de HP" });
+    await user.clear(hpIv);
+    await user.type(hpIv, "45{Enter}");
+    expect(lastUpdate()).toMatchObject({ ivs: expect.objectContaining({ hp: 31 }) });
 
-    await user.click(screen.getAllByRole("button", { name: "ATK" })[0]!);
-    updater = updateEditorMember.mock.calls.at(-1)?.[0];
-    expect(updater(createMember())).toMatchObject({
-      ivs: expect.objectContaining({ atk: 31 }),
-    });
+    // Flechas: suben de 1 en 1.
+    await user.click(screen.getByRole("textbox", { name: "IV de Atk" }));
+    await user.keyboard("{ArrowUp}");
+    expect(lastUpdate()).toMatchObject({ ivs: expect.objectContaining({ atk: 15 }) });
 
-    await user.click(screen.getAllByRole("button", { name: "HP" }).at(-1)!);
-    updater = updateEditorMember.mock.calls.at(-1)?.[0];
-    expect(updater(createMember())).toMatchObject({
-      evs: expect.objectContaining({ hp: 0 }),
-    });
+    // EV exacto: se limita a 252 y a lo que queda de 510 (los demás suman 340).
+    const atkEv = screen.getByRole("textbox", { name: "EV exacto de Atk" });
+    await user.clear(atkEv);
+    await user.type(atkEv, "252{Enter}");
+    expect(lastUpdate()).toMatchObject({ evs: expect.objectContaining({ atk: 170 }) });
 
-    await user.click(screen.getAllByRole("button", { name: "ATK" }).at(-1)!);
-    updater = updateEditorMember.mock.calls.at(-1)?.[0];
-    expect(updater(createMember())).toMatchObject({
-      evs: expect.objectContaining({ atk: 170 }),
-    });
+    // Atajos.
+    await user.click(screen.getByRole("button", { name: "IV 31" }));
+    expect(lastUpdate()).toMatchObject({ ivs: { hp: 31, atk: 31, def: 31, spa: 31, spd: 31, spe: 31 } });
+    await user.click(screen.getByRole("button", { name: "Limpiar EV" }));
+    expect(lastUpdate()).toMatchObject({ evs: { hp: 0, atk: 0, def: 0, spa: 0, spd: 0, spe: 0 } });
   });
 });

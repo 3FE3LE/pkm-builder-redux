@@ -59,10 +59,12 @@ function buildDexDetailContext(game: GameId) {
       buildForms(DEX_PAGE_DATA.pokemonIndex, species, game),
     ]),
   );
+  // El grafo de evoluciones se arma una vez; antes se reconstruía para cada especie (O(n²)).
+  const evolutionGraph = buildEvolutionGraph(DEX_PAGE_DATA.speciesCatalog, DEX_PAGE_DATA.pokemonIndex);
   const DEX_EVOLUTIONS_BY_SLUG = new Map(
     DEX_PAGE_DATA.speciesCatalog.map((species) => [
       species.slug,
-      buildEvolutionChains(DEX_PAGE_DATA.speciesCatalog, DEX_PAGE_DATA.pokemonIndex, species.slug),
+      buildEvolutionChains(evolutionGraph, species.slug),
     ]),
   );
   const DEX_DETAIL_BASE_BY_SLUG = new Map(
@@ -433,6 +435,7 @@ function buildMoveDetailsByName(
   const names = new Set<string>();
   learnsets?.levelUp?.forEach((entry) => names.add(normalizeName(entry.move)));
   learnsets?.machines?.forEach((entry) => names.add(normalizeName(entry.move)));
+  learnsets?.eggMoves?.forEach((move) => names.add(normalizeName(move)));
 
   return Array.from(names).reduce<Record<string, ReturnType<typeof getDexPageData>["moveIndex"][string]>>((accumulator, key) => {
     const move = moveIndex[key];
@@ -475,10 +478,9 @@ function buildForms(
     .filter((form): form is NonNullable<typeof form> => Boolean(form));
 }
 
-function buildEvolutionChains(
+function buildEvolutionGraph(
   speciesCatalog: DexSpeciesEntry[],
   pokemonIndex: ReturnType<typeof getDexPageData>["pokemonIndex"],
-  currentSlug: string,
 ) {
   const entriesBySlug = new Map(speciesCatalog.map((entry) => [entry.slug, entry]));
   const entriesByName = new Map(speciesCatalog.map((entry) => [normalizeName(entry.name), entry]));
@@ -502,6 +504,13 @@ function buildEvolutionChains(
     });
   });
 
+  return { entriesBySlug, nextBySlug, prevBySlug, detailByEdge };
+}
+
+function buildEvolutionChains(
+  { entriesBySlug, nextBySlug, prevBySlug, detailByEdge }: ReturnType<typeof buildEvolutionGraph>,
+  currentSlug: string,
+) {
   const component = new Set<string>();
   const queue = [currentSlug];
   while (queue.length) {

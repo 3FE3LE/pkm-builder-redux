@@ -41,7 +41,7 @@ export type BuilderDataProps = {
   >;
 };
 
-export type MoveModalTab = "levelUp" | "machines";
+export type MoveModalTab = "levelUp" | "machines" | "egg";
 
 export type MovePickerState = {
   memberId: string;

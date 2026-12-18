@@ -109,6 +109,9 @@ export function resolveEditableMember(
         resolved.learnsets?.machines.find(
           (entry) => normalizeMoveLookupName(entry.move) === normalizedMove,
         )?.details ??
+        resolved.learnsets?.egg?.find(
+          (entry) => normalizeMoveLookupName(entry.move) === normalizedMove,
+        )?.details ??
         context.movesByName[normalizedMove] ??
         undefined;
       const moveType = resolveMoveType(
@@ -176,6 +179,11 @@ function hydratePokemonLearnsets(pokemon: RemotePokemon, movesByName: MoveLookup
       machines: (pokemon.learnsets.machines ?? []).map((entry) => ({
         ...entry,
         details: entry.details ?? movesByName[normalizeMoveLookupName(entry.move)] ?? null,
+      })),
+      eggMoves: pokemon.learnsets.eggMoves,
+      egg: (pokemon.learnsets.eggMoves ?? []).map((move) => ({
+        move,
+        details: movesByName[normalizeMoveLookupName(move)] ?? null,
       })),
     },
   };

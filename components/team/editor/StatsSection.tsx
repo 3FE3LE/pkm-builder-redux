@@ -3,18 +3,9 @@
 import { useMemo } from 'react';
 
 import { RoleAxesCard } from '@/components/team/shared/RoleAxes';
-import {
-  buildSummaryStats,
-  EffectiveStatsRadar,
-} from '@/components/team/shared/StatRadar';
-import {
-  MetaBadge,
-  MiniPill,
-  SpreadInput,
-  StatBar,
-  StatScaleLegend,
-} from '@/components/team/UI';
-import { statKeys } from '@/lib/builderForm';
+import { SpreadTable } from "@/components/team/editor/SpreadTable";
+import { EffectiveStatsRadar } from '@/components/team/shared/StatRadar';
+import { MetaBadge, MiniPill } from '@/components/team/UI';
 import {
   applyStatModifiers,
   BattleWeather,
@@ -35,22 +26,6 @@ import type { EditableMember } from "@/lib/builderStore";
 
 const editorSectionTitleClassName = "display-face text-base text-accent";
 const editorSectionHeaderRowClassName = "flex flex-wrap items-center justify-between gap-3";
-const editorSpreadRowClassName =
-  "mt-3 flex flex-nowrap items-center justify-between gap-1 lg:flex-col lg:gap-2";
-
-function clampEvValue(
-  currentEvs: EditableMember["evs"],
-  key: (typeof statKeys)[number],
-  next: number,
-) {
-  const clampedNext = Math.max(0, Math.min(252, next));
-  const otherTotal = statKeys.reduce(
-    (sum, statKey) =>
-      sum + (statKey === key ? 0 : Number(currentEvs[statKey] ?? 0)),
-    0,
-  );
-  return Math.max(0, Math.min(clampedNext, 510 - otherTotal));
-}
 
 export function StatsSection({
   member,
@@ -81,11 +56,6 @@ export function StatsSection({
   getIssue: IssueGetter;
   updateEditorMember: Update;
 }) {
-  const totalEvs = statKeys.reduce(
-    (sum, key) => sum + Number(member.evs?.[key] ?? 0),
-    0,
-  );
-  const evError = getIssue("evs");
   const previewIvs = member.ivs as Partial<EditableMember["ivs"]>;
   const previewEvs = member.evs as Partial<EditableMember["evs"]>;
   const previewAbilityDetails =
@@ -142,16 +112,6 @@ export function StatsSection({
     previewStatModifiers,
     resolved?.resolvedStats,
   ]);
-  const previewSummaryStats = useMemo(() => {
-    if (!resolved?.resolvedStats) {
-      return undefined;
-    }
-    return buildSummaryStats(
-      resolved.resolvedStats,
-      previewNatureEffect,
-      previewStatModifiers,
-    );
-  }, [previewNatureEffect, previewStatModifiers, resolved?.resolvedStats]);
   return (
     <section className="flex flex-col gap-3">
       <div className={editorSectionHeaderRowClassName}>
@@ -160,32 +120,22 @@ export function StatsSection({
           <MiniPill>BST {resolved.resolvedStats.bst}</MiniPill>
         ) : null}
       </div>
-      <div className="grid gap-3 lg:grid-cols-[auto_minmax(0,26rem)_auto] lg:items-start lg:justify-center lg:gap-10">
-        <div className="lg:self-center">
-          <p className={editorSectionTitleClassName}>IV 0-31</p>
-          <div className={editorSpreadRowClassName}>
-            {statKeys.map((key) => (
-              <SpreadInput
-                key={`iv-${key}`}
-                label={key.toUpperCase()}
-                value={Number(member.ivs[key])}
-                max={31}
-                orientation="responsive"
-                onChange={(next) =>
-                  updateEditorMember((current) => ({
-                    ...current,
-                    ivs: {
-                      ...current.ivs,
-                      [key]: Math.max(0, Math.min(31, next)),
-                    },
-                  }))
-                }
-                error={getIssue(`ivs.${key}`)}
-              />
-            ))}
-          </div>
-        </div>
-        <div className="mx-auto w-full min-w-0 max-w-[28rem] lg:self-center">
+      <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,24rem)] lg:items-start">
+        <SpreadTable
+          baseStats={resolved?.resolvedStats}
+          finalStats={previewEffectiveStats}
+          natureEffect={previewNatureEffect}
+          ivs={member.ivs}
+          evs={member.evs}
+          getIssue={getIssue}
+          onChangeIvs={(updater) =>
+            updateEditorMember((current) => ({ ...current, ivs: updater(current.ivs) }))
+          }
+          onChangeEvs={(updater) =>
+            updateEditorMember((current) => ({ ...current, evs: updater(current.evs) }))
+          }
+        />
+        <div className="mx-auto w-full min-w-0 max-w-[24rem] space-y-3">
           {previewEffectiveStats && resolved?.resolvedStats ? (
             <EffectiveStatsRadar
               effectiveStats={previewEffectiveStats}
@@ -203,7 +153,7 @@ export function StatsSection({
             </p>
           )}
           {resolved?.statModifiers?.length ? (
-            <div className="mt-3 flex flex-wrap gap-2">
+            <div className="flex flex-wrap gap-2">
               {resolved.statModifiers.map((modifier) => (
                 <MetaBadge
                   key={`stat-mod-${modifier.source}-${modifier.stat}-${modifier.label}`}
@@ -212,78 +162,12 @@ export function StatsSection({
               ))}
             </div>
           ) : null}
-        </div>
-        <div className="lg:self-center">
-          <p className={editorSectionTitleClassName}>EV {totalEvs}/510</p>
-          {evError ? (
-            <p className="mt-3 text-sm text-danger">{evError}</p>
-          ) : null}
-          <div className={editorSpreadRowClassName}>
-            {statKeys.map((key) => (
-              <SpreadInput
-                key={`ev-${key}`}
-                label={key.toUpperCase()}
-                value={Number(member.evs[key])}
-                max={252}
-                orientation="responsive"
-                onChange={(next) =>
-                  updateEditorMember((current) => ({
-                    ...current,
-                    evs: {
-                      ...current.evs,
-                      [key]: clampEvValue(current.evs, key, next),
-                    },
-                  }))
-                }
-                error={getIssue(`evs.${key}`)}
-              />
-            ))}
-          </div>
-        </div>
-      </div>
-      <div>
-        {previewEffectiveStats && resolved?.resolvedStats ? (
-          <div className="grid gap-3 pb-4 lg:grid-cols-2 justify-items-stretch lg:items-center">
+          {roleRecommendation && resolved?.resolvedStats ? (
             <div className="flex justify-center">
-              {roleRecommendation ? (
-                <RoleAxesCard role={roleRecommendation} />
-              ) : null}
+              <RoleAxesCard role={roleRecommendation} />
             </div>
-            <div className="space-y-2">
-              <StatBar
-                label="HP"
-                value={previewSummaryStats?.hp ?? resolved.resolvedStats.hp}
-                max={160}
-              />
-              <StatBar
-                label="Atk"
-                value={previewSummaryStats?.atk ?? resolved.resolvedStats.atk}
-                max={160}
-              />
-              <StatBar
-                label="Def"
-                value={previewSummaryStats?.def ?? resolved.resolvedStats.def}
-                max={160}
-              />
-              <StatBar
-                label="SpA"
-                value={previewSummaryStats?.spa ?? resolved.resolvedStats.spa}
-                max={160}
-              />
-              <StatBar
-                label="SpD"
-                value={previewSummaryStats?.spd ?? resolved.resolvedStats.spd}
-                max={160}
-              />
-              <StatBar
-                label="Spe"
-                value={previewSummaryStats?.spe ?? resolved.resolvedStats.spe}
-                max={160}
-              />
-              <StatScaleLegend className="pt-1" />
-            </div>
-          </div>
-        ) : null}
+          ) : null}
+        </div>
       </div>
     </section>
   );

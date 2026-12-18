@@ -40,13 +40,29 @@ export function extractGiftSpecies(
   return matchPokemonNames(notes.join(" "), pokemonNames);
 }
 
+const namesByWordsCache = new WeakMap<string[], Map<string, string>>();
+
+/** Índice nombre normalizado → nombre, una vez por lista (antes se normalizaba la lista en cada encuentro). */
+function getNamesByWords(pokemonNames: string[]) {
+  let index = namesByWordsCache.get(pokemonNames);
+  if (!index) {
+    index = new Map();
+    for (const species of pokemonNames) {
+      const key = normalizeWords(species);
+      if (!index.has(key)) {
+        index.set(key, species);
+      }
+    }
+    namesByWordsCache.set(pokemonNames, index);
+  }
+  return index;
+}
+
 export function extractEncounterSpecies(
   rawSpecies: string,
   pokemonNames: string[],
 ) {
-  const exact = pokemonNames.find(
-    (species) => normalizeWords(species) === normalizeWords(rawSpecies),
-  );
+  const exact = getNamesByWords(pokemonNames).get(normalizeWords(rawSpecies));
   if (exact) {
     return [exact];
   }
