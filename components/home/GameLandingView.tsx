@@ -83,7 +83,7 @@ export function GameLandingView({ landing }: { landing: GameLanding }) {
                   <Flag className="h-4 w-4" />
                 </span>
                 <div>
-                  <h2 className="display-face text-sm text-accent">Créditos</h2>
+                  <h2 className="display-face text-base text-accent">Créditos</h2>
                   <p className="text-xs text-muted">Hack original y documentación</p>
                 </div>
               </div>
@@ -107,7 +107,7 @@ export function GameLandingView({ landing }: { landing: GameLanding }) {
                   <BookOpenText className="h-4 w-4" />
                 </span>
                 <div>
-                  <h2 className="display-face text-sm text-accent">Datos integrados</h2>
+                  <h2 className="display-face text-base text-accent">Datos integrados</h2>
                   <p className="text-xs text-muted">Lo que la app usa del hack</p>
                 </div>
               </div>
@@ -122,7 +122,7 @@ export function GameLandingView({ landing }: { landing: GameLanding }) {
 
             {otherGames.length ? (
               <section className="mt-5 pt-5">
-                <h2 className="display-face text-sm text-accent">También disponible</h2>
+                <h2 className="display-face text-base text-accent">También disponible</h2>
                 <div className="mt-3 flex flex-col gap-2">
                   {otherGames.map((other) => (
                     <ActionLink key={other.game} href={other.path} tone="ghost">

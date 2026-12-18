@@ -138,7 +138,7 @@ function OnboardingStarterCard({ starterKey }: { starterKey: StarterKey }) {
         </div>
         <p className="mt-2 hidden text-sm text-muted sm:block">{getStarterHeadline(starterKey, game)}</p>
         <div className="mt-4 hidden items-center justify-end gap-3 sm:flex">
-          <span className="display-face text-sm text-accent">Elegir</span>
+          <span className="display-face text-base text-accent">Elegir</span>
         </div>
       </div>
     </motion.button>

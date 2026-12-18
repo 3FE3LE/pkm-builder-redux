@@ -17,7 +17,7 @@ export function RouteGuardScreen({
     <main className="relative overflow-hidden px-4 py-6 sm:px-6 lg:px-10">
       <section className="mx-auto max-w-4xl">
         <div className="panel-strong panel-frame p-8">
-          <p className="display-face text-sm text-accent">Ruta protegida</p>
+          <p className="display-face text-base text-accent">Ruta protegida</p>
           <h1 className="display-face mt-3 text-3xl">{title}</h1>
           <p className="mt-3 text-sm text-muted">{description}</p>
           <div className="mt-6">

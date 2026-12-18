@@ -29,7 +29,7 @@ export function SuggestedSwapCard({ opportunity }: { opportunity: SwapOpportunit
     >
       <div className={recommendationSwapHeaderRowClassName}>
         <div>
-          <p className="display-face text-sm text-accent">
+          <p className="display-face text-base text-accent">
             {opportunity.replacedSpecies} to {opportunity.candidateSpecies}
           </p>
           <p className="mt-1 text-xs text-muted">
@@ -37,7 +37,7 @@ export function SuggestedSwapCard({ opportunity }: { opportunity: SwapOpportunit
           </p>
         </div>
         <div className={recommendationSwapSummaryClassName}>
-          <p className="display-face text-sm text-accent-soft">-{opportunity.riskDelta.toFixed(1)} risk</p>
+          <p className="display-face text-base text-accent-soft">-{opportunity.riskDelta.toFixed(1)} risk</p>
           <p className={recommendationScoreDeltaClassName}>score +{opportunity.scoreDelta.toFixed(1)}</p>
         </div>
       </div>

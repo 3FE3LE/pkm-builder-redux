@@ -4,7 +4,7 @@ import { Suspense } from "react";
 import "./globals.css";
 
 import { GeistMono } from "geist/font/mono";
-import { GeistPixelCircle } from "geist/font/pixel";
+import { GeistPixelCircle, GeistPixelSquare } from "geist/font/pixel";
 import { GeistSans } from "geist/font/sans";
 import { NuqsAdapter } from "nuqs/adapters/next/app";
 
@@ -97,9 +97,10 @@ export default function RootLayout({
         GeistSans.variable,
         GeistMono.variable,
         GeistPixelCircle.variable,
+        GeistPixelSquare.variable,
       )}
     >
-      <body className="flex min-h-screen flex-col">
+      <body className="flex min-h-dvh flex-col">
         <NuqsAdapter>
           <TooltipProvider>
             <SwrProvider>

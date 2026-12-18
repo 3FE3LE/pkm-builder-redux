@@ -70,7 +70,7 @@ export function PokemonSprite({
           loading={eager ? "eager" : "lazy"}
           decoding="async"
           className={clsx(
-            "pixelated h-full w-full object-contain transition-[filter,transform] duration-300",
+            "pixelated h-full w-full object-contain transition-[filter,transform] duration-200 ease-out",
             isEvolving ? "scale-[1.08] brightness-125 saturate-150" : "brightness-100",
           )}
           draggable={false}

@@ -98,7 +98,7 @@ function LevelControls({
     <>
       <div className="micro-copy flex items-center justify-between gap-3 text-muted">
         <span className="display-face text-xs text-muted">Nivel</span>
-        <span className="display-face text-sm text-accent">Lv {displayedLevel}</span>
+        <span className="display-face text-base text-accent">Lv {displayedLevel}</span>
       </div>
       <div className="mt-2 flex items-center gap-2">
         <div className="min-w-0 flex-1">

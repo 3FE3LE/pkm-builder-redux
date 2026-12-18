@@ -206,7 +206,7 @@ export function AreaSourceCard({
     <article className={sourceCardClassName}>
       <div className="flex flex-wrap items-start justify-between gap-2.5">
         <div>
-          <p className="display-face text-sm text-accent">{source.area}</p>
+          <p className="display-face text-base text-accent">{source.area}</p>
         </div>
         <div className="flex flex-wrap gap-2">
           <SourceCount label="wild" count={source.encounters.length} tone="accent" />

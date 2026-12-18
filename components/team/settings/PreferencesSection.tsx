@@ -35,7 +35,7 @@ const preferenceWeatherButtonClassName =
   "inline-flex items-center gap-2 rounded-xl border px-2.5 py-2 text-left transition";
 const preferenceWeatherLabelClassName = "display-face micro-copy text-inherit";
 const preferenceSectionClassName = "panel panel-frame px-4 py-4 sm:px-5";
-const preferenceSectionTitleClassName = "display-face text-sm text-accent";
+const preferenceSectionTitleClassName = "display-face text-base text-accent";
 const preferenceSectionDescriptionClassName = "mt-2 text-sm text-muted";
 const preferenceSwitchRowClassName = "app-soft-panel flex items-start justify-between gap-4 rounded-xl px-3 py-3";
 const preferenceSwitchLabelClassName = "display-face micro-copy text-text";

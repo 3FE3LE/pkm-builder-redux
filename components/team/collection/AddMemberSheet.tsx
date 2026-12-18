@@ -70,7 +70,7 @@ export function AddMemberSheet({
       >
         <div className="flex items-center justify-between gap-3">
           <div>
-            <p className="display-face text-sm text-accent">Agregar Pokemon</p>
+            <p className="display-face text-base text-accent">Agregar Pokemon</p>
           </div>
           <Button type="button" variant="ghost" size="sm" onClick={closeSheet}>
             Cerrar

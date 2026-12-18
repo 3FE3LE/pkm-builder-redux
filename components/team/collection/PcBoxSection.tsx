@@ -60,7 +60,7 @@ export function PcBoxSection({
     <section className="space-y-2">
       <div className="flex items-center justify-between gap-3">
         <div>
-          <p className="display-face text-sm text-accent">Caja / PC</p>
+          <p className="display-face text-base text-accent">Caja / PC</p>
           <p className="text-xs text-muted">{members.length} guardados</p>
         </div>
         <div className="flex items-center gap-2">

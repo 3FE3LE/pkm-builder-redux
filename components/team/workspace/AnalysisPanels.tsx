@@ -5,7 +5,7 @@ import { CoverageBadge } from "@/components/team/UI";
 import clsx from "clsx";
 
 const analysisPanelShellClassName = "rounded-2xl p-3 sm:p-4";
-const analysisPanelTitleClassName = "display-face text-sm text-accent";
+const analysisPanelTitleClassName = "display-face text-base text-accent";
 const analysisPanelDescriptionClassName = "mt-1 text-sm text-muted";
 const analysisPillClassName = "rounded-xl border border-line bg-surface-2 px-3 py-2";
 const analysisPillAccentEyebrowClassName = "display-face micro-label text-accent";

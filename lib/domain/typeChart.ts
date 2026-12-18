@@ -104,9 +104,21 @@ const TYPE_TEXTURES: Record<string, string> = {
     "radial-gradient(circle at 25% 28%, hsl(0 0% 100% / 0.16) 0 7%, transparent 7% 24%), radial-gradient(circle at 72% 68%, hsl(320 45% 20% / 0.12) 0 6%, transparent 6% 22%), radial-gradient(circle at 52% 42%, hsl(0 0% 100% / 0.08) 0 4%, transparent 4% 14%)",
 };
 
-export function getTypeSurfaceStyle(type?: string | null, fallback = "var(--surface-3)") {
+export function getTypeSurfaceStyle(
+  type?: string | null,
+  fallback = "var(--surface-3)",
+  options?: { texture?: boolean },
+) {
   const color = TYPE_COLORS[type ?? ""] ?? fallback;
   const text = TYPE_TEXT_COLORS[type ?? ""] ?? "var(--text)";
+  if (options?.texture === false) {
+    // Placa plana: un brillo leve arriba y nada que compita con el texto.
+    return {
+      backgroundColor: color,
+      backgroundImage: "linear-gradient(180deg, hsl(0 0% 100% / 0.16), transparent 60%)",
+      color: text,
+    } as const;
+  }
   const texture =
     TYPE_TEXTURES[type ?? ""] ??
     "repeating-linear-gradient(135deg, hsl(0 0% 100% / 0.06) 0 6px, transparent 6px 12px)";

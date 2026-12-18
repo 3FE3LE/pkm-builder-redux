@@ -63,7 +63,7 @@ export function GrindPoolSection({
   return (
     <section className="space-y-4">
       <div>
-        <p className="display-face text-sm text-accent">Grind Pool</p>
+        <p className="display-face text-base text-accent">Grind Pool</p>
         <p className={grindPoolSectionIntroClassName}>
           Mismo Pokémon, múltiples capturas, un ejemplar perfecto como benchmark
           y ranking por cercanía.
