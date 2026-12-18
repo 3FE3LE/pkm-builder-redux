@@ -34,10 +34,10 @@ export function DexPokemonPanel({ model }: { model: any }) {
         <div className="sm:hidden">
           <div className="mb-2 grid grid-cols-2 gap-2">
             <div className="min-w-0">
-              <FilterCombobox value={model.primaryTypeFilter} options={["", ...TYPE_ORDER]} placeholder="Cualquiera" searchable={false} coordinationGroup="dex-type-filters" onChange={model.setPrimaryTypeFilter} renderOption={(option) => option ? <TypeBadge type={option} /> : <span className="text-sm text-text-faint">Cualquiera</span>} />
+              <FilterCombobox value={model.primaryTypeFilter} options={["", ...TYPE_ORDER]} placeholder="Tipo 1: todos" searchable={false} coordinationGroup="dex-type-filters" onChange={model.setPrimaryTypeFilter} renderOption={(option) => option ? <TypeBadge type={option} /> : <span className="text-sm text-text-faint">Tipo 1: todos</span>} />
             </div>
             <div className="min-w-0">
-              <FilterCombobox value={model.secondaryTypeFilter} options={["", ...TYPE_ORDER]} placeholder="Cualquiera" searchable={false} coordinationGroup="dex-type-filters" onChange={model.setSecondaryTypeFilter} renderOption={(option) => option ? <TypeBadge type={option} /> : <span className="text-sm text-text-faint">Cualquiera</span>} />
+              <FilterCombobox value={model.secondaryTypeFilter} options={["", ...TYPE_ORDER]} placeholder="Tipo 2: todos" searchable={false} coordinationGroup="dex-type-filters" onChange={model.setSecondaryTypeFilter} renderOption={(option) => option ? <TypeBadge type={option} /> : <span className="text-sm text-text-faint">Tipo 2: todos</span>} />
             </div>
           </div>
           <button

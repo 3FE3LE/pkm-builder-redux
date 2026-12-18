@@ -30,7 +30,7 @@ export function SettingsScreen() {
         </p>
       </TeamScreenHeader>
       <div className="mb-4 px-1 py-1">
-        <p className="display-face text-sm text-accent">Juego</p>
+        <p className="display-face text-base text-accent">Juego</p>
         <p className="mt-1 text-sm text-muted">
           Cada juego tiene su propia run. Al cambiar, tu run actual queda guardada y puedes volver a ella.
         </p>

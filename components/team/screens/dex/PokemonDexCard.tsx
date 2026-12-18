@@ -176,7 +176,7 @@ export function PokemonDexCard({
             <div className={clsx("flex flex-wrap items-center gap-1.5", !expanded && "justify-center", expanded && "justify-center lg:justify-start")}>
               <span className="pixel-face caption-dense text-text-faint md:text-xs">#{String(pokemon.dex).padStart(3, "0")}</span>
               <ViewTransition name={sharedTransitionEnabled ? getDexTransitionName("title", pokemon.slug) : undefined}>
-                <h2 className={clsx("display-face text-sm text-text md:text-xs", expanded && "text-base")}>{pokemon.name}</h2>
+                <h2 className={clsx("display-face text-text text-balance", expanded ? "text-2xl font-semibold" : "text-sm md:text-xs")}>{pokemon.name}</h2>
               </ViewTransition>
             </div>
             <div className={clsx("mt-2 flex flex-row gap-1", !expanded && "justify-center", expanded && "justify-center lg:justify-start")}>
@@ -197,14 +197,10 @@ export function PokemonDexCard({
             </div>
             {expanded ? (
               <>
-                {(pokemon.category || pokemon.weight) ? (
-                  <div className="mt-2 flex flex-wrap items-center justify-center gap-2 lg:justify-start">
-                    {pokemon.category ? <StatChip label={pokemon.category} /> : null}
-                    {typeof pokemon.weight === "number" ? <StatChip label={`Peso ${pokemon.weight.toFixed(1)} kg`} title="Afecta a Patada Baja, Hierba Lazo y Cuerpo Pesado" /> : null}
-                  </div>
-                ) : null}
-                <div className="mt-2 flex flex-wrap items-center justify-center gap-2 lg:justify-start">
+                <div className="mt-3 flex flex-wrap items-center justify-center gap-2 tabular-nums lg:justify-start">
                   <StatChip label={formatBstLabel(pokemon.stats?.bst, pokemon.canonicalStats?.bst)} />
+                  {pokemon.category ? <StatChip label={pokemon.category} /> : null}
+                  {typeof pokemon.weight === "number" ? <StatChip label={`Peso ${pokemon.weight.toFixed(1)} kg`} title="Afecta a Patada Baja, Hierba Lazo y Cuerpo Pesado" /> : null}
                 </div>
                 {pokemon.flavorText ? <p className="mt-2 text-sm leading-6 text-muted">{pokemon.flavorText}</p> : null}
               </>

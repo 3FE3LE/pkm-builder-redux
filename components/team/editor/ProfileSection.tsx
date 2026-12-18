@@ -22,7 +22,7 @@ import { isHeldItem } from "@/lib/domain/items";
 import type { ResolvedTeamMember } from "@/lib/teamAnalysis";
 import type { EditableMember } from "@/lib/builderStore";
 
-const profileSectionTitleClassName = "display-face text-sm text-accent";
+const profileSectionTitleClassName = "display-face text-base text-accent";
 const profileTopRowClassName = "mb-3 flex flex-wrap items-start justify-between gap-3";
 const profileLockButtonClassName =
   "inline-flex items-center gap-2 rounded-md border border-line bg-surface-3 px-3 py-1.5 text-xs text-muted";

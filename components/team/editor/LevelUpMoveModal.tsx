@@ -89,7 +89,7 @@ export function LevelUpMoveModal({
         <div className="sheet-highlight absolute inset-x-0 top-0 h-24" />
         <div className="relative flex items-start justify-between gap-4">
           <div className="min-w-0">
-            <p className="display-face text-sm text-accent">Level up</p>
+            <p className="display-face text-base text-accent">Level up</p>
             <h2 className="pixel-face mt-2 text-2xl">
               {replacementStage ? "Elige qué movimiento olvidar" : "Aprender nuevo movimiento"}
             </h2>

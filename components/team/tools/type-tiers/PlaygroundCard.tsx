@@ -30,7 +30,7 @@ export function PlaygroundCard() {
   return (
     <div className={playgroundPanelClassName}>
       <div>
-        <p className="display-face text-sm text-accent">Typing playground</p>
+        <p className="display-face text-base text-accent">Typing playground</p>
         <p className="mt-1 text-sm text-muted">
           Sandbox rápido para probar matchups y leer coverage por tipo atacante.
         </p>

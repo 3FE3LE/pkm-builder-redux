@@ -333,7 +333,7 @@ function EvolutionSequenceStage({
       <div className="relative h-36 w-36 sm:h-44 sm:w-44">
         <div
           className={clsx(
-            "absolute inset-0 transition-all duration-500",
+            "absolute inset-0 transition-[opacity,transform] duration-500 ease-out motion-reduce:transition-none",
             stage === "charge" && "opacity-100 scale-100 evo-sprite-charge",
             stage === "flare" && "evo-sprite-charge",
             stage === "morph" && "evo-sprite-fade evo-pixel-morph-out",
@@ -356,7 +356,7 @@ function EvolutionSequenceStage({
         </div>
         <div
           className={clsx(
-            "absolute inset-0 transition-all duration-700",
+            "absolute inset-0 transition-[opacity,transform] duration-700 ease-out motion-reduce:transition-none",
             stage === "charge" && "opacity-0 scale-75",
             stage === "flare" && "opacity-0 scale-90",
             stage === "morph" && "evo-silhouette-rise evo-pixel-morph-in",

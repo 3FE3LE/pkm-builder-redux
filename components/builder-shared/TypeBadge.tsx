@@ -5,12 +5,12 @@ import clsx from "clsx";
 
 import { getTypeSurfaceStyle } from "@/lib/domain/typeChart";
 
-const typeBadgeBaseClassName = "type-badge type-badge-surface pixel-face";
-const typeBadgeSmClassName = "type-badge-sm caption-dense tracking-ui-tight";
-const typeBadgeMdClassName = "type-badge-md text-xs tracking-ui";
-const typeBadgeLgClassName = "type-badge-lg text-base tracking-ui-wide";
+const typeBadgeBaseClassName = "type-badge type-badge-surface type-plate-face";
+const typeBadgeSmClassName = "type-badge-sm caption-dense";
+const typeBadgeMdClassName = "type-badge-md text-xs";
+const typeBadgeLgClassName = "type-badge-lg text-base";
 const typeBadgeResponsiveClassName =
-  "type-badge-responsive text-xs tracking-ui md:text-sm lg:text-base lg:tracking-ui-wide";
+  "type-badge-responsive text-xs md:text-sm";
 
 export function TypeBadge({
   type,
@@ -27,7 +27,7 @@ export function TypeBadge({
 }) {
   return (
     <span
-      style={getTypeSurfaceStyle(type, "var(--line)")}
+      style={getTypeSurfaceStyle(type, "var(--line)", { texture: false })}
       className={clsx(
         typeBadgeClass(size),
         className,
@@ -36,7 +36,7 @@ export function TypeBadge({
       )}
     >
       <span>{type}</span>
-      {trailing ? <span className="micro-label opacity-90">{trailing}</span> : null}
+      {trailing ? <span className="micro-label tabular-nums opacity-90">{trailing}</span> : null}
     </span>
   );
 }

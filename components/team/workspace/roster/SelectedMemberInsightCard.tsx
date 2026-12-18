@@ -82,7 +82,7 @@ export function SelectedMemberInsightCard({
     <div className={selectedInsightSurfaceClassName}>
       <div className={clsx(selectedInsightStickyHeaderClassName, selectedInsightStickyHeaderSurfaceClassName)}>
         <div>
-          <p className="display-face text-sm text-accent">Info del slot</p>
+          <p className="display-face text-base text-accent">Info del slot</p>
           <p className="mt-1 text-sm text-muted">
             Lectura puntual de {member.species} y mejoras recomendadas para este miembro.
           </p>

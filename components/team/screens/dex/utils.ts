@@ -72,8 +72,15 @@ export const INITIAL_RESULTS = 10;
 export const RESULT_BATCH_SIZE = 10;
 export const DEX_SCROLL_RESTORE_KEY = "dex-scroll-restore";
 
+const SEARCH_PLACEHOLDERS: Record<DexTab, string> = {
+  pokemon: "Buscar por nombre o número",
+  moves: "Buscar movimiento",
+  abilities: "Buscar habilidad",
+  items: "Buscar objeto",
+};
+
 export function getSearchPlaceholder(tab: DexTab) {
-  return "";
+  return SEARCH_PLACEHOLDERS[tab] ?? "Buscar";
 }
 
 export function matchesDexMode(dex: number, mode: DexPokemonMode) {

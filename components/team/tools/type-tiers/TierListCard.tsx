@@ -30,7 +30,7 @@ export function TierListCard({
     <div className={typeTierPanelClassName}>
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <p className="display-face text-sm text-accent">Tier list de typings</p>
+          <p className="display-face text-base text-accent">Tier list de typings</p>
           <p className="mt-1 text-sm text-muted">
             {metric === "offense"
               ? "Ordenada por presión ofensiva de STAB."

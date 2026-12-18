@@ -83,7 +83,7 @@
   --backdrop: hsl(193 67% 2% / 0.76);
   --backdrop-strong: hsl(193 67% 2% / 0.84);
   --text-soft: hsl(150 38% 95% / 0.78);
-  --text-faint: hsl(150 38% 95% / 0.45);
+  --text-faint: hsl(150 38% 95% / 0.62);
   --tab-shadow: 0 -1px 0 hsl(0 0% 100% / 0.03), 0 10px 24px hsl(0 0% 0% / 0.14);
   --float-shadow: 0 18px 48px hsl(0 0% 0% / 0.32);
   --glass-shadow:
@@ -161,8 +161,8 @@
   --type-steel: hsl(240 19% 76%);
   --type-fairy: hsl(330 50% 68%);
   --type-normal-text: hsl(60 16% 11%);
-  --type-fire-text: hsl(0 0% 100%);
-  --type-water-text: hsl(0 0% 100%);
+  --type-fire-text: hsl(200 48% 6%);
+  --type-water-text: hsl(200 48% 6%);
   --type-electric-text: hsl(47 82% 11%);
   --type-grass-text: hsl(96 60% 8%);
   --type-ice-text: hsl(187 76% 13%);
@@ -170,7 +170,7 @@
   --type-poison-text: hsl(0 0% 100%);
   --type-ground-text: hsl(41 82% 13%);
   --type-flying-text: hsl(254 39% 11%);
-  --type-psychic-text: hsl(0 0% 100%);
+  --type-psychic-text: hsl(200 48% 6%);
   --type-bug-text: hsl(68 74% 8%);
   --type-rock-text: hsl(43 60% 10%);
   --type-ghost-text: hsl(0 0% 100%);
@@ -186,6 +186,7 @@
     var(--font-geist-mono), "Geist Mono", "SFMono-Regular", "Roboto Mono", monospace;
   --font-pixel-circle: var(--font-geist-pixel-circle), "Geist Mono", monospace;
   --font-pixel: var(--font-geist-pixel-circle), "Geist Mono", monospace;
+  --font-pixel-square: var(--font-geist-pixel-square), "Geist Mono", monospace;
   --background: hsl(201 50% 5%);
   --foreground: hsl(150 38% 95%);
   --card: hsl(197 55% 10% / 0.92);
@@ -241,7 +242,7 @@ body {
   padding-bottom: calc(
     var(--mobile-nav-height) + 0.2rem + env(safe-area-inset-bottom)
   );
-  min-height: 100vh;
+  min-height: 100dvh;
   color: var(--text);
   font-family: var(--font-body);
 }
@@ -286,15 +287,25 @@ input[type="number"]::-webkit-inner-spin-button {
   -webkit-appearance: none;
 }
 
+/* Títulos: se escriben como están (mayúscula inicial), sin tracking. Los nombres de Pokémon
+   tienen sus propias clases (roster-name-face, starter-name-face) y siguen en mayúsculas. */
 .display-face {
   font-family: var(--font-display);
-  letter-spacing: 0.04em;
+  font-weight: 500;
+}
+
+/* Placas de tipo al estilo de los iconos de tipo de Black/White: color plano y pixel sólido. */
+.type-plate-face {
+  font-family: var(--font-pixel-square);
+  font-weight: 400;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
+/* Una sola fuente pixel en toda la app: la cuadrada, sólida y legible a tamaño chico. */
 .pixel-face {
   font-weight: 500;
-  font-family: var(--font-pixel-circle);
+  font-family: var(--font-pixel-square);
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -1937,13 +1948,13 @@ input[type="number"],
 }
 
 .micro-label {
-  font-size: 0.625rem;
-  letter-spacing: 0.12em;
+  font-size: 0.6875rem;
+  letter-spacing: 0.02em;
 }
 
 .micro-label-wide {
-  font-size: 0.625rem;
-  letter-spacing: 0.14em;
+  font-size: 0.6875rem;
+  letter-spacing: 0.04em;
 }
 
 .micro-copy {

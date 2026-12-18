@@ -151,7 +151,7 @@ export function RosterSection({
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="flex items-center justify-between gap-3">
           <div>
-            <p className="display-face text-sm text-accent">
+            <p className="display-face text-base text-accent">
               {compositionName?.trim() || "Roster del equipo"}
             </p>
             <p className="mt-1 text-sm text-muted">

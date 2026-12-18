@@ -39,7 +39,7 @@ export function TypeTierListSection({
   return (
     <section className="space-y-4">
       <div>
-        <p className="display-face text-sm text-accent">Type Tiers</p>
+        <p className="display-face text-base text-accent">Type Tiers</p>
         <h1 className="pixel-face mt-2 text-2xl text-text">Typing rank y roster</h1>
         <p className="mt-2 max-w-3xl text-sm text-muted">
           Una sola lista ordenable por ofensiva o defensa. El score va de 0 a 100 y cada combinación sugiere una especie real de la dex local cuando existe.

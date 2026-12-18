@@ -6,7 +6,7 @@ import { motion } from "motion/react";
 import { useDroppable } from "@dnd-kit/core";
 
 const compareDropZoneShellClassName =
-  "min-w-0 space-y-1.5 rounded-2xl border border-dashed border-transparent p-0.5 transition-all sm:p-2";
+  "min-w-0 space-y-1.5 rounded-2xl border border-dashed border-transparent p-0.5 transition-[border-color,background-color] duration-150 sm:p-2";
 const compareDropZoneHeaderClassName = "flex items-center justify-between gap-2 px-1 micro-copy text-muted";
 
 export function CompareDropZone({

@@ -20,7 +20,7 @@ export function LevelCapSettings() {
     <div className="mb-5 px-1 py-1">
       <div className="flex items-start justify-between gap-4">
         <div className="min-w-0">
-          <p className="display-face text-sm text-accent">Level cap</p>
+          <p className="display-face text-base text-accent">Level cap</p>
           <p className="mt-1 text-sm text-muted">
             Avisa en el editor cuando un Pokémon supera el cap de tus medallas actuales.
           </p>

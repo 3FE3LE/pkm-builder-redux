@@ -62,7 +62,7 @@ export function CompositionsSection({
     <section className="space-y-2">
       <div className={compositionSectionHeaderClassName}>
         <div>
-          <p className="display-face text-sm text-accent">Compositions</p>
+          <p className="display-face text-base text-accent">Compositions</p>
           <p className="text-xs text-muted">Reutiliza tus Pokemon entre equipos.</p>
         </div>
         <Button

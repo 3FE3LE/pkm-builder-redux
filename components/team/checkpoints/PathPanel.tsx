@@ -100,7 +100,7 @@ export function PathPanel({
     >
       <div className="flex items-start justify-between gap-4">
         <div>
-          <p className="display-face text-sm text-accent">Ruta</p>
+          <p className="display-face text-base text-accent">Ruta</p>
         </div>
         <div className="rounded-[0.7rem_0.45rem_0.7rem_0.45rem] bg-surface-3 px-3 py-1.5 text-xs text-muted">
           {safeCompletedEncounterIds.length}/{encounters.length}

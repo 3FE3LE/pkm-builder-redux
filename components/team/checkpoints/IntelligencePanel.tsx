@@ -8,7 +8,7 @@ import { ROLE_LABELS } from "@/lib/domain/roleLabels";
 type CheckpointRisk = ReturnType<typeof import("@/lib/domain/checkpointScoring").buildCheckpointRiskSnapshot>;
 type SwapOpportunity = ReturnType<typeof import("@/lib/domain/swapOpportunities").buildSwapOpportunities>[number];
 
-const intelligenceSectionTitleClassName = "display-face text-sm text-accent";
+const intelligenceSectionTitleClassName = "display-face text-base text-accent";
 const intelligenceSectionEyebrowClassName = "display-face micro-copy text-accent";
 const intelligenceHeaderRowClassName = "flex flex-wrap items-center justify-between gap-3";
 const intelligenceTokenPillClassName = "token-card px-3 py-1 micro-copy text-muted";

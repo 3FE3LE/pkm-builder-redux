@@ -37,7 +37,7 @@ export function Summary({
     <div className={compareSummaryShellClassName}>
       <div className="flex items-center justify-center gap-2">
         <ArrowLeftRight className="h-5 w-5 text-accent" />
-        <p className="display-face text-sm text-accent">Vs</p>
+        <p className="display-face text-base text-accent">Vs</p>
       </div>
       <div className="mt-3 grid gap-2 sm:space-y-0">
         <article className="rounded-xl px-1 py-1">
